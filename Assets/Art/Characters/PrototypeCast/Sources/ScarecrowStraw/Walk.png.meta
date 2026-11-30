@@ -271,7 +271,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.6779279, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,7 +293,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.6171171, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -315,7 +315,7 @@ TextureImporter:
         width: 221
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.5633484, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -337,7 +337,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.5112613, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -359,7 +359,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.46396396, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -381,7 +381,7 @@ TextureImporter:
         width: 221
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.42081448, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -403,7 +403,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.3783784, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -425,7 +425,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.31756756, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -447,7 +447,7 @@ TextureImporter:
         width: 222
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.704955, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -469,7 +469,7 @@ TextureImporter:
         width: 222
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.6531532, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -491,7 +491,7 @@ TextureImporter:
         width: 221
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.6040724, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -513,7 +513,7 @@ TextureImporter:
         width: 222
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.5495495, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -535,7 +535,7 @@ TextureImporter:
         width: 222
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.49324325, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -557,7 +557,7 @@ TextureImporter:
         width: 221
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.44570136, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -579,7 +579,7 @@ TextureImporter:
         width: 222
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.40765765, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -601,7 +601,7 @@ TextureImporter:
         width: 222
         height: 221
       alignment: 9
-      pivot: {x: 0.5, y: 0.06334842}
+      pivot: {x: 0.3626126, y: 0.06334842}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -623,7 +623,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.6779279, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -645,7 +645,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.6261261, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -667,7 +667,7 @@ TextureImporter:
         width: 221
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.58371043, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -689,7 +689,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.527027, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -711,7 +711,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.46846846, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -733,7 +733,7 @@ TextureImporter:
         width: 221
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.40723982, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -755,7 +755,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.36486486, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -777,7 +777,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.31306306, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -799,7 +799,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.6418919, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -821,7 +821,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.6013514, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -843,7 +843,7 @@ TextureImporter:
         width: 221
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.540724, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -865,7 +865,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.4864865, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -887,7 +887,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.4301802, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -909,7 +909,7 @@ TextureImporter:
         width: 221
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.37556562, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -931,7 +931,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.3243243, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -953,7 +953,7 @@ TextureImporter:
         width: 222
         height: 222
       alignment: 9
-      pivot: {x: 0.5, y: 0.067567565}
+      pivot: {x: 0.28153154, y: 0.067567565}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

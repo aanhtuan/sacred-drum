@@ -1,0 +1,185 @@
+using UnityEngine;
+using System.Collections.Generic;
+
+namespace SacredDrum.Gameplay
+{
+    [RequireComponent(typeof(Rigidbody2D), typeof(EnemyHealth))]
+    public sealed class ScarecrowPatrol : MonoBehaviour
+    {
+        [SerializeField] private Vector2[] patrolPoints;
+        [SerializeField] private float patrolSpeed = 1.2f;
+        [SerializeField] private float sightRange = 4f;
+        [SerializeField] private float chaseSeconds = 3f;
+        [SerializeField] private float attackRange = 1.15f;
+        private Rigidbody2D body;
+        private EnemyHealth health;
+        private PlayerHealth player;
+        private ScarecrowIdleVariation visual;
+        private ScarecrowIdleVariation.Facing facing;
+        private Vector2 home;
+        private Vector2 noise;
+        private Vector2 lastSeenPosition;
+        private Vector2 attackDirection;
+        private int point;
+        private Vector2[] worldRoute;
+        private Vector2 safetyTarget;
+        private bool escaping;
+        private float pausedUntil;
+        private readonly List<Vector2> path = new List<Vector2>(128);
+        private int pathPoint;
+        private Vector2 pathGoal;
+        private float nextPathTime;
+        private int pathVersion = -1;
+        private PlayerStealth stealth;
+        public void SetRoute(Vector2[] route)
+        {
+            worldRoute = route;
+            if (route != null && route.Length > 0) home = route[0];
+            point = 0;
+            chaseUntil = investigateUntil = 0;
+            attacking = escaping = false;
+            path.Clear();
+            pathVersion = -1;
+            nextPathTime = 0;
+        }
+        public void MoveToSafety(Vector2 target)
+        {
+            if (!escaping || (safetyTarget - target).sqrMagnitude > .01f) pathVersion = -1;
+            safetyTarget = target;
+            escaping = true;
+            attacking = false;
+        }
+        public void PauseFor(float seconds)
+        {
+            pausedUntil = Time.time + seconds;
+            attacking = false;
+            if (body != null) body.linearVelocity = Vector2.zero;
+        }
+        private float chaseUntil;
+        private float investigateUntil;
+        private float impactAt;
+        private float nextAttack;
+        private bool attacking;
+        private string lastAction;
+        private ScarecrowIdleVariation.Facing lastFacing;
+
+        private void OnEnable() => ThrowingStone.NoiseCreated += HearNoise;
+        private void OnDisable() => ThrowingStone.NoiseCreated -= HearNoise;
+        private void Start()
+        {
+            body = GetComponent<Rigidbody2D>();
+            body.interpolation = RigidbodyInterpolation2D.Interpolate;
+            health = GetComponent<EnemyHealth>();
+            visual = GetComponent<ScarecrowIdleVariation>();
+            player = FindAnyObjectByType<PlayerHealth>();
+            if (player != null) stealth = player.GetComponent<PlayerStealth>();
+            if (worldRoute == null || worldRoute.Length == 0) home = body.position;
+            if (patrolPoints == null || patrolPoints.Length == 0) patrolPoints = new[] { Vector2.zero, Vector2.right * 2 };
+        }
+        private void FixedUpdate()
+        {
+            if (!Level1Manager.CanPlay) { body.linearVelocity = Vector2.zero; attacking = false; Play("Idle"); return; }
+            if (Time.time < pausedUntil) { body.linearVelocity = Vector2.zero; return; }
+            if (health.IsDead) { body.linearVelocity = Vector2.zero; return; }
+            if (health.IsHurt) { attacking = false; lastAction = null; return; }
+            if (player == null) return;
+            Vector2 delta = (Vector2)player.transform.position - body.position;
+            bool playerSafe = player.IsDead || SafeZone.Contains(player.transform.position);
+            if (playerSafe) { chaseUntil = 0; attacking = false; }
+            bool visible = !playerSafe && !escaping && (stealth == null || !stealth.IsHidden) && delta.magnitude < sightRange
+                && CombatSight.IsClear(body.position, player.transform.position, gameObject, player.gameObject);
+            if (visible)
+            {
+                lastSeenPosition = player.transform.position;
+                chaseUntil = Time.time + chaseSeconds;
+            }
+            if (attacking)
+            {
+                body.linearVelocity = Vector2.zero;
+                if (Time.time < impactAt) return;
+                attacking = false;
+                AttackArc.Create(transform.position + Vector3.up * .3f, attackDirection, true);
+                if (delta.magnitude <= attackRange + .15f && Vector2.Dot(delta.normalized, attackDirection) > .4f
+                    && CombatSight.IsClear(body.position, player.transform.position, gameObject, player.gameObject))
+                    player.TakeDamage(1, attackDirection);
+                return;
+            }
+            // Patrol origins move with the map; they must not make nearby players invisible.
+            bool chasing = Time.time < chaseUntil;
+            if (!escaping && chasing && visible && delta.magnitude <= attackRange && Time.time >= nextAttack)
+            {
+                attackDirection = delta.normalized;
+                Face(attackDirection);
+                Play("Attack");
+                attacking = true;
+                impactAt = Time.time + .35f; // Windup gives the player time to step away.
+                nextAttack = Time.time + 1.15f;
+                body.linearVelocity = Vector2.zero;
+                return;
+            }
+            Vector2[] route = worldRoute;
+            Vector2 patrolTarget = route != null && route.Length > 0 ? route[point] : home + patrolPoints[point];
+            Vector2 target = escaping ? safetyTarget : chasing ? lastSeenPosition :
+                Time.time < investigateUntil ? noise : patrolTarget;
+            if (Vector2.Distance(target, body.position) < .1f)
+            {
+                if (escaping) { escaping = false; body.linearVelocity = Vector2.zero; return; }
+                if (chasing || Time.time < investigateUntil) { body.linearVelocity = Vector2.zero; Play("Idle"); return; }
+                point = (point + 1) % (route != null && route.Length > 0 ? route.Length : patrolPoints.Length);
+                target = route != null && route.Length > 0 ? route[point] : home + patrolPoints[point];
+                pathVersion = -1;
+            }
+            MoveTo(target, patrolSpeed * (chasing ? 1.25f : 1));
+        }
+        private void MoveTo(Vector2 target, float speed)
+        {
+            var navigation = MapNavigation.Instance;
+            bool atStep = pathPoint >= path.Count || Vector2.Distance(body.position, path[pathPoint]) < .08f;
+            bool goalChanged = (target - pathGoal).sqrMagnitude > .16f;
+            // Keep the current segment until its end. Replanning mid-cell caused the old zigzag.
+            if (navigation != null && (pathVersion != navigation.Version ||
+                (atStep && Time.time >= nextPathTime && (goalChanged || pathPoint >= path.Count))))
+            {
+                navigation.FindPath(body.position, target, path, true);
+                pathPoint = 0;
+                pathGoal = target;
+                pathVersion = navigation.Version;
+                nextPathTime = Time.time + .35f;
+            }
+            Vector2 destination = target;
+            if (navigation != null)
+            {
+                while (pathPoint < path.Count && Vector2.Distance(body.position, path[pathPoint]) < .08f) pathPoint++;
+                if (pathPoint >= path.Count) { body.linearVelocity = Vector2.zero; Play("Idle"); return; }
+                destination = path[pathPoint];
+            }
+            Vector2 direction = destination - body.position;
+            Vector2 velocity = direction.normalized * speed;
+            velocity = Vector2.MoveTowards(body.linearVelocity, velocity, 10 * Time.fixedDeltaTime);
+            // Never overshoot a waypoint, even when physics catches up after a slow frame.
+            if (velocity.magnitude * Time.fixedDeltaTime > direction.magnitude) velocity = direction / Time.fixedDeltaTime;
+            body.linearVelocity = velocity;
+            if (velocity.sqrMagnitude > .01f) { Face(velocity); Play("Walk"); }
+        }
+        private void Face(Vector2 direction)
+        {
+            facing = Mathf.Abs(direction.x) > Mathf.Abs(direction.y)
+                ? (direction.x > 0 ? ScarecrowIdleVariation.Facing.Right : ScarecrowIdleVariation.Facing.Left)
+                : (direction.y > 0 ? ScarecrowIdleVariation.Facing.Up : ScarecrowIdleVariation.Facing.Down);
+        }
+        private void Play(string action)
+        {
+            if (lastAction == action && lastFacing == facing) return;
+            lastAction = action;
+            lastFacing = facing;
+            if (visual != null) visual.Preview(action, facing);
+        }
+        private void HearNoise(Vector3 position)
+        {
+            if (Vector2.Distance(transform.position, position) > sightRange * 1.5f) return;
+            noise = position;
+            investigateUntil = Time.time + chaseSeconds;
+            chaseUntil = 0;
+        }
+    }
+}

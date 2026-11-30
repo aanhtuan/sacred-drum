@@ -1,0 +1,12 @@
+PASS physics interpolation enabled
+PASS patrol crosses straight section and corner
+PASS no stops between patrol steps
+PASS no direction reversal before patrol target
+MEASURE samples=103 stalls=0 backtracks=0
+PASS reused path search has no managed allocations
+PASS path reaches safe room without solid cells
+MEASURE 100 searches=47.42 ms; allocated=0 bytes (Editor)
+PASS Dirt_Path all rendered roads connected
+PASS Dirt_Path all lamps/checkpoint on connected road
+PASS ShiftPaths all rendered roads connected
+PASS ShiftPaths all lamps/checkpoint on connected road

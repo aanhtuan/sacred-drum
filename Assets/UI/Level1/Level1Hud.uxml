@@ -1,0 +1,35 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Level1Hud.uss" />
+    <ui:VisualElement name="hud" picking-mode="Ignore">
+        <ui:VisualElement name="stats" picking-mode="Ignore">
+            <ui:Label text="CÁNH ĐỒNG / 01" class="eyebrow" picking-mode="Ignore" />
+            <ui:VisualElement class="stat-row" picking-mode="Ignore">
+                <ui:Label text="MÁU" class="stat-name" picking-mode="Ignore" />
+                <ui:VisualElement name="health" class="heart-row" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement class="stat-row" picking-mode="Ignore">
+                <ui:Label text="MẠNG" class="stat-name" picking-mode="Ignore" />
+                <ui:VisualElement name="lives" class="heart-row" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:Label name="inventory" picking-mode="Ignore" />
+            <ui:Label name="checkpoint" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="map-clock" picking-mode="Ignore">
+            <ui:Label name="map-title" class="eyebrow" picking-mode="Ignore" />
+            <ui:Label name="map-time" picking-mode="Ignore" />
+            <ui:Label name="map-hint" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="goal" picking-mode="Ignore">
+            <ui:Label text="MỤC TIÊU" class="eyebrow" picking-mode="Ignore" />
+            <ui:Label name="objective" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Label name="notice" picking-mode="Ignore" />
+        <ui:VisualElement name="result">
+            <ui:VisualElement name="result-card" class="card">
+                <ui:Label name="result-title" />
+                <ui:Label name="result-detail" />
+                <ui:Button name="restart" text="Chơi lại Level 1" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

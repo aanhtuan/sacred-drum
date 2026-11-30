@@ -1,0 +1,31 @@
+PASS starts with 3 lives and 3 health
+PASS starts without key and with closed gate
+PASS first death decrements only once: 3 to 2
+PASS dead player cannot move, attack or throw
+PASS without checkpoint returns to original spawn
+PASS respawn protection blocks immediate damage
+PASS real E saves lamp checkpoint
+PASS repeated E does not add progress or lives
+PASS lamp is a safe resting area
+PASS key picked up through real trigger
+PASS key cannot be collected twice
+PASS death fixture occurs during warning
+PASS second death: 2 to 1
+PASS saved lamp respawn restores all health
+PASS respawn keeps key, lamps, stones and defeated enemies
+PASS 0.8 second respawn immunity rejects damage outside safe zone
+PASS third death: 1 to 0 during transition
+PASS transition finishes before Game Over
+PASS zero lives never auto-respawn
+PASS third death unlocks same-region hint
+PASS terminal state freezes traps and map
+PASS terminal state rejects actions
+PASS Game Over panel visible with replay button
+PASS restart resets health, lives, key, lamps, enemies and stones
+PASS restart restores layout A and 90 second timer
+PASS restart preserves unlocked hints in this session
+PASS fireflies visible near previously failed area
+PASS gate rejects real E before key
+PASS real E opens gate after key
+PASS reward trigger wins and pauses gameplay
+PASS win is idempotent

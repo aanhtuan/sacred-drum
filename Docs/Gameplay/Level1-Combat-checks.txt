@@ -1,0 +1,21 @@
+PASS staff accepted
+PASS staff removes exactly one health
+PASS straw fragments spawned
+PASS Minh uses staff animation
+PASS enemy knocked back
+PASS staff misses enemy behind player
+PASS saw trigger damages player
+PASS invulnerability rejects immediate second hit
+PASS SpikeTrap activates and damages on contact
+PASS all 70 water cells are walkable
+PASS water detected and slows player
+PASS water movement input received
+PASS moving in water creates ripples
+PASS normal speed restored on shore
+PASS claw has a visible attack animation before damage
+PASS AI claw causes one damage
+PASS knockback survives FixedUpdate
+PASS enemy colliders separate instead of overlapping
+PASS zero health disables enemy collision
+PASS dead enemy removed after animation
+PASS player death respawns with full health

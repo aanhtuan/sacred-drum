@@ -1,0 +1,12 @@
+PASS authored 90 second period with 5 second warning
+PASS starting lamp activated through E
+PASS two automatic changes at normal time scale
+PASS two cycles return to A without losing checkpoint
+PASS all enemies remain outside walls after two cycles
+PASS walked to and saved lamp (24.50, -19.50)
+PASS walked to and saved lamp (37.50, -20.50)
+PASS walked to and saved lamp (15.50, -11.50)
+PASS key acquired during keyboard playthrough
+PASS gate opened during keyboard playthrough
+PASS keyboard playthrough reaches win
+PASS survived with remaining lives

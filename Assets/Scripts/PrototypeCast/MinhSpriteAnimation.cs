@@ -35,6 +35,7 @@ namespace SacredDrum.Gameplay
 
         private void LateUpdate()
         {
+            if (!movement.CanControl) return;
             if (Time.time < actionUntil) return;
             if (currentState == "CrouchDown") Play("CrouchHold");
             var keyboard = Keyboard.current;
@@ -54,11 +55,10 @@ namespace SacredDrum.Gameplay
                 PlayAction("Jump");
                 return;
             }
-            bool attack = (keyboard != null && keyboard.jKey.wasPressedThisFrame)
-                || (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame);
-            if (attack) { PlayAction("StaffAttack"); return; }
             Play((movement.MoveInput.sqrMagnitude > .001f ? "Run" : "Idle") + facing);
         }
+
+        public void Attack() => PlayAction("StaffAttack");
 
         private void PlayAction(string state)
         {

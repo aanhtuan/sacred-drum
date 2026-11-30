@@ -1,0 +1,20 @@
+PASS Collision Lamp_3 full player footprint clear
+PASS Collision Lamp_4 full player footprint clear
+PASS Collision Lamp_1 full player footprint clear
+PASS Collision Lamp_2 full player footprint clear
+PASS Collision objective reachable (36.50, -11.50)
+PASS Collision objective reachable (41.50, -5.50)
+PASS Collision objective reachable (44.50, -5.50)
+PASS ShiftCollision Lamp_3 full player footprint clear
+PASS ShiftCollision Lamp_4 full player footprint clear
+PASS ShiftCollision Lamp_1 full player footprint clear
+PASS ShiftCollision Lamp_2 full player footprint clear
+PASS ShiftCollision objective reachable (36.50, -11.50)
+PASS ShiftCollision objective reachable (41.50, -5.50)
+PASS ShiftCollision objective reachable (44.50, -5.50)
+PASS LayoutB_Details fire contact outside safe area (27.50, -28.40)
+PASS LayoutA_Details fire contact outside safe area (37.50, -19.40)
+PASS LayoutA_Details fire contact outside safe area (15.50, -10.40)
+PASS LayoutB_Details fire contact outside safe area (33.50, -10.40)
+PASS LayoutB_Details fire contact outside safe area (11.50, -19.40)
+PASS LayoutA_Details fire contact outside safe area (10.50, -28.40)

@@ -1,0 +1,9 @@
+PASS Idle row 0 body drift 0.0000 px
+PASS Idle row 1 body drift 0.0000 px
+PASS Idle row 2 body drift 0.0000 px
+PASS Idle row 3 body drift 0.0000 px
+PASS Walk row 0 body drift 0.0000 px
+PASS Walk row 1 body drift 0.0000 px
+PASS Walk row 2 body drift 0.0000 px
+PASS Walk row 3 body drift 0.0000 px
+PASS visible body never moves backwards over 4 animation loops; samples=557 reversals=0

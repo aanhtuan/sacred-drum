@@ -24,6 +24,10 @@ ScriptedImporter:
     _asset: {fileID: 11400000, guid: 49d06b780e39ab25c885d4471d131a2f, type: 2}
   - _key: Collision_2
     _asset: {fileID: 11400000, guid: 30e468bb5f0d23105b430b853f3861cc, type: 2}
+  - _key: ShiftCollision_1
+    _asset: {fileID: 11400000, guid: 49d06b780e39ab25c885d4471d131a2f, type: 2}
+  - _key: ShiftCollision_2
+    _asset: {fileID: 11400000, guid: 30e468bb5f0d23105b430b853f3861cc, type: 2}
   _entities:
   - _key: PlayerSpawn
     _asset: {fileID: 7404809493509485623, guid: f9186c8ec9364173996dbcf667bcefcf, type: 3}

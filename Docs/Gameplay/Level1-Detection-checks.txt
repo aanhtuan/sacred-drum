@@ -1,0 +1,12 @@
+PASS nearby player detected beyond old home limit
+PASS moves toward visible player instead of reversing to home
+PASS player outside sight range is not detected
+PASS solid wall blocks detection
+PASS hidden player is not detected
+PASS safe resting area still prevents detection
+PASS lost player is searched at last seen position
+PASS chase expires after losing sight
+PASS nearby enemy can land a claw beyond old home limit
+PASS upper corridor has clear line of sight
+PASS detects nearby player after layout changes patrol origin
+PASS chases upward in real corridor after layout change

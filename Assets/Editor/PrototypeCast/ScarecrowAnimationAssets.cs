@@ -48,6 +48,14 @@ namespace SacredDrum.EditorTools
             AssetDatabase.SaveAssets();
         }
 
+        [MenuItem("SacredDrum/Prototype Cast/Align Scarecrow Idle and Walk")]
+        public static void AlignLoopFrames()
+        {
+            if (EditorApplication.isPlaying) throw new System.InvalidOperationException("Exit Play Mode first.");
+            ImportFrames("Idle", 6);
+            ImportFrames("Walk", 8);
+        }
+
         static Sprite[] LoadFrames(string action) => AssetDatabase.LoadAllAssetsAtPath(Root + "Sources/ScarecrowStraw/" + action + ".png")
             .OfType<Sprite>().OrderBy(s => int.Parse(s.name.Substring(s.name.LastIndexOf('_') + 1))).ToArray();
 
@@ -123,7 +131,11 @@ namespace SacredDrum.EditorTools
                 string name = action + "_" + (row * columns + col);
                 rects.Add(new SpriteRect { name = name, spriteID = old.ContainsKey(name) ? old[name].spriteID : GUID.Generate(),
                     rect = new Rect(left, bottom, right - left, top - bottom), alignment = SpriteAlignment.Custom,
-                    pivot = new Vector2(.5f, (top - baselineFromTop - bottom) / (top - bottom)) });
+                    // The drawing drifts inside the sheet cells. Anchor the visible body,
+                    // otherwise the animation slides backwards and jumps on every loop.
+                    pivot = new Vector2(action == "Idle" || action == "Walk"
+                        ? ((x0 + x1) * .5f - left) / (right - left) : .5f,
+                        (top - baselineFromTop - bottom) / (top - bottom)) });
             }
             provider.SetSpriteRects(rects.ToArray());
             provider.GetDataProvider<ISpriteNameFileIdDataProvider>().SetNameFileIdPairs(rects.Select(s => new SpriteNameFileIdPair(s.name, s.spriteID)));

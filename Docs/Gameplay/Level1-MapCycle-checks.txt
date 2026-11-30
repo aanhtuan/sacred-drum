@@ -1,0 +1,21 @@
+PASS fire starts with a safe rest
+PASS warning before damage
+PASS breath covers full doorway with physical barrier
+PASS breath has layered visual effect
+PASS active breath damages on real contact
+PASS active breath stops crossing
+PASS can cross doorway after breath stops
+MEASURE crossing y=-18.12; fire y=-18.5; input=(0.00, 1.00); stunned=False
+PASS timer announces change and marks closing cells
+PASS occupied closing gate postpones transition
+PASS automatic A to B transition completes
+PASS wall collision toggles together
+PASS phase props and traps switch together
+PASS navigation uses the new collision grid
+PASS patrol route changes to layout B
+PASS purple room collision unchanged
+PASS old gate closes and new gate opens
+PASS B to A repeats automatically
+PASS enemy leaves future wall safely
+PASS patrol route restores with layout A
+PASS both layouts keep objectives reachable
