@@ -14,6 +14,7 @@ namespace SacredDrum.Gameplay
 
         private Rigidbody2D body;
         private float stunnedUntil;
+        private float speedMultiplier = 1f;
         public float WaterSpeed { get; set; } = 1f;
         public bool IsStunned => Time.time < stunnedUntil;
         public bool CanControl => Level1Manager.CanPlay && (health == null || !health.IsDead);
@@ -31,6 +32,11 @@ namespace SacredDrum.Gameplay
         {
             stunnedUntil = Time.time + seconds;
             body.linearVelocity = Vector2.zero;
+        }
+
+        public void SetSpeedMultiplier(float multiplier)
+        {
+            speedMultiplier = Mathf.Max(0f, multiplier);
         }
 
         public void KnockBack(Vector2 direction)
@@ -84,6 +90,7 @@ namespace SacredDrum.Gameplay
         private void OnDisable()
         {
             EnableActions(false);
+            speedMultiplier = 1f;
             MoveInput = Vector2.zero;
             StopMoving();
         }
@@ -116,7 +123,7 @@ namespace SacredDrum.Gameplay
         {
             if (!CanControl) { StopMoving(); return; }
             if (IsStunned) return;
-            float speed = moveSpeed * WaterSpeed;
+            float speed = moveSpeed * WaterSpeed * speedMultiplier;
             if (IsSprinting) speed *= sprintMultiplier;
             if (IsCrouching) speed *= crouchMultiplier;
             body.linearVelocity = MoveInput * speed;
