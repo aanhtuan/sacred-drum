@@ -13,7 +13,7 @@ git lfs pull
 ```
 
 Mở bằng Unity **6000.5.10f1**, chờ Package Manager và import hoàn tất, sau đó mở
-`Assets/Scenes/Prototype_LDtk_Import.unity` và bấm Play. LDtkToUnity **6.12.4**
+`Assets/Scenes/Level1_CanhDongBiLangQuen.unity` và bấm Play. LDtkToUnity **6.12.4**
 và OpenUPM đã có trong cấu hình Packages; không cần cài LDtk để chạy scene.
 
 - Map nguồn: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
@@ -56,8 +56,8 @@ git lfs pull
 
 3. Unity Hub → Add project from disk → chọn thư mục có `Assets`, `Packages`, `ProjectSettings`. Checkout hiện tại: `/home/atuna/Documents/Game/SacredDrum`.
 4. Chờ Package Manager resolve và import xong; kiểm tra Console.
-5. Mở `Assets/Scenes/Prototype_Player.unity`.
-6. Trước khi build Windows, thêm Windows Build Support qua Unity Hub cho đúng Editor, rồi chọn Windows x64 trong Build Profiles. Hiện Build Settings vẫn giữ SampleScene; chỉ cập nhật danh sách scene khi bắt đầu công việc build được giao.
+5. Mở `Assets/Scenes/Level1_CanhDongBiLangQuen.unity`.
+6. Trước khi build Windows, kiểm tra Windows Build Support của Editor đang dùng, rồi chọn Windows x64 trong Build Profiles.
 
 Không mở project bằng phiên bản khác rồi lưu nâng cấp tùy ý. Commit `Packages/manifest.json` và `Packages/packages-lock.json`; package MCP dùng Git URL, lockfile giữ revision đã resolve. Chưa nâng cấp package ở Sprint 0.
 

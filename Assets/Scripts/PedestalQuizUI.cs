@@ -1,5 +1,6 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.InputSystem;
 using TMPro;
 
 namespace SacredDrum.Gameplay
@@ -24,9 +25,11 @@ namespace SacredDrum.Gameplay
         public bool IsOpen => quizPanel != null && quizPanel.activeSelf;
 
         private StonePedestal currentPedestal;
+        private PlayerController player;
 
         private void Awake()
         {
+            player = FindFirstObjectByType<PlayerController>();
             if (buttonA != null) buttonA.onClick.AddListener(() => OnChooseOption(0));
             if (buttonB != null) buttonB.onClick.AddListener(() => OnChooseOption(1));
             if (buttonC != null) buttonC.onClick.AddListener(() => OnChooseOption(2));
@@ -35,10 +38,21 @@ namespace SacredDrum.Gameplay
             if (quizPanel != null) quizPanel.SetActive(false);
         }
 
+        private void Update()
+        {
+            if (IsOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) CloseQuiz();
+        }
+
+        private void OnDisable()
+        {
+            if (currentPedestal != null) CloseQuiz();
+        }
+
         public void OpenQuiz(StonePedestal pedestal)
         {
             if (pedestal == null || quizPanel == null) return;
             currentPedestal = pedestal;
+            player?.SetInputBlocked(true);
 
             if (titleText != null) titleText.text = pedestal.pedestalTitle;
             if (questionText != null) questionText.text = pedestal.questionText;
@@ -53,6 +67,7 @@ namespace SacredDrum.Gameplay
         public void CloseQuiz()
         {
             currentPedestal = null;
+            player?.SetInputBlocked(false);
             if (quizPanel != null) quizPanel.SetActive(false);
         }
 

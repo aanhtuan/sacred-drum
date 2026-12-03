@@ -9,6 +9,7 @@ namespace SacredDrum.Gameplay
 
     public sealed class Level1Manager : MonoBehaviour
     {
+        private const string NextScene = "Assets/Scenes/Level2_GiengLang.unity";
         public static Level1Manager Instance { get; private set; }
         public static bool CanPlay => Instance == null || Instance.State == LevelState.Playing;
 
@@ -35,6 +36,7 @@ namespace SacredDrum.Gameplay
         {
             if (Instance != null && Instance != this) { Destroy(gameObject); return; }
             Instance = this;
+            DrumFragments.Reset();
             LivesLeft = startingLives;
         }
 
@@ -82,6 +84,7 @@ namespace SacredDrum.Gameplay
         {
             if (!CanPlay || !HasKey || !GateOpen || FragmentCollected) return;
             FragmentCollected = true;
+            DrumFragments.Record(DrumFragmentId.CanhDong);
             FindAnyObjectByType<DrumFragment>()?.Hide();
             Finish(LevelState.Won);
         }
@@ -125,10 +128,26 @@ namespace SacredDrum.Gameplay
         public void RestartLevel()
         {
             if (restarting || (State != LevelState.Won && State != LevelState.GameOver)) return;
+            LoadScene(gameObject.scene.path);
+        }
+
+        public void ContinueJourney()
+        {
+            if (restarting || State != LevelState.Won) return;
+            if (!Application.CanStreamedLevelBeLoaded(NextScene))
+            {
+                ShowMessage("Chưa thể mở Giếng Làng. Hãy kiểm tra danh sách scene.");
+                return;
+            }
+            LoadScene(NextScene);
+        }
+
+        private void LoadScene(string path)
+        {
             restarting = true;
             Time.timeScale = 1f;
             pausedByLevel = false;
-            SceneManager.LoadSceneAsync(gameObject.scene.path);
+            SceneManager.LoadSceneAsync(path);
         }
     }
 }

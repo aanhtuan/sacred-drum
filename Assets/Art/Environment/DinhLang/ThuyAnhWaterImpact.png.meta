@@ -1,0 +1,275 @@
+fileFormatVersion: 2
+guid: 463a1ec38ef178940a88d7984a684e59
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6226706309343814349
+    second: ThuyAnhWaterImpact_0
+  - first:
+      213: -3938411493176860769
+    second: ThuyAnhWaterImpact_1
+  - first:
+      213: -8331651220932343094
+    second: ThuyAnhWaterImpact_2
+  - first:
+      213: 4090259514852708829
+    second: ThuyAnhWaterImpact_3
+  - first:
+      213: 7890786023046141477
+    second: ThuyAnhWaterImpact_4
+  - first:
+      213: -7992406233375181180
+    second: ThuyAnhWaterImpact_5
+  - first:
+      213: -141988451751131197
+    second: ThuyAnhWaterImpact_6
+  - first:
+      213: 3967528207764393558
+    second: ThuyAnhWaterImpact_7
+  - first:
+      213: 8567468020984872426
+    second: ThuyAnhWaterImpact_8
+  - first:
+      213: 7678566792926110224
+    second: ThuyAnhWaterImpact_9
+  - first:
+      213: -2314139723662086814
+    second: ThuyAnhWaterImpact_10
+  - first:
+      213: -4784824869987565636
+    second: ThuyAnhWaterImpact_11
+  - first:
+      213: -1081460168897667833
+    second: ThuyAnhWaterImpact_12
+  - first:
+      213: -7083901649982612972
+    second: ThuyAnhWaterImpact_13
+  - first:
+      213: 8756902491911480110
+    second: ThuyAnhWaterImpact_14
+  - first:
+      213: 809515015956359453
+    second: ThuyAnhWaterImpact_15
+  - first:
+      213: -4244221469359269885
+    second: ThuyAnhWaterImpact_16
+  - first:
+      213: -3775888531010707241
+    second: ThuyAnhWaterImpact_17
+  - first:
+      213: -5829014229014428988
+    second: ThuyAnhWaterImpact_18
+  - first:
+      213: 333982800682601203
+    second: ThuyAnhWaterImpact_19
+  - first:
+      213: -1671270253022879462
+    second: ThuyAnhWaterImpact_20
+  - first:
+      213: -8999905980646431374
+    second: ThuyAnhWaterImpact_21
+  - first:
+      213: 8582966443170061601
+    second: ThuyAnhWaterImpact_22
+  - first:
+      213: 3909364168592677789
+    second: ThuyAnhWaterImpact_23
+  - first:
+      213: -3309094406627704955
+    second: ThuyAnhWaterImpact_24
+  - first:
+      213: 3512820836403815785
+    second: ThuyAnhWaterImpact_25
+  - first:
+      213: -4797907857030768949
+    second: ThuyAnhWaterImpact_26
+  - first:
+      213: 8947632317383499294
+    second: ThuyAnhWaterImpact_27
+  - first:
+      213: 661727662400104521
+    second: ThuyAnhWaterImpact_28
+  - first:
+      213: 1178381624090526630
+    second: ThuyAnhWaterImpact_29
+  - first:
+      213: 1933740112245323671
+    second: ThuyAnhWaterImpact_30
+  - first:
+      213: -1900764628000548320
+    second: ThuyAnhWaterImpact_31
+  - first:
+      213: -7426791011913202523
+    second: ThuyAnhWaterImpact_32
+  - first:
+      213: 4646051213196010584
+    second: ThuyAnhWaterImpact_33
+  - first:
+      213: 5732210131328848523
+    second: ThuyAnhWaterImpact_34
+  - first:
+      213: -1744643690980506347
+    second: ThuyAnhWaterImpact_35
+  - first:
+      213: 8809907221849756806
+    second: ThuyAnhWaterImpact_36
+  - first:
+      213: -4097640927142836909
+    second: ThuyAnhWaterImpact_37
+  - first:
+      213: -1433273552579270696
+    second: ThuyAnhWaterImpact_38
+  - first:
+      213: -849201361813837531
+    second: ThuyAnhWaterImpact_39
+  - first:
+      213: -3416914959130358588
+    second: ThuyAnhWaterImpact_40
+  - first:
+      213: -955615453916198585
+    second: ThuyAnhWaterImpact_41
+  - first:
+      213: 1397189739645832572
+    second: ThuyAnhWaterImpact_42
+  - first:
+      213: -3099319764882495279
+    second: ThuyAnhWaterImpact_43
+  - first:
+      213: -6173213067703293877
+    second: ThuyAnhWaterImpact_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 290
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterImpact
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 197
+        width: 550
+        height: 958
+      alignment: 9
+      pivot: {x: 0.49636364, y: 0.06784969}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65287517786aed4baabc3ce530c25d6
+      internalID: -212365983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1925346ba5d17bc46842dba78f041e8e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WaterImpact: -212365983
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -44,7 +44,11 @@ namespace SacredDrum.Gameplay
         }
 
         private void OnDestroy() { if (restart != null) restart.clicked -= Restart; }
-        private void Restart() => manager.RestartLevel();
+        private void Restart()
+        {
+            if (manager.State == LevelState.Won) manager.ContinueJourney();
+            else manager.RestartLevel();
+        }
 
         private static VisualElement[] CreateHearts(VisualElement row, int count, string style)
         {
@@ -85,6 +89,7 @@ namespace SacredDrum.Gameplay
             bool finished = manager.State == LevelState.Won || manager.State == LevelState.GameOver;
             result.style.display = finished ? DisplayStyle.Flex : DisplayStyle.None;
             if (!finished) return;
+            restart.text = manager.State == LevelState.Won ? "Đến Giếng Làng" : "Chơi lại";
             resultTitle.text = manager.State == LevelState.Won ? "Hoàn thành Level 1" : "Thất bại";
             resultDetail.text = manager.State == LevelState.Won ? "Bạn đã mang mảnh trống về nơi an toàn." :
                 "Bạn đã dùng hết 3 mạng." + (DeathHints.UnlockedCount > 0 ? "\nGợi ý đom đóm được giữ cho lượt chơi lại." : "\nLưu điểm hồi sinh tại đèn để bớt đi lại.");

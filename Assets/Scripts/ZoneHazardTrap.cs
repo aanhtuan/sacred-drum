@@ -33,12 +33,16 @@ namespace SacredDrum.Gameplay
         public Color dangerColor = new Color(1f, 0.35f, 0.35f, 1f);
         public AudioSource sfxSource;
         public AudioClip triggerClip;
+        [SerializeField] private TrapStrikeVisual strikeVisual;
+        [SerializeField, Min(0.1f)] private float warningDuration = .62f;
 
         private Transform playerTransform;
         private float timer;
         private bool isTrapActive;
         private float hitCooldownTimer;
         private DyingLanternHazard[] lanterns;
+        private bool isWarning;
+        private bool struckPlayer;
 
         private void Awake()
         {
@@ -67,6 +71,18 @@ namespace SacredDrum.Gameplay
                     isTrapActive = !isTrapActive;
                     timer = isTrapActive ? activeDuration : safeOrCooldownDuration;
                     ApplyTrapVisual(isTrapActive);
+                    isWarning = false;
+                    struckPlayer = false;
+                    if (strikeVisual)
+                    {
+                        if (isTrapActive) strikeVisual.Strike();
+                        else strikeVisual.Hide();
+                    }
+                }
+                else if (strikeVisual && !isTrapActive && !isWarning && timer <= warningDuration)
+                {
+                    isWarning = true;
+                    strikeVisual.SetWarning(timer);
                 }
             }
 
@@ -76,6 +92,8 @@ namespace SacredDrum.Gameplay
             }
 
             if (!isTrapActive || playerTransform == null || hitCooldownTimer > 0f) return;
+            if (strikeVisual && trapMode == TrapMode.PeriodicCycle &&
+                (struckPlayer || activeDuration - timer >= TrapStrikeVisual.ImpactTime)) return;
 
             float dist = Vector2.Distance(playerTransform.position, transform.position);
             if (dist > hitRadius) return;
@@ -86,6 +104,7 @@ namespace SacredDrum.Gameplay
             }
 
             ApplyHitToPlayer();
+            struckPlayer = true;
             hitCooldownTimer = damageInterval;
         }
 
@@ -115,6 +134,8 @@ namespace SacredDrum.Gameplay
                 if (hpDamage > 0) stats.TakeDamage(hpDamage);
                 if (scorePenalty > 0) stats.AddScore(-scorePenalty);
             }
+
+            if (strikeVisual && trapMode == TrapMode.AlwaysActive) strikeVisual.Strike();
 
             if (sfxSource != null && triggerClip != null)
             {

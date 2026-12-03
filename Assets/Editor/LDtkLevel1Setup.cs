@@ -16,7 +16,7 @@ namespace SacredDrum.EditorTools
     {
         private const string SourcePath = "Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk";
         private static JObject level;
-        private const string ScenePath = "Assets/Scenes/Prototype_LDtk_Import.unity";
+        private const string ScenePath = "Assets/Scenes/Level1_CanhDongBiLangQuen.unity";
         private const string InputActionsPath = "Assets/Settings/InputSystem_Actions.inputactions";
         private const string MinhPrefabPath = "Assets/Art/Characters/PrototypeCast/Prefabs/Minh_Farmer.prefab";
         private const string PropsPath = "Assets/Art/Environment/CanhDong/Props/";
@@ -26,7 +26,7 @@ namespace SacredDrum.EditorTools
         {
             Scene scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
             if (scene.path != ScenePath || EditorApplication.isPlaying)
-                throw new System.InvalidOperationException("Open Prototype_LDtk_Import in Edit Mode first.");
+                throw new System.InvalidOperationException($"Open {ScenePath} in Edit Mode first.");
 
             level = (JObject)JObject.Parse(File.ReadAllText(SourcePath))["levels"][0];
             GameObject retained = GameObject.Find("Player");

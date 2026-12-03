@@ -14,6 +14,12 @@ namespace SacredDrum.Gameplay
         private void Awake() => view = GetComponent<Camera>();
         private void Start() => SnapToTarget();
 
+        internal void SetBounds(Rect bounds)
+        {
+            mapBounds = bounds;
+            SnapToTarget();
+        }
+
         public void SnapToTarget()
         {
             if (target == null) return;

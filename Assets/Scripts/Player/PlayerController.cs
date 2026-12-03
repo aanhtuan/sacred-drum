@@ -15,9 +15,10 @@ namespace SacredDrum.Gameplay
         private Rigidbody2D body;
         private float stunnedUntil;
         private float speedMultiplier = 1f;
+        private bool inputBlocked;
         public float WaterSpeed { get; set; } = 1f;
         public bool IsStunned => Time.time < stunnedUntil;
-        public bool CanControl => Level1Manager.CanPlay && (health == null || !health.IsDead);
+        public bool CanControl => !inputBlocked && Level1Manager.CanPlay && (health == null || !health.IsDead);
         private PlayerHealth health;
 
         public void ClearMotion()
@@ -37,6 +38,12 @@ namespace SacredDrum.Gameplay
         public void SetSpeedMultiplier(float multiplier)
         {
             speedMultiplier = Mathf.Max(0f, multiplier);
+        }
+
+        public void SetInputBlocked(bool blocked)
+        {
+            inputBlocked = blocked;
+            if (blocked) ClearMotion();
         }
 
         public void KnockBack(Vector2 direction)

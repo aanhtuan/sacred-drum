@@ -12,11 +12,22 @@ namespace SacredDrum.Gameplay
         public bool disableTrapsOnUnlock = false;
         public ZoneHazardTrap[] trapsToDisable;
 
+        [SerializeField] private RiverDrain riverDrain;
         private bool hasUnlocked;
+        private bool started;
+        public bool IsUnlocked => hasUnlocked;
+        public bool IsDraining => started && !hasUnlocked;
 
         public void OnAllThreePedestalsSolved()
         {
-            if (hasUnlocked) return;
+            if (started) return;
+            started = true;
+            if (riverDrain) riverDrain.Begin(CompleteUnlock);
+            else CompleteUnlock();
+        }
+
+        private void CompleteUnlock()
+        {
             hasUnlocked = true;
 
             if (objectsToDisableWhenUnlocked != null)

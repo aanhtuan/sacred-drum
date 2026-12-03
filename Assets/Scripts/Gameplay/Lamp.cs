@@ -5,6 +5,7 @@ namespace SacredDrum.Gameplay
     [RequireComponent(typeof(Collider2D), typeof(SafeZone))]
     public sealed class Lamp : MonoBehaviour
     {
+        [SerializeField] private Sprite litSprite;
         private PlayerController nearbyPlayer;
         private SpriteRenderer sprite;
         public bool IsLit { get; private set; }
@@ -32,6 +33,7 @@ namespace SacredDrum.Gameplay
         {
             if (IsLit) return;
             IsLit = true;
+            if (sprite && litSprite) sprite.sprite = litSprite;
             HitEffect.Create(transform.position + Vector3.up * .4f, new Color(1f, .85f, .4f), false);
         }
 

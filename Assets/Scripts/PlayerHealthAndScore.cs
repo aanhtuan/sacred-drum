@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 using TMPro;
@@ -30,6 +31,7 @@ namespace SacredDrum.Gameplay
 
         private float invincibleTimer;
         private Rigidbody2D rb;
+        public event Action Died;
 
         private void Awake()
         {
@@ -68,11 +70,19 @@ namespace SacredDrum.Gameplay
             if (currentHP <= 0)
             {
                 onPlayerDied?.Invoke();
+                Died?.Invoke();
                 if (reloadSceneOnDeath)
                 {
                     SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
                 }
             }
+        }
+
+        public void RestoreHealth(float protection = 0f)
+        {
+            currentHP = maxHP;
+            invincibleTimer = protection;
+            RefreshHUD();
         }
 
         public void Heal(int amount)

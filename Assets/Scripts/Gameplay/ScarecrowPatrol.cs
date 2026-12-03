@@ -11,6 +11,9 @@ namespace SacredDrum.Gameplay
         [SerializeField] private float sightRange = 4f;
         [SerializeField] private float chaseSeconds = 3f;
         [SerializeField] private float attackRange = 1.15f;
+        [SerializeField] private DinhLangEncounter courtyard;
+        [SerializeField] private PlayerHealthAndScore courtyardPlayer;
+        [SerializeField, Min(1)] private int courtyardDamage = 16;
         private Rigidbody2D body;
         private EnemyHealth health;
         private PlayerHealth player;
@@ -78,19 +81,21 @@ namespace SacredDrum.Gameplay
         }
         private void FixedUpdate()
         {
-            if (!Level1Manager.CanPlay) { body.linearVelocity = Vector2.zero; attacking = false; Play("Idle"); return; }
+            if (courtyard ? !courtyard.GuardsCanAttack : !Level1Manager.CanPlay)
+            { body.linearVelocity = Vector2.zero; attacking = false; Play("Idle"); return; }
             if (Time.time < pausedUntil) { body.linearVelocity = Vector2.zero; return; }
             if (health.IsDead) { body.linearVelocity = Vector2.zero; return; }
             if (health.IsHurt) { attacking = false; lastAction = null; return; }
-            if (player == null) return;
-            Vector2 delta = (Vector2)player.transform.position - body.position;
-            bool playerSafe = player.IsDead || SafeZone.Contains(player.transform.position);
+            Transform targetPlayer = courtyard ? (courtyardPlayer ? courtyardPlayer.transform : null) : (player ? player.transform : null);
+            if (!targetPlayer) return;
+            Vector2 delta = (Vector2)targetPlayer.position - body.position;
+            bool playerSafe = courtyard ? courtyardPlayer.currentHP <= 0 : player.IsDead || SafeZone.Contains(targetPlayer.position);
             if (playerSafe) { chaseUntil = 0; attacking = false; }
             bool visible = !playerSafe && !escaping && (stealth == null || !stealth.IsHidden) && delta.magnitude < sightRange
-                && CombatSight.IsClear(body.position, player.transform.position, gameObject, player.gameObject);
+                && CombatSight.IsClear(body.position, targetPlayer.position, gameObject, targetPlayer.gameObject);
             if (visible)
             {
-                lastSeenPosition = player.transform.position;
+                lastSeenPosition = targetPlayer.position;
                 chaseUntil = Time.time + chaseSeconds;
             }
             if (attacking)
@@ -100,12 +105,15 @@ namespace SacredDrum.Gameplay
                 attacking = false;
                 AttackArc.Create(transform.position + Vector3.up * .3f, attackDirection, true);
                 if (delta.magnitude <= attackRange + .15f && Vector2.Dot(delta.normalized, attackDirection) > .4f
-                    && CombatSight.IsClear(body.position, player.transform.position, gameObject, player.gameObject))
-                    player.TakeDamage(1, attackDirection);
+                    && CombatSight.IsClear(body.position, targetPlayer.position, gameObject, targetPlayer.gameObject))
+                {
+                    if (courtyard) courtyardPlayer.TakeDamage(courtyardDamage, attackDirection, 2.4f);
+                    else player.TakeDamage(1, attackDirection);
+                }
                 return;
             }
             // Patrol origins move with the map; they must not make nearby players invisible.
-            bool chasing = Time.time < chaseUntil;
+            bool chasing = courtyard ? !playerSafe : Time.time < chaseUntil;
             if (!escaping && chasing && visible && delta.magnitude <= attackRange && Time.time >= nextAttack)
             {
                 attackDirection = delta.normalized;
@@ -119,8 +127,9 @@ namespace SacredDrum.Gameplay
             }
             Vector2[] route = worldRoute;
             Vector2 patrolTarget = route != null && route.Length > 0 ? route[point] : home + patrolPoints[point];
-            Vector2 target = escaping ? safetyTarget : chasing ? lastSeenPosition :
+            Vector2 target = escaping ? safetyTarget : chasing ? (courtyard ? (Vector2)targetPlayer.position : lastSeenPosition) :
                 Time.time < investigateUntil ? noise : patrolTarget;
+            if (courtyard && chasing && !visible) target = courtyard.RouteViaBridge(body.position, target);
             if (Vector2.Distance(target, body.position) < .1f)
             {
                 if (escaping) { escaping = false; body.linearVelocity = Vector2.zero; return; }
@@ -133,7 +142,7 @@ namespace SacredDrum.Gameplay
         }
         private void MoveTo(Vector2 target, float speed)
         {
-            var navigation = MapNavigation.Instance;
+            var navigation = courtyard ? null : MapNavigation.Instance;
             bool atStep = pathPoint >= path.Count || Vector2.Distance(body.position, path[pathPoint]) < .08f;
             bool goalChanged = (target - pathGoal).sqrMagnitude > .16f;
             // Keep the current segment until its end. Replanning mid-cell caused the old zigzag.

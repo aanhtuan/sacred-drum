@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace SacredDrum.Gameplay
@@ -11,6 +12,7 @@ namespace SacredDrum.Gameplay
         public int CurrentHealth { get; private set; }
         public bool IsDead => CurrentHealth <= 0;
         public bool IsHurt => Time.time < hurtUntil;
+        public event Action Died;
         private void Awake() => CurrentHealth = maxHealth;
         public void TakeDamage(int amount, Vector2 direction)
         {
@@ -25,6 +27,7 @@ namespace SacredDrum.Gameplay
             if (!IsDead) return;
             GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
             foreach (var collider in GetComponents<Collider2D>()) collider.enabled = false;
+            Died?.Invoke();
             Destroy(gameObject, 1.1f);
         }
     }

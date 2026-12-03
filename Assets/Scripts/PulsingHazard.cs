@@ -31,6 +31,7 @@ namespace SacredDrum.Gameplay
         public Color activeColor = new Color(0.95f, 0.15f, 0.2f, 1f);
         public float warningLightIntensity = 0.8f;
         public float activeLightIntensity = 1.6f;
+        [SerializeField] private TrapStrikeVisual strikeVisual;
 
         [Header("Âm thanh (tùy chọn)")]
         public AudioSource sfxSource;
@@ -40,6 +41,7 @@ namespace SacredDrum.Gameplay
         private Collider2D hazardCollider;
         private HazardPhase currentPhase;
         private float phaseTimer;
+        private bool struckPlayer;
 
         private void Awake()
         {
@@ -58,12 +60,6 @@ namespace SacredDrum.Gameplay
         private void Update()
         {
             phaseTimer -= Time.deltaTime;
-
-            if (currentPhase == HazardPhase.Warning && hazardLight != null)
-            {
-                float blink = Mathf.PingPong(Time.time * 14f, 1f);
-                hazardLight.intensity = Mathf.Lerp(0.2f, warningLightIntensity, blink);
-            }
 
             if (phaseTimer > 0f) return;
 
@@ -86,6 +82,7 @@ namespace SacredDrum.Gameplay
             currentPhase = HazardPhase.Idle;
             phaseTimer = restDuration;
             hazardCollider.enabled = false;
+            if (strikeVisual) strikeVisual.Hide();
 
             if (hazardSprite != null) hazardSprite.color = restColor;
             if (hazardLight != null) hazardLight.intensity = 0f;
@@ -96,6 +93,7 @@ namespace SacredDrum.Gameplay
             currentPhase = HazardPhase.Warning;
             phaseTimer = warningDuration;
             hazardCollider.enabled = false;
+            if (strikeVisual) strikeVisual.SetWarning(warningDuration);
 
             if (hazardSprite != null) hazardSprite.color = warningColor;
             if (hazardLight != null) hazardLight.intensity = warningLightIntensity;
@@ -111,6 +109,8 @@ namespace SacredDrum.Gameplay
             currentPhase = HazardPhase.Active;
             phaseTimer = activeDuration;
             hazardCollider.enabled = true;
+            struckPlayer = false;
+            if (strikeVisual) strikeVisual.Strike();
 
             if (hazardSprite != null) hazardSprite.color = activeColor;
             if (hazardLight != null) hazardLight.intensity = activeLightIntensity;
@@ -123,11 +123,12 @@ namespace SacredDrum.Gameplay
 
         private void OnTriggerStay2D(Collider2D other)
         {
-            if (currentPhase != HazardPhase.Active) return;
+            if (currentPhase != HazardPhase.Active || (strikeVisual && struckPlayer)) return;
 
             var playerStats = other.GetComponentInParent<PlayerHealthAndScore>();
             if (playerStats != null)
             {
+                struckPlayer = true;
                 Vector2 pushDir = other.transform.position - transform.position;
                 playerStats.TakeDamage(damage, pushDir, knockbackForce);
             }
