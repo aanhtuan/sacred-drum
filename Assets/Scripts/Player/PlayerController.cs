@@ -18,8 +18,9 @@ namespace SacredDrum.Gameplay
         private bool inputBlocked;
         public float WaterSpeed { get; set; } = 1f;
         public bool IsStunned => Time.time < stunnedUntil;
-        public bool CanControl => !inputBlocked && Level1Manager.CanPlay && (health == null || !health.IsDead);
+        public bool CanControl => !inputBlocked && !GameplayFlow.IsFrozen && Time.timeScale > 0f && Level1Manager.CanPlay && (health == null || !health.IsDead) && (stats == null || stats.currentHP > 0);
         private PlayerHealth health;
+        private PlayerHealthAndScore stats;
 
         public void ClearMotion()
         {
@@ -70,6 +71,7 @@ namespace SacredDrum.Gameplay
         {
             body = GetComponent<Rigidbody2D>();
             health = GetComponent<PlayerHealth>();
+            stats = GetComponent<PlayerHealthAndScore>();
             if (inputActions == null)
             {
                 Debug.LogError("PlayerController needs an Input Action Asset.", this);
