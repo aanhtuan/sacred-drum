@@ -851,6 +851,9 @@ MonoBehaviour:
   sightRange: 5
   chaseSeconds: 3
   attackRange: 0.8
+  courtyard: {fileID: 0}
+  courtyardPlayer: {fileID: 0}
+  courtyardDamage: 16
 --- !u!114 &182317911
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1269,9 +1272,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.ScarecrowPatrol
   patrolPoints: []
   patrolSpeed: 1.2
-  sightRange: 5
+  sightRange: 1.8
   chaseSeconds: 3
   attackRange: 0.8
+  courtyard: {fileID: 0}
+  courtyardPlayer: {fileID: 0}
+  courtyardDamage: 16
 --- !u!114 &203757127
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2225,15 +2231,15 @@ MonoBehaviour:
     - {x: 10.5, y: -30.5}
     - {x: 10.5, y: -28.5}
     routeB:
-    - {x: 25.5, y: -28.5}
-    - {x: 27.5, y: -30.5}
+    - {x: 10.5, y: -30.5}
+    - {x: 10.5, y: -28.5}
   - enemy: {fileID: 203757126}
     routeA:
     - {x: 7.5, y: -32.5}
-    - {x: 10.5, y: -32.5}
+    - {x: 8.5, y: -32.5}
     routeB:
-    - {x: 12.5, y: -29.5}
-    - {x: 16.5, y: -29.5}
+    - {x: 7.5, y: -32.5}
+    - {x: 7.5, y: -31.5}
   - enemy: {fileID: 2003584161}
     routeA:
     - {x: 17.5, y: -23.5}
@@ -2243,18 +2249,18 @@ MonoBehaviour:
     - {x: 16.5, y: -23.5}
   - enemy: {fileID: 467309235}
     routeA:
-    - {x: 27.5, y: -23.5}
-    - {x: 31.5, y: -23.5}
+    - {x: 33.5, y: -11.5}
+    - {x: 35.5, y: -11.5}
     routeB:
-    - {x: 24.5, y: -24.5}
-    - {x: 27.5, y: -23.5}
+    - {x: 32.5, y: -13.5}
+    - {x: 34.5, y: -13.5}
   - enemy: {fileID: 182317910}
     routeA:
-    - {x: 28.5, y: -14.5}
-    - {x: 32.5, y: -14.5}
+    - {x: 37.5, y: -13.5}
+    - {x: 37.5, y: -11.5}
     routeB:
-    - {x: 31.5, y: -13.5}
-    - {x: 33.5, y: -11.5}
+    - {x: 37.5, y: -14.5}
+    - {x: 38.5, y: -11.5}
   period: 90
   warningSeconds: 5
 --- !u!114 &404370568
@@ -2544,6 +2550,9 @@ MonoBehaviour:
   sightRange: 5
   chaseSeconds: 3
   attackRange: 0.8
+  courtyard: {fileID: 0}
+  courtyardPlayer: {fileID: 0}
+  courtyardDamage: 16
 --- !u!114 &467309236
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2890,7 +2899,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c68cf392f99dc3c0b22a3b34a955192, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.Level1Manager
-  startingLives: 3
   lampCount: 4
 --- !u!1 &576187734
 GameObject:
@@ -3778,6 +3786,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49af554db5aca93488e13c10297665ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.LevelKey
+  guards: {fileID: 1764025797}
 --- !u!58 &822381668
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -5720,6 +5729,9 @@ MonoBehaviour:
   - {fileID: -1359249995, guid: cacc12c7fe2860f43a3d4f81268d36c2, type: 3}
   - {fileID: -2040194961, guid: cacc12c7fe2860f43a3d4f81268d36c2, type: 3}
   - {fileID: -421204914, guid: cacc12c7fe2860f43a3d4f81268d36c2, type: 3}
+  fragmentIcon: {fileID: 0}
+  appearanceDuration: 4
+  sizeMultiplier: 0.6
 --- !u!212 &1192549911
 SpriteRenderer:
   serializedVersion: 3
@@ -5932,6 +5944,58 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.SafeZone
   size: {x: 4.5, y: 5}
+--- !u!1 &1247550488
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1247550490}
+  - component: {fileID: 1247550489}
+  m_Layer: 0
+  m_Name: SkillUpgrade
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1247550489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1247550488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ed5b715a95d6c3fb9e37427f4cce225, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.CombatFeedback
+  swing: {fileID: 8300000, guid: 32b130183d609914d868af64adc15dcb, type: 3}
+  impact: {fileID: 8300000, guid: 9949fd39d66d4fb46acd3ff00ca3529c, type: 3}
+  defeat: {fileID: 8300000, guid: 5c828fa225a64b546832a2ce7dd22c8a, type: 3}
+  warning: {fileID: 8300000, guid: 9328903a82efa4b45abe91882c95f3ee, type: 3}
+--- !u!4 &1247550490
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1247550488}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1993751556}
+  - {fileID: 1547720528}
+  - {fileID: 1764025796}
+  - {fileID: 2041563837}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1285023635
 GameObject:
   m_ObjectHideFlags: 0
@@ -7330,6 +7394,14 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 254f71e592775e714a204950287e1b60, type: 2}
+    - target: {fileID: 1661086419763337936, guid: becd1e9490e12b4af9edf2904ac33918, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 33.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1661086419763337936, guid: becd1e9490e12b4af9edf2904ac33918, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 24.5
+      objectReference: {fileID: 0}
     - target: {fileID: 1886460649089935342, guid: becd1e9490e12b4af9edf2904ac33918, type: 3}
       propertyPath: m_Size.x
       value: 43
@@ -7890,6 +7962,14 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 254f71e592775e714a204950287e1b60, type: 2}
+    - target: {fileID: 7187014038411528714, guid: becd1e9490e12b4af9edf2904ac33918, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 37.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7187014038411528714, guid: becd1e9490e12b4af9edf2904ac33918, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 22.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7614000701247585773, guid: becd1e9490e12b4af9edf2904ac33918, type: 3}
       propertyPath: m_Name
       value: Prototype_LDtk_Import
@@ -8530,6 +8610,55 @@ MonoBehaviour:
     y: -36
     width: 48
     height: 36
+--- !u!1 &1547720527
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1547720528}
+  - component: {fileID: 1547720529}
+  m_Layer: 0
+  m_Name: 02_FireGate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1547720528
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547720527}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1247550490}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1547720529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547720527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca71139d5136e9c1bb536675ce7ce037, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.EncounterGroup
+  encounterTitle: "Ch\u1ECDn v\u1ECB tr\xED b\xEAn c\u1EEDa l\u1EEDa"
+  members:
+  - {fileID: 1762120577}
+  retryPosition: {x: 10.5, y: -33.5}
+  activationRange: 2.8
 --- !u!114 &1585360837 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8461604582352251457, guid: 4cff01ca7a0b2f3e4abbe85beb490acc, type: 3}
@@ -9200,9 +9329,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.ScarecrowPatrol
   patrolPoints: []
   patrolSpeed: 1.2
-  sightRange: 5
+  sightRange: 2.1
   chaseSeconds: 3
   attackRange: 0.8
+  courtyard: {fileID: 0}
+  courtyardPlayer: {fileID: 0}
+  courtyardDamage: 16
 --- !u!114 &1762120576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9303,6 +9435,56 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.22}
   m_Radius: 0.3
+--- !u!1 &1764025795
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1764025796}
+  - component: {fileID: 1764025797}
+  m_Layer: 0
+  m_Name: 03_KeyGuards
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1764025796
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764025795}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1247550490}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1764025797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764025795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca71139d5136e9c1bb536675ce7ce037, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.EncounterGroup
+  encounterTitle: "Hai B\xF3ng R\u01A1m gi\u1EEF ch\xECa kh\xF3a"
+  members:
+  - {fileID: 467309237}
+  - {fileID: 182317912}
+  retryPosition: {x: 31.5, y: -14.5}
+  activationRange: 2.8
 --- !u!1 &1806198037 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -2814396694890543624, guid: becd1e9490e12b4af9edf2904ac33918, type: 3}
@@ -9884,6 +10066,55 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1993751555
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1993751556}
+  - component: {fileID: 1993751557}
+  m_Layer: 0
+  m_Name: 01_ReadTheAttack
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1993751556
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1993751555}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1247550490}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1993751557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1993751555}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca71139d5136e9c1bb536675ce7ce037, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.EncounterGroup
+  encounterTitle: "\u0110\u1ECDc nh\u1ECBp B\xF3ng R\u01A1m"
+  members:
+  - {fileID: 203757128}
+  retryPosition: {x: 4.5, y: -32.5}
+  activationRange: 2.8
 --- !u!1 &2001030684
 GameObject:
   m_ObjectHideFlags: 0
@@ -9998,6 +10229,9 @@ MonoBehaviour:
   sightRange: 5
   chaseSeconds: 3
   attackRange: 0.8
+  courtyard: {fileID: 0}
+  courtyardPlayer: {fileID: 0}
+  courtyardDamage: 16
 --- !u!114 &2003584162
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10190,6 +10424,55 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &2041563836
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2041563837}
+  - component: {fileID: 2041563838}
+  m_Layer: 0
+  m_Name: 04_CrossingPatrol
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2041563837
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041563836}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1247550490}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2041563838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041563836}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca71139d5136e9c1bb536675ce7ce037, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SacredDrum.Gameplay.EncounterGroup
+  encounterTitle: "L\u1ED1i qua c\xE1nh \u0111\u1ED3ng"
+  members:
+  - {fileID: 2003584163}
+  retryPosition: {x: 14.5, y: -23.5}
+  activationRange: 2.8
 --- !u!1 &2065385612
 GameObject:
   m_ObjectHideFlags: 0
@@ -10388,3 +10671,4 @@ SceneRoots:
   - {fileID: 1650043461}
   - {fileID: 51210343}
   - {fileID: 1192549912}
+  - {fileID: 1247550490}

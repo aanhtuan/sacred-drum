@@ -8,6 +8,7 @@
 .health-heart { -unity-background-image-tint-color: rgb(234, 91, 99); }
 .life-heart { width: 20px; height: 20px; -unity-background-image-tint-color: rgb(237, 192, 104); }
 .heart.empty { background-image: url("HeartEmpty.png"); -unity-background-image-tint-color: rgb(111, 119, 120); }
+#retries { font-size: 12px; white-space: normal; flex-shrink: 1; color: rgb(185, 190, 181); }
 #inventory { margin-top: 10px; font-size: 14px; }
 #checkpoint { margin-top: 5px; font-size: 12px; color: rgb(157, 172, 159); }
 #map-clock { position: absolute; right: 28px; top: 26px; align-items: flex-end; -unity-text-outline-width: 1px; -unity-text-outline-color: rgba(7, 11, 14, 0.9); }
