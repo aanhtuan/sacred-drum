@@ -1,0 +1,22 @@
+PASS saved scene has 4 groups and 2 key guards
+PASS HP and A/B period unchanged
+PASS key blocked before guard clear
+PASS AI telegraphs before damage
+PASS staff damage does not cancel committed attack
+PASS committed attack still hits and exposes recovery
+PASS failed encounter restores health and collider
+PASS clear persists and hit-stop releases
+PASS one guard death does not unlock key
+PASS only unfinished group resets
+PASS key unlocks only after both guards
+PASS real key trigger picks up after guard clear
+PASS retry 1 returns full HP
+PASS retry 2 returns full HP
+PASS retry 3 returns full HP
+PASS retry 4 returns full HP
+PASS unlimited retries beyond old three-life limit
+PASS completed group survives four deaths
+PASS completed key survives retries
+PASS key opens existing gate
+PASS fragment trigger wins and pauses with memory
+PASS victory keeps path to well in build settings
