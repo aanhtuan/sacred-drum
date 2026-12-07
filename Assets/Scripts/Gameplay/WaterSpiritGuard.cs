@@ -35,6 +35,16 @@ namespace SacredDrum.Gameplay
         private float castingUntil;
         private float boltDistanceRemaining;
         private float defeatedAt;
+        private bool engaged;
+        [SerializeField, Min(0)] private float initialAttackDelay;
+        public void ResetForRetry()
+        {
+            CancelWindup(); waterBolt.enabled = false;
+            sprite.sprite = idleSprite; sprite.color = Color.white;
+            readyAt = Time.time + initialAttackDelay;
+            strikeAt = castingUntil = boltDistanceRemaining = 0;
+            engaged = false;
+        }
 
         private void Awake()
         {
@@ -43,6 +53,7 @@ namespace SacredDrum.Gameplay
             health.Died += OnDefeated;
             idleSprite = sprite.sprite;
             origin = body.position;
+            readyAt = Time.time + initialAttackDelay;
             if (courtyard)
             {
                 attackWarning.transform.SetParent(transform.parent, true);
@@ -97,6 +108,8 @@ namespace SacredDrum.Gameplay
             bool seesPlayer = (courtyard || Vector2.Distance(origin, target) <= patrolRadius + 1f) &&
                 CombatSight.IsClear(body.position, target, gameObject, player.gameObject);
             Vector2 delta = target - body.position;
+            if (seesPlayer && delta.sqrMagnitude <= AttackRange * AttackRange && !engaged)
+            { engaged = true; readyAt = Time.time + initialAttackDelay; }
             if (seesPlayer && delta.sqrMagnitude <= AttackRange * AttackRange && Time.time >= readyAt)
             {
                 BeginWindup(target);
@@ -115,10 +128,12 @@ namespace SacredDrum.Gameplay
 
         private void BeginWindup(Vector2 target)
         {
+            health.Group?.Begin();
             body.linearVelocity = Vector2.zero;
             aim = target;
             Face(target - body.position);
             strikeAt = Time.time + WindupSeconds;
+            CombatFeedback.Warning();
             attackWarning.transform.position = aim;
             attackWarning.enabled = true;
             if (movementSprite) sprite.sprite = movementSprite;
@@ -189,7 +204,7 @@ namespace SacredDrum.Gameplay
             waterBolt.enabled = false;
             defeatedAt = Time.time;
             if (defeatedSprite) sprite.sprite = defeatedSprite;
-            playerStats.AddScore(10);
+            if (!health.Group) playerStats.AddScore(10);
         }
     }
 }

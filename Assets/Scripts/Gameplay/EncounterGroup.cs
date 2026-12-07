@@ -1,0 +1,75 @@
+using UnityEngine;
+
+namespace SacredDrum.Gameplay
+{
+    public enum EncounterState { NotStarted, Active, Completed }
+    public sealed class EncounterGroup : MonoBehaviour
+    {
+        [SerializeField] private string encounterTitle;
+        [SerializeField] private EnemyHealth[] members;
+        [SerializeField] private Vector2 retryPosition;
+        [SerializeField] private float activationRange = 4f;
+        private Vector3[] homes;
+        private PlayerController player;
+        public EncounterState State { get; private set; }
+        public string Title => encounterTitle;
+        public Vector2 RetryPosition => retryPosition;
+        public EnemyHealth[] Members => members;
+        private void Awake()
+        {
+            player = FindAnyObjectByType<PlayerController>();
+            homes = new Vector3[members.Length];
+            for (int i = 0; i < members.Length; i++)
+            {
+                homes[i] = members[i].transform.position;
+                members[i].Group = this;
+                members[i].Died += OnMemberDied;
+            }
+        }
+        private void OnDestroy() { foreach (var member in members) if (member) member.Died -= OnMemberDied; }
+        private void Update()
+        {
+            if (State != EncounterState.NotStarted || !player || !player.CanControl) return;
+            foreach (var member in members)
+                if (member && !member.IsDead && Vector2.Distance(player.transform.position, member.transform.position) < activationRange &&
+                    CombatSight.IsClear(player.transform.position, member.transform.position, player.gameObject, member.gameObject))
+                { Begin(); break; }
+        }
+        public void Begin()
+        {
+            if (State != EncounterState.NotStarted) return;
+            State = EncounterState.Active;
+            Level1Manager.Instance?.ShowMessage(encounterTitle + " · Quan sát dấu báo đòn trước khi áp sát.");
+        }
+        private void OnMemberDied()
+        {
+            foreach (var member in members) if (member && !member.IsDead) return;
+            State = EncounterState.Completed;
+            Level1Manager.Instance?.SetEncounterCheckpoint(retryPosition, encounterTitle);
+            FindAnyObjectByType<GiengLangAdventure>()?.SaveEncounterCheckpoint(retryPosition);
+            Level1Manager.Instance?.ShowMessage(encounterTitle + " đã yên. Đã lưu tiến độ và điểm thử lại.");
+            // Reward once per clear, never per enemy restored during an unsuccessful attempt.
+            if (player && player.TryGetComponent<PlayerHealthAndScore>(out var stats)) stats.AddScore(members.Length * 10);
+        }
+        public void ResetAttempt()
+        {
+            if (State != EncounterState.Active) return;
+            for (int i = 0; i < members.Length; i++) if (members[i]) members[i].ResetForRetry(homes[i]);
+            State = EncounterState.NotStarted;
+        }
+        public static Vector2? RetryFailed()
+        {
+            Vector2? retry = null;
+            var player = FindAnyObjectByType<PlayerController>();
+            float nearest = float.PositiveInfinity;
+            foreach (var group in FindObjectsByType<EncounterGroup>())
+            {
+                if (group.State != EncounterState.Active) continue;
+                float distance = player ? ((Vector2)player.transform.position - group.retryPosition).sqrMagnitude : 0f;
+                if (distance < nearest) { nearest = distance; retry = group.retryPosition; }
+                group.ResetAttempt();
+            }
+            return retry;
+        }
+    }
+}
