@@ -97,6 +97,7 @@ namespace SacredDrum.Gameplay
             playerStats.AddScore(FragmentScore);
             if (fragmentSound) audioSource.PlayOneShot(fragmentSound);
             ShowNotice("Đã thu hồi mảnh trống thứ hai. Tìm lối về đình ở phía đông.");
+            quiz.OpenMemory("Mặt giếng hiện lên một đêm hội: đèn sen sáng quanh bờ, tiếng trống vang từ đình.\n\nMột người thì thầm: Đừng để họ quên tên nhau. Rồi bóng nước phủ kín mọi gương mặt.");
         }
 
         private void ActivateCheckpoint()
