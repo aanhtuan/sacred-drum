@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
@@ -50,7 +50,7 @@ namespace SacredDrum.Gameplay
 
         public void TakeDamage(int damage, Vector2 knockbackDir = default, float knockbackForce = 0f)
         {
-            if (damage <= 0 || invincibleTimer > 0f || currentHP <= 0) return;
+            if (GameplayFlow.IsFrozen || damage <= 0 || invincibleTimer > 0f || currentHP <= 0) return;
 
             currentHP = Mathf.Max(0, currentHP - damage);
             invincibleTimer = invincibleDuration;

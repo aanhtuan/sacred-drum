@@ -1,7 +1,5 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
 
 namespace SacredDrum.Gameplay
 {
@@ -22,18 +20,17 @@ namespace SacredDrum.Gameplay
         [SerializeField] private AudioClip checkpointSound;
         [SerializeField] private AudioClip fragmentSound;
         [SerializeField] private AudioSource audioSource;
-        [SerializeField, Min(1)] private int startingLives = 3;
 
         private const float InteractRadius = 1.6f;
         private const int FragmentScore = 50;
         private Vector3 respawnPosition;
         private bool wasUnlocked;
         private bool restoringPlayer;
-        private bool restarting;
 
-        public int Lives { get; private set; }
+        public int RetryCount { get; private set; }
+        public int Lives => int.MaxValue;
         public bool CheckpointActivated { get; private set; }
-        public bool IsGameOver => Lives == 0;
+        public bool IsGameOver => false;
         internal bool IsExploring => !restoringPlayer && !IsGameOver && !encounter.IsInCourtyard;
         internal int SolvedPedestals
         {
@@ -60,7 +57,6 @@ namespace SacredDrum.Gameplay
 
         private void Start()
         {
-            Lives = startingLives;
             respawnPosition = player.transform.position;
             playerStats.reloadSceneOnDeath = false;
             playerStats.Died += OnPlayerDied;
@@ -75,16 +71,6 @@ namespace SacredDrum.Gameplay
         private void Update()
         {
             if (!string.IsNullOrEmpty(Notice) && Time.unscaledTime >= noticeUntil) Notice = null;
-            if (IsGameOver)
-            {
-                if (!restarting && Keyboard.current != null && Keyboard.current.rKey.wasPressedThisFrame)
-                {
-                    restarting = true;
-                    DrumFragments.Clear(DrumFragmentId.GiengLang);
-                    SceneManager.LoadSceneAsync(gameObject.scene.path);
-                }
-                return;
-            }
             if (!IsExploring) return;
             if (puzzle.IsUnlocked && !wasUnlocked)
             {
@@ -105,11 +91,13 @@ namespace SacredDrum.Gameplay
 
         private void CollectFragment()
         {
+            if (!puzzle.IsUnlocked || !fragment.activeSelf || HasFragment) return;
             DrumFragments.Record(DrumFragmentId.GiengLang);
             fragment.SetActive(false);
             playerStats.AddScore(FragmentScore);
             if (fragmentSound) audioSource.PlayOneShot(fragmentSound);
             ShowNotice("Đã thu hồi mảnh trống thứ hai. Tìm lối về đình ở phía đông.");
+            quiz.OpenMemory("Mặt giếng hiện lên một đêm hội: đèn sen sáng quanh bờ, tiếng trống vang từ đình.\n\nMột người thì thầm: Đừng để họ quên tên nhau. Rồi bóng nước phủ kín mọi gương mặt.");
         }
 
         private void ActivateCheckpoint()
@@ -126,21 +114,18 @@ namespace SacredDrum.Gameplay
         private void OnPlayerDied()
         {
             if (!IsExploring) return;
-            Lives--;
+            RetryCount++;
             if (quiz.IsOpen) quiz.CloseQuiz();
             player.SetInputBlocked(true);
             restoringPlayer = true;
-            if (IsGameOver)
-            {
-                ShowNotice("Đã hết lượt thử. Nhấn R để chơi lại Giếng Làng.", 30f);
-                return;
-            }
             StartCoroutine(Respawn());
         }
 
         private IEnumerator Respawn()
         {
             yield return new WaitForSeconds(.6f);
+            var retry = EncounterGroup.RetryFailed();
+            if (retry.HasValue) respawnPosition = retry.Value;
             var body = player.GetComponent<Rigidbody2D>();
             player.transform.position = respawnPosition;
             body.position = respawnPosition;
@@ -150,9 +135,22 @@ namespace SacredDrum.Gameplay
             playerStats.RestoreHealth(1.2f);
             Physics2D.SyncTransforms();
             restoringPlayer = false;
-            ShowNotice($"Đã hồi sinh. Còn {Lives} lượt thử. Tiến độ bệ đá được giữ.");
+            ShowNotice("Đã hồi sinh. Nhóm đã vượt qua và bệ đã giải được giữ nguyên.");
         }
 
+        public void NotifyClueReview(string text) => ShowNotice(text, 8f);
+        public void SaveEncounterCheckpoint(Vector2 position)
+        {
+            respawnPosition = position;
+            ShowNotice("Khu này đã yên. Đã lưu tiến độ và điểm thử lại.");
+        }
+        private void OnGUI()
+        {
+            if (QuizOpen || encounter.IsInCourtyard) return;
+            string text = InteractionHint ?? Notice;
+            if (string.IsNullOrEmpty(text)) return;
+            GUI.Box(new Rect(20, Screen.height - 74, Mathf.Min(740, Screen.width - 40), 54), text);
+        }
         private void ShowNotice(string message, float seconds = 5f)
         {
             Notice = message;

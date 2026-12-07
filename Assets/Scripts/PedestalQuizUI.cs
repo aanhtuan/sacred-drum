@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
 using TMPro;
@@ -25,65 +25,98 @@ namespace SacredDrum.Gameplay
         public bool IsOpen => quizPanel != null && quizPanel.activeSelf;
 
         private StonePedestal currentPedestal;
-        private PlayerController player;
-
+        private WellClues clues;
+        private bool showingClues;
+        private bool showingLamps;
+        private bool readingMemory;
+        public string LastFeedback { get; private set; }
+        private int closedFrame = -1;
         private void Awake()
         {
-            player = FindFirstObjectByType<PlayerController>();
-            if (buttonA != null) buttonA.onClick.AddListener(() => OnChooseOption(0));
-            if (buttonB != null) buttonB.onClick.AddListener(() => OnChooseOption(1));
-            if (buttonC != null) buttonC.onClick.AddListener(() => OnChooseOption(2));
-            if (closeButton != null) closeButton.onClick.AddListener(CloseQuiz);
-
-            if (quizPanel != null) quizPanel.SetActive(false);
+            clues = FindAnyObjectByType<WellClues>();
+            buttonA.onClick.AddListener(() => OnChooseOption(0));
+            buttonB.onClick.AddListener(() => OnChooseOption(1));
+            buttonC.onClick.AddListener(() => OnChooseOption(2));
+            closeButton.onClick.AddListener(CloseQuiz);
+            quizPanel.SetActive(false);
         }
-
         private void Update()
         {
-            if (IsOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) CloseQuiz();
+            if (!IsOpen) return;
+            if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) { CloseQuiz(); return; }
+            if (showingLamps && clues)
+            {
+                string[] positions = { "TRÁI", "GIỮA", "PHẢI" };
+                questionText.text = "QUAN SÁT ĐÈN\n\n";
+                for (int i = 0; i < 3; i++) questionText.text += (clues.LitPosition == i ? "<color=#FFE36A>● " : "<color=#71808A>○ ") + positions[i] + "</color>     ";
+                feedbackText.text = clues.IsReplaying ? "Ghi nhớ thứ tự sáng. Bạn có thể xem lại bao nhiêu lần tùy ý." : "Chuỗi đã kết thúc. Đối chiếu vị trí trên bia để suy luận.";
+            }
         }
-
-        private void OnDisable()
-        {
-            if (currentPedestal != null) CloseQuiz();
-        }
-
+        private void OnDisable() => CloseQuiz();
         public void OpenQuiz(StonePedestal pedestal)
         {
-            if (pedestal == null || quizPanel == null) return;
+            if (!pedestal || !quizPanel || IsOpen || closedFrame == Time.frameCount) return;
+            if (pedestal.NeedsReview) { OpenClues(clues); return; }
             currentPedestal = pedestal;
-            player?.SetInputBlocked(true);
-
-            if (titleText != null) titleText.text = pedestal.pedestalTitle;
-            if (questionText != null) questionText.text = pedestal.questionText;
-            if (textA != null) textA.text = pedestal.optionA;
-            if (textB != null) textB.text = pedestal.optionB;
-            if (textC != null) textC.text = pedestal.optionC;
-            if (feedbackText != null) feedbackText.text = "Chọn đáp án đúng để khai mở bệ đá:";
-
-            quizPanel.SetActive(true);
+            showingClues = showingLamps = readingMemory = false;
+            titleText.text = pedestal.pedestalTitle;
+            questionText.text = pedestal.questionText;
+            textA.text = pedestal.optionA; textB.text = pedestal.optionB; textC.text = pedestal.optionC;
+            feedbackText.text = "Manh mối ở bia và ba đèn bên giếng. Esc để quay lại quan sát.";
+            Show();
         }
-
+        public void OpenClues(WellClues source)
+        {
+            if (!source || IsOpen || closedFrame == Time.frameCount) return;
+            clues = source; currentPedestal = null;
+            showingClues = true; showingLamps = readingMemory = false;
+            titleText.text = "Dấu tích An Mộc";
+            questionText.text = "Ba biểu tượng và ba ngọn đèn cạnh giếng có liên quan với nhau.\n\nChọn phần bạn muốn quan sát.";
+            textA.text = "A. Đọc bia khắc"; textB.text = "B. Quan sát đèn"; textC.text = "C. Trở lại";
+            feedbackText.text = LastFeedback ?? "Mọi chuyển động và sát thương đều dừng khi bạn đọc.";
+            Show();
+        }
+        public void OpenMemory(string text)
+        {
+            if (IsOpen) CloseQuiz();
+            currentPedestal = null; showingClues = showingLamps = false; readingMemory = true;
+            titleText.text = "Mảnh ký ức · An Mộc"; questionText.text = text;
+            feedbackText.text = "Tiếng trống đã từng gắn kết ngôi làng này. Ai đã làm nó im tiếng?";
+            textA.text = "Tiếp tục"; textB.text = "Tiếp tục"; textC.text = "Tiếp tục";
+            Show();
+        }
+        private void Show() { buttonB.gameObject.SetActive(!readingMemory); buttonC.gameObject.SetActive(!readingMemory); quizPanel.SetActive(true); GameplayFlow.Read(this, true); FindAnyObjectByType<PlayerController>()?.ClearMotion(); }
         public void CloseQuiz()
         {
-            currentPedestal = null;
-            player?.SetInputBlocked(false);
-            if (quizPanel != null) quizPanel.SetActive(false);
+            if (!IsOpen) { GameplayFlow.Read(this, false); return; }
+            if (showingClues && clues && clues.InscriptionRead && clues.LampsObserved)
+                foreach (var pedestal in FindObjectsByType<StonePedestal>()) pedestal.MarkReviewed();
+            clues?.StopReplay();
+            currentPedestal = null; showingClues = showingLamps = readingMemory = false;
+            quizPanel.SetActive(false); GameplayFlow.Read(this, false); closedFrame = Time.frameCount;
         }
-
         private void OnChooseOption(int index)
         {
-            if (currentPedestal == null) return;
-
-            bool isRight = currentPedestal.SubmitAnswer(index);
-            if (isRight)
+            if (!IsOpen) return;
+            if (readingMemory) { CloseQuiz(); return; }
+            if (showingClues)
             {
-                CloseQuiz();
+                if (index == 2) { CloseQuiz(); return; }
+                showingLamps = index == 1;
+                if (index == 0) { clues.StopReplay(); questionText.text = clues.Inscription(); feedbackText.text = "Hãy nhớ cả thứ tự lẫn vị trí của ba biểu tượng."; }
+                else clues.Replay();
+                return;
             }
-            else if (feedbackText != null)
-            {
-                feedbackText.text = "<color=#FF8A80>Chưa đúng rồi, thử suy nghĩ lại nhé!</color>";
-            }
+            if (!currentPedestal) return;
+            bool right = currentPedestal.SubmitAnswer(index);
+            LastFeedback = right ? "Bệ đá đã khai mở." : "Chưa đúng. Hãy trở lại bia, đọc và xem lại chuỗi đèn rồi thử tiếp. Không bị trừ máu.";
+            CloseQuiz();
+            if (!right && clues) OpenClueAfterWrong();
+        }
+        private void OpenClueAfterWrong()
+        {
+            // Finish the attempt; the next E at a pedestal opens clue review instead of another guess.
+            FindAnyObjectByType<GiengLangAdventure>()?.NotifyClueReview(LastFeedback);
         }
     }
 }

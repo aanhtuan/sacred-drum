@@ -63,6 +63,20 @@ namespace SacredDrum.Gameplay
         private float impactAt;
         private float nextAttack;
         private bool attacking;
+        private float recoveryUntil;
+        public bool IsCommitted => attacking;
+        public bool IsRecovering => Time.time < recoveryUntil;
+        public void ResetForRetry()
+        {
+            if (worldRoute != null && worldRoute.Length > 0 && MapNavigation.Instance &&
+                MapNavigation.IsSolid(MapNavigation.Instance.Walls, MapNavigation.Instance.Walls.WorldToCell(transform.position)))
+            { transform.position = worldRoute[0]; body.position = worldRoute[0]; }
+            attacking = escaping = false;
+            chaseUntil = investigateUntil = impactAt = nextAttack = recoveryUntil = pausedUntil = 0;
+            point = 0;
+            path.Clear(); pathVersion = -1; nextPathTime = 0;
+            lastAction = null;
+        }
         private string lastAction;
         private ScarecrowIdleVariation.Facing lastFacing;
 
@@ -85,7 +99,6 @@ namespace SacredDrum.Gameplay
             { body.linearVelocity = Vector2.zero; attacking = false; Play("Idle"); return; }
             if (Time.time < pausedUntil) { body.linearVelocity = Vector2.zero; return; }
             if (health.IsDead) { body.linearVelocity = Vector2.zero; return; }
-            if (health.IsHurt) { attacking = false; lastAction = null; return; }
             Transform targetPlayer = courtyard ? (courtyardPlayer ? courtyardPlayer.transform : null) : (player ? player.transform : null);
             if (!targetPlayer) return;
             Vector2 delta = (Vector2)targetPlayer.position - body.position;
@@ -95,6 +108,7 @@ namespace SacredDrum.Gameplay
                 && CombatSight.IsClear(body.position, targetPlayer.position, gameObject, targetPlayer.gameObject);
             if (visible)
             {
+                health.Group?.Begin();
                 lastSeenPosition = targetPlayer.position;
                 chaseUntil = Time.time + chaseSeconds;
             }
@@ -103,6 +117,7 @@ namespace SacredDrum.Gameplay
                 body.linearVelocity = Vector2.zero;
                 if (Time.time < impactAt) return;
                 attacking = false;
+                recoveryUntil = Time.time + .65f;
                 AttackArc.Create(transform.position + Vector3.up * .3f, attackDirection, true);
                 if (delta.magnitude <= attackRange + .15f && Vector2.Dot(delta.normalized, attackDirection) > .4f
                     && CombatSight.IsClear(body.position, targetPlayer.position, gameObject, targetPlayer.gameObject))
@@ -112,6 +127,8 @@ namespace SacredDrum.Gameplay
                 }
                 return;
             }
+            if (Time.time < recoveryUntil) { body.linearVelocity = Vector2.zero; Play("Idle"); return; }
+            if (health.IsHurt) { lastAction = null; return; }
             // Patrol origins move with the map; they must not make nearby players invisible.
             bool chasing = courtyard ? !playerSafe : Time.time < chaseUntil;
             if (!escaping && chasing && visible && delta.magnitude <= attackRange && Time.time >= nextAttack)
@@ -119,6 +136,7 @@ namespace SacredDrum.Gameplay
                 attackDirection = delta.normalized;
                 Face(attackDirection);
                 Play("Attack");
+                CombatFeedback.Warning();
                 attacking = true;
                 impactAt = Time.time + .35f; // Windup gives the player time to step away.
                 nextAttack = Time.time + 1.15f;

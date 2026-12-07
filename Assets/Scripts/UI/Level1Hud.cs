@@ -11,7 +11,8 @@ namespace SacredDrum.Gameplay
         private MapCycle cycle;
         private Level1Manager manager;
         private Label inventoryLabel, checkpointLabel, objectiveLabel, timeLabel, timeTitle, timeHint, notice;
-        private VisualElement[] healthHearts, lifeHearts;
+        private VisualElement[] healthHearts;
+        private Label retryLabel;
         private VisualElement mapClock;
         private Label resultTitle, resultDetail;
         private VisualElement result;
@@ -27,7 +28,7 @@ namespace SacredDrum.Gameplay
             root.pickingMode = PickingMode.Ignore;
             root.style.unityFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             healthHearts = CreateHearts(root.Q("health"), health.MaxHealth, "health-heart");
-            lifeHearts = CreateHearts(root.Q("lives"), 3, "life-heart");
+            retryLabel = root.Q<Label>("retries");
             inventoryLabel = root.Q<Label>("inventory");
             checkpointLabel = root.Q<Label>("checkpoint");
             objectiveLabel = root.Q<Label>("objective");
@@ -73,10 +74,9 @@ namespace SacredDrum.Gameplay
         {
             if (manager == null || healthHearts == null) return;
             UpdateHearts(healthHearts, health.CurrentHealth);
-            UpdateHearts(lifeHearts, manager.LivesLeft);
+            retryLabel.text = $"Thử lại không giới hạn · Đã thử lại {manager.RetryCount} lần";
             inventoryLabel.text = "Đá ×" + stones.StonesLeft + "   ·   Khóa: " + (manager.HasKey ? "Đã lấy" : "Chưa có");
-            checkpointLabel.text = manager.ActiveLamp == null ? "Điểm lưu: Xuất phát" :
-                "Điểm lưu: " + manager.ActiveLamp.name.Replace("Lamp_", "Đèn ");
+            checkpointLabel.text = "Điểm lưu: " + manager.CheckpointName;
             objectiveLabel.text = manager.FragmentCollected ? "Đã thu hồi mảnh trống" :
                 !manager.HasKey ? "Tìm chìa khóa" :
                 !manager.GateOpen ? "Mở cổng phòng tím" : "Thu hồi mảnh trống";
@@ -91,8 +91,8 @@ namespace SacredDrum.Gameplay
             if (!finished) return;
             restart.text = manager.State == LevelState.Won ? "Đến Giếng Làng" : "Chơi lại";
             resultTitle.text = manager.State == LevelState.Won ? "Hoàn thành Level 1" : "Thất bại";
-            resultDetail.text = manager.State == LevelState.Won ? "Bạn đã mang mảnh trống về nơi an toàn." :
-                "Bạn đã dùng hết 3 mạng." + (DeathHints.UnlockedCount > 0 ? "\nGợi ý đom đóm được giữ cho lượt chơi lại." : "\nLưu điểm hồi sinh tại đèn để bớt đi lại.");
+            resultDetail.text = manager.State == LevelState.Won ? "Ký ức An Mộc: Mỗi mùa gặt, tiếng trống gọi mọi người về sân đình. Trong ký ức này, có người cố gắng nói tên mình… nhưng không ai nhớ.\nBạn đã thu hồi mảnh trống thứ nhất." :
+                "Hãy thử lại từ điểm lưu." + (DeathHints.UnlockedCount > 0 ? "\nGợi ý đom đóm được giữ cho lượt chơi lại." : "\nLưu điểm hồi sinh tại đèn để bớt đi lại.");
         }
 
         private void UpdateMapTime()

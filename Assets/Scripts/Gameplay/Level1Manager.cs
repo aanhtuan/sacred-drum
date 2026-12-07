@@ -13,7 +13,6 @@ namespace SacredDrum.Gameplay
         public static Level1Manager Instance { get; private set; }
         public static bool CanPlay => Instance == null || Instance.State == LevelState.Playing;
 
-        [SerializeField, Min(1)] private int startingLives = 3;
         [SerializeField, Min(1)] private int lampCount = 4;
         private PlayerHealth player;
         private Lamp activeLamp;
@@ -22,13 +21,15 @@ namespace SacredDrum.Gameplay
         private float messageUntil;
 
         public LevelState State { get; private set; } = LevelState.Playing;
-        public int LivesLeft { get; private set; }
+        public int RetryCount { get; private set; }
+        public int LivesLeft => int.MaxValue; // Compatibility for older editor diagnostics; retries are unlimited.
         public int LitLamps { get; private set; }
         public int LampCount => lampCount;
         public bool HasKey { get; private set; }
         public bool GateOpen { get; private set; }
         public bool FragmentCollected { get; private set; }
         public Lamp ActiveLamp => activeLamp;
+        public string CheckpointName { get; private set; } = "Xuất phát";
         public string Message { get; private set; }
         public string VisibleMessage => Time.unscaledTime < messageUntil ? Message : "";
 
@@ -37,7 +38,6 @@ namespace SacredDrum.Gameplay
             if (Instance != null && Instance != this) { Destroy(gameObject); return; }
             Instance = this;
             DrumFragments.Reset();
-            LivesLeft = startingLives;
         }
 
         private void Start()
@@ -49,7 +49,7 @@ namespace SacredDrum.Gameplay
         private void OnDestroy()
         {
             if (player != null) player.Died -= OnPlayerDied;
-            if (pausedByLevel) Time.timeScale = 1f;
+            if (pausedByLevel) GameplayFlow.Read(this, false);
             if (Instance == this) Instance = null;
         }
 
@@ -58,8 +58,15 @@ namespace SacredDrum.Gameplay
             if (!CanPlay || lamp == null || player == null) return;
             if (!lamp.IsLit) { lamp.Light(); LitLamps++; }
             activeLamp = lamp;
+            CheckpointName = lamp.name.Replace("Lamp_", "Đèn ");
             player.SetCheckpoint(lamp.transform.position);
-            ShowMessage("Đã lưu điểm hồi sinh. Đèn không cấp thêm mạng.");
+            ShowMessage("Đã lưu điểm hồi sinh. Bạn có thể thử lại không giới hạn.");
+        }
+
+        public void SetEncounterCheckpoint(Vector2 position, string title)
+        {
+            player.SetCheckpoint(position);
+            CheckpointName = title;
         }
 
         public bool CollectKey()
@@ -99,7 +106,7 @@ namespace SacredDrum.Gameplay
         {
             if (State != LevelState.Playing) return;
             State = LevelState.Respawning;
-            LivesLeft = Mathf.Max(0, LivesLeft - 1);
+            RetryCount++;
             DeathHints.Record(position);
             StartCoroutine(HandleDeath());
         }
@@ -110,10 +117,11 @@ namespace SacredDrum.Gameplay
             // A layout commits its colliders before the player is placed back on the map.
             MapCycle cycle = FindAnyObjectByType<MapCycle>();
             while (cycle != null && cycle.IsChanging) yield return null;
-            if (LivesLeft == 0) { Finish(LevelState.GameOver); yield break; }
+            var retry = EncounterGroup.RetryFailed();
+            if (retry.HasValue) SetEncounterCheckpoint(retry.Value, "Đầu nhóm thử thách");
             player.Respawn();
             State = LevelState.Playing;
-            ShowMessage(activeLamp == null ? "Hồi sinh tại điểm xuất phát." : "Hồi sinh tại đèn đã lưu.");
+            ShowMessage("Đã thử lại tại " + CheckpointName + ". Tiến độ đã hoàn thành được giữ.");
         }
 
         private void Finish(LevelState state)
@@ -122,7 +130,7 @@ namespace SacredDrum.Gameplay
             player?.GetComponent<PlayerController>().ClearMotion();
             foreach (var body in FindObjectsByType<Rigidbody2D>()) body.linearVelocity = Vector2.zero;
             pausedByLevel = true;
-            Time.timeScale = 0f;
+            GameplayFlow.Read(this, true);
         }
 
         public void RestartLevel()
@@ -145,6 +153,7 @@ namespace SacredDrum.Gameplay
         private void LoadScene(string path)
         {
             restarting = true;
+            GameplayFlow.Read(this, false);
             Time.timeScale = 1f;
             pausedByLevel = false;
             SceneManager.LoadSceneAsync(path);

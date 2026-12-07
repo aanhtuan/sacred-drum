@@ -22,6 +22,7 @@ namespace SacredDrum.Gameplay
         {
             if (!controller.CanControl || Time.time < nextAttackTime || controller.IsStunned || controller.IsCrouching) return false;
             nextAttackTime = Time.time + attackCooldown;
+            CombatFeedback.Swing();
             GetComponent<MinhSpriteAnimation>()?.Attack();
             StartCoroutine(Swing(controller.LastFacingDirection));
             return true;
@@ -38,8 +39,11 @@ namespace SacredDrum.Gameplay
             Vector2 origin = (Vector2)transform.position + Vector2.up * .3f;
             AttackArc.Create(origin, direction, false);
             var hit = new HashSet<EnemyHealth>();
+            var cores = new HashSet<BossWeakPoint>();
             foreach (var collider in Physics2D.OverlapCircleAll(origin + direction * attackDistance, .65f))
             {
+                var core = collider.GetComponentInParent<BossWeakPoint>();
+                if (core && cores.Add(core) && CombatSight.IsClear(origin, collider.bounds.center, gameObject, core.gameObject)) core.Strike();
                 var health = collider.GetComponentInParent<EnemyHealth>();
                 if (health == null || !hit.Add(health)) continue;
                 if (!CombatSight.IsClear(origin, collider.bounds.center, gameObject, health.gameObject)) continue;

@@ -1,3 +1,5 @@
+> **Lịch sử kiểm chứng:** nội dung dưới đây mô tả bản trước ngày 2026-12-03. Luật ba mạng và các kết quả cũ không áp dụng cho bản thử hiện tại. Xem [SkillUpgrade-Validation.md](SkillUpgrade-Validation.md) cho luật thử lại không giới hạn và kết quả mới. Các fixture cũ về ba mạng/Game Over không phải bài kiểm chứng cho bản mới.
+
 # Level 1: máu, mạng, checkpoint và mục tiêu
 
 Scene duy nhất: `Assets/Scenes/Prototype_LDtk_Import.unity`.

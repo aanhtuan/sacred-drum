@@ -18,7 +18,6 @@ namespace SacredDrum.Gameplay
         private const float WaveWidth = 3.6f;
         private const float WaveSpeed = 8f;
         private const float WaveThickness = 0.9f;
-        private const float StaffReach = 1.7f;
         private const float InteractionRange = 1.6f;
         private const string EndingScene = "Assets/Scenes/Ending.unity";
 
@@ -56,7 +55,6 @@ namespace SacredDrum.Gameplay
         private static readonly Color SlamWarning = new(1f, 0.22f, 0.21f, 0.86f);
         private static readonly Color WaveWarning = new(0.32f, 0.73f, 1f, 0.67f);
 
-        private InputAction attackAction;
         private InputAction interactAction;
         private Rigidbody2D body;
         private Collider2D playerCollider;
@@ -72,6 +70,8 @@ namespace SacredDrum.Gameplay
         private int hits;
         private int fallbackHealth = MaxHealth;
         private bool waveHit;
+        private bool secondWave;
+        private bool pendingSecondWave;
         private string message;
         private EnemyHealth[] guards;
         private bool courtyardCleared;
@@ -87,20 +87,17 @@ namespace SacredDrum.Gameplay
             playerStats = player.GetComponent<PlayerHealthAndScore>();
             if (playerStats) playerStats.Died += OnPlayerDied;
             sound = GetComponent<AudioSource>();
-            attackAction = inputActions.FindAction("Player/Attack", true).Clone();
             interactAction = inputActions.FindAction("Player/Interact", true).Clone();
             ClearAttackVisuals();
         }
 
         private void OnEnable()
         {
-            attackAction.Enable();
             interactAction.Enable();
         }
 
         private void OnDisable()
         {
-            attackAction?.Disable();
             interactAction?.Disable();
             ClearAttackVisuals();
         }
@@ -108,7 +105,6 @@ namespace SacredDrum.Gameplay
         private void OnDestroy()
         {
             if (playerStats) playerStats.Died -= OnPlayerDied;
-            attackAction?.Dispose();
             interactAction?.Dispose();
         }
 
@@ -118,8 +114,6 @@ namespace SacredDrum.Gameplay
             if (messageTime > 0f) messageTime -= Time.deltaTime;
 
             if (interactAction.WasPressedThisFrame()) Interact();
-            if (InCombat && (attackAction.WasPressedThisFrame() ||
-                (Keyboard.current != null && Keyboard.current.jKey.wasPressedThisFrame))) TryStaffHit();
 
             if (phase == Phase.Wave)
             {
@@ -170,6 +164,7 @@ namespace SacredDrum.Gameplay
             if (playerStats) playerStats.RestoreHealth(.45f);
             attacks = 0;
             hits = 0;
+            secondWave = pendingSecondWave = false;
             arenaGate.SetActive(false);
             player.transform.position = checkpoint.position;
             body.position = checkpoint.position;
@@ -267,7 +262,8 @@ namespace SacredDrum.Gameplay
                     ReleaseAttack();
                     break;
                 case Phase.Recovery:
-                    if (attacks == AttacksPerCycle) ExposeCore();
+                    if (pendingSecondWave) { pendingSecondWave = false; secondWave = true; Telegraph(); }
+                    else if (attacks == AttacksPerCycle) ExposeCore();
                     else BeginAttack();
                     break;
                 case Phase.Dissolving:
@@ -281,11 +277,19 @@ namespace SacredDrum.Gameplay
 
         private void BeginAttack()
         {
+            secondWave = false;
+            attack = AttackFor(hits, attacks);
+            Telegraph();
+        }
+        private static Attack AttackFor(int round, int slot)
+        {
+            return round == 1 ? (slot == 1 ? Attack.Slam : Attack.Wave) : (slot == 1 ? Attack.Wave : Attack.Slam);
+        }
+        private void Telegraph()
+        {
             ClearAttackVisuals();
             bossVisual.Show(ThuyAnhVisual.Pose.Gathering);
-            // Alternate throughout the fight, including across three-attack cycles.
-            attack = attack == Attack.Slam ? Attack.Wave : Attack.Slam;
-            if (phase == Phase.Intro) attack = Attack.Slam;
+            CombatFeedback.Warning();
             target = Feet;
             if (attack == Attack.Slam)
             {
@@ -304,7 +308,7 @@ namespace SacredDrum.Gameplay
 
         private void ReleaseAttack()
         {
-            attacks++;
+            if (!secondWave) attacks++;
             if (attack == Attack.Wave)
             {
                 lane.enabled = false;
@@ -339,6 +343,7 @@ namespace SacredDrum.Gameplay
             if (phase == Phase.Wave && waveY < arena.yMin - WaveThickness)
             {
                 ClearAttackVisuals();
+                pendingSecondWave = hits >= 2 && attacks == 2 && !secondWave;
                 SetPhase(Phase.Recovery, 0.35f);
             }
         }
@@ -375,26 +380,23 @@ namespace SacredDrum.Gameplay
             SetPhase(Phase.Exposed, 4.8f);
         }
 
-        private void TryStaffHit()
+        // Only called by the normal staff overlap after its windup, wall check and cooldown.
+        public bool ReceiveStaffHit()
         {
-            if (staffSound) sound.PlayOneShot(staffSound, 0.35f);
-            if (phase != Phase.Exposed) return;
-
-            Vector2 toCore = (Vector2)weakPoint.position - Feet;
-            if (toCore.sqrMagnitude > StaffReach * StaffReach) return;
-            if (toCore.sqrMagnitude > 0.16f && Vector2.Dot(toCore.normalized, player.LastFacingDirection) < 0.35f) return;
-
+            if (phase != Phase.Exposed || GameplayFlow.IsReading || !player.CanControl) return false;
+            CombatFeedback.Impact(false);
+            HitEffect.Create(weakPoint.position, new Color(1f, .85f, .35f), true);
             hits++;
             if (hits < HitsToWin)
             {
                 Notify($"Đã đánh trúng mảnh trống ({hits}/{HitsToWin}).");
                 BeginAttack();
-                return;
+                return true;
             }
-
             messageTime = 0f;
             bossVisual.Show(ThuyAnhVisual.Pose.Dissolve);
             SetPhase(Phase.Dissolving, ThuyAnhVisual.DissolveDuration);
+            return true;
         }
 
         private void CompleteVictory()

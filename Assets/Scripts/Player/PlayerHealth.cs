@@ -35,7 +35,7 @@ namespace SacredDrum.Gameplay
 
         public void TakeDamage(int amount, Vector2 direction)
         {
-            if (IsDead || !Level1Manager.CanPlay || amount <= 0 || Time.time < canTakeDamageAt) return;
+            if (GameplayFlow.IsFrozen || IsDead || !Level1Manager.CanPlay || amount <= 0 || Time.time < canTakeDamageAt) return;
             if (SafeZone.Contains(transform.position)) return;
             canTakeDamageAt = Time.time + damageCooldown;
             CurrentHealth = Mathf.Max(0, CurrentHealth - amount);

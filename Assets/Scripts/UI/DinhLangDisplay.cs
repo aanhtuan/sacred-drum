@@ -16,7 +16,7 @@ namespace SacredDrum.Gameplay
 
         private void OnGUI()
         {
-            if (Event.current.type != EventType.Repaint) return;
+            if (Event.current.type != EventType.Repaint || GameplayFlow.IsReading) return;
             var prompt = encounter.Prompt;
             if (string.IsNullOrEmpty(prompt)) return;
 

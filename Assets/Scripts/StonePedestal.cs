@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
@@ -37,6 +37,13 @@ namespace SacredDrum.Gameplay
         public AudioClip wrongClip;
 
         public bool IsSolved { get; private set; }
+        public bool NeedsReview { get; private set; }
+        private int failedReviewRevision;
+        public void MarkReviewed()
+        {
+            var clues = FindAnyObjectByType<WellClues>();
+            if (clues && clues.InscriptionRevision > failedReviewRevision && clues.LampRevision > failedReviewRevision) NeedsReview = false;
+        }
         public event Action<StonePedestal> OnPedestalSolved;
 
         private Transform playerTransform;
@@ -51,16 +58,18 @@ namespace SacredDrum.Gameplay
 
         private void Start()
         {
-            var player = FindFirstObjectByType<PlayerController>();
+            var player = FindAnyObjectByType<PlayerController>();
             if (player != null) playerTransform = player.transform;
-            quizUI = FindFirstObjectByType<PedestalQuizUI>(FindObjectsInactive.Include);
+            quizUI = FindAnyObjectByType<PedestalQuizUI>(FindObjectsInactive.Include);
         }
 
         private void Update()
         {
-            if (IsSolved || playerTransform == null) return;
+            if (IsSolved || playerTransform == null || GameplayFlow.IsFrozen || !playerTransform.GetComponent<PlayerController>().CanControl) return;
             if (quizUI != null && quizUI.IsOpen) return;
 
+            var clues = FindAnyObjectByType<WellClues>();
+            if (clues && Vector2.Distance(playerTransform.position, clues.transform.position) <= 1.65f) return;
             bool pressedE = Keyboard.current != null && Keyboard.current[interactKey].wasPressedThisFrame;
             if (!pressedE) return;
 
@@ -72,7 +81,7 @@ namespace SacredDrum.Gameplay
                 }
                 else
                 {
-                    SolvePedestal();
+                    Debug.LogError("PedestalQuizUI is missing; cannot open puzzle.", this);
                 }
             }
         }
@@ -80,6 +89,7 @@ namespace SacredDrum.Gameplay
         public bool SubmitAnswer(int chosenIndex)
         {
             if (IsSolved) return true;
+            if (NeedsReview || chosenIndex < 0 || chosenIndex > 2) return false;
 
             if (chosenIndex == correctOptionIndex)
             {
@@ -87,6 +97,9 @@ namespace SacredDrum.Gameplay
                 return true;
             }
 
+            NeedsReview = true;
+            var clues = FindAnyObjectByType<WellClues>();
+            failedReviewRevision = clues ? clues.Revision : 0;
             if (sfxSource != null && wrongClip != null)
             {
                 sfxSource.PlayOneShot(wrongClip);

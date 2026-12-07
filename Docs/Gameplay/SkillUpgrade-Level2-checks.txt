@@ -1,0 +1,36 @@
+PASS saved three skill encounters including crossfire pair
+PASS HP unchanged
+PASS quiz freezes time, control, damage
+PASS wrong answer ends attempt without HP loss
+PASS retry opens clue review instead of instant guessing
+INFO observed lamp positions: 1,2,0
+PASS clue lamps replay while world paused in middle/right/left order
+PASS review releases retry lock and time
+PASS three pedestals solve in arbitrary order
+PASS all answers drain river and unlock fragment
+PASS fragment opens paused village memory
+PASS well death retries group and preserves puzzle/fragment
+PASS boss round 1 attack 1 pattern
+PASS boss round 1 attack 2 pattern
+PASS boss round 1 attack 3 pattern
+PASS core opens only after three slots for 4.8 seconds
+PASS normal staff accepts hit
+PASS normal staff cooldown blocks second input
+PASS core loses exactly one hit from normal staff overlap
+PASS boss round 2 attack 1 pattern
+PASS boss round 2 attack 2 pattern
+PASS boss round 2 attack 3 pattern
+PASS core opens only after three slots for 4.8 seconds
+PASS normal staff accepts hit
+PASS normal staff cooldown blocks second input
+PASS core loses exactly one hit from normal staff overlap
+PASS boss round 3 attack 1 pattern
+PASS boss round 3 attack 2 pattern
+PASS second final-round wave has separate full telegraph
+PASS boss round 3 attack 3 pattern
+PASS core opens only after three slots for 4.8 seconds
+PASS normal staff accepts hit
+PASS normal staff cooldown blocks second input
+PASS core loses exactly one hit from normal staff overlap
+PASS three normal staff hits defeat boss
+PASS boss death preserves courtyard clear and well progress

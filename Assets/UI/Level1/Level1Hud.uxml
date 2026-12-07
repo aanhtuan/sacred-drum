@@ -8,8 +8,8 @@
                 <ui:VisualElement name="health" class="heart-row" picking-mode="Ignore" />
             </ui:VisualElement>
             <ui:VisualElement class="stat-row" picking-mode="Ignore">
-                <ui:Label text="MẠNG" class="stat-name" picking-mode="Ignore" />
-                <ui:VisualElement name="lives" class="heart-row" picking-mode="Ignore" />
+                <ui:Label name="retries" text="Thử lại không giới hạn" picking-mode="Ignore" />
+
             </ui:VisualElement>
             <ui:Label name="inventory" picking-mode="Ignore" />
             <ui:Label name="checkpoint" picking-mode="Ignore" />

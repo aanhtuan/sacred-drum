@@ -13,6 +13,12 @@ namespace SacredDrum.Gameplay
             sprite = GetComponent<SpriteRenderer>();
             if (sprite != null) normalColor = sprite.color;
         }
+        public void ResetVisual()
+        {
+            StopAllCoroutines();
+            flashing = null;
+            if (sprite) sprite.color = normalColor;
+        }
         public void Flash(float seconds = .2f)
         {
             if (sprite == null) return;
