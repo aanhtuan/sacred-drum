@@ -43,6 +43,22 @@ namespace SacredDrum.Gameplay
         private DyingLanternHazard[] lanterns;
         private bool isWarning;
         private bool struckPlayer;
+        private const float RemoteWarning = .65f;
+        private const float RemoteRecovery = 4.2f;
+        public bool CanTriggerRemotely => isActiveAndEnabled && trapMode == TrapMode.PeriodicCycle &&
+            !isTrapActive && !isWarning && !remoteCycle && Time.time >= remoteReadyAt;
+        private bool remoteCycle;
+        private float remoteReadyAt;
+
+        public bool TriggerRemotely()
+        {
+            if (!CanTriggerRemotely) return false;
+            remoteCycle = true;
+            timer = RemoteWarning;
+            isWarning = true;
+            if (strikeVisual) strikeVisual.SetWarning(RemoteWarning);
+            return true;
+        }
 
         private void Awake()
         {
@@ -69,7 +85,12 @@ namespace SacredDrum.Gameplay
                 if (timer <= 0f)
                 {
                     isTrapActive = !isTrapActive;
-                    timer = isTrapActive ? activeDuration : safeOrCooldownDuration;
+                    timer = isTrapActive ? activeDuration : remoteCycle ? RemoteRecovery : safeOrCooldownDuration;
+                    if (!isTrapActive && remoteCycle)
+                    {
+                        remoteReadyAt = Time.time + RemoteRecovery;
+                        remoteCycle = false;
+                    }
                     ApplyTrapVisual(isTrapActive);
                     isWarning = false;
                     struckPlayer = false;

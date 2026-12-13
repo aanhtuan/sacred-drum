@@ -55,18 +55,12 @@ namespace SacredDrum.Gameplay
 
         public void ActivateLamp(Lamp lamp)
         {
-            if (!CanPlay || lamp == null || player == null) return;
+            if (!CanPlay || !lamp || !player || player.IsDead || !lamp.ContainsPlayer(player)) return;
             if (!lamp.IsLit) { lamp.Light(); LitLamps++; }
             activeLamp = lamp;
             CheckpointName = lamp.name.Replace("Lamp_", "Đèn ");
             player.SetCheckpoint(lamp.transform.position);
             ShowMessage("Đã lưu điểm hồi sinh. Bạn có thể thử lại không giới hạn.");
-        }
-
-        public void SetEncounterCheckpoint(Vector2 position, string title)
-        {
-            player.SetCheckpoint(position);
-            CheckpointName = title;
         }
 
         public bool CollectKey()
@@ -117,8 +111,7 @@ namespace SacredDrum.Gameplay
             // A layout commits its colliders before the player is placed back on the map.
             MapCycle cycle = FindAnyObjectByType<MapCycle>();
             while (cycle != null && cycle.IsChanging) yield return null;
-            var retry = EncounterGroup.RetryFailed();
-            if (retry.HasValue) SetEncounterCheckpoint(retry.Value, "Đầu nhóm thử thách");
+            EncounterGroup.RetryFailed();
             player.Respawn();
             State = LevelState.Playing;
             ShowMessage("Đã thử lại tại " + CheckpointName + ". Tiến độ đã hoàn thành được giữ.");

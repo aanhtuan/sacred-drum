@@ -8,6 +8,9 @@ namespace SacredDrum.Gameplay
     [RequireComponent(typeof(PlayerController), typeof(Animator), typeof(SpriteRenderer))]
     public sealed class MinhSpriteAnimation : MonoBehaviour
     {
+        internal const float DefeatDuration = .6f;
+        private const float DefeatBlinkInterval = .12f;
+
         private readonly Dictionary<string, float> durations = new Dictionary<string, float>();
         private PlayerController movement;
         private Animator animator;
@@ -15,6 +18,10 @@ namespace SacredDrum.Gameplay
         private float actionUntil;
         private string currentState;
         public string CurrentState => currentState;
+        private float defeatedAt;
+        private float animatorSpeedBeforeDefeat;
+        private bool defeated;
+        private bool wasRenderingOff;
 
         private void Awake()
         {
@@ -35,6 +42,12 @@ namespace SacredDrum.Gameplay
 
         private void LateUpdate()
         {
+            if (defeated)
+            {
+                int interval = Mathf.FloorToInt((Time.time - defeatedAt) / DefeatBlinkInterval);
+                spriteRenderer.forceRenderingOff = wasRenderingOff || interval % 2 != 0;
+                return;
+            }
             if (!movement.CanControl) return;
             if (Time.time < actionUntil) return;
             if (currentState == "CrouchDown") Play("CrouchHold");
@@ -59,6 +72,26 @@ namespace SacredDrum.Gameplay
         }
 
         public void Attack() => PlayAction("StaffAttack");
+
+        internal void PlayDefeat()
+        {
+            if (defeated) return;
+            defeated = true;
+            defeatedAt = Time.time;
+            wasRenderingOff = spriteRenderer.forceRenderingOff;
+            animatorSpeedBeforeDefeat = animator.speed;
+            animator.speed = 0f;
+        }
+
+        internal void ResetDefeat()
+        {
+            if (!defeated) return;
+            defeated = false;
+            spriteRenderer.forceRenderingOff = wasRenderingOff;
+            animator.speed = animatorSpeedBeforeDefeat;
+            actionUntil = 0f;
+            currentState = null;
+        }
 
         private void PlayAction(string state)
         {
@@ -85,6 +118,7 @@ namespace SacredDrum.Gameplay
 
         private void OnDisable()
         {
+            ResetDefeat();
             currentState = null;
             actionUntil = 0;
         }

@@ -8,18 +8,20 @@ namespace SacredDrum.Gameplay
         [SerializeField] private Sprite litSprite;
         private PlayerController nearbyPlayer;
         private SpriteRenderer sprite;
+        private Collider2D checkpointZone;
         public bool IsLit { get; private set; }
         public bool IsActive => Level1Manager.Instance != null && Level1Manager.Instance.ActiveLamp == this;
 
         private void Awake()
         {
-            GetComponent<Collider2D>().isTrigger = true;
+            checkpointZone = GetComponent<Collider2D>();
+            checkpointZone.isTrigger = true;
             sprite = GetComponent<SpriteRenderer>();
         }
 
         private void Update()
         {
-            if (nearbyPlayer != null && nearbyPlayer.InteractPressed) Activate();
+            if (nearbyPlayer && nearbyPlayer.CanControl && nearbyPlayer.InteractPressed) Activate();
             if (sprite == null) return;
             sprite.color = IsActive ? new Color(1f, .9f, .55f) : IsLit ? new Color(.75f, .85f, .65f) : new Color(.6f, .6f, .65f);
         }
@@ -27,6 +29,13 @@ namespace SacredDrum.Gameplay
         public void Activate()
         {
             Level1Manager.Instance?.ActivateLamp(this);
+        }
+
+        internal bool ContainsPlayer(PlayerHealth player)
+        {
+            return checkpointZone && checkpointZone.enabled &&
+                player.TryGetComponent<Collider2D>(out var body) && body.enabled &&
+                checkpointZone.Distance(body).isOverlapped;
         }
 
         public void Light()

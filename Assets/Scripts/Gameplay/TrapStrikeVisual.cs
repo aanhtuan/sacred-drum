@@ -7,16 +7,21 @@ namespace SacredDrum.Gameplay
     {
         [SerializeField] private SpriteRenderer warningRing;
         [SerializeField] private SpriteRenderer waterBurst;
+        [SerializeField] private bool useWaterColors;
 
         internal const float ImpactTime = .38f;
         private static readonly Color Warning = new(1f, .81f, .37f, .94f);
         private static readonly Color Impact = new(1f, .39f, .28f, .95f);
+        private static readonly Color WaterWarning = new(.55f, .9f, 1f, .94f);
+        private static readonly Color WaterImpact = new(.84f, .96f, 1f, .95f);
 
         private float countdown;
         private float elapsed;
         private Vector3 ringSize;
         private Vector3 burstSize;
         private bool striking;
+        private Color WarningTint => useWaterColors ? WaterWarning : Warning;
+        private Color ImpactTint => useWaterColors ? WaterImpact : Impact;
 
         private void Awake()
         {
@@ -32,7 +37,7 @@ namespace SacredDrum.Gameplay
             warningRing.transform.localScale = ringSize;
             waterBurst.enabled = false;
             warningRing.enabled = true;
-            warningRing.color = Warning;
+            warningRing.color = WarningTint;
             elapsed = 0f;
         }
 
@@ -41,7 +46,7 @@ namespace SacredDrum.Gameplay
             striking = true;
             elapsed = 0f;
             warningRing.enabled = true;
-            warningRing.color = Impact;
+            warningRing.color = ImpactTint;
             waterBurst.transform.localScale = burstSize * .72f;
             waterBurst.color = Color.white;
             waterBurst.enabled = true;
@@ -62,13 +67,18 @@ namespace SacredDrum.Gameplay
             if (!striking)
             {
                 float charge = countdown > 0f ? Mathf.Clamp01(elapsed / countdown) : 1f;
-                warningRing.color = Color.Lerp(new Color(1f, .68f, .2f, .4f), Warning, charge);
+                Color initial = useWaterColors
+                    ? new Color(.4f, .7f, .85f, .48f)
+                    : new Color(1f, .68f, .2f, .4f);
+                warningRing.color = Color.Lerp(initial, WarningTint, charge);
                 return;
             }
 
             float progress = Mathf.Clamp01(elapsed / ImpactTime);
             warningRing.transform.localScale = ringSize * Mathf.Lerp(.72f, 1f, Mathf.Sqrt(progress));
-            warningRing.color = new Color(Impact.r, Impact.g, Impact.b, Impact.a * (1f - progress));
+            Color impact = ImpactTint;
+            impact.a *= 1f - progress;
+            warningRing.color = impact;
             waterBurst.transform.localScale = burstSize * Mathf.Lerp(.72f, 1.16f, Mathf.Sqrt(progress));
             waterBurst.color = new Color(.78f, .94f, 1f, 1f - progress * progress);
             if (progress >= 1f) Hide();

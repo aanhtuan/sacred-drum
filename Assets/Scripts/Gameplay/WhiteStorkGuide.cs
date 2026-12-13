@@ -20,6 +20,8 @@ namespace SacredDrum.Gameplay
         private Vector3 velocity;
         private Vector2 followDirection;
         private string objective;
+        private string fieldNotice;
+        private string wellNotice;
         private float appearedAt;
         private float visibleUntil;
         private float checkObjectiveAt;
@@ -28,6 +30,9 @@ namespace SacredDrum.Gameplay
         private readonly GUIContent speech = new();
         private static readonly Color BubbleOutline = new(.36f, .24f, .14f, .99f);
         private static readonly Color BubblePaper = new(.98f, .91f, .76f, .98f);
+        private bool IsFieldGuide => !adventure && !encounter;
+        private bool IsWellGuide => adventure && !(encounter && encounter.IsInCourtyard);
+        private bool StaysNearby => IsFieldGuide || IsWellGuide;
 
         private void Start()
         {
@@ -38,37 +43,69 @@ namespace SacredDrum.Gameplay
             transform.localScale *= sizeMultiplier;
             if (!player) { bird.enabled = false; enabled = false; return; }
             followDirection = player.LastFacingDirection;
+            bird.enabled = false;
             ShowGuide();
         }
 
         private void LateUpdate()
         {
+            var field = IsFieldGuide ? Level1Manager.Instance : null;
+            if (field && (field.State == LevelState.Won || field.State == LevelState.GameOver))
+            {
+                bird.enabled = false;
+                return;
+            }
+
             bool asked = Keyboard.current != null && Keyboard.current.hKey.wasPressedThisFrame;
             if (asked && Time.timeScale > 0f && !(adventure && adventure.QuizOpen)) ShowGuide();
-            if (Time.time >= visibleUntil) { bird.enabled = false; return; }
+            if (Time.time >= visibleUntil && !StaysNearby) { bird.enabled = false; return; }
 
             FollowPlayer();
             UpdateAppearance();
             if (Time.time < checkObjectiveAt) return;
             checkObjectiveAt = Time.time + .15f;
-            objective = GetObjective();
+            string nextObjective = GetObjective();
+            if (field)
+            {
+                string nextNotice = GetFieldNotice(field);
+                if (nextObjective != objective || (!string.IsNullOrEmpty(nextNotice) && nextNotice != fieldNotice))
+                    ShowGuide();
+                fieldNotice = nextNotice;
+            }
+            if (IsWellGuide)
+            {
+                string nextNotice = adventure.Notice;
+                if (nextObjective != objective || (!string.IsNullOrEmpty(nextNotice) && nextNotice != wellNotice))
+                    ShowGuide();
+                wellNotice = nextNotice;
+            }
+            objective = nextObjective;
         }
 
         private void ShowGuide()
         {
-            bool wasHidden = !bird.enabled || Time.time >= visibleUntil;
-            appearedAt = Time.time;
-            visibleUntil = appearedAt + appearanceDuration;
+            bool wasHidden = !bird.enabled || (!StaysNearby && Time.time >= visibleUntil);
+            visibleUntil = Time.time + (StaysNearby ? Mathf.Max(appearanceDuration, 5.5f) : appearanceDuration);
             objective = GetObjective();
             if (wasHidden)
             {
+                appearedAt = Time.time;
                 followDirection = player.LastFacingDirection;
                 transform.position = GetFollowPosition();
                 transform.rotation = Quaternion.identity;
                 velocity = Vector3.zero;
+                bird.color = new Color(1f, 1f, 1f, 0f);
             }
-            bird.color = new Color(1f, 1f, 1f, 0f);
             bird.enabled = true;
+        }
+
+        private string GetFieldNotice(Level1Manager field)
+        {
+            if (field.State == LevelState.Respawning) return "Minh vừa gục ngã. Mình sẽ gặp lại ở điểm lưu.";
+            if (!string.IsNullOrEmpty(field.VisibleMessage)) return field.VisibleMessage;
+            return DeathHints.IsNearHint(player.transform.position)
+                ? "Theo đom đóm về chỗ nghỉ. Quan sát nhịp bẫy trước khi đi tiếp."
+                : null;
         }
 
         private Vector3 GetFollowPosition()
@@ -76,9 +113,11 @@ namespace SacredDrum.Gameplay
             float flightTime = Time.time - appearedAt;
             Vector2 side = new(-followDirection.y, followDirection.x);
             Vector2 offset = -followDirection * .9f + side * .22f;
+            if (StaysNearby && Mathf.Abs(offset.x) < .65f)
+                offset.x = Mathf.Lerp(.65f, -.65f, Mathf.InverseLerp(-.65f, .65f, followDirection.x));
             offset.x += Mathf.Sin(flightTime * 1.8f) * .06f;
             offset.y += .85f + Mathf.Sin(flightTime * 3f) * .08f;
-            offset.y += (1f - Mathf.Clamp01((visibleUntil - Time.time) / .4f)) * .3f;
+            if (!StaysNearby) offset.y += (1f - Mathf.Clamp01((visibleUntil - Time.time) / .4f)) * .3f;
             return player.transform.position + (Vector3)offset;
         }
 
@@ -112,8 +151,9 @@ namespace SacredDrum.Gameplay
             bool nearFragment = fragment && fragment.gameObject.activeInHierarchy &&
                 Vector2.Distance(player.transform.position, fragment.position) < 4f;
             Color tint = nearFragment ? new Color(1f, .95f, .62f) : Color.white;
-            tint.a = Mathf.SmoothStep(0f, 1f, Mathf.Min((Time.time - appearedAt) / .2f,
-                (visibleUntil - Time.time) / .4f));
+            float alpha = (Time.time - appearedAt) / .2f;
+            if (!StaysNearby) alpha = Mathf.Min(alpha, (visibleUntil - Time.time) / .4f);
+            tint.a = Mathf.SmoothStep(0f, 1f, alpha);
             bird.color = tint;
         }
 
@@ -126,14 +166,14 @@ namespace SacredDrum.Gameplay
                     return encounter.HasCourtyardGuards
                         ? "Hạ Bóng Rơm và Ma Nước ở hai bên sân. Thấy quái lấy đà thì né sang một bên."
                         : "Đến bậc đá giữa sân và nhấn E để gọi Thủy Ảnh.";
-                if (encounter.IsWeakPointExposed) return "Đánh vào mảnh trống đang sáng trên ngực Thủy Ảnh!";
-                return "Né vòng đỏ và dải sóng. Sau ba đòn, Thủy Ảnh sẽ lộ điểm yếu.";
+                if (encounter.IsWeakPointExposed) return "Vòng qua vũng nước rồi đánh vào mảnh trống đang sáng trên ngực Thủy Ảnh.";
+                return "Đọc hướng dải bọt trước khi né sóng. Sau ba đòn, Thủy Ảnh sẽ lộ điểm yếu.";
             }
             if (adventure)
             {
                 if (adventure.IsDraining) return "Nước đang rút. Chờ dòng chảy lắng xuống rồi qua bờ.";
-                if (!adventure.PuzzleSolved) return $"Giải bệ đá ({adventure.SolvedPedestals}/3). Xem bia và quan sát đèn cạnh giếng; có thể xem lại bằng E.";
-                if (!adventure.HasFragment) return "Nước đã rút. Mảnh trống phát sáng ở phía đông nam giếng. Nhấn E để nhặt.";
+                if (!adventure.PuzzleSolved) return $"Băng qua cầu theo lối cỏ. Nhấn E ở đèn để lưu. Bệ đá ({adventure.SolvedPedestals}/3). Xem bia và đèn để tìm lời giải.";
+                if (!adventure.HasFragment) return "Nước đã rút. Mảnh trống phát sáng trên lối phía đông giếng. Nhấn E để nhặt.";
                 if (!DrumFragments.HasBoth) return "Mảnh thứ nhất còn ở Cánh Đồng. Bắt đầu từ Level 1 để mang đủ hai mảnh.";
                 if (Vector2.Distance(player.transform.position, adventure.PathToCourtyard.position) < 2f)
                     return "Đến lối về đình rồi. Nhấn E để đi tiếp.";
@@ -142,16 +182,17 @@ namespace SacredDrum.Gameplay
             var level = Level1Manager.Instance;
             if (level == null) return null;
             if (level.FragmentCollected) return "Mang mảnh trống tới Giếng Làng. Chọn Đến Giếng Làng trên màn thắng.";
-            if (!level.HasKey) return "Bóng Rơm đã lấy đà vẫn sẽ ra đòn. Bước lệch hướng, đợi đòn hụt rồi phản công; dùng đá để tách lính giữ khóa.";
-            if (!level.GateOpen) return "Đã có chìa khóa. Tìm cổng phòng tím rồi nhấn E.";
+            if (!level.HasKey) return "Chạm bẫy ở cánh đồng là gục ngay. Quan sát trọn một nhịp rồi hãy qua. Dùng Q ném đá để tách Bóng Rơm giữ khóa.";
+            if (!level.GateOpen) return "Về cổng phòng tím. Cửa tắt gần chỗ nhặt khóa mở khi đồng hồ còn 74–55 giây; có thể đi đường vòng.";
             return "Cổng đã mở. Tiến vào phòng tím để thu hồi mảnh trống.";
         }
 
         private void OnGUI()
         {
             if (Event.current.type != EventType.Repaint || !view || (adventure && adventure.QuizOpen)) return;
-            string notice = adventure && !(encounter && encounter.IsInCourtyard) ? adventure.InteractionHint ?? adventure.Notice : null;
-            string message = notice ?? objective;
+            string interaction = IsWellGuide ? adventure.InteractionHint : null;
+            string notice = IsWellGuide ? adventure.Notice : null;
+            string message = notice ?? interaction ?? fieldNotice ?? objective;
             PrepareStyles();
             float scale = Mathf.Clamp(Screen.height / 700f, .72f, 1.6f);
             float screenWidth = Screen.width / scale;
@@ -159,7 +200,8 @@ namespace SacredDrum.Gameplay
             var oldMatrix = GUI.matrix;
             GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1f));
             if (adventure) DrawInventory(screenWidth);
-            if (bird.enabled && Time.time < visibleUntil) DrawSpeech(message, scale, screenWidth, screenHeight);
+            if (bird.enabled && (StaysNearby || Time.time < visibleUntil))
+                DrawSpeech(Time.time < visibleUntil ? message : interaction, scale, screenWidth, screenHeight);
             GUI.matrix = oldMatrix;
         }
 
@@ -227,7 +269,7 @@ namespace SacredDrum.Gameplay
 
         private void DrawInventory(float width)
         {
-            var badge = new Rect(width - 163f, 18f, 151f, encounter.IsInCourtyard ? 29f : 53f);
+            var badge = new Rect(width - 163f, 18f, 151f, 29f);
             DrawPaper(badge);
             int fragments = (DrumFragments.Collected & DrumFragmentId.CanhDong) != 0 ? 1 : 0;
             if (adventure.HasFragment) fragments++;
@@ -240,8 +282,6 @@ namespace SacredDrum.Gameplay
                 GUI.DrawTextureWithTexCoords(new Rect(badge.x + 7f, badge.y + 4f, 22f, 22f), texture, uv, true);
             }
             GUI.Label(new Rect(badge.x + 34f, badge.y + 4f, 111f, 22f), $"Mảnh trống {fragments}/2", titleStyle);
-            if (!encounter.IsInCourtyard)
-                GUI.Label(new Rect(badge.x + 10f, badge.y + 27f, 131f, 22f), "Thử lại không giới hạn", titleStyle);
         }
 
         private static void DrawPaper(Rect area)

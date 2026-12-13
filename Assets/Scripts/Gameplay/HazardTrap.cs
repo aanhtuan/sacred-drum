@@ -14,6 +14,7 @@ namespace SacredDrum.Gameplay
         [SerializeField, Min(0f)] private float hitCooldown = 0.8f;
         [SerializeField] private Color activeColor = Color.white;
         [SerializeField] private Color inactiveColor = new Color(1f, 1f, 1f, 0.35f);
+        [SerializeField] private bool fatalInField;
 
         private Collider2D hitbox;
         private SpriteRenderer sprite;
@@ -82,6 +83,11 @@ namespace SacredDrum.Gameplay
             PlayerHealth health = other.GetComponent<PlayerHealth>();
             if (health == null) return;
             nextHitTime = Time.time + hitCooldown;
+            if (fatalInField)
+            {
+                health.TriggerFatalTrap();
+                return;
+            }
             Vector2 direction = other.transform.position - transform.position;
             if (direction.sqrMagnitude < .01f) direction = Vector2.up;
             health.TakeDamage(damage, direction);

@@ -51,7 +51,18 @@ namespace SacredDrum.Gameplay
         public void TakeDamage(int damage, Vector2 knockbackDir = default, float knockbackForce = 0f)
         {
             if (GameplayFlow.IsFrozen || damage <= 0 || invincibleTimer > 0f || currentHP <= 0) return;
+            ApplyDamage(damage, knockbackDir, knockbackForce);
+        }
 
+        internal bool TriggerFatalTrap()
+        {
+            if (GameplayFlow.IsFrozen || currentHP <= 0) return false;
+            ApplyDamage(currentHP, Vector2.zero, 0f);
+            return true;
+        }
+
+        private void ApplyDamage(int damage, Vector2 knockbackDir, float knockbackForce)
+        {
             currentHP = Mathf.Max(0, currentHP - damage);
             invincibleTimer = invincibleDuration;
 
@@ -69,6 +80,7 @@ namespace SacredDrum.Gameplay
 
             if (currentHP <= 0)
             {
+                GetComponent<MinhSpriteAnimation>()?.PlayDefeat();
                 onPlayerDied?.Invoke();
                 Died?.Invoke();
                 if (reloadSceneOnDeath)
@@ -80,6 +92,7 @@ namespace SacredDrum.Gameplay
 
         public void RestoreHealth(float protection = 0f)
         {
+            GetComponent<MinhSpriteAnimation>()?.ResetDefeat();
             currentHP = maxHP;
             invincibleTimer = protection;
             RefreshHUD();

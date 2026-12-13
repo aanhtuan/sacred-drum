@@ -6,13 +6,9 @@ namespace SacredDrum.Gameplay
     [RequireComponent(typeof(UIDocument))]
     public sealed class Level1Hud : MonoBehaviour
     {
-        private PlayerHealth health;
-        private ThrowingStone stones;
         private MapCycle cycle;
         private Level1Manager manager;
-        private Label inventoryLabel, checkpointLabel, objectiveLabel, timeLabel, timeTitle, timeHint, notice;
-        private VisualElement[] healthHearts;
-        private Label retryLabel;
+        private Label timeLabel, timeTitle, timeHint;
         private VisualElement mapClock;
         private Label resultTitle, resultDetail;
         private VisualElement result;
@@ -20,23 +16,15 @@ namespace SacredDrum.Gameplay
 
         private void Start()
         {
-            health = FindAnyObjectByType<PlayerHealth>();
-            stones = health.GetComponent<ThrowingStone>();
             cycle = FindAnyObjectByType<MapCycle>();
             manager = Level1Manager.Instance;
             var root = GetComponent<UIDocument>().rootVisualElement;
             root.pickingMode = PickingMode.Ignore;
             root.style.unityFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-            healthHearts = CreateHearts(root.Q("health"), health.MaxHealth, "health-heart");
-            retryLabel = root.Q<Label>("retries");
-            inventoryLabel = root.Q<Label>("inventory");
-            checkpointLabel = root.Q<Label>("checkpoint");
-            objectiveLabel = root.Q<Label>("objective");
             timeLabel = root.Q<Label>("map-time");
             timeTitle = root.Q<Label>("map-title");
             timeHint = root.Q<Label>("map-hint");
             mapClock = root.Q("map-clock");
-            notice = root.Q<Label>("notice");
             result = root.Q("result");
             resultTitle = root.Q<Label>("result-title");
             resultDetail = root.Q<Label>("result-detail");
@@ -51,41 +39,10 @@ namespace SacredDrum.Gameplay
             else manager.RestartLevel();
         }
 
-        private static VisualElement[] CreateHearts(VisualElement row, int count, string style)
-        {
-            var hearts = new VisualElement[count];
-            for (int i = 0; i < count; i++)
-            {
-                var heart = new VisualElement { pickingMode = PickingMode.Ignore };
-                heart.AddToClassList("heart");
-                heart.AddToClassList(style);
-                row.Add(heart);
-                hearts[i] = heart;
-            }
-            return hearts;
-        }
-
-        private static void UpdateHearts(VisualElement[] hearts, int remaining)
-        {
-            for (int i = 0; i < hearts.Length; i++) hearts[i].EnableInClassList("empty", i >= remaining);
-        }
-
         private void Update()
         {
-            if (manager == null || healthHearts == null) return;
-            UpdateHearts(healthHearts, health.CurrentHealth);
-            retryLabel.text = $"Thử lại không giới hạn · Đã thử lại {manager.RetryCount} lần";
-            inventoryLabel.text = "Đá ×" + stones.StonesLeft + "   ·   Khóa: " + (manager.HasKey ? "Đã lấy" : "Chưa có");
-            checkpointLabel.text = "Điểm lưu: " + manager.CheckpointName;
-            objectiveLabel.text = manager.FragmentCollected ? "Đã thu hồi mảnh trống" :
-                !manager.HasKey ? "Tìm chìa khóa" :
-                !manager.GateOpen ? "Mở cổng phòng tím" : "Thu hồi mảnh trống";
+            if (!manager) return;
             UpdateMapTime();
-            string message = manager.State == LevelState.Respawning ? "Bạn đã gục ngã..." : manager.VisibleMessage;
-            if (string.IsNullOrEmpty(message) && DeathHints.IsNearHint(health.transform.position))
-                message = "Đom đóm chỉ về chỗ nghỉ. Quan sát nhịp bẫy trước khi đi tiếp.";
-            notice.text = message;
-            notice.style.display = string.IsNullOrEmpty(message) ? DisplayStyle.None : DisplayStyle.Flex;
             bool finished = manager.State == LevelState.Won || manager.State == LevelState.GameOver;
             result.style.display = finished ? DisplayStyle.Flex : DisplayStyle.None;
             if (!finished) return;

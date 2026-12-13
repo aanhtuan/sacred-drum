@@ -16,13 +16,19 @@ namespace SacredDrum.Gameplay
         private bool hasUnlocked;
         private bool started;
         public bool IsUnlocked => hasUnlocked;
-        public bool IsDraining => started && !hasUnlocked;
+        public bool IsDraining => riverDrain ? riverDrain.IsMoving : started && !hasUnlocked;
+
+        public void SetSolvedCount(int count)
+        {
+            if (count >= 3) OnAllThreePedestalsSolved();
+            else if (riverDrain) riverDrain.RecedeTo(count);
+        }
 
         public void OnAllThreePedestalsSolved()
         {
             if (started) return;
             started = true;
-            if (riverDrain) riverDrain.Begin(CompleteUnlock);
+            if (riverDrain) riverDrain.RecedeTo(3, CompleteUnlock);
             else CompleteUnlock();
         }
 

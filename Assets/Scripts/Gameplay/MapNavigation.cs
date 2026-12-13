@@ -19,6 +19,7 @@ namespace SacredDrum.Gameplay
         private int[] queue;
         private int search;
         private DragonFire[] fires;
+        private TimedShortcut shortcut;
         private void Awake() => Instance = this;
         private void OnDestroy() { if (Instance == this) Instance = null; }
         public static bool IsSolid(Tilemap map, Vector3Int cell) => map.GetColliderType(cell) != Tile.ColliderType.None;
@@ -35,6 +36,7 @@ namespace SacredDrum.Gameplay
             search = 0;
             foreach (var cell in bounds.allPositionsWithin) solid[Index(cell)] = IsSolid(walls, cell);
             fires = FindObjectsByType<DragonFire>();
+            shortcut = FindAnyObjectByType<TimedShortcut>();
             Version++;
         }
         public void RefreshHazards() => Version++;
@@ -43,6 +45,7 @@ namespace SacredDrum.Gameplay
         private bool IsRestricted(Vector3Int cell, bool avoidSafeZones)
         {
             Vector2 point = Walls.GetCellCenterWorld(cell);
+            if (shortcut && shortcut.Blocks(point)) return true;
             if (avoidSafeZones && SafeZone.Contains(point)) return true;
             foreach (var fire in fires)
                 if (fire != null && fire.isActiveAndEnabled && fire.Covers(point)) return true;

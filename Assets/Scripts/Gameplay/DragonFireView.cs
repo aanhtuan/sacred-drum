@@ -5,6 +5,8 @@ namespace SacredDrum.Gameplay
     [RequireComponent(typeof(DragonFire))]
     public sealed class DragonFireView : MonoBehaviour
     {
+        [SerializeField] private SpriteRenderer emberTrack;
+        [SerializeField] private SpriteRenderer dragonBreath;
         private DragonFire fire;
         private SpriteRenderer nozzle;
         private LineRenderer[] flames;
@@ -13,6 +15,7 @@ namespace SacredDrum.Gameplay
         {
             fire = GetComponent<DragonFire>();
             nozzle = GetComponent<SpriteRenderer>();
+            if (emberTrack && dragonBreath) return;
             flames = new LineRenderer[3];
             Color[] colors = { new Color(1, .16f, .02f, .85f), new Color(1, .48f, .03f), new Color(1, .94f, .55f) };
             for (int i = 0; i < flames.Length; i++)
@@ -43,6 +46,18 @@ namespace SacredDrum.Gameplay
         }
         private void Update()
         {
+            if (emberTrack && dragonBreath)
+            {
+                emberTrack.enabled = fire.IsWarning;
+                dragonBreath.enabled = fire.IsFiring;
+                if (fire.IsFiring)
+                {
+                    float shimmer = Mathf.Sin(Time.time * 26f);
+                    dragonBreath.color = new Color(1f, 1f, 1f, .93f + shimmer * .07f);
+                    dragonBreath.flipY = Mathf.FloorToInt(Time.time * 12f) % 2 == 0;
+                }
+                return;
+            }
             if (flames == null) return;
             Vector2 side = new Vector2(-fire.direction.y, fire.direction.x);
             for (int n = 0; n < flames.Length; n++)

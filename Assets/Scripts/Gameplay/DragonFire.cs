@@ -10,6 +10,8 @@ namespace SacredDrum.Gameplay
         public float activeTime = 2.5f;
         public float restTime = 3;
         public Vector2 direction = Vector2.right;
+        [SerializeField, Min(0f)] private float sequenceOffset;
+        [SerializeField] private bool fatalInField;
         private BoxCollider2D hitbox;
         private BoxCollider2D barrier;
         private float started;
@@ -31,7 +33,8 @@ namespace SacredDrum.Gameplay
         private void OnEnable() => started = Time.time;
         private void Update()
         {
-            float time = Mathf.Repeat(Time.time - started, restTime + warningTime + activeTime);
+            float elapsed = Time.time - started - sequenceOffset;
+            float time = elapsed < 0f ? 0f : Mathf.Repeat(elapsed, restTime + warningTime + activeTime);
             Apply(time >= restTime + warningTime, time >= restTime && time < restTime + warningTime);
         }
         private void Apply(bool firing, bool warning)
@@ -56,6 +59,11 @@ namespace SacredDrum.Gameplay
             if (!IsFiring) return;
             var player = other.GetComponentInParent<PlayerHealth>();
             if (player == null) return;
+            if (fatalInField)
+            {
+                player.TriggerFatalTrap();
+                return;
+            }
             Vector2 side = new Vector2(-direction.y, direction.x);
             float sign = Vector2.Dot((Vector2)player.transform.position - Mouth, side) < 0 ? -1 : 1;
             player.TakeDamage(1, side * sign);

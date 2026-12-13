@@ -13,9 +13,7 @@ namespace SacredDrum.Gameplay
         [SerializeField] private GiengLangPuzzleUnlock puzzle;
         [SerializeField] private DinhLangEncounter encounter;
         [SerializeField] private GameObject fragment;
-        [SerializeField] private Transform checkpoint;
-        [SerializeField] private SpriteRenderer checkpointLight;
-        [SerializeField] private Sprite litCheckpointSprite;
+        [SerializeField] private WellCheckpoint[] checkpoints = System.Array.Empty<WellCheckpoint>();
         [SerializeField] private Transform pathToCourtyard;
         [SerializeField] private AudioClip checkpointSound;
         [SerializeField] private AudioClip fragmentSound;
@@ -26,10 +24,13 @@ namespace SacredDrum.Gameplay
         private Vector3 respawnPosition;
         private bool wasUnlocked;
         private bool restoringPlayer;
+        private int lastSolvedCount;
 
         public int RetryCount { get; private set; }
         public int Lives => int.MaxValue;
-        public bool CheckpointActivated { get; private set; }
+        private WellCheckpoint activeCheckpoint;
+        private WellCheckpoint nearbyCheckpoint;
+        public bool CheckpointActivated => activeCheckpoint;
         public bool IsGameOver => false;
         internal bool IsExploring => !restoringPlayer && !IsGameOver && !encounter.IsInCourtyard;
         internal int SolvedPedestals
@@ -51,7 +52,7 @@ namespace SacredDrum.Gameplay
         internal string Notice { get; private set; }
         internal string InteractionHint => !IsExploring ? null :
             fragment.activeSelf && IsNear(fragment.transform) ? "E  ·  Nhặt mảnh trống" :
-            !CheckpointActivated && IsNear(checkpoint) ? "E  ·  Thắp đèn và lưu điểm hồi sinh" :
+            nearbyCheckpoint && nearbyCheckpoint != activeCheckpoint ? $"E  ·  Lưu tại {nearbyCheckpoint.CheckpointName}" :
             null;
         private float noticeUntil;
 
@@ -72,11 +73,19 @@ namespace SacredDrum.Gameplay
         {
             if (!string.IsNullOrEmpty(Notice) && Time.unscaledTime >= noticeUntil) Notice = null;
             if (!IsExploring) return;
+            nearbyCheckpoint = FindNearbyCheckpoint();
+            if (SolvedPedestals > lastSolvedCount)
+            {
+                lastSolvedCount = SolvedPedestals;
+                ShowNotice(lastSolvedCount < 3
+                    ? $"Đã giải {lastSolvedCount}/3 bệ. Nước rút thêm một đoạn từ phía bắc. Bọt trắng báo dòng xiết."
+                    : "Bệ cuối đã mở. Chờ dòng nước rút khỏi lòng sông.");
+            }
             if (puzzle.IsUnlocked && !wasUnlocked)
             {
                 wasUnlocked = true;
                 fragment.SetActive(!HasFragment);
-                ShowNotice(HasFragment ? "Lối về đình đã mở." : "Nước đã rút. Nhặt mảnh trống phát sáng phía đông nam giếng bằng E.");
+                ShowNotice(HasFragment ? "Lối về đình đã mở." : "Nước đã rút. Nhặt mảnh trống ở lối phía đông giếng bằng E.");
             }
             if (quiz.IsOpen || !player.InteractPressed) return;
             if (fragment.activeSelf && IsNear(fragment.transform))
@@ -84,10 +93,25 @@ namespace SacredDrum.Gameplay
                 CollectFragment();
                 return;
             }
-            if (!CheckpointActivated && IsNear(checkpoint)) ActivateCheckpoint();
+            if (nearbyCheckpoint && nearbyCheckpoint != activeCheckpoint) ActivateCheckpoint(nearbyCheckpoint);
         }
 
         private bool IsNear(Transform target) => Vector2.Distance(player.transform.position, target.position) <= InteractRadius;
+
+        private WellCheckpoint FindNearbyCheckpoint()
+        {
+            WellCheckpoint closest = null;
+            float best = InteractRadius * InteractRadius;
+            foreach (var point in checkpoints)
+            {
+                if (!point || !point.isActiveAndEnabled) continue;
+                float distance = ((Vector2)(player.transform.position - point.transform.position)).sqrMagnitude;
+                if (distance > best) continue;
+                best = distance;
+                closest = point;
+            }
+            return closest;
+        }
 
         private void CollectFragment()
         {
@@ -100,15 +124,14 @@ namespace SacredDrum.Gameplay
             quiz.OpenMemory("Mặt giếng hiện lên một đêm hội: đèn sen sáng quanh bờ, tiếng trống vang từ đình.\n\nMột người thì thầm: Đừng để họ quên tên nhau. Rồi bóng nước phủ kín mọi gương mặt.");
         }
 
-        private void ActivateCheckpoint()
+        private void ActivateCheckpoint(WellCheckpoint checkpoint)
         {
-            CheckpointActivated = true;
-            respawnPosition = checkpoint.position;
-            if (litCheckpointSprite) checkpointLight.sprite = litCheckpointSprite;
-            checkpointLight.color = Color.white;
+            activeCheckpoint = checkpoint;
+            respawnPosition = checkpoint.transform.position;
+            checkpoint.Save();
             playerStats.RestoreHealth(.5f);
             if (checkpointSound) audioSource.PlayOneShot(checkpointSound);
-            ShowNotice("Đã lưu tại đèn bên giếng. Máu đã được hồi đầy.");
+            ShowNotice($"Đã lưu tại {checkpoint.CheckpointName}. Máu đã được hồi đầy.");
         }
 
         private void OnPlayerDied()
@@ -123,34 +146,25 @@ namespace SacredDrum.Gameplay
 
         private IEnumerator Respawn()
         {
-            yield return new WaitForSeconds(.6f);
-            var retry = EncounterGroup.RetryFailed();
-            if (retry.HasValue) respawnPosition = retry.Value;
+            yield return new WaitForSeconds(MinhSpriteAnimation.DefeatDuration);
+            EncounterGroup.RetryFailed();
             var body = player.GetComponent<Rigidbody2D>();
             player.transform.position = respawnPosition;
             body.position = respawnPosition;
+            player.ClearMotion();
+            player.CurrentVelocity = Vector2.zero;
             player.SetSpeedMultiplier(1f);
             player.GetComponent<PlayerCombat>()?.ResetAttack();
             player.SetInputBlocked(false);
             playerStats.RestoreHealth(1.2f);
             Physics2D.SyncTransforms();
             restoringPlayer = false;
-            ShowNotice("Đã hồi sinh. Nhóm đã vượt qua và bệ đã giải được giữ nguyên.");
+            string label = activeCheckpoint ? activeCheckpoint.CheckpointName : "điểm xuất phát";
+            ShowNotice($"Đã hồi sinh tại {label}. Tiến độ được giữ.");
         }
 
         public void NotifyClueReview(string text) => ShowNotice(text, 8f);
-        public void SaveEncounterCheckpoint(Vector2 position)
-        {
-            respawnPosition = position;
-            ShowNotice("Khu này đã yên. Đã lưu tiến độ và điểm thử lại.");
-        }
-        private void OnGUI()
-        {
-            if (QuizOpen || encounter.IsInCourtyard) return;
-            string text = InteractionHint ?? Notice;
-            if (string.IsNullOrEmpty(text)) return;
-            GUI.Box(new Rect(20, Screen.height - 74, Mathf.Min(740, Screen.width - 40), 54), text);
-        }
+        public void NotifyEncounterCleared() => ShowNotice("Khu này đã yên. Tiến độ đã được giữ.");
         private void ShowNotice(string message, float seconds = 5f)
         {
             Notice = message;

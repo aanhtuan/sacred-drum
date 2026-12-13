@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -44,6 +45,8 @@ namespace SacredDrum.Gameplay
         [SerializeField] private SpriteRenderer circle;
         [SerializeField] private SpriteRenderer lane;
         [SerializeField] private SpriteRenderer wave;
+        [SerializeField] private SpriteRenderer foamDirection;
+        [SerializeField] private SpriteRenderer puddle;
         [SerializeField] private GameObject fragments;
         [SerializeField] private SpriteRenderer restoredDrum;
         [SerializeField] private InputActionAsset inputActions;
@@ -64,7 +67,13 @@ namespace SacredDrum.Gameplay
         private Attack attack;
         private Vector2 target;
         private float remaining;
-        private float waveY;
+        private Vector2 waveDirection;
+        private Vector2 waveCenter;
+        private float waveDistance;
+        private float waveTravelLength;
+        private Vector2 puddleCenter;
+        private float puddleRadius;
+        private float puddleUntil;
         private float messageTime;
         private int attacks;
         private int hits;
@@ -72,9 +81,11 @@ namespace SacredDrum.Gameplay
         private bool waveHit;
         private bool secondWave;
         private bool pendingSecondWave;
+        private bool waveFromWest;
         private string message;
         private EnemyHealth[] guards;
         private bool courtyardCleared;
+        private bool respawning;
 
         private Vector2 Feet => playerCollider.bounds.center;
         private bool InCombat => phase is Phase.Intro or Phase.Windup or Phase.Wave or Phase.Recovery or Phase.Exposed;
@@ -100,6 +111,7 @@ namespace SacredDrum.Gameplay
         {
             interactAction?.Disable();
             ClearAttackVisuals();
+            ClearPuddle();
         }
 
         private void OnDestroy()
@@ -110,7 +122,8 @@ namespace SacredDrum.Gameplay
 
         private void Update()
         {
-            if (Time.deltaTime <= 0f) return;
+            if (Time.deltaTime <= 0f || respawning) return;
+            UpdatePuddle();
             if (messageTime > 0f) messageTime -= Time.deltaTime;
 
             if (interactAction.WasPressedThisFrame()) Interact();
@@ -165,6 +178,7 @@ namespace SacredDrum.Gameplay
             attacks = 0;
             hits = 0;
             secondWave = pendingSecondWave = false;
+            waveFromWest = true;
             arenaGate.SetActive(false);
             player.transform.position = checkpoint.position;
             body.position = checkpoint.position;
@@ -175,6 +189,7 @@ namespace SacredDrum.Gameplay
             Physics2D.SyncTransforms();
             bossVisual.Hide();
             ClearAttackVisuals();
+            ClearPuddle();
             FrameCourtyard();
             if (!courtyardCleared) ResetGuards();
         }
@@ -299,11 +314,39 @@ namespace SacredDrum.Gameplay
             }
             else
             {
-                const float laneMargin = WaveWidth;
-                target.x = Mathf.Clamp(target.x, arena.xMin + laneMargin, arena.xMax - laneMargin);
-                ShowCue(lane, new Vector2(target.x, arena.center.y), new Vector2(WaveWidth, arena.height), WaveWarning);
+                TelegraphWave();
                 SetPhase(Phase.Windup, 1.05f);
             }
+        }
+
+        private void TelegraphWave()
+        {
+            const float margin = WaveWidth * .62f;
+            Vector2 end;
+            if (hits == 0)
+            {
+                float x = Mathf.Clamp(target.x, arena.xMin + margin, arena.xMax - margin);
+                waveCenter = new Vector2(x, arena.yMax);
+                end = new Vector2(x, arena.yMin);
+            }
+            else
+            {
+                waveCenter = new Vector2(waveFromWest ? arena.xMin : arena.xMax, sideBridgeY);
+                float oppositeSide = waveFromWest ? arena.xMax : arena.xMin;
+                float targetHeight = Mathf.Clamp(target.y * 2f - sideBridgeY, arena.yMin + margin, arena.yMax - margin);
+                end = new Vector2(oppositeSide, targetHeight);
+                waveFromWest = !waveFromWest;
+            }
+
+            waveTravelLength = Vector2.Distance(waveCenter, end);
+            waveDirection = (end - waveCenter).normalized;
+            float angle = Mathf.Atan2(waveDirection.y, waveDirection.x) * Mathf.Rad2Deg;
+            Vector2 center = (waveCenter + end) * .5f;
+            ShowCue(lane, center, new Vector2(WaveWidth, waveTravelLength), WaveWarning);
+            lane.transform.rotation = Quaternion.Euler(0f, 0f, angle + 90f);
+            if (!foamDirection) return;
+            ShowCue(foamDirection, center, new Vector2(waveTravelLength * .95f, WaveWidth * .82f), Color.white);
+            foamDirection.transform.rotation = Quaternion.Euler(0f, 0f, angle);
         }
 
         private void ReleaseAttack()
@@ -312,35 +355,40 @@ namespace SacredDrum.Gameplay
             if (attack == Attack.Wave)
             {
                 lane.enabled = false;
+                if (foamDirection) foamDirection.enabled = false;
                 waveHit = false;
-                waveY = arena.yMax;
+                waveDistance = 0f;
                 bossVisual.Show(ThuyAnhVisual.Pose.Wave);
                 SetPhase(Phase.Wave);
-                ShowCue(wave, new Vector2(target.x, waveY), new Vector2(WaveWidth, WaveThickness), Color.white);
+                ShowCue(wave, waveCenter, new Vector2(WaveWidth, WaveThickness), Color.white);
+                wave.transform.rotation = lane.transform.rotation;
                 return;
             }
 
             circle.color = new Color(1f, 0.33f, 0.22f, 1f);
             bossVisual.Show(ThuyAnhVisual.Pose.Slam);
             bossVisual.StrikeWater(target);
+            LeavePuddle(target);
             SetPhase(Phase.Recovery, 0.38f);
             if (Vector2.Distance(Feet, target) <= SlamRadius + PlayerRadius()) Hurt(25);
         }
 
         private void UpdateWave(float deltaTime)
         {
-            float previousY = waveY;
-            waveY -= WaveSpeed * deltaTime;
-            wave.transform.position = new Vector3(target.x, waveY, 0f);
-            Vector2 feet = Feet;
+            float previous = waveDistance;
+            waveDistance += WaveSpeed * deltaTime;
+            wave.transform.position = waveCenter + waveDirection * waveDistance;
+            Vector2 offset = Feet - waveCenter;
+            Vector2 cross = new Vector2(-waveDirection.y, waveDirection.x);
+            float along = Vector2.Dot(offset, waveDirection);
             float margin = WaveThickness * 0.5f + PlayerRadius();
-            if (!waveHit && Mathf.Abs(feet.x - target.x) <= WaveWidth * 0.5f + PlayerRadius()
-                && feet.y <= previousY + margin && feet.y >= waveY - margin)
+            if (!waveHit && Mathf.Abs(Vector2.Dot(offset, cross)) <= WaveWidth * 0.5f + PlayerRadius()
+                && along >= previous - margin && along <= waveDistance + margin)
             {
                 waveHit = true;
                 Hurt(20);
             }
-            if (phase == Phase.Wave && waveY < arena.yMin - WaveThickness)
+            if (phase == Phase.Wave && waveDistance > waveTravelLength + WaveThickness)
             {
                 ClearAttackVisuals();
                 pendingSecondWave = hits >= 2 && attacks == 2 && !secondWave;
@@ -349,6 +397,39 @@ namespace SacredDrum.Gameplay
         }
 
         private float PlayerRadius() => playerCollider.bounds.extents.x;
+
+        private void LeavePuddle(Vector2 landing)
+        {
+            if (!puddle) return;
+            const float radius = 1.85f;
+            Vector2 core = weakPoint.position;
+            puddleCenter = landing;
+            if (Vector2.Distance(core, landing) < radius + 1.25f) puddleCenter.y = Mathf.Min(landing.y, core.y - radius - 1.25f);
+            puddleCenter.x = Mathf.Clamp(puddleCenter.x, arena.xMin + radius, arena.xMax - radius);
+            puddleCenter.y = Mathf.Clamp(puddleCenter.y, arena.yMin + radius, arena.yMax - radius);
+            puddleRadius = radius;
+            puddleUntil = Time.time + 5.2f;
+            ShowCue(puddle, puddleCenter, new Vector2(radius * 2f, radius * 2f), Color.white);
+        }
+
+        private void UpdatePuddle()
+        {
+            if (!puddle || !puddle.enabled) return;
+            float duration = puddleUntil - Time.time;
+            if (duration <= 0f)
+            {
+                ClearPuddle();
+                return;
+            }
+            player.PuddleSpeed = Vector2.SqrMagnitude(Feet - puddleCenter) < puddleRadius * puddleRadius ? .64f : 1f;
+            puddle.color = new Color(1f, 1f, 1f, Mathf.Lerp(.6f, .94f, Mathf.Clamp01(duration / .7f)));
+        }
+
+        private void ClearPuddle()
+        {
+            if (puddle) puddle.enabled = false;
+            if (player) player.PuddleSpeed = 1f;
+        }
 
         private void Hurt(int damage)
         {
@@ -366,9 +447,21 @@ namespace SacredDrum.Gameplay
 
         private void OnPlayerDied()
         {
-            if (!IsInCourtyard) return;
+            if (!IsInCourtyard || respawning) return;
+            respawning = true;
+            player.SetInputBlocked(true);
+            ClearAttackVisuals();
+            ClearPuddle();
+            StartCoroutine(Respawn());
+        }
+
+        private IEnumerator Respawn()
+        {
+            yield return new WaitForSeconds(MinhSpriteAnimation.DefeatDuration);
             ResetAtCheckpoint();
-            Notify("Minh đã trở lại checkpoint. Hai mảnh trống vẫn được giữ.");
+            player.SetInputBlocked(false);
+            respawning = false;
+            Notify("Đã hồi sinh ở lối vào đình. Hai mảnh trống vẫn được giữ.");
         }
 
         private void ExposeCore()
@@ -377,6 +470,7 @@ namespace SacredDrum.Gameplay
             attacks = 0;
             ClearAttackVisuals();
             bossVisual.Show(ThuyAnhVisual.Pose.Exhausted);
+            if (puddle && puddle.enabled) puddleUntil = Time.time + 2.6f;
             SetPhase(Phase.Exposed, 4.8f);
         }
 
@@ -394,6 +488,7 @@ namespace SacredDrum.Gameplay
                 return true;
             }
             messageTime = 0f;
+            ClearPuddle();
             bossVisual.Show(ThuyAnhVisual.Pose.Dissolve);
             SetPhase(Phase.Dissolving, ThuyAnhVisual.DissolveDuration);
             return true;
@@ -436,6 +531,7 @@ namespace SacredDrum.Gameplay
             circle.enabled = false;
             lane.enabled = false;
             wave.enabled = false;
+            if (foamDirection) foamDirection.enabled = false;
         }
 
         private static void ShowCue(SpriteRenderer cue, Vector2 position, Vector2 size, Color tint)
@@ -465,8 +561,10 @@ namespace SacredDrum.Gameplay
                     Phase.Checkpoint when GuardsRemaining > 0 => $"Hạ lính canh hai bên sân  •  Còn {GuardsRemaining}",
                     Phase.Checkpoint => IsNear(encounterEntrance) ? "E  Triệu hồi Thủy Ảnh" : "Đi tới bậc đá giữa sân đình.",
                     Phase.Intro => "THỦY ẢNH   Ngươi không thể thoát khỏi nỗi sợ!",
-                    Phase.Windup => attack == Attack.Slam ? "Đập đất  •  Ra khỏi vòng đỏ" : "Sóng nước  •  Né sang trái hoặc phải",
-                    Phase.Exposed => "Thủy Ảnh đã mệt  •  Áp sát và đánh vào mảnh trống",
+                    Phase.Windup => attack == Attack.Slam ? "Đập đất  •  Rời chỗ nước tụ" :
+                        waveDirection == Vector2.down ? "Sóng từ đình  •  Né sang hai bên" :
+                        waveDirection.x > 0f ? "Sóng từ cầu tây  •  Bước ra khỏi dải bọt" : "Sóng từ cầu đông  •  Bước ra khỏi dải bọt",
+                    Phase.Exposed => "Thủy Ảnh đã mệt  •  Vòng qua vũng nước rồi đánh mảnh trống",
                     Phase.Dissolving => "Thủy Ảnh đang tan vào nước.",
                     Phase.Defeated => IsNear(restoredDrum.transform) ? "E  Ghép trống cổ" : "Thủy Ảnh đã tan biến  •  Đến bệ trống",
                     Phase.Ending => "Minh đánh một tiếng trống.",
@@ -484,7 +582,7 @@ namespace SacredDrum.Gameplay
         internal int Health => playerStats ? playerStats.currentHP : fallbackHealth;
 
 #if UNITY_EDITOR
-        [ContextMenu("Chơi thử từ checkpoint (Play Mode)")]
+        [ContextMenu("Chơi thử từ lối vào đình (Play Mode)")]
         private void PreviewFromCheckpoint()
         {
             if (!Application.isPlaying || phase != Phase.Outside) return;

@@ -15,40 +15,66 @@ namespace SacredDrum.Gameplay
         [SerializeField] private AudioSource riverAudio;
         [SerializeField, Min(.25f)] private float duration = 2.8f;
 
-        private bool started;
+        private readonly List<Vector3Int> rows = new();
+        private List<Vector3Int> bridgeRows;
+        private float progress;
+        private float destination;
+        private float initialVolume;
+        private Action completed;
+        private Coroutine routine;
+        internal bool IsMoving => routine != null;
+        internal int RecededSections => Mathf.Min(3, Mathf.FloorToInt(progress * 3f + .001f));
 
-        internal void Begin(Action onComplete)
+        private void Awake()
         {
-            if (started) return;
-            started = true;
-            StartCoroutine(Drain(onComplete));
+            foreach (var cell in water.cellBounds.allPositionsWithin)
+                if (water.HasTile(cell)) rows.Add(cell);
+            rows.Sort((left, right) => right.y.CompareTo(left.y));
+            bridgeRows = rows.Count == 0 ? new List<Vector3Int>() : FindBridgeRows(rows[0].x);
+            initialVolume = riverAudio ? riverAudio.volume : 0f;
         }
 
-        private IEnumerator Drain(Action onComplete)
+        internal void RecedeTo(int sections, Action onComplete = null)
         {
-            var rows = new List<Vector3Int>();
-            foreach (var cell in water.cellBounds.allPositionsWithin)
-            {
-                if (!water.HasTile(cell)) continue;
-                rows.Add(cell);
-                water.SetTileFlags(cell, water.GetTileFlags(cell) & ~TileFlags.LockColor);
-            }
             if (rows.Count == 0)
             {
                 onComplete?.Invoke();
-                yield break;
+                return;
             }
-            rows.Sort((left, right) => right.y.CompareTo(left.y));
-            var bridgeRows = FindBridgeRows(rows[0].x);
-            riverbed.gameObject.SetActive(true);
-            SetBankOpacity(rows, 0, rows.Count, 0);
-            SetBridgeOpacity(bridgeRows, float.PositiveInfinity);
-            float initialVolume = riverAudio ? riverAudio.volume : 0f;
-            float elapsed = 0f;
-            while (elapsed < duration)
+            completed += onComplete;
+            destination = Mathf.Max(destination, Mathf.Clamp01(sections / 3f));
+            if (destination <= progress)
             {
-                float progress = Mathf.Clamp01(elapsed / duration);
-                float head = progress * rows.Count;
+                InvokeCompletion();
+                return;
+            }
+            if (routine == null) routine = StartCoroutine(Drain());
+        }
+
+        internal bool IsWetAt(Vector2 position)
+        {
+            if (rows.Count == 0 || progress >= 1f) return false;
+            var row = water.WorldToCell(position);
+            row.x = rows[0].x;
+            return water.HasTile(row) && water.GetColor(row).a > .35f;
+        }
+
+        private IEnumerator Drain()
+        {
+            if (!riverbed.gameObject.activeSelf)
+            {
+                foreach (var cell in rows)
+                    water.SetTileFlags(cell, water.GetTileFlags(cell) & ~TileFlags.LockColor);
+                riverbed.gameObject.SetActive(true);
+                SetBankOpacity(rows, 0, rows.Count, 0);
+                SetBridgeOpacity(bridgeRows, float.PositiveInfinity);
+            }
+
+            while (progress < destination)
+            {
+                yield return null;
+                progress = Mathf.MoveTowards(progress, destination, Time.deltaTime / duration);
+                float head = progress * (rows.Count + 2);
                 for (int i = 0; i < rows.Count; i++)
                 {
                     float exposed = Mathf.Clamp01((head - i) / 3f);
@@ -57,16 +83,23 @@ namespace SacredDrum.Gameplay
                     SetBankOpacity(rows, i, i + 1, exposed);
                 }
                 SetBridgeOpacity(bridgeRows, GetFrontY(rows, head));
-                UpdateFoam(rows, head, progress);
-                if (riverAudio) riverAudio.volume = initialVolume * (1f - progress);
-                yield return null;
-                elapsed += Time.deltaTime;
+                UpdateFoam(rows, head, Mathf.InverseLerp(0f, rows.Count, head));
+                if (riverAudio) riverAudio.volume = initialVolume * (1f - progress * .8f);
             }
-            SetBankOpacity(rows, 0, rows.Count, 1f);
-            SetBridgeOpacity(bridgeRows, float.NegativeInfinity);
             if (retreatFoam) retreatFoam.enabled = false;
+            routine = null;
+            if (progress < 1f) yield break;
+            SetBridgeOpacity(bridgeRows, float.NegativeInfinity);
             if (riverAudio) riverAudio.Stop();
-            onComplete?.Invoke();
+            InvokeCompletion();
+        }
+
+        private void InvokeCompletion()
+        {
+            if (progress < 1f) return;
+            var callback = completed;
+            completed = null;
+            callback?.Invoke();
         }
 
         private List<Vector3Int> FindBridgeRows(int channelX)

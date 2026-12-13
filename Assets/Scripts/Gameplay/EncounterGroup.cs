@@ -45,9 +45,10 @@ namespace SacredDrum.Gameplay
         {
             foreach (var member in members) if (member && !member.IsDead) return;
             State = EncounterState.Completed;
-            Level1Manager.Instance?.SetEncounterCheckpoint(retryPosition, encounterTitle);
-            FindAnyObjectByType<GiengLangAdventure>()?.SaveEncounterCheckpoint(retryPosition);
-            Level1Manager.Instance?.ShowMessage(encounterTitle + " đã yên. Đã lưu tiến độ và điểm thử lại.");
+            if (Level1Manager.Instance)
+                Level1Manager.Instance.ShowMessage(encounterTitle + " đã yên. Tiến độ đã được lưu.");
+            else
+                FindAnyObjectByType<GiengLangAdventure>()?.NotifyEncounterCleared();
             // Reward once per clear, never per enemy restored during an unsuccessful attempt.
             if (player && player.TryGetComponent<PlayerHealthAndScore>(out var stats)) stats.AddScore(members.Length * 10);
         }

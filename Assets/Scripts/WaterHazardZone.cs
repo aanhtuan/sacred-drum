@@ -17,6 +17,7 @@ public class WaterHazardZone : MonoBehaviour
     public AudioSource sfxSource;
     public AudioClip footstepWaterClip;
     public float stepSoundInterval = 0.35f;
+    [SerializeField] private RiverDrain riverDrain;
 
     private PlayerController activePlayer;
     private Rigidbody2D targetRb;
@@ -40,8 +41,24 @@ public class WaterHazardZone : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        TryWetPlayer(other);
+    }
+
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        if (riverDrain) TryWetPlayer(other);
+    }
+
+    private void TryWetPlayer(Collider2D other)
+    {
         var player = FindPlayer(other);
         if (player == null) return;
+        if (riverDrain && !riverDrain.IsWetAt(other.bounds.center))
+        {
+            if (activePlayer == player) ResetPlayerState();
+            return;
+        }
+        if (activePlayer == player) return;
 
         activePlayer = player;
         targetRb = player.GetComponent<Rigidbody2D>();

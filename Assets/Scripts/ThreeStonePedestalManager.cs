@@ -16,6 +16,7 @@ namespace SacredDrum.Gameplay
         public AudioSource sfxSource;
         public AudioClip completeClip;
         public UnityEvent onAllPedestalsSolved;
+        [SerializeField] private GiengLangPuzzleUnlock riverUnlock;
 
         private bool completed;
 
@@ -39,10 +40,11 @@ namespace SacredDrum.Gameplay
         {
             if (completed || pedestals.Count == 0) return;
 
+            int solved = 0;
             foreach (var p in pedestals)
-            {
-                if (p == null || !p.IsSolved) return;
-            }
+                if (p != null && p.IsSolved) solved++;
+            if (riverUnlock) riverUnlock.SetSolvedCount(solved);
+            if (solved < pedestals.Count) return;
 
             completed = true;
 

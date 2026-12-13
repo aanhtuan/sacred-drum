@@ -37,6 +37,18 @@ namespace SacredDrum.Gameplay
         {
             if (GameplayFlow.IsFrozen || IsDead || !Level1Manager.CanPlay || amount <= 0 || Time.time < canTakeDamageAt) return;
             if (SafeZone.Contains(transform.position)) return;
+            ApplyDamage(amount, direction);
+        }
+
+        internal bool TriggerFatalTrap()
+        {
+            if (GameplayFlow.IsFrozen || IsDead || !Level1Manager.CanPlay) return false;
+            ApplyDamage(CurrentHealth, Vector2.zero);
+            return true;
+        }
+
+        private void ApplyDamage(int amount, Vector2 direction)
+        {
             canTakeDamageAt = Time.time + damageCooldown;
             CurrentHealth = Mathf.Max(0, CurrentHealth - amount);
             movement?.KnockBack(direction);
@@ -44,7 +56,8 @@ namespace SacredDrum.Gameplay
             HealthChanged?.Invoke(CurrentHealth, maxHealth);
             if (!IsDead) { flash.Flash(damageCooldown); return; }
             movement?.ClearMotion();
-            flash.FadeOut(.6f);
+            if (TryGetComponent<MinhSpriteAnimation>(out var animation)) animation.PlayDefeat();
+            else flash.FadeOut(.6f);
             Died?.Invoke(transform.position);
         }
 
@@ -58,6 +71,7 @@ namespace SacredDrum.Gameplay
             movement?.ClearMotion();
             GetComponent<PlayerCombat>()?.ResetAttack();
             GetComponent<PlayerStealth>()?.SetHidden(false);
+            GetComponent<MinhSpriteAnimation>()?.ResetDefeat();
             CurrentHealth = maxHealth;
             canTakeDamageAt = Time.time + damageCooldown;
             flash.Flash(damageCooldown);

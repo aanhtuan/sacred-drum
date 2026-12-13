@@ -17,6 +17,8 @@ namespace SacredDrum.Gameplay
         private float speedMultiplier = 1f;
         private bool inputBlocked;
         public float WaterSpeed { get; set; } = 1f;
+        internal float PuddleSpeed { get; set; } = 1f;
+        internal Vector2 CurrentVelocity { get; set; }
         public bool IsStunned => Time.time < stunnedUntil;
         public bool CanControl => !inputBlocked && !GameplayFlow.IsFrozen && Time.timeScale > 0f && Level1Manager.CanPlay && (health == null || !health.IsDead) && (stats == null || stats.currentHP > 0);
         private PlayerHealth health;
@@ -100,6 +102,8 @@ namespace SacredDrum.Gameplay
         {
             EnableActions(false);
             speedMultiplier = 1f;
+            PuddleSpeed = 1f;
+            CurrentVelocity = Vector2.zero;
             MoveInput = Vector2.zero;
             StopMoving();
         }
@@ -132,10 +136,10 @@ namespace SacredDrum.Gameplay
         {
             if (!CanControl) { StopMoving(); return; }
             if (IsStunned) return;
-            float speed = moveSpeed * WaterSpeed * speedMultiplier;
+            float speed = moveSpeed * WaterSpeed * speedMultiplier * PuddleSpeed;
             if (IsSprinting) speed *= sprintMultiplier;
             if (IsCrouching) speed *= crouchMultiplier;
-            body.linearVelocity = MoveInput * speed;
+            body.linearVelocity = MoveInput * speed + CurrentVelocity;
         }
 
         private void UpdateFacingDirection()
