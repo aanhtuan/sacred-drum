@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 3a18b161a2c7174f4925608183502411
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8811735790722545286
+    second: Walk_NE_0
+  - first:
+      213: 6815946950370381212
+    second: Walk_NE_1
+  - first:
+      213: -2186046405697832444
+    second: Walk_NE_2
+  - first:
+      213: -8940823465047669808
+    second: Walk_NE_3
+  - first:
+      213: 2365433731751339194
+    second: Walk_NE_4
+  - first:
+      213: 8817904613938019890
+    second: Walk_NE_5
+  - first:
+      213: 9101575725739308555
+    second: Walk_NE_6
+  - first:
+      213: 8627369099946969607
+    second: Walk_NE_7
+  - first:
+      213: 5355963275047246389
+    second: Walk_NE_8
+  - first:
+      213: -8017052497604452939
+    second: Walk_NE_9
+  - first:
+      213: 6928999986346406634
+    second: Walk_NE_10
+  - first:
+      213: 4354733070323506445
+    second: Walk_NE_11
+  - first:
+      213: -6110822154786591238
+    second: Walk_NE_12
+  - first:
+      213: -5916058493093821171
+    second: Walk_NE_13
+  - first:
+      213: 930669035596116654
+    second: Walk_NE_14
+  - first:
+      213: 8332000675331960089
+    second: Walk_NE_15
+  - first:
+      213: 6904604066950099688
+    second: Walk_NE_16
+  - first:
+      213: 963601401332947334
+    second: Walk_NE_17
+  - first:
+      213: -1706890978210851961
+    second: Walk_NE_18
+  - first:
+      213: 8884206878316169977
+    second: Walk_NE_19
+  - first:
+      213: 3105903239029807463
+    second: Walk_NE_20
+  - first:
+      213: -8099088129416001994
+    second: Walk_NE_21
+  - first:
+      213: 7780570336356153589
+    second: Walk_NE_22
+  - first:
+      213: 8729287381265812948
+    second: Walk_NE_23
+  - first:
+      213: -538771176574484008
+    second: Walk_NE_24
+  - first:
+      213: 7148512357496672938
+    second: Walk_NE_25
+  - first:
+      213: 3651653193187408698
+    second: Walk_NE_26
+  - first:
+      213: -4627764839352959057
+    second: Walk_NE_27
+  - first:
+      213: 3449443631990475072
+    second: Walk_NE_28
+  - first:
+      213: 3735134654987157259
+    second: Walk_NE_29
+  - first:
+      213: -2862069187192746316
+    second: Walk_NE_30
+  - first:
+      213: 2507553121463063206
+    second: Walk_NE_31
+  - first:
+      213: -4367682740436778558
+    second: Walk_NE_32
+  - first:
+      213: 8760606508269756823
+    second: Walk_NE_33
+  - first:
+      213: 8670231409217199195
+    second: Walk_NE_34
+  - first:
+      213: 1900977253465096992
+    second: Walk_NE_35
+  - first:
+      213: 4562422405842796260
+    second: Walk_NE_36
+  - first:
+      213: -3791915672842147674
+    second: Walk_NE_37
+  - first:
+      213: 25423775960630297
+    second: Walk_NE_38
+  - first:
+      213: 3553381913747674758
+    second: Walk_NE_39
+  - first:
+      213: -5140170020286425064
+    second: Walk_NE_40
+  - first:
+      213: 3557783005511149818
+    second: Walk_NE_41
+  - first:
+      213: 7861777336734950491
+    second: Walk_NE_42
+  - first:
+      213: -4844436052444338256
+    second: Walk_NE_43
+  - first:
+      213: 2705892097552197863
+    second: Walk_NE_44
+  - first:
+      213: 5290688376601363466
+    second: Walk_NE_45
+  - first:
+      213: -3383599602179370609
+    second: Walk_NE_46
+  - first:
+      213: 5752994829044439867
+    second: Walk_NE_47
+  - first:
+      213: -7347094387372441885
+    second: Walk_NE_48
+  - first:
+      213: -2041383436068925836
+    second: Walk_NE_49
+  - first:
+      213: -8772206488288614681
+    second: Walk_NE_50
+  - first:
+      213: -8719399961259889820
+    second: Walk_NE_51
+  - first:
+      213: -5292470695691472755
+    second: Walk_NE_52
+  - first:
+      213: -7125131600673874836
+    second: Walk_NE_53
+  - first:
+      213: -7133775392983307711
+    second: Walk_NE_00
+  - first:
+      213: 4997659322913367168
+    second: Walk_NE_01
+  - first:
+      213: -8354342433091208086
+    second: Walk_NE_02
+  - first:
+      213: -6936460819498517400
+    second: Walk_NE_03
+  - first:
+      213: 5682865346489051641
+    second: Walk_NE_04
+  - first:
+      213: -8508803205110537830
+    second: Walk_NE_05
+  - first:
+      213: 4808605408677129739
+    second: Walk_NE_06
+  - first:
+      213: 5093296448831266587
+    second: Walk_NE_07
+  - first:
+      213: -2578268854739368220
+    second: Walk_NE_08
+  - first:
+      213: -1916465296305752700
+    second: Walk_NE_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Walk_NE_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14aaec1931dbffc90800000000000000
+      internalID: -7133775392983307711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_01
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 704
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084abaaeca04b5540800000000000000
+      internalID: 4997659322913367168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_02
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 704
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c30aff1d96f0c80800000000000000
+      internalID: -8354342433091208086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_03
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 704
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c3067b2adbcbf90800000000000000
+      internalID: -6936460819498517400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f96bdb6ce79dde40800000000000000
+      internalID: 5682865346489051641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_05
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 352
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a916ea70198aae980800000000000000
+      internalID: -8508803205110537830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_06
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 352
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ee83164299bb240800000000000000
+      internalID: 4808605408677129739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_07
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 352
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f985082260fa640800000000000000
+      internalID: 5093296448831266587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e68ec90326283cd0800000000000000
+      internalID: -2578268854739368220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_09
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485f45587f85765e0800000000000000
+      internalID: -1916465296305752700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_10
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae23dd2b6c0c82060800000000000000
+      internalID: 6928999986346406634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_NE_11
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 352
+        height: 352
+      alignment: 0
+      pivot: {x: 0.5, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d5744b7ae1f6c30800000000000000
+      internalID: 4354733070323506445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Walk_NE_0: -8811735790722545286
+      Walk_NE_00: -7133775392983307711
+      Walk_NE_01: 4997659322913367168
+      Walk_NE_02: -8354342433091208086
+      Walk_NE_03: -6936460819498517400
+      Walk_NE_04: 5682865346489051641
+      Walk_NE_05: -8508803205110537830
+      Walk_NE_06: 4808605408677129739
+      Walk_NE_07: 5093296448831266587
+      Walk_NE_08: -2578268854739368220
+      Walk_NE_09: -1916465296305752700
+      Walk_NE_1: 6815946950370381212
+      Walk_NE_10: 6928999986346406634
+      Walk_NE_11: 4354733070323506445
+      Walk_NE_12: -6110822154786591238
+      Walk_NE_13: -5916058493093821171
+      Walk_NE_14: 930669035596116654
+      Walk_NE_15: 8332000675331960089
+      Walk_NE_16: 6904604066950099688
+      Walk_NE_17: 963601401332947334
+      Walk_NE_18: -1706890978210851961
+      Walk_NE_19: 8884206878316169977
+      Walk_NE_2: -2186046405697832444
+      Walk_NE_20: 3105903239029807463
+      Walk_NE_21: -8099088129416001994
+      Walk_NE_22: 7780570336356153589
+      Walk_NE_23: 8729287381265812948
+      Walk_NE_24: -538771176574484008
+      Walk_NE_25: 7148512357496672938
+      Walk_NE_26: 3651653193187408698
+      Walk_NE_27: -4627764839352959057
+      Walk_NE_28: 3449443631990475072
+      Walk_NE_29: 3735134654987157259
+      Walk_NE_3: -8940823465047669808
+      Walk_NE_30: -2862069187192746316
+      Walk_NE_31: 2507553121463063206
+      Walk_NE_32: -4367682740436778558
+      Walk_NE_33: 8760606508269756823
+      Walk_NE_34: 8670231409217199195
+      Walk_NE_35: 1900977253465096992
+      Walk_NE_36: 4562422405842796260
+      Walk_NE_37: -3791915672842147674
+      Walk_NE_38: 25423775960630297
+      Walk_NE_39: 3553381913747674758
+      Walk_NE_4: 2365433731751339194
+      Walk_NE_40: -5140170020286425064
+      Walk_NE_41: 3557783005511149818
+      Walk_NE_42: 7861777336734950491
+      Walk_NE_43: -4844436052444338256
+      Walk_NE_44: 2705892097552197863
+      Walk_NE_45: 5290688376601363466
+      Walk_NE_46: -3383599602179370609
+      Walk_NE_47: 5752994829044439867
+      Walk_NE_48: -7347094387372441885
+      Walk_NE_49: -2041383436068925836
+      Walk_NE_5: 8817904613938019890
+      Walk_NE_50: -8772206488288614681
+      Walk_NE_51: -8719399961259889820
+      Walk_NE_52: -5292470695691472755
+      Walk_NE_53: -7125131600673874836
+      Walk_NE_6: 9101575725739308555
+      Walk_NE_7: 8627369099946969607
+      Walk_NE_8: 5355963275047246389
+      Walk_NE_9: -8017052497604452939
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

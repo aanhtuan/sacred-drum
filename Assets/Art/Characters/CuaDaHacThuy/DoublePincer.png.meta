@@ -1,0 +1,963 @@
+fileFormatVersion: 2
+guid: df8da4409f0ad2dde9e50e4a38f14333
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3219605641098188360
+    second: DoublePincer_0
+  - first:
+      213: 777468063731237837
+    second: DoublePincer_1
+  - first:
+      213: -1473985781050753949
+    second: DoublePincer_2
+  - first:
+      213: 6772562561210831139
+    second: DoublePincer_3
+  - first:
+      213: 6024733990595032277
+    second: DoublePincer_4
+  - first:
+      213: -8781277070544485157
+    second: DoublePincer_5
+  - first:
+      213: 3987879956726107006
+    second: DoublePincer_6
+  - first:
+      213: 5838678435658053504
+    second: DoublePincer_7
+  - first:
+      213: 3237532519593801933
+    second: DoublePincer_8
+  - first:
+      213: 7553659175252673839
+    second: DoublePincer_9
+  - first:
+      213: -4825490804167781975
+    second: DoublePincer_10
+  - first:
+      213: 235241368218387936
+    second: DoublePincer_11
+  - first:
+      213: -672758995673666713
+    second: DoublePincer_12
+  - first:
+      213: 797728752340994792
+    second: DoublePincer_13
+  - first:
+      213: 1011347633797306514
+    second: DoublePincer_14
+  - first:
+      213: -2935902336319056266
+    second: DoublePincer_15
+  - first:
+      213: -5381923475665483383
+    second: DoublePincer_16
+  - first:
+      213: 8586795697373811657
+    second: DoublePincer_17
+  - first:
+      213: 7735433576662186505
+    second: DoublePincer_18
+  - first:
+      213: 8255093245020428190
+    second: DoublePincer_19
+  - first:
+      213: 5969782237971372693
+    second: DoublePincer_20
+  - first:
+      213: 8642377082911258896
+    second: DoublePincer_21
+  - first:
+      213: -1996755775695212735
+    second: DoublePincer_22
+  - first:
+      213: -8671064235775875373
+    second: DoublePincer_23
+  - first:
+      213: -702514800342903628
+    second: DoublePincer_24
+  - first:
+      213: 572407235858044796
+    second: DoublePincer_25
+  - first:
+      213: -2920036821238838763
+    second: DoublePincer_26
+  - first:
+      213: -8933802729278765455
+    second: DoublePincer_27
+  - first:
+      213: 5580757747280237878
+    second: DoublePincer_28
+  - first:
+      213: 3109620088875020520
+    second: DoublePincer_29
+  - first:
+      213: -6349992686436592766
+    second: DoublePincer_30
+  - first:
+      213: -1498840231934290115
+    second: DoublePincer_31
+  - first:
+      213: 7100901045776365768
+    second: DoublePincer_32
+  - first:
+      213: -8676539495009203851
+    second: DoublePincer_33
+  - first:
+      213: 7910270896018609481
+    second: DoublePincer_34
+  - first:
+      213: -1897147583254414878
+    second: DoublePincer_35
+  - first:
+      213: -8593053695939407284
+    second: DoublePincer_36
+  - first:
+      213: 2440009067972208373
+    second: DoublePincer_37
+  - first:
+      213: -2653231445534340069
+    second: DoublePincer_38
+  - first:
+      213: 5424424224788286910
+    second: DoublePincer_39
+  - first:
+      213: -1545826846151672854
+    second: DoublePincer_40
+  - first:
+      213: -1465176904813057269
+    second: DoublePincer_41
+  - first:
+      213: -4001490830346818268
+    second: DoublePincer_42
+  - first:
+      213: -6909670222147218041
+    second: DoublePincer_43
+  - first:
+      213: 150258121818911926
+    second: DoublePincer_44
+  - first:
+      213: -8651396705542580605
+    second: DoublePincer_45
+  - first:
+      213: 8331801327287149299
+    second: DoublePincer_46
+  - first:
+      213: 3155510303663389894
+    second: DoublePincer_47
+  - first:
+      213: 2397841981806876751
+    second: DoublePincer_48
+  - first:
+      213: -6511227189433769436
+    second: DoublePincer_49
+  - first:
+      213: -4499581714516440842
+    second: DoublePincer_50
+  - first:
+      213: -8511155121170051364
+    second: DoublePincer_51
+  - first:
+      213: 8372124140488357326
+    second: DoublePincer_52
+  - first:
+      213: 4333603607503316562
+    second: DoublePincer_53
+  - first:
+      213: 6961325513948855919
+    second: DoublePincer_54
+  - first:
+      213: 3692887751316092011
+    second: DoublePincer_55
+  - first:
+      213: -7453735965718315460
+    second: DoublePincer_56
+  - first:
+      213: -7025033759682391067
+    second: DoublePincer_57
+  - first:
+      213: 3717596197141996472
+    second: DoublePincer_58
+  - first:
+      213: 5902621485737941083
+    second: DoublePincer_59
+  - first:
+      213: -5090684801913764004
+    second: DoublePincer_60
+  - first:
+      213: 88982088380548411
+    second: DoublePincer_61
+  - first:
+      213: -8111940739137253136
+    second: DoublePincer_62
+  - first:
+      213: 1684020727446035393
+    second: DoublePincer_63
+  - first:
+      213: -7574415407868882350
+    second: DoublePincer_64
+  - first:
+      213: 1277385840228684677
+    second: DoublePincer_65
+  - first:
+      213: -3980252388285785017
+    second: DoublePincer_66
+  - first:
+      213: 8875870527716090710
+    second: DoublePincer_67
+  - first:
+      213: -603713624019808863
+    second: DoublePincer_68
+  - first:
+      213: 1547593568646282134
+    second: DoublePincer_69
+  - first:
+      213: -365364877951879372
+    second: DoublePincer_70
+  - first:
+      213: -5578508944918403363
+    second: DoublePincer_71
+  - first:
+      213: -4982634648389941966
+    second: DoublePincer_72
+  - first:
+      213: 114256435539945810
+    second: DoublePincer_73
+  - first:
+      213: -2672464192969920135
+    second: DoublePincer_74
+  - first:
+      213: 3984473046642119712
+    second: DoublePincer_75
+  - first:
+      213: 9054960323754344246
+    second: DoublePincer_76
+  - first:
+      213: -7090805503522523703
+    second: DoublePincer_77
+  - first:
+      213: 2257317699036254607
+    second: DoublePincer_78
+  - first:
+      213: 7901098244714902858
+    second: DoublePincer_79
+  - first:
+      213: 508134399408310153
+    second: DoublePincer_80
+  - first:
+      213: -1798860531745963546
+    second: DoublePincer_81
+  - first:
+      213: 1283025074807445712
+    second: DoublePincer_82
+  - first:
+      213: -2769861940432342760
+    second: DoublePincer_83
+  - first:
+      213: 3143618576786588887
+    second: DoublePincer_84
+  - first:
+      213: -1768229120331417574
+    second: DoublePincer_85
+  - first:
+      213: 9040560695503875617
+    second: DoublePincer_86
+  - first:
+      213: 2355312332156305856
+    second: DoublePincer_87
+  - first:
+      213: 3487163774577836889
+    second: DoublePincer_88
+  - first:
+      213: 8840477274520464032
+    second: DoublePincer_89
+  - first:
+      213: 7424221006029987425
+    second: DoublePincer_90
+  - first:
+      213: -627524427335880998
+    second: DoublePincer_91
+  - first:
+      213: -1390824692135378941
+    second: DoublePincer_92
+  - first:
+      213: 4647734162028423429
+    second: DoublePincer_93
+  - first:
+      213: -2999566790748364423
+    second: DoublePincer_94
+  - first:
+      213: 4120012013393909740
+    second: DoublePincer_95
+  - first:
+      213: -9025578265309840987
+    second: DoublePincer_96
+  - first:
+      213: 3056084776387805232
+    second: DoublePincer_97
+  - first:
+      213: 954468745312362842
+    second: DoublePincer_98
+  - first:
+      213: -870800818948562773
+    second: DoublePincer_99
+  - first:
+      213: 1322100689845736776
+    second: DoublePincer_100
+  - first:
+      213: 6102367303487742592
+    second: DoublePincer_101
+  - first:
+      213: -3632721125662592682
+    second: DoublePincer_102
+  - first:
+      213: -3180016882999396770
+    second: DoublePincer_103
+  - first:
+      213: 7861648407265322049
+    second: DoublePincer_104
+  - first:
+      213: 419928486894018553
+    second: DoublePincer_105
+  - first:
+      213: -4500055217722208911
+    second: DoublePincer_106
+  - first:
+      213: 8339986025800711609
+    second: DoublePincer_107
+  - first:
+      213: -3512368122045567199
+    second: DoublePincer_108
+  - first:
+      213: 176434153361941586
+    second: DoublePincer_109
+  - first:
+      213: -3571466685832965915
+    second: DoublePincer_110
+  - first:
+      213: 731390970501562477
+    second: DoublePincer_111
+  - first:
+      213: 7275072726910536202
+    second: DoublePincer_112
+  - first:
+      213: -3286429673215125618
+    second: DoublePincer_113
+  - first:
+      213: -9089123899244613585
+    second: DoublePincer_04
+  - first:
+      213: 4557273008282788448
+    second: DoublePincer_05
+  - first:
+      213: -1233892972087305687
+    second: DoublePincer_06
+  - first:
+      213: -5812855188627250807
+    second: DoublePincer_08
+  - first:
+      213: -5272676661512679846
+    second: DoublePincer_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 142
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DoublePincer_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20f20a48f1fcd180800000000000000
+      internalID: -9089123899244613585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_05
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062eb23d7afae3f30800000000000000
+      internalID: 4557273008282788448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_06
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a92eb11e450eee0800000000000000
+      internalID: -1233892972087305687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9812617f007945fa0800000000000000
+      internalID: -5812855188627250807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_09
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e4b0f1380b3d6b0800000000000000
+      internalID: -5272676661512679846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a15aae1ea9680db0800000000000000
+      internalID: -4825490804167781975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b2c630241e9a6f0800000000000000
+      internalID: -672758995673666713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea866ed21a121b00800000000000000
+      internalID: 797728752340994792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2989be88057090e00800000000000000
+      internalID: 1011347633797306514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27797018a9fec482da33e4ea8b52d65c
+      internalID: 1886108065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_01
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0668c6878c683173c980f18e280b3f44
+      internalID: -781039866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_02
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af160b852e98e33f1b62773edfde9da3
+      internalID: 1865431376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_03
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4edb1e1a01bc6e7a0e3dcb50440994
+      internalID: 93561958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_07
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b54074f0504f9fe82170ad7a5dc711
+      internalID: 820912336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532e7c47fdd424d2b99b33fc73c95183
+      internalID: 1130490270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoublePincer_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47088371509b9c48b7063e1de4d65a8
+      internalID: -900526738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c93028d524a903d23a54facf793f4dcc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DoublePincer_0: -3219605641098188360
+      DoublePincer_00: 1886108065
+      DoublePincer_01: -781039866
+      DoublePincer_02: 1865431376
+      DoublePincer_03: 93561958
+      DoublePincer_04: -9089123899244613585
+      DoublePincer_05: 4557273008282788448
+      DoublePincer_06: -1233892972087305687
+      DoublePincer_07: 820912336
+      DoublePincer_08: -5812855188627250807
+      DoublePincer_09: -5272676661512679846
+      DoublePincer_1: 777468063731237837
+      DoublePincer_10: -4825490804167781975
+      DoublePincer_100: 1322100689845736776
+      DoublePincer_101: 6102367303487742592
+      DoublePincer_102: -3632721125662592682
+      DoublePincer_103: -3180016882999396770
+      DoublePincer_104: 7861648407265322049
+      DoublePincer_105: 419928486894018553
+      DoublePincer_106: -4500055217722208911
+      DoublePincer_107: 8339986025800711609
+      DoublePincer_108: -3512368122045567199
+      DoublePincer_109: 176434153361941586
+      DoublePincer_11: 235241368218387936
+      DoublePincer_110: -3571466685832965915
+      DoublePincer_111: 731390970501562477
+      DoublePincer_112: 7275072726910536202
+      DoublePincer_113: -3286429673215125618
+      DoublePincer_12: -672758995673666713
+      DoublePincer_13: 797728752340994792
+      DoublePincer_14: 1011347633797306514
+      DoublePincer_15: -2935902336319056266
+      DoublePincer_16: -5381923475665483383
+      DoublePincer_17: 8586795697373811657
+      DoublePincer_18: 7735433576662186505
+      DoublePincer_19: 8255093245020428190
+      DoublePincer_2: -1473985781050753949
+      DoublePincer_20: 5969782237971372693
+      DoublePincer_21: 8642377082911258896
+      DoublePincer_22: -1996755775695212735
+      DoublePincer_23: -8671064235775875373
+      DoublePincer_24: -702514800342903628
+      DoublePincer_25: 572407235858044796
+      DoublePincer_26: -2920036821238838763
+      DoublePincer_27: -8933802729278765455
+      DoublePincer_28: 5580757747280237878
+      DoublePincer_29: 3109620088875020520
+      DoublePincer_3: 6772562561210831139
+      DoublePincer_30: -6349992686436592766
+      DoublePincer_31: -1498840231934290115
+      DoublePincer_32: 7100901045776365768
+      DoublePincer_33: -8676539495009203851
+      DoublePincer_34: 7910270896018609481
+      DoublePincer_35: -1897147583254414878
+      DoublePincer_36: -8593053695939407284
+      DoublePincer_37: 2440009067972208373
+      DoublePincer_38: -2653231445534340069
+      DoublePincer_39: 5424424224788286910
+      DoublePincer_4: 6024733990595032277
+      DoublePincer_40: -1545826846151672854
+      DoublePincer_41: -1465176904813057269
+      DoublePincer_42: -4001490830346818268
+      DoublePincer_43: -6909670222147218041
+      DoublePincer_44: 150258121818911926
+      DoublePincer_45: -8651396705542580605
+      DoublePincer_46: 8331801327287149299
+      DoublePincer_47: 3155510303663389894
+      DoublePincer_48: 2397841981806876751
+      DoublePincer_49: -6511227189433769436
+      DoublePincer_5: -8781277070544485157
+      DoublePincer_50: -4499581714516440842
+      DoublePincer_51: -8511155121170051364
+      DoublePincer_52: 8372124140488357326
+      DoublePincer_53: 4333603607503316562
+      DoublePincer_54: 6961325513948855919
+      DoublePincer_55: 3692887751316092011
+      DoublePincer_56: -7453735965718315460
+      DoublePincer_57: -7025033759682391067
+      DoublePincer_58: 3717596197141996472
+      DoublePincer_59: 5902621485737941083
+      DoublePincer_6: 3987879956726107006
+      DoublePincer_60: -5090684801913764004
+      DoublePincer_61: 88982088380548411
+      DoublePincer_62: -8111940739137253136
+      DoublePincer_63: 1684020727446035393
+      DoublePincer_64: -7574415407868882350
+      DoublePincer_65: 1277385840228684677
+      DoublePincer_66: -3980252388285785017
+      DoublePincer_67: 8875870527716090710
+      DoublePincer_68: -603713624019808863
+      DoublePincer_69: 1547593568646282134
+      DoublePincer_7: 5838678435658053504
+      DoublePincer_70: -365364877951879372
+      DoublePincer_71: -5578508944918403363
+      DoublePincer_72: -4982634648389941966
+      DoublePincer_73: 114256435539945810
+      DoublePincer_74: -2672464192969920135
+      DoublePincer_75: 3984473046642119712
+      DoublePincer_76: 9054960323754344246
+      DoublePincer_77: -7090805503522523703
+      DoublePincer_78: 2257317699036254607
+      DoublePincer_79: 7901098244714902858
+      DoublePincer_8: 3237532519593801933
+      DoublePincer_80: 508134399408310153
+      DoublePincer_81: -1798860531745963546
+      DoublePincer_82: 1283025074807445712
+      DoublePincer_83: -2769861940432342760
+      DoublePincer_84: 3143618576786588887
+      DoublePincer_85: -1768229120331417574
+      DoublePincer_86: 9040560695503875617
+      DoublePincer_87: 2355312332156305856
+      DoublePincer_88: 3487163774577836889
+      DoublePincer_89: 8840477274520464032
+      DoublePincer_9: 7553659175252673839
+      DoublePincer_90: 7424221006029987425
+      DoublePincer_91: -627524427335880998
+      DoublePincer_92: -1390824692135378941
+      DoublePincer_93: 4647734162028423429
+      DoublePincer_94: -2999566790748364423
+      DoublePincer_95: 4120012013393909740
+      DoublePincer_96: -9025578265309840987
+      DoublePincer_97: 3056084776387805232
+      DoublePincer_98: 954468745312362842
+      DoublePincer_99: -870800818948562773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,907 @@
+fileFormatVersion: 2
+guid: 9962e6e33c6d4eea5a5309bebe525b3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1505420147811076200
+    second: WaterShield_0
+  - first:
+      213: -2199791071095321569
+    second: WaterShield_1
+  - first:
+      213: -1589476761055759487
+    second: WaterShield_2
+  - first:
+      213: -1586562763234322445
+    second: WaterShield_3
+  - first:
+      213: -6724185120733294173
+    second: WaterShield_4
+  - first:
+      213: 1794366006176541287
+    second: WaterShield_5
+  - first:
+      213: -1167420873343613342
+    second: WaterShield_6
+  - first:
+      213: -2254653287078769087
+    second: WaterShield_7
+  - first:
+      213: -3107998497037775141
+    second: WaterShield_8
+  - first:
+      213: -5274652763560213339
+    second: WaterShield_9
+  - first:
+      213: -6907109053536296032
+    second: WaterShield_10
+  - first:
+      213: 6089709889011285555
+    second: WaterShield_11
+  - first:
+      213: -2306879867690854380
+    second: WaterShield_12
+  - first:
+      213: 5969458087925294228
+    second: WaterShield_13
+  - first:
+      213: -8469929962535186851
+    second: WaterShield_14
+  - first:
+      213: 5704074163550835536
+    second: WaterShield_15
+  - first:
+      213: 8422403394476399653
+    second: WaterShield_16
+  - first:
+      213: 943475555283821002
+    second: WaterShield_17
+  - first:
+      213: 5475672139820564869
+    second: WaterShield_18
+  - first:
+      213: -5027343420287328929
+    second: WaterShield_19
+  - first:
+      213: 3782233304499250970
+    second: WaterShield_20
+  - first:
+      213: 8968886402338517727
+    second: WaterShield_21
+  - first:
+      213: -835191999283531331
+    second: WaterShield_22
+  - first:
+      213: -3399059616185385355
+    second: WaterShield_23
+  - first:
+      213: 6620558752052594565
+    second: WaterShield_24
+  - first:
+      213: 5491003334520124924
+    second: WaterShield_25
+  - first:
+      213: -7481516817061519073
+    second: WaterShield_26
+  - first:
+      213: -1702350769374255776
+    second: WaterShield_27
+  - first:
+      213: 8507694224617657181
+    second: WaterShield_28
+  - first:
+      213: -3611670249755819035
+    second: WaterShield_29
+  - first:
+      213: -3092987922034209340
+    second: WaterShield_30
+  - first:
+      213: -3781101642206079824
+    second: WaterShield_31
+  - first:
+      213: -5992194811564255247
+    second: WaterShield_32
+  - first:
+      213: 8774094969795695885
+    second: WaterShield_33
+  - first:
+      213: 2544192637298004363
+    second: WaterShield_34
+  - first:
+      213: 4130371021232429759
+    second: WaterShield_35
+  - first:
+      213: -6362634117825997080
+    second: WaterShield_36
+  - first:
+      213: 7553115615934175994
+    second: WaterShield_37
+  - first:
+      213: -3810283166912579417
+    second: WaterShield_38
+  - first:
+      213: -7696492602227739730
+    second: WaterShield_39
+  - first:
+      213: -7041873527330091921
+    second: WaterShield_40
+  - first:
+      213: -3072386021390420461
+    second: WaterShield_41
+  - first:
+      213: -7379872093378451274
+    second: WaterShield_42
+  - first:
+      213: -4910521199713270539
+    second: WaterShield_43
+  - first:
+      213: -3468492719573676780
+    second: WaterShield_44
+  - first:
+      213: 5123632907743213673
+    second: WaterShield_45
+  - first:
+      213: -954429690564874455
+    second: WaterShield_46
+  - first:
+      213: 561937780709491318
+    second: WaterShield_47
+  - first:
+      213: -3866816553426773383
+    second: WaterShield_48
+  - first:
+      213: 2025607857086327138
+    second: WaterShield_49
+  - first:
+      213: -8589158091607869473
+    second: WaterShield_50
+  - first:
+      213: 2174952444856917696
+    second: WaterShield_51
+  - first:
+      213: 611338088575898386
+    second: WaterShield_52
+  - first:
+      213: -7632529164019962
+    second: WaterShield_53
+  - first:
+      213: 7097009476822321962
+    second: WaterShield_54
+  - first:
+      213: 4280367764344651300
+    second: WaterShield_55
+  - first:
+      213: 3033497928984606069
+    second: WaterShield_56
+  - first:
+      213: -3100762293258935096
+    second: WaterShield_57
+  - first:
+      213: -6932372755776850656
+    second: WaterShield_58
+  - first:
+      213: -8131480850048928142
+    second: WaterShield_59
+  - first:
+      213: -875995662850597423
+    second: WaterShield_60
+  - first:
+      213: 7696372896897718840
+    second: WaterShield_61
+  - first:
+      213: -8342619793312574992
+    second: WaterShield_62
+  - first:
+      213: 6079547491234085210
+    second: WaterShield_63
+  - first:
+      213: -5704021936252523102
+    second: WaterShield_64
+  - first:
+      213: -5484684659113202034
+    second: WaterShield_65
+  - first:
+      213: -1526704057020353031
+    second: WaterShield_66
+  - first:
+      213: 4639533584433628870
+    second: WaterShield_67
+  - first:
+      213: 5115944121376674143
+    second: WaterShield_68
+  - first:
+      213: -6660622059318478259
+    second: WaterShield_69
+  - first:
+      213: 8279413600747104402
+    second: WaterShield_70
+  - first:
+      213: 7690502910459062485
+    second: WaterShield_71
+  - first:
+      213: -6887262272560712760
+    second: WaterShield_72
+  - first:
+      213: 8772642559242538944
+    second: WaterShield_73
+  - first:
+      213: 8485506891130530697
+    second: WaterShield_74
+  - first:
+      213: -1118233926058185808
+    second: WaterShield_75
+  - first:
+      213: -6670406256928749333
+    second: WaterShield_76
+  - first:
+      213: 8112475818396197216
+    second: WaterShield_77
+  - first:
+      213: -9202377722362112235
+    second: WaterShield_78
+  - first:
+      213: -486576381190177245
+    second: WaterShield_79
+  - first:
+      213: 8902267115917209370
+    second: WaterShield_80
+  - first:
+      213: -7586690498166721354
+    second: WaterShield_81
+  - first:
+      213: -8177684202138198043
+    second: WaterShield_82
+  - first:
+      213: -3445565198463240109
+    second: WaterShield_83
+  - first:
+      213: -6447445837813431548
+    second: WaterShield_84
+  - first:
+      213: 2263258489613480306
+    second: WaterShield_85
+  - first:
+      213: 212841724590139640
+    second: WaterShield_86
+  - first:
+      213: -1532440506929628724
+    second: WaterShield_87
+  - first:
+      213: -6239386857437985180
+    second: WaterShield_88
+  - first:
+      213: 1748572138428132866
+    second: WaterShield_89
+  - first:
+      213: -5727055686751025877
+    second: WaterShield_90
+  - first:
+      213: 2561294615566227961
+    second: WaterShield_91
+  - first:
+      213: -7316780061994473581
+    second: WaterShield_92
+  - first:
+      213: -2037278785312410554
+    second: WaterShield_93
+  - first:
+      213: 1943245849938995499
+    second: WaterShield_94
+  - first:
+      213: -51817547683686271
+    second: WaterShield_95
+  - first:
+      213: -1900201230031447301
+    second: WaterShield_96
+  - first:
+      213: -2791253213609539573
+    second: WaterShield_97
+  - first:
+      213: 3798329925046054528
+    second: WaterShield_98
+  - first:
+      213: 4657644350502313569
+    second: WaterShield_99
+  - first:
+      213: -1844627792274722838
+    second: WaterShield_04
+  - first:
+      213: 7337529668688470046
+    second: WaterShield_05
+  - first:
+      213: -8349830839626865428
+    second: WaterShield_06
+  - first:
+      213: 2923538557047137127
+    second: WaterShield_08
+  - first:
+      213: 1454249337051786806
+    second: WaterShield_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 142
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterShield_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefe6a2dbc09666e0800000000000000
+      internalID: -1844627792274722838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_05
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10e0179b5424d560800000000000000
+      internalID: 7337529668688470046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_06
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4607537117f1c80800000000000000
+      internalID: -8349830839626865428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763e3fbf3de729820800000000000000
+      internalID: 2923538557047137127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_09
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ea1dd21188e2410800000000000000
+      internalID: 1454249337051786806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3a51749e40520a0800000000000000
+      internalID: -6907109053536296032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41859c29bf05cffd0800000000000000
+      internalID: -2306879867690854380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494ae50e086c7d250800000000000000
+      internalID: 5969458087925294228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e07ae1393c47a80800000000000000
+      internalID: -8469929962535186851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75a30d6b2835462b99771068c872c30
+      internalID: -2087907877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_01
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd2a937e87c11c76b6b517a4ae9107b
+      internalID: -447346646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_02
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62e4551cfa7b87edb0c12de3079e665
+      internalID: -294011755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_03
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b304b94eeca9b78549d9cbbbfa3d8499
+      internalID: -747941638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_07
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522cce7acf195c32daefccc707f86c3a
+      internalID: 1089671348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc8af2651bbfbd699b1f967577a5b1e
+      internalID: 1189722134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterShield_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0339f9755cde867c2a767a94c6fe5650
+      internalID: -1147184357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c40ad8c0d65f6ac79a919de8a6bedec0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WaterShield_0: -1505420147811076200
+      WaterShield_00: -2087907877
+      WaterShield_01: -447346646
+      WaterShield_02: -294011755
+      WaterShield_03: -747941638
+      WaterShield_04: -1844627792274722838
+      WaterShield_05: 7337529668688470046
+      WaterShield_06: -8349830839626865428
+      WaterShield_07: 1089671348
+      WaterShield_08: 2923538557047137127
+      WaterShield_09: 1454249337051786806
+      WaterShield_1: -2199791071095321569
+      WaterShield_10: -6907109053536296032
+      WaterShield_11: 6089709889011285555
+      WaterShield_12: -2306879867690854380
+      WaterShield_13: 5969458087925294228
+      WaterShield_14: -8469929962535186851
+      WaterShield_15: 5704074163550835536
+      WaterShield_16: 8422403394476399653
+      WaterShield_17: 943475555283821002
+      WaterShield_18: 5475672139820564869
+      WaterShield_19: -5027343420287328929
+      WaterShield_2: -1589476761055759487
+      WaterShield_20: 3782233304499250970
+      WaterShield_21: 8968886402338517727
+      WaterShield_22: -835191999283531331
+      WaterShield_23: -3399059616185385355
+      WaterShield_24: 6620558752052594565
+      WaterShield_25: 5491003334520124924
+      WaterShield_26: -7481516817061519073
+      WaterShield_27: -1702350769374255776
+      WaterShield_28: 8507694224617657181
+      WaterShield_29: -3611670249755819035
+      WaterShield_3: -1586562763234322445
+      WaterShield_30: -3092987922034209340
+      WaterShield_31: -3781101642206079824
+      WaterShield_32: -5992194811564255247
+      WaterShield_33: 8774094969795695885
+      WaterShield_34: 2544192637298004363
+      WaterShield_35: 4130371021232429759
+      WaterShield_36: -6362634117825997080
+      WaterShield_37: 7553115615934175994
+      WaterShield_38: -3810283166912579417
+      WaterShield_39: -7696492602227739730
+      WaterShield_4: -6724185120733294173
+      WaterShield_40: -7041873527330091921
+      WaterShield_41: -3072386021390420461
+      WaterShield_42: -7379872093378451274
+      WaterShield_43: -4910521199713270539
+      WaterShield_44: -3468492719573676780
+      WaterShield_45: 5123632907743213673
+      WaterShield_46: -954429690564874455
+      WaterShield_47: 561937780709491318
+      WaterShield_48: -3866816553426773383
+      WaterShield_49: 2025607857086327138
+      WaterShield_5: 1794366006176541287
+      WaterShield_50: -8589158091607869473
+      WaterShield_51: 2174952444856917696
+      WaterShield_52: 611338088575898386
+      WaterShield_53: -7632529164019962
+      WaterShield_54: 7097009476822321962
+      WaterShield_55: 4280367764344651300
+      WaterShield_56: 3033497928984606069
+      WaterShield_57: -3100762293258935096
+      WaterShield_58: -6932372755776850656
+      WaterShield_59: -8131480850048928142
+      WaterShield_6: -1167420873343613342
+      WaterShield_60: -875995662850597423
+      WaterShield_61: 7696372896897718840
+      WaterShield_62: -8342619793312574992
+      WaterShield_63: 6079547491234085210
+      WaterShield_64: -5704021936252523102
+      WaterShield_65: -5484684659113202034
+      WaterShield_66: -1526704057020353031
+      WaterShield_67: 4639533584433628870
+      WaterShield_68: 5115944121376674143
+      WaterShield_69: -6660622059318478259
+      WaterShield_7: -2254653287078769087
+      WaterShield_70: 8279413600747104402
+      WaterShield_71: 7690502910459062485
+      WaterShield_72: -6887262272560712760
+      WaterShield_73: 8772642559242538944
+      WaterShield_74: 8485506891130530697
+      WaterShield_75: -1118233926058185808
+      WaterShield_76: -6670406256928749333
+      WaterShield_77: 8112475818396197216
+      WaterShield_78: -9202377722362112235
+      WaterShield_79: -486576381190177245
+      WaterShield_8: -3107998497037775141
+      WaterShield_80: 8902267115917209370
+      WaterShield_81: -7586690498166721354
+      WaterShield_82: -8177684202138198043
+      WaterShield_83: -3445565198463240109
+      WaterShield_84: -6447445837813431548
+      WaterShield_85: 2263258489613480306
+      WaterShield_86: 212841724590139640
+      WaterShield_87: -1532440506929628724
+      WaterShield_88: -6239386857437985180
+      WaterShield_89: 1748572138428132866
+      WaterShield_9: -5274652763560213339
+      WaterShield_90: -5727055686751025877
+      WaterShield_91: 2561294615566227961
+      WaterShield_92: -7316780061994473581
+      WaterShield_93: -2037278785312410554
+      WaterShield_94: 1943245849938995499
+      WaterShield_95: -51817547683686271
+      WaterShield_96: -1900201230031447301
+      WaterShield_97: -2791253213609539573
+      WaterShield_98: 3798329925046054528
+      WaterShield_99: 4657644350502313569
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: 31305221a7d31f91dbf2c442c9089640
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 64491733953924317
+    second: WaterProjectile_0
+  - first:
+      213: -3252616652921821315
+    second: WaterProjectile_1
+  - first:
+      213: 5761173371550194263
+    second: WaterProjectile_2
+  - first:
+      213: 1146011663713571544
+    second: WaterProjectile_3
+  - first:
+      213: -2365564813604517056
+    second: WaterProjectile_4
+  - first:
+      213: 5428430194703636802
+    second: WaterProjectile_5
+  - first:
+      213: 565852818231722550
+    second: WaterProjectile_6
+  - first:
+      213: -5865927608167839423
+    second: WaterProjectile_7
+  - first:
+      213: -6624057844779087213
+    second: WaterProjectile_8
+  - first:
+      213: 3032790081321557568
+    second: WaterProjectile_9
+  - first:
+      213: 954161630324585728
+    second: WaterProjectile_10
+  - first:
+      213: -9081458267107529360
+    second: WaterProjectile_11
+  - first:
+      213: 7241111390766873645
+    second: WaterProjectile_12
+  - first:
+      213: -891433539697940348
+    second: WaterProjectile_13
+  - first:
+      213: 27952878791338974
+    second: WaterProjectile_14
+  - first:
+      213: 3175984250028940530
+    second: WaterProjectile_15
+  - first:
+      213: 7889132519727981224
+    second: WaterProjectile_16
+  - first:
+      213: 4689539428729750384
+    second: WaterProjectile_17
+  - first:
+      213: 2662563553094410025
+    second: WaterProjectile_18
+  - first:
+      213: 1523944023593655101
+    second: WaterProjectile_19
+  - first:
+      213: 6004493386254792154
+    second: WaterProjectile_20
+  - first:
+      213: 5537904307252368759
+    second: WaterProjectile_21
+  - first:
+      213: -1099343318163011614
+    second: WaterProjectile_22
+  - first:
+      213: 4776868821817806655
+    second: WaterProjectile_23
+  - first:
+      213: 5343957353870247613
+    second: WaterProjectile_24
+  - first:
+      213: 6160295195819825579
+    second: WaterProjectile_25
+  - first:
+      213: -1238428903707288160
+    second: WaterProjectile_26
+  - first:
+      213: -3039047628957233055
+    second: WaterProjectile_27
+  - first:
+      213: -2644686726341849857
+    second: WaterProjectile_28
+  - first:
+      213: -8682105414960382616
+    second: WaterProjectile_29
+  - first:
+      213: 9017236749994334194
+    second: WaterProjectile_30
+  - first:
+      213: 850390817095132339
+    second: WaterProjectile_31
+  - first:
+      213: -4561644824446975293
+    second: WaterProjectile_32
+  - first:
+      213: 3414022482333349428
+    second: WaterProjectile_33
+  - first:
+      213: -5387441799163900074
+    second: WaterProjectile_34
+  - first:
+      213: -6736974148103530316
+    second: WaterProjectile_35
+  - first:
+      213: 3284659400529402346
+    second: WaterProjectile_36
+  - first:
+      213: -2730484578577297281
+    second: WaterProjectile_37
+  - first:
+      213: 1141686236917392009
+    second: WaterProjectile_38
+  - first:
+      213: -7500060654931058227
+    second: WaterProjectile_39
+  - first:
+      213: -5452856459415811572
+    second: WaterProjectile_40
+  - first:
+      213: 3276097434594021578
+    second: WaterProjectile_41
+  - first:
+      213: 6372037902427798645
+    second: WaterProjectile_42
+  - first:
+      213: -4122002499372130331
+    second: WaterProjectile_43
+  - first:
+      213: -8869239344252816089
+    second: WaterProjectile_44
+  - first:
+      213: -986691994219234018
+    second: WaterProjectile_45
+  - first:
+      213: -6700677008725350779
+    second: WaterProjectile_46
+  - first:
+      213: -7510770697989950633
+    second: WaterProjectile_47
+  - first:
+      213: 8451153282331780223
+    second: WaterProjectile_48
+  - first:
+      213: 1847235789529659368
+    second: WaterProjectile_49
+  - first:
+      213: -3518431728803064300
+    second: WaterProjectile_50
+  - first:
+      213: -1840342863187123136
+    second: WaterProjectile_51
+  - first:
+      213: 3675926046162561949
+    second: WaterProjectile_52
+  - first:
+      213: -2239868695598723208
+    second: WaterProjectile_53
+  - first:
+      213: 4936934529890126716
+    second: WaterProjectile_54
+  - first:
+      213: -8974081500506245608
+    second: WaterProjectile_55
+  - first:
+      213: -3750093195964337349
+    second: WaterProjectile_56
+  - first:
+      213: -6967782775267388894
+    second: WaterProjectile_57
+  - first:
+      213: 1968497816839756271
+    second: WaterProjectile_58
+  - first:
+      213: 3541795850639820629
+    second: WaterProjectile_59
+  - first:
+      213: 1685978407810602990
+    second: WaterProjectile_60
+  - first:
+      213: 3250192320351445236
+    second: WaterProjectile_61
+  - first:
+      213: -7114550784506514142
+    second: WaterProjectile_62
+  - first:
+      213: -7945837493775077476
+    second: WaterProjectile_63
+  - first:
+      213: 4275526733955136404
+    second: WaterProjectile_64
+  - first:
+      213: -1231415666323723321
+    second: WaterProjectile_65
+  - first:
+      213: -3899937025427763646
+    second: WaterProjectile_66
+  - first:
+      213: -2888930704792683543
+    second: WaterProjectile_67
+  - first:
+      213: 7899547175622591021
+    second: WaterProjectile_68
+  - first:
+      213: -3954557009413255432
+    second: WaterProjectile_69
+  - first:
+      213: -7253734978582231465
+    second: WaterProjectile_70
+  - first:
+      213: 568585881029690552
+    second: WaterProjectile_71
+  - first:
+      213: -2477906730273339725
+    second: WaterProjectile_72
+  - first:
+      213: 618362910330031177
+    second: WaterProjectile_73
+  - first:
+      213: 6175000774808834887
+    second: WaterProjectile_74
+  - first:
+      213: 2271313157974659889
+    second: WaterProjectile_75
+  - first:
+      213: 3948813943463988915
+    second: WaterProjectile_76
+  - first:
+      213: 6084517352755016456
+    second: WaterProjectile_77
+  - first:
+      213: -2036669083236384356
+    second: WaterProjectile_78
+  - first:
+      213: -1294161208497418052
+    second: WaterProjectile_79
+  - first:
+      213: -1748420666272188761
+    second: WaterProjectile_80
+  - first:
+      213: 3646900550348812531
+    second: WaterProjectile_81
+  - first:
+      213: 2918187600889205405
+    second: WaterProjectile_82
+  - first:
+      213: -4698237303133780581
+    second: WaterProjectile_83
+  - first:
+      213: -7078851527479886380
+    second: WaterProjectile_84
+  - first:
+      213: 5584230569109133507
+    second: WaterProjectile_85
+  - first:
+      213: -2242301270927753379
+    second: WaterProjectile_86
+  - first:
+      213: 5325776033249708497
+    second: WaterProjectile_87
+  - first:
+      213: 7301944089828326786
+    second: WaterProjectile_88
+  - first:
+      213: 2233715054636128242
+    second: WaterProjectile_89
+  - first:
+      213: 3401567315451803416
+    second: WaterProjectile_90
+  - first:
+      213: -845364761301382520
+    second: WaterProjectile_91
+  - first:
+      213: -5284254499228221867
+    second: WaterProjectile_92
+  - first:
+      213: 5238238840759066967
+    second: WaterProjectile_93
+  - first:
+      213: 5419814762467071791
+    second: WaterProjectile_94
+  - first:
+      213: -6575185804954952374
+    second: WaterProjectile_95
+  - first:
+      213: 6139327057743540622
+    second: WaterProjectile_96
+  - first:
+      213: -1861453217416922069
+    second: WaterProjectile_97
+  - first:
+      213: -5381687018403352948
+    second: WaterProjectile_98
+  - first:
+      213: 97819956811927968
+    second: WaterProjectile_99
+  - first:
+      213: -5917388494723741604
+    second: WaterProjectile_100
+  - first:
+      213: -4006777771123478733
+    second: WaterProjectile_101
+  - first:
+      213: 2101302148107338504
+    second: WaterProjectile_102
+  - first:
+      213: -150578505396011429
+    second: WaterProjectile_103
+  - first:
+      213: 8409416991306720021
+    second: WaterProjectile_104
+  - first:
+      213: -6046370401426523196
+    second: WaterProjectile_105
+  - first:
+      213: -7476725708100569746
+    second: WaterProjectile_106
+  - first:
+      213: -1686373265707091236
+    second: WaterProjectile_107
+  - first:
+      213: -4565428016680135095
+    second: WaterProjectile_108
+  - first:
+      213: -4409285486622597387
+    second: WaterProjectile_109
+  - first:
+      213: 3681698386390016950
+    second: WaterProjectile_110
+  - first:
+      213: 3238160576576643168
+    second: WaterProjectile_111
+  - first:
+      213: 2821356782441348256
+    second: WaterProjectile_112
+  - first:
+      213: 3943442775571720268
+    second: WaterProjectile_113
+  - first:
+      213: 3442560174119494962
+    second: WaterProjectile_114
+  - first:
+      213: 663768752832775536
+    second: WaterProjectile_115
+  - first:
+      213: 2289104934082839547
+    second: WaterProjectile_116
+  - first:
+      213: -6554742621447464845
+    second: WaterProjectile_117
+  - first:
+      213: 5358611932672310781
+    second: WaterProjectile_118
+  - first:
+      213: -6917593774979678279
+    second: WaterProjectile_119
+  - first:
+      213: -5048936661637620419
+    second: WaterProjectile_120
+  - first:
+      213: 7099298580367781632
+    second: WaterProjectile_121
+  - first:
+      213: 6179328886023716793
+    second: WaterProjectile_122
+  - first:
+      213: 8185129222920122769
+    second: WaterProjectile_123
+  - first:
+      213: -6483373906693247486
+    second: WaterProjectile_124
+  - first:
+      213: -8241828961777719631
+    second: WaterProjectile_125
+  - first:
+      213: 2583052621466991461
+    second: WaterProjectile_126
+  - first:
+      213: 502090960560078422
+    second: WaterProjectile_127
+  - first:
+      213: -120096491911626403
+    second: WaterProjectile_128
+  - first:
+      213: 7266026621224032565
+    second: WaterProjectile_129
+  - first:
+      213: -6170706727619971507
+    second: WaterProjectile_130
+  - first:
+      213: 7098830386894355292
+    second: WaterProjectile_131
+  - first:
+      213: 4998453009520373379
+    second: WaterProjectile_132
+  - first:
+      213: 1090355494249001701
+    second: WaterProjectile_133
+  - first:
+      213: -280501875583033812
+    second: WaterProjectile_134
+  - first:
+      213: -7737004279491498338
+    second: WaterProjectile_135
+  - first:
+      213: -2816418928925134571
+    second: WaterProjectile_136
+  - first:
+      213: 575548217703019574
+    second: WaterProjectile_137
+  - first:
+      213: -8998847776500110092
+    second: WaterProjectile_138
+  - first:
+      213: 2109864552972278531
+    second: WaterProjectile_139
+  - first:
+      213: 8896225325008412091
+    second: WaterProjectile_140
+  - first:
+      213: 8816722190685330784
+    second: WaterProjectile_141
+  - first:
+      213: -4840299507019402804
+    second: WaterProjectile_142
+  - first:
+      213: -1277741717464458875
+    second: WaterProjectile_143
+  - first:
+      213: 4574364179232732928
+    second: WaterProjectile_144
+  - first:
+      213: -1538584618462202074
+    second: WaterProjectile_145
+  - first:
+      213: 1704335460755916606
+    second: WaterProjectile_146
+  - first:
+      213: 729258901899784069
+    second: WaterProjectile_147
+  - first:
+      213: 7855710253355485875
+    second: WaterProjectile_148
+  - first:
+      213: -2137917439706607839
+    second: WaterProjectile_149
+  - first:
+      213: -3654508450910723267
+    second: WaterProjectile_04
+  - first:
+      213: -8854601377011649274
+    second: WaterProjectile_05
+  - first:
+      213: -8823799412381126646
+    second: WaterProjectile_06
+  - first:
+      213: 4270892920748019803
+    second: WaterProjectile_08
+  - first:
+      213: -9140065151350999685
+    second: WaterProjectile_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 142
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterProjectile_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33adc22de3984dc0800000000000000
+      internalID: -3654508450910723267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_05
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605398716f22e1580800000000000000
+      internalID: -8854601377011649274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_06
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00f8b75f219b8580800000000000000
+      internalID: -8823799412381126646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b509ae6bb72454b30800000000000000
+      internalID: 4270892920748019803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_09
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75fbc5cb27f72180800000000000000
+      internalID: -9140065151350999685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005fdc982fcdd3d00800000000000000
+      internalID: 954161630324585728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cb1b1e1789d7460800000000000000
+      internalID: 7241111390766873645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4886f6d2bedf0a3f0800000000000000
+      internalID: -891433539697940348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbaec2cefe436000800000000000000
+      internalID: 27952878791338974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d5ea4cf0703a2c882e7bbb215fd57d
+      internalID: 2107623296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_01
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdbca160855debb7974e4fb9c0c3878
+      internalID: 731520923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_02
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96705c384c3055256a28cef9a9c90f60
+      internalID: -592968795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_03
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d25ada13054175785121ca318548e2
+      internalID: 2103245499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_07
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9eaecaac26feaf53b86a236500e26f6
+      internalID: -1088927662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b391700b1868038948a0f68a405b570d
+      internalID: -352696834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterProjectile_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0a33859f12b24429a32c49b906269e
+      internalID: 1639286496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ba67c054af994c223888b252ae6d132e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WaterProjectile_0: 64491733953924317
+      WaterProjectile_00: 2107623296
+      WaterProjectile_01: 731520923
+      WaterProjectile_02: -592968795
+      WaterProjectile_03: 2103245499
+      WaterProjectile_04: -3654508450910723267
+      WaterProjectile_05: -8854601377011649274
+      WaterProjectile_06: -8823799412381126646
+      WaterProjectile_07: -1088927662
+      WaterProjectile_08: 4270892920748019803
+      WaterProjectile_09: -9140065151350999685
+      WaterProjectile_1: -3252616652921821315
+      WaterProjectile_10: 954161630324585728
+      WaterProjectile_100: -5917388494723741604
+      WaterProjectile_101: -4006777771123478733
+      WaterProjectile_102: 2101302148107338504
+      WaterProjectile_103: -150578505396011429
+      WaterProjectile_104: 8409416991306720021
+      WaterProjectile_105: -6046370401426523196
+      WaterProjectile_106: -7476725708100569746
+      WaterProjectile_107: -1686373265707091236
+      WaterProjectile_108: -4565428016680135095
+      WaterProjectile_109: -4409285486622597387
+      WaterProjectile_11: -9081458267107529360
+      WaterProjectile_110: 3681698386390016950
+      WaterProjectile_111: 3238160576576643168
+      WaterProjectile_112: 2821356782441348256
+      WaterProjectile_113: 3943442775571720268
+      WaterProjectile_114: 3442560174119494962
+      WaterProjectile_115: 663768752832775536
+      WaterProjectile_116: 2289104934082839547
+      WaterProjectile_117: -6554742621447464845
+      WaterProjectile_118: 5358611932672310781
+      WaterProjectile_119: -6917593774979678279
+      WaterProjectile_12: 7241111390766873645
+      WaterProjectile_120: -5048936661637620419
+      WaterProjectile_121: 7099298580367781632
+      WaterProjectile_122: 6179328886023716793
+      WaterProjectile_123: 8185129222920122769
+      WaterProjectile_124: -6483373906693247486
+      WaterProjectile_125: -8241828961777719631
+      WaterProjectile_126: 2583052621466991461
+      WaterProjectile_127: 502090960560078422
+      WaterProjectile_128: -120096491911626403
+      WaterProjectile_129: 7266026621224032565
+      WaterProjectile_13: -891433539697940348
+      WaterProjectile_130: -6170706727619971507
+      WaterProjectile_131: 7098830386894355292
+      WaterProjectile_132: 4998453009520373379
+      WaterProjectile_133: 1090355494249001701
+      WaterProjectile_134: -280501875583033812
+      WaterProjectile_135: -7737004279491498338
+      WaterProjectile_136: -2816418928925134571
+      WaterProjectile_137: 575548217703019574
+      WaterProjectile_138: -8998847776500110092
+      WaterProjectile_139: 2109864552972278531
+      WaterProjectile_14: 27952878791338974
+      WaterProjectile_140: 8896225325008412091
+      WaterProjectile_141: 8816722190685330784
+      WaterProjectile_142: -4840299507019402804
+      WaterProjectile_143: -1277741717464458875
+      WaterProjectile_144: 4574364179232732928
+      WaterProjectile_145: -1538584618462202074
+      WaterProjectile_146: 1704335460755916606
+      WaterProjectile_147: 729258901899784069
+      WaterProjectile_148: 7855710253355485875
+      WaterProjectile_149: -2137917439706607839
+      WaterProjectile_15: 3175984250028940530
+      WaterProjectile_16: 7889132519727981224
+      WaterProjectile_17: 4689539428729750384
+      WaterProjectile_18: 2662563553094410025
+      WaterProjectile_19: 1523944023593655101
+      WaterProjectile_2: 5761173371550194263
+      WaterProjectile_20: 6004493386254792154
+      WaterProjectile_21: 5537904307252368759
+      WaterProjectile_22: -1099343318163011614
+      WaterProjectile_23: 4776868821817806655
+      WaterProjectile_24: 5343957353870247613
+      WaterProjectile_25: 6160295195819825579
+      WaterProjectile_26: -1238428903707288160
+      WaterProjectile_27: -3039047628957233055
+      WaterProjectile_28: -2644686726341849857
+      WaterProjectile_29: -8682105414960382616
+      WaterProjectile_3: 1146011663713571544
+      WaterProjectile_30: 9017236749994334194
+      WaterProjectile_31: 850390817095132339
+      WaterProjectile_32: -4561644824446975293
+      WaterProjectile_33: 3414022482333349428
+      WaterProjectile_34: -5387441799163900074
+      WaterProjectile_35: -6736974148103530316
+      WaterProjectile_36: 3284659400529402346
+      WaterProjectile_37: -2730484578577297281
+      WaterProjectile_38: 1141686236917392009
+      WaterProjectile_39: -7500060654931058227
+      WaterProjectile_4: -2365564813604517056
+      WaterProjectile_40: -5452856459415811572
+      WaterProjectile_41: 3276097434594021578
+      WaterProjectile_42: 6372037902427798645
+      WaterProjectile_43: -4122002499372130331
+      WaterProjectile_44: -8869239344252816089
+      WaterProjectile_45: -986691994219234018
+      WaterProjectile_46: -6700677008725350779
+      WaterProjectile_47: -7510770697989950633
+      WaterProjectile_48: 8451153282331780223
+      WaterProjectile_49: 1847235789529659368
+      WaterProjectile_5: 5428430194703636802
+      WaterProjectile_50: -3518431728803064300
+      WaterProjectile_51: -1840342863187123136
+      WaterProjectile_52: 3675926046162561949
+      WaterProjectile_53: -2239868695598723208
+      WaterProjectile_54: 4936934529890126716
+      WaterProjectile_55: -8974081500506245608
+      WaterProjectile_56: -3750093195964337349
+      WaterProjectile_57: -6967782775267388894
+      WaterProjectile_58: 1968497816839756271
+      WaterProjectile_59: 3541795850639820629
+      WaterProjectile_6: 565852818231722550
+      WaterProjectile_60: 1685978407810602990
+      WaterProjectile_61: 3250192320351445236
+      WaterProjectile_62: -7114550784506514142
+      WaterProjectile_63: -7945837493775077476
+      WaterProjectile_64: 4275526733955136404
+      WaterProjectile_65: -1231415666323723321
+      WaterProjectile_66: -3899937025427763646
+      WaterProjectile_67: -2888930704792683543
+      WaterProjectile_68: 7899547175622591021
+      WaterProjectile_69: -3954557009413255432
+      WaterProjectile_7: -5865927608167839423
+      WaterProjectile_70: -7253734978582231465
+      WaterProjectile_71: 568585881029690552
+      WaterProjectile_72: -2477906730273339725
+      WaterProjectile_73: 618362910330031177
+      WaterProjectile_74: 6175000774808834887
+      WaterProjectile_75: 2271313157974659889
+      WaterProjectile_76: 3948813943463988915
+      WaterProjectile_77: 6084517352755016456
+      WaterProjectile_78: -2036669083236384356
+      WaterProjectile_79: -1294161208497418052
+      WaterProjectile_8: -6624057844779087213
+      WaterProjectile_80: -1748420666272188761
+      WaterProjectile_81: 3646900550348812531
+      WaterProjectile_82: 2918187600889205405
+      WaterProjectile_83: -4698237303133780581
+      WaterProjectile_84: -7078851527479886380
+      WaterProjectile_85: 5584230569109133507
+      WaterProjectile_86: -2242301270927753379
+      WaterProjectile_87: 5325776033249708497
+      WaterProjectile_88: 7301944089828326786
+      WaterProjectile_89: 2233715054636128242
+      WaterProjectile_9: 3032790081321557568
+      WaterProjectile_90: 3401567315451803416
+      WaterProjectile_91: -845364761301382520
+      WaterProjectile_92: -5284254499228221867
+      WaterProjectile_93: 5238238840759066967
+      WaterProjectile_94: 5419814762467071791
+      WaterProjectile_95: -6575185804954952374
+      WaterProjectile_96: 6139327057743540622
+      WaterProjectile_97: -1861453217416922069
+      WaterProjectile_98: -5381687018403352948
+      WaterProjectile_99: 97819956811927968
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
