@@ -8,7 +8,7 @@ namespace SacredDrum.Gameplay
         public enum TrapType { Spikes, Fire, Saw }
 
         [SerializeField] private TrapType trapType;
-        [SerializeField, Min(1)] private int damage = 1;
+        [SerializeField, Min(1)] private int damage = 15;
         [SerializeField, Min(0f)] private float activeTime = 1.2f;
         [SerializeField, Min(0f)] private float inactiveTime = 1.2f;
         [SerializeField, Min(0f)] private float hitCooldown = 0.8f;

@@ -172,8 +172,11 @@ namespace SacredDrum.Gameplay
             if (adventure)
             {
                 if (adventure.IsDraining) return "Nước đang rút. Chờ dòng chảy lắng xuống rồi qua bờ.";
-                if (!adventure.PuzzleSolved) return $"Băng qua cầu theo lối cỏ. Nhấn E ở đèn để lưu. Bệ đá ({adventure.SolvedPedestals}/3). Xem bia và đèn để tìm lời giải.";
-                if (!adventure.HasFragment) return "Nước đã rút. Mảnh trống phát sáng trên lối phía đông giếng. Nhấn E để nhặt.";
+                if (!adventure.PuzzleSolved) return $"Rừng Tre, Sân Đình và Vườn Sen mỗi nơi có một Thủy Ảnh giữ ấn. Nhấn E đặt ấn đúng bệ ({adventure.SolvedPedestals}/3).";
+                if (!adventure.HasFragment)
+                    return adventure.Fragment.gameObject.activeSelf
+                        ? "Nhấn E để nhặt mảnh trống ở bệ đá trong hang."
+                        : "Nước đã cạn. Vào hang ở bờ đông giếng từ lối phía nam và hạ Cua Đá để lấy mảnh trống.";
                 if (!DrumFragments.HasBoth) return "Mảnh thứ nhất còn ở Cánh Đồng. Bắt đầu từ Level 1 để mang đủ hai mảnh.";
                 if (Vector2.Distance(player.transform.position, adventure.PathToCourtyard.position) < 2f)
                     return "Đến lối về đình rồi. Nhấn E để đi tiếp.";
@@ -182,14 +185,14 @@ namespace SacredDrum.Gameplay
             var level = Level1Manager.Instance;
             if (level == null) return null;
             if (level.FragmentCollected) return "Mang mảnh trống tới Giếng Làng. Chọn Đến Giếng Làng trên màn thắng.";
-            if (!level.HasKey) return "Chạm bẫy ở cánh đồng là gục ngay. Quan sát trọn một nhịp rồi hãy qua. Dùng Q ném đá để tách Bóng Rơm giữ khóa.";
+            if (!level.HasKey) return "Chuột Tro ở hang tây bắc. Sau 2 phút nó sẽ đi tuần. Núp bụi hoặc về đèn để thoát. Hạ nó rồi nhặt chìa đồng. Chuột nhỏ quanh cánh đồng có vàng và đồ dùng; mở túi bằng I, mua thuốc bằng B.";
             if (!level.GateOpen) return "Về cổng phòng tím. Cửa tắt gần chỗ nhặt khóa mở khi đồng hồ còn 74–55 giây; có thể đi đường vòng.";
             return "Cổng đã mở. Tiến vào phòng tím để thu hồi mảnh trống.";
         }
 
         private void OnGUI()
         {
-            if (Event.current.type != EventType.Repaint || !view || (adventure && adventure.QuizOpen)) return;
+            if (Event.current.type != EventType.Repaint || !view || FieldInventoryView.IsOpen || (adventure && adventure.QuizOpen)) return;
             string interaction = IsWellGuide ? adventure.InteractionHint : null;
             string notice = IsWellGuide ? adventure.Notice : null;
             string message = notice ?? interaction ?? fieldNotice ?? objective;

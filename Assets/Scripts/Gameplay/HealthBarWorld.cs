@@ -4,6 +4,8 @@ namespace SacredDrum.Gameplay
 {
     public sealed class HealthBarWorld : MonoBehaviour
     {
+        [SerializeField] private float anchorHeight = 1.2f;
+        [SerializeField] private float barWidth = 44f;
         private EnemyHealth enemy;
         private PlayerHealth player;
         private PlayerHealthAndScore wellPlayer;
@@ -21,13 +23,13 @@ namespace SacredDrum.Gameplay
         }
         private void OnGUI()
         {
-            if (Event.current.type != EventType.Repaint || Camera.main == null) return;
-            int current = enemy != null ? enemy.CurrentHealth : player != null ? player.CurrentHealth : 0;
+            if (Event.current.type != EventType.Repaint || FieldInventoryView.IsOpen || Camera.main == null) return;
+            float current = enemy != null ? enemy.HealthRemaining : player != null ? player.HealthRemaining : 0;
             int max = enemy != null ? enemy.MaxHealth : player != null ? player.MaxHealth : 1;
             if (wellPlayer)
             {
                 current = wellPlayer.currentHP;
-                max = wellPlayer.maxHP;
+                max = wellPlayer.EffectiveMaxHP;
             }
             if (encounter)
             {
@@ -38,10 +40,10 @@ namespace SacredDrum.Gameplay
             if (current <= 0) return;
             Vector3 anchor = fitSprite && visual
                 ? new Vector3(transform.position.x, visual.bounds.max.y + .16f, transform.position.z)
-                : transform.position + Vector3.up * 1.2f;
+                : transform.position + Vector3.up * anchorHeight;
             Vector3 screen = Camera.main.WorldToScreenPoint(anchor);
             if (screen.z <= 0) return;
-            float width = encounter ? 64f : 44f;
+            float width = encounter ? 64f : barWidth;
             Rect back = new Rect(screen.x - width / 2f, Screen.height - screen.y - 6f, width, 6f);
             Color old = GUI.color;
             GUI.color = new Color(.08f, .06f, .08f);

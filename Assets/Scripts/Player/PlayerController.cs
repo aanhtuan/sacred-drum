@@ -14,6 +14,18 @@ namespace SacredDrum.Gameplay
 
         private Rigidbody2D body;
         private float stunnedUntil;
+        private float crabPushStart, crabPushDuration;
+        private Vector2 crabPush;
+
+        internal void ReactToCrab(Vector2 direction, float stun, bool launch, bool spin)
+        {
+            stunnedUntil = Time.time + stun;
+            crabPushStart = Time.time;
+            crabPushDuration = launch ? .32f : .12f;
+            crabPush = direction * (launch ? 7f : 4f);
+            body.linearVelocity = Vector2.zero;
+            GetComponent<MinhSpriteAnimation>()?.PlayCrabHit(stun, launch, spin, direction.x);
+        }
         private float speedMultiplier = 1f;
         private bool inputBlocked;
         public float WaterSpeed { get; set; } = 1f;
@@ -23,13 +35,35 @@ namespace SacredDrum.Gameplay
         public bool CanControl => !inputBlocked && !GameplayFlow.IsFrozen && Time.timeScale > 0f && Level1Manager.CanPlay && (health == null || !health.IsDead) && (stats == null || stats.currentHP > 0);
         private PlayerHealth health;
         private PlayerHealthAndScore stats;
+        private FieldInventory inventory;
 
         public void ClearMotion()
         {
-            stunnedUntil = 0;
+            stunnedUntil = crabPushDuration = 0;
             MoveInput = Vector2.zero;
             IsSprinting = IsCrouching = AttackPressed = InteractPressed = JumpPressed = false;
             StopMoving();
+        }
+
+        private float iceReadyAt;
+        internal void FreezeByWater()
+        {
+            if (Time.time < iceReadyAt) return;
+            iceReadyAt = Time.time + 4f;
+            crabPushDuration = 0;
+            StopFor(.65f);
+            StartCoroutine(Thaw());
+        }
+
+        private System.Collections.IEnumerator Thaw()
+        {
+            var visual = GetComponent<SpriteRenderer>();
+            if (!visual) yield break;
+            Color original = visual.color;
+            Color ice = new Color(.28f, .85f, 1f);
+            visual.color = ice;
+            yield return new WaitForSeconds(.65f);
+            if (visual && visual.color == ice) visual.color = original;
         }
 
         public void StopFor(float seconds)
@@ -74,6 +108,7 @@ namespace SacredDrum.Gameplay
             body = GetComponent<Rigidbody2D>();
             health = GetComponent<PlayerHealth>();
             stats = GetComponent<PlayerHealthAndScore>();
+            inventory = GetComponent<FieldInventory>();
             if (inputActions == null)
             {
                 Debug.LogError("PlayerController needs an Input Action Asset.", this);
@@ -86,6 +121,11 @@ namespace SacredDrum.Gameplay
             crouchAction = CloneAction("Crouch");
             sprintAction = CloneAction("Sprint");
             jumpAction = CloneAction("Jump");
+        }
+
+        private void Start()
+        {
+            if (!inventory) inventory = GetComponent<FieldInventory>();
         }
 
         private InputAction CloneAction(string actionName)
@@ -120,6 +160,11 @@ namespace SacredDrum.Gameplay
 
         private void Update()
         {
+            if (GameplayFlow.IsFrozen && IsStunned)
+            {
+                AttackPressed = InteractPressed = JumpPressed = false;
+                return;
+            }
             if (!CanControl) { ClearMotion(); return; }
             if (moveAction == null) return;
 
@@ -135,8 +180,15 @@ namespace SacredDrum.Gameplay
         private void FixedUpdate()
         {
             if (!CanControl) { StopMoving(); return; }
+            if (crabPushDuration > 0f)
+            {
+                float progress = (Time.time - crabPushStart) / crabPushDuration;
+                body.linearVelocity = crabPush * Mathf.Clamp01(1f - progress);
+                if (progress >= 1f) crabPushDuration = 0f;
+            }
             if (IsStunned) return;
             float speed = moveSpeed * WaterSpeed * speedMultiplier * PuddleSpeed;
+            if (inventory) speed *= inventory.MoveMultiplier;
             if (IsSprinting) speed *= sprintMultiplier;
             if (IsCrouching) speed *= crouchMultiplier;
             body.linearVelocity = MoveInput * speed + CurrentVelocity;

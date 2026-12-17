@@ -52,44 +52,47 @@ namespace SacredDrum.EditorTools
                 var key=UnityEngine.Object.FindAnyObjectByType<LevelKey>();
                 var tutorial=groups.Single(g=>g.name.StartsWith("01_"));
                 var patrol=tutorial.Members[0].GetComponent<ScarecrowPatrol>();
-                Check("saved scene has 4 groups and 2 key guards",groups.Length==4 && groups.Single(g=>g.name.StartsWith("03_")).Members.Length==2);
-                Check("HP and A/B period unchanged",player.MaxHealth==3 && cycle.period==90 && cycle.warningSeconds==5);
-                Check("key blocked before guard clear",!key.CanCollect);
+                Check("saved scene has 4 groups and 2 north-path scarecrows",groups.Length==4 && groups.Single(g=>g.name.StartsWith("03_")).Members.Length==2);
+                Check("100 HP and unchanged A/B period",player.MaxHealth==100 && cycle.period==90 && cycle.warningSeconds==5);
+                Check("key is carried by the living keykeeper",!key.CanCollect);
                 cycle.enabled=false;
                 foreach(var ai in UnityEngine.Object.FindObjectsByType<ScarecrowPatrol>()) { ai.enabled=false; ai.GetComponent<Rigidbody2D>().linearVelocity=Vector2.zero; }
                 Place(player,new Vector2(-10,-10.9f)); Place(patrol,new Vector2(-10,-10));
                 patrol.enabled=true;
                 float deadline=Time.realtimeSinceStartup+2;
                 while(!patrol.IsCommitted && Time.realtimeSinceStartup<deadline) await Wait(.01f);
-                Check("AI telegraphs before damage",patrol.IsCommitted && player.CurrentHealth==3);
+                Check("AI telegraphs before damage",patrol.IsCommitted && player.CurrentHealth==100);
                 int hp=player.CurrentHealth;
-                tutorial.Members[0].TakeDamage(1,Vector2.up);
+                tutorial.Members[0].TakeDamage(15,Vector2.up);
                 await Wait(.05f);
-                Check("staff damage does not cancel committed attack",patrol.IsCommitted && tutorial.Members[0].CurrentHealth==2);
+                Check("staff damage does not cancel committed attack",patrol.IsCommitted && tutorial.Members[0].CurrentHealth==60);
                 await Wait(.36f);
-                Check("committed attack still hits and exposes recovery",player.CurrentHealth==hp-1 && patrol.IsRecovering);
+                Check("committed attack still hits and exposes recovery",player.CurrentHealth==hp-14 && patrol.IsRecovering);
                 patrol.enabled=false;
                 tutorial.ResetAttempt();
-                Check("failed encounter restores health and collider",tutorial.State==EncounterState.NotStarted && tutorial.Members[0].CurrentHealth==3 && tutorial.Members[0].GetComponent<Collider2D>().enabled);
+                Check("failed encounter restores health and collider",tutorial.State==EncounterState.NotStarted && tutorial.Members[0].CurrentHealth==75 && tutorial.Members[0].GetComponent<Collider2D>().enabled);
                 Place(player,new Vector2(-10,-20));
                 tutorial.Members[0].TakeDamage(99,Vector2.right);
                 await Wait(.1f);
                 Check("clear persists and hit-stop releases",tutorial.State==EncounterState.Completed && Time.timeScale==1);
                 var guardGroup=groups.Single(g=>g.name.StartsWith("03_"));
                 guardGroup.Members[0].TakeDamage(99,Vector2.right); await Wait(.1f);
-                Check("one guard death does not unlock key",!key.CanCollect);
+                Check("one guard death does not drop the key",!key.CanCollect);
                 EncounterGroup.RetryFailed();
                 Check("only unfinished group resets",!guardGroup.Members[0].IsDead && tutorial.Members[0].IsDead && tutorial.State==EncounterState.Completed);
                 foreach(var member in guardGroup.Members) { member.TakeDamage(99,Vector2.right); await Wait(.1f); }
-                Check("key unlocks only after both guards",key.CanCollect);
+                Check("clearing the north-path scarecrows does not drop the key",!key.CanCollect);
+                UnityEngine.Object.FindAnyObjectByType<AshRatKeykeeper>().GetComponent<EnemyHealth>().TakeDamage(1000,Vector2.zero);
+                await Wait(.1f);
+                Check("key drops when the keykeeper dies",key.CanCollect);
                 Place(player,key.transform.position); await Wait(.15f);
-                Check("real key trigger picks up after guard clear",Level1Manager.Instance.HasKey && !key.gameObject.activeSelf);
+                Check("real key trigger picks up after boss defeat",Level1Manager.Instance.HasKey && !key.gameObject.activeSelf);
                 int before=Level1Manager.Instance.RetryCount;
                 for(int i=0;i<4;i++)
                 {
-                    await Wait(.85f); Place(player,new Vector2(-10,-20)); player.TakeDamage(99);
+                    await Wait(.85f); Place(player,new Vector2(-10,-20)); player.TakeDamage(1000);
                     await Wait(.8f);
-                    Check("retry "+(i+1)+" returns full HP",player.CurrentHealth==3 && Level1Manager.Instance.State==LevelState.Playing);
+                    Check("retry "+(i+1)+" returns full HP",player.CurrentHealth==100 && Level1Manager.Instance.State==LevelState.Playing);
                 }
                 Check("unlimited retries beyond old three-life limit",Level1Manager.Instance.RetryCount==before+4);
                 Check("completed group survives four deaths",tutorial.State==EncounterState.Completed && tutorial.Members[0].IsDead);
@@ -197,7 +200,7 @@ namespace SacredDrum.EditorTools
                     int before=Prop<int>(boss,"BossHealthRemaining");
                     Check("normal staff accepts hit",combat.TryAttack());
                     Check("normal staff cooldown blocks second input",!combat.TryAttack());
-                    await Wait(.24f);
+                    await Wait(.5f);
                     Check("core loses exactly one hit from normal staff overlap",Prop<int>(boss,"BossHealthRemaining")==before-1);
                     // Staff hit starts the next round; return to Intro so the next loop advances once.
                     if(round<2) { var phase=Get(boss,"phase"); Set(boss,"phase",Enum.Parse(phase.GetType(),"Intro")); Set(boss,"attacks",0); }

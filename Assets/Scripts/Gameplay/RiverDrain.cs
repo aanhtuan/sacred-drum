@@ -16,7 +16,10 @@ namespace SacredDrum.Gameplay
         [SerializeField, Min(.25f)] private float duration = 2.8f;
 
         private readonly List<Vector3Int> rows = new();
-        private List<Vector3Int> bridgeRows;
+        // Each entry is the left and right bank at a row boundary, north to south.
+        [SerializeField] private Vector2[] banks;
+        private int firstRow;
+        private int rowCount;
         private float progress;
         private float destination;
         private float initialVolume;
@@ -30,7 +33,11 @@ namespace SacredDrum.Gameplay
             foreach (var cell in water.cellBounds.allPositionsWithin)
                 if (water.HasTile(cell)) rows.Add(cell);
             rows.Sort((left, right) => right.y.CompareTo(left.y));
-            bridgeRows = rows.Count == 0 ? new List<Vector3Int>() : FindBridgeRows(rows[0].x);
+            if (rows.Count > 0)
+            {
+                firstRow = rows[0].y;
+                rowCount = firstRow - rows[^1].y + 1;
+            }
             initialVolume = riverAudio ? riverAudio.volume : 0f;
         }
 
@@ -54,42 +61,49 @@ namespace SacredDrum.Gameplay
         internal bool IsWetAt(Vector2 position)
         {
             if (rows.Count == 0 || progress >= 1f) return false;
-            var row = water.WorldToCell(position);
-            row.x = rows[0].x;
-            return water.HasTile(row) && water.GetColor(row).a > .35f;
+            var cell = water.WorldToCell(position);
+            if (!water.HasTile(cell) || water.GetColor(cell).a <= .35f) return false;
+            var edges = BanksAt(position.y);
+            return position.x >= edges.x && position.x <= edges.y;
+        }
+
+        private Vector2 BanksAt(float worldY)
+        {
+            float row = Mathf.Clamp(firstRow + 1 - worldY, 0, banks.Length - 1);
+            int index = Mathf.FloorToInt(row);
+            return Vector2.Lerp(banks[index], banks[Mathf.Min(index + 1, banks.Length - 1)], row - index);
+        }
+
+        internal float CenterAt(float worldY)
+        {
+            var edges = BanksAt(worldY);
+            return (edges.x + edges.y) * .5f;
         }
 
         private IEnumerator Drain()
         {
-            if (!riverbed.gameObject.activeSelf)
-            {
-                foreach (var cell in rows)
-                    water.SetTileFlags(cell, water.GetTileFlags(cell) & ~TileFlags.LockColor);
-                riverbed.gameObject.SetActive(true);
-                SetBankOpacity(rows, 0, rows.Count, 0);
-                SetBridgeOpacity(bridgeRows, float.PositiveInfinity);
-            }
-
+            riverbed.gameObject.SetActive(true);
             while (progress < destination)
             {
                 yield return null;
                 progress = Mathf.MoveTowards(progress, destination, Time.deltaTime / duration);
-                float head = progress * (rows.Count + 2);
-                for (int i = 0; i < rows.Count; i++)
+                float head = progress * (rowCount + 2);
+                foreach (var cell in rows)
                 {
-                    float exposed = Mathf.Clamp01((head - i) / 3f);
-                    float opacity = 1f - exposed;
-                    water.SetColor(rows[i], new Color(1f, 1f, 1f, opacity));
-                    SetBankOpacity(rows, i, i + 1, exposed);
+                    float exposed = Mathf.Clamp01((head - (firstRow - cell.y)) / 3f);
+                    water.SetColor(cell, new Color(1f, 1f, 1f, 1f - exposed));
                 }
-                SetBridgeOpacity(bridgeRows, GetFrontY(rows, head));
-                UpdateFoam(rows, head, Mathf.InverseLerp(0f, rows.Count, head));
+                if (retreatFoam)
+                {
+                    float y = firstRow + 1 - head;
+                    retreatFoam.transform.position = new Vector3(CenterAt(y), y, 0);
+                    retreatFoam.enabled = water.HasTile(water.WorldToCell(retreatFoam.transform.position));
+                }
                 if (riverAudio) riverAudio.volume = initialVolume * (1f - progress * .8f);
             }
             if (retreatFoam) retreatFoam.enabled = false;
             routine = null;
             if (progress < 1f) yield break;
-            SetBridgeOpacity(bridgeRows, float.NegativeInfinity);
             if (riverAudio) riverAudio.Stop();
             InvokeCompletion();
         }
@@ -100,57 +114,6 @@ namespace SacredDrum.Gameplay
             var callback = completed;
             completed = null;
             callback?.Invoke();
-        }
-
-        private List<Vector3Int> FindBridgeRows(int channelX)
-        {
-            var bridges = new List<Vector3Int>();
-            foreach (var cell in riverbed.cellBounds.allPositionsWithin)
-            {
-                if (cell.x == channelX && riverbed.HasTile(cell) && !water.HasTile(cell)) bridges.Add(cell);
-            }
-            return bridges;
-        }
-
-        private void SetBridgeOpacity(List<Vector3Int> bridgeRows, float headY)
-        {
-            foreach (var cell in bridgeRows)
-            {
-                float alpha = Mathf.Clamp01((cell.y - headY + .35f) / .85f);
-                var tint = new Color(1f, 1f, 1f, alpha);
-                riverbed.SetColor(cell + Vector3Int.left, tint);
-                riverbed.SetColor(cell, tint);
-                riverbed.SetColor(cell + Vector3Int.right, tint);
-            }
-        }
-
-        private static float GetFrontY(List<Vector3Int> rows, float head)
-        {
-            int index = Mathf.Clamp(Mathf.FloorToInt(head), 0, rows.Count - 1);
-            int next = Mathf.Min(index + 1, rows.Count - 1);
-            return Mathf.Lerp(rows[index].y, rows[next].y, head - index);
-        }
-
-        private void SetBankOpacity(List<Vector3Int> rows, int start, int end, float alpha)
-        {
-            var tint = new Color(1f, 1f, 1f, alpha);
-            for (int i = start; i < end; i++)
-            {
-                var cell = rows[i];
-                riverbed.SetColor(cell + Vector3Int.left, tint);
-                riverbed.SetColor(cell + Vector3Int.right, tint);
-            }
-        }
-
-        private void UpdateFoam(List<Vector3Int> rows, float head, float progress)
-        {
-            if (!retreatFoam) return;
-            int index = Mathf.Clamp(Mathf.FloorToInt(head), 0, rows.Count - 1);
-            int next = Mathf.Min(index + 1, rows.Count - 1);
-            bool waterIsContinuous = rows[index].y - rows[next].y <= 1;
-            retreatFoam.enabled = waterIsContinuous && progress > .018f && progress < .97f;
-            retreatFoam.transform.position = Vector3.Lerp(water.GetCellCenterWorld(rows[index]),
-                water.GetCellCenterWorld(rows[next]), head - index);
         }
     }
 }

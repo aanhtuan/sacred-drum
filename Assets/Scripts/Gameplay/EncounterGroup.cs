@@ -21,9 +21,11 @@ namespace SacredDrum.Gameplay
             homes = new Vector3[members.Length];
             for (int i = 0; i < members.Length; i++)
             {
-                homes[i] = members[i].transform.position;
-                members[i].Group = this;
-                members[i].Died += OnMemberDied;
+                var member = members[i];
+                if (!member) continue;
+                homes[i] = member.transform.position;
+                member.Group = this;
+                member.Died += OnMemberDied;
             }
         }
         private void OnDestroy() { foreach (var member in members) if (member) member.Died -= OnMemberDied; }
@@ -43,6 +45,7 @@ namespace SacredDrum.Gameplay
         }
         private void OnMemberDied()
         {
+            if (State == EncounterState.Completed) return;
             foreach (var member in members) if (member && !member.IsDead) return;
             State = EncounterState.Completed;
             if (Level1Manager.Instance)
@@ -55,7 +58,14 @@ namespace SacredDrum.Gameplay
         public void ResetAttempt()
         {
             if (State != EncounterState.Active) return;
-            for (int i = 0; i < members.Length; i++) if (members[i]) members[i].ResetForRetry(homes[i]);
+            for (int i = 0; i < members.Length; i++)
+            {
+                var member = members[i];
+                if (!member) continue;
+                if (member.IsDead && member.TryGetComponent<WaterSpiritGuard>(out var guard) && guard.CanRespawn)
+                    continue;
+                member.ResetForRetry(homes[i]);
+            }
             State = EncounterState.NotStarted;
         }
         public static Vector2? RetryFailed()

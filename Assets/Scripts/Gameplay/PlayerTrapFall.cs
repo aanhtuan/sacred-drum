@@ -7,6 +7,7 @@ namespace SacredDrum.Gameplay
     public sealed class PlayerTrapFall : MonoBehaviour
     {
         private const float DropTime = .43f;
+        private const int FieldTrapDamage = 20;
         private PlayerController player;
         private Rigidbody2D body;
         private Collider2D feet;
@@ -85,14 +86,21 @@ namespace SacredDrum.Gameplay
         {
             if (target.TryGetComponent<PlayerHealth>(out var health))
             {
-                int before = health.CurrentHealth;
-                health.TakeDamage(1, recoil);
-                return health.CurrentHealth < before;
+                float before = health.HealthRemaining;
+                health.TakeDamage(FieldTrapDamage, recoil);
+                return health.HealthRemaining < before;
             }
             if (!target.TryGetComponent<PlayerHealthAndScore>(out var stats)) return false;
             int previous = stats.currentHP;
             stats.TakeDamage(wellDamage, recoil, 2.4f);
             return stats.currentHP < previous;
+        }
+
+        internal static void HitFieldHazard(PlayerController target, int damage, Vector2 recoil)
+        {
+            if (!target || !target.CanControl) return;
+            if (target.TryGetComponent<PlayerHealth>(out var health)) health.TakeDamage(damage, recoil);
+            else target.GetComponent<PlayerHealthAndScore>()?.TakeDamage(damage, recoil, 2.4f);
         }
 
         internal static bool TryKill(PlayerController target)

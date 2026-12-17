@@ -209,7 +209,12 @@ namespace SacredDrum.EditorTools
                 body.interpolation = RigidbodyInterpolation2D.Interpolate;
                 body.constraints = RigidbodyConstraints2D.FreezeRotation;
                 body.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
-                if (enemy.GetComponent<EnemyHealth>() == null) enemy.AddComponent<EnemyHealth>();
+                var health = enemy.GetComponent<EnemyHealth>();
+                if (!health) health = enemy.AddComponent<EnemyHealth>();
+                var healthData = new SerializedObject(health);
+                healthData.FindProperty("maxHealth").intValue = ScarecrowPatrol.FieldMaxHealth;
+                healthData.FindProperty("armor").intValue = 0;
+                healthData.ApplyModifiedPropertiesWithoutUndo();
                 if (enemy.GetComponent<ScarecrowPatrol>() == null) enemy.AddComponent<ScarecrowPatrol>();
                 if (enemy.GetComponent<HealthBarWorld>() == null) enemy.AddComponent<HealthBarWorld>();
             }

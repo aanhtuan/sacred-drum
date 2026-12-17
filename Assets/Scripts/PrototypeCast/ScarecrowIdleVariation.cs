@@ -11,6 +11,16 @@ namespace SacredDrum.Gameplay
         private Animator animator;
         private float returnToIdleAt;
         public string CurrentState { get; private set; }
+        public float CurrentClipDuration
+        {
+            get
+            {
+                if (!animator || !animator.runtimeAnimatorController) return 0f;
+                foreach (var clip in animator.runtimeAnimatorController.animationClips)
+                    if (clip.name == CurrentState) return clip.length / Mathf.Max(.01f, animator.speed);
+                return 0f;
+            }
+        }
 
         private void Start()
         {
@@ -31,6 +41,8 @@ namespace SacredDrum.Gameplay
             facing = direction;
             PlayVisual(action, 0);
         }
+
+        public void PreviewReaction(string action) => PlayVisual(action, 0f);
 
         private void PlayVisual(string action, float phase)
         {

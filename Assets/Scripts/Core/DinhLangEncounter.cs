@@ -54,6 +54,7 @@ namespace SacredDrum.Gameplay
         [SerializeField] private AudioClip drumSound;
         [SerializeField] private PedestalQuizUI levelQuiz;
         [SerializeField] private GiengLangPuzzleUnlock levelPuzzle;
+        [SerializeField] private bool startInCourtyard;
 
         private static readonly Color SlamWarning = new(1f, 0.22f, 0.21f, 0.86f);
         private static readonly Color WaveWarning = new(0.32f, 0.73f, 1f, 0.67f);
@@ -77,6 +78,8 @@ namespace SacredDrum.Gameplay
         private float messageTime;
         private int attacks;
         private int hits;
+        private const int SegmentHP = 75;
+        private float segmentDamage;
         private int fallbackHealth = MaxHealth;
         private bool waveHit;
         private bool secondWave;
@@ -100,6 +103,19 @@ namespace SacredDrum.Gameplay
             sound = GetComponent<AudioSource>();
             interactAction = inputActions.FindAction("Player/Interact", true).Clone();
             ClearAttackVisuals();
+        }
+
+        private void Start()
+        {
+            if (startInCourtyard)
+            {
+                if (!DrumFragments.HasBoth)
+                {
+                    DrumFragments.Record(DrumFragmentId.CanhDong);
+                    DrumFragments.Record(DrumFragmentId.GiengLang);
+                }
+                EnterCourtyard();
+            }
         }
 
         private void OnEnable()
@@ -160,21 +176,22 @@ namespace SacredDrum.Gameplay
             }
         }
 
-        private bool IsNear(Transform marker) => Vector2.Distance(Feet, marker.position) <= InteractionRange;
+        private bool IsNear(Transform marker) => marker && Vector2.Distance(Feet, marker.position) <= InteractionRange;
 
         private void EnterCourtyard()
         {
             messageTime = 0f;
             if (playerStats && playerStats.hpText) playerStats.hpText.enabled = false;
             view.backgroundColor = new Color(0.035f, 0.055f, 0.08f);
-            ResetAtCheckpoint();
+            ResetAtCheckpoint(false);
         }
 
-        private void ResetAtCheckpoint()
+        private void ResetAtCheckpoint(bool respawn = true)
         {
             SetPhase(Phase.Checkpoint);
             fallbackHealth = MaxHealth;
-            if (playerStats) playerStats.RestoreHealth(.45f);
+            if (playerStats && respawn) playerStats.RestoreHealth(.45f);
+            segmentDamage = 0;
             attacks = 0;
             hits = 0;
             secondWave = pendingSecondWave = false;
@@ -228,6 +245,7 @@ namespace SacredDrum.Gameplay
                 guards[i] = guard;
                 guard.name = template.name;
                 guard.gameObject.SetActive(true);
+                guard.SetSpiritHealth(ScarecrowPatrol.FieldMaxHealth);
             }
         }
 
@@ -436,7 +454,7 @@ namespace SacredDrum.Gameplay
             if (playerStats)
             {
                 int before = Health;
-                playerStats.TakeDamage(damage);
+                playerStats.TakeDamage(damage, water: true);
                 if (InCombat && Health < before) Notify("Trúng đòn!");
                 return;
             }
@@ -475,11 +493,14 @@ namespace SacredDrum.Gameplay
         }
 
         // Only called by the normal staff overlap after its windup, wall check and cooldown.
-        public bool ReceiveStaffHit()
+        public bool ReceiveStaffHit(float damage)
         {
             if (phase != Phase.Exposed || GameplayFlow.IsReading || !player.CanControl) return false;
             CombatFeedback.Impact(false);
             HitEffect.Create(weakPoint.position, new Color(1f, .85f, .35f), true);
+            segmentDamage += damage;
+            if (segmentDamage < SegmentHP) return true;
+            segmentDamage = 0;
             hits++;
             if (hits < HitsToWin)
             {
@@ -577,8 +598,9 @@ namespace SacredDrum.Gameplay
         internal bool IsWeakPointExposed => phase == Phase.Exposed;
         internal bool IsDefeated => phase == Phase.Defeated;
         internal bool IsBossActive => InCombat;
-        internal const int BossHealthMax = HitsToWin;
-        internal int BossHealthRemaining => HitsToWin - hits;
+        internal const int BossHealthMax = HitsToWin * SegmentHP;
+        internal int BossHealthRemaining => (HitsToWin - hits) * SegmentHP - Mathf.FloorToInt(segmentDamage);
+        internal float SegmentRemaining => SegmentHP - segmentDamage;
         internal int Health => playerStats ? playerStats.currentHP : fallbackHealth;
 
 #if UNITY_EDITOR

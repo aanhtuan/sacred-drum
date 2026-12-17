@@ -10,6 +10,8 @@ namespace SacredDrum.Gameplay
         [Header("Định danh bệ đá")]
         [Min(1)] public int pedestalIndex = 1;
         public string pedestalTitle = "Bệ Đá Mạch Nước";
+        public WellSealId requiredSeal = WellSealId.None;
+        [TextArea(1, 2)] public string lockedHint = "";
 
         [Header("Nội dung câu đố")]
         [TextArea(2, 4)] public string questionText = "Không chân mà chạy quanh làng, nuôi cây tươi tốt, giữ làn nước trong. Đố là gì?";
@@ -68,28 +70,42 @@ namespace SacredDrum.Gameplay
             if (IsSolved || playerTransform == null || GameplayFlow.IsFrozen || !playerTransform.GetComponent<PlayerController>().CanControl) return;
             if (quizUI != null && quizUI.IsOpen) return;
 
-            var clues = FindAnyObjectByType<WellClues>();
-            if (clues && Vector2.Distance(playerTransform.position, clues.transform.position) <= 1.65f) return;
-            bool pressedE = Keyboard.current != null && Keyboard.current[interactKey].wasPressedThisFrame;
-            if (!pressedE) return;
-
-            if (Vector2.Distance(playerTransform.position, transform.position) <= interactRadius)
+            if (requiredSeal == WellSealId.None)
             {
-                if (quizUI != null)
+                var clues = FindAnyObjectByType<WellClues>();
+                if (clues && Vector2.Distance(playerTransform.position, clues.transform.position) <= 1.65f) return;
+            }
+            bool pressedE = Keyboard.current != null && Keyboard.current[interactKey].wasPressedThisFrame;
+            if (pressedE && Vector2.Distance(playerTransform.position, transform.position) <= interactRadius)
+                Interact();
+        }
+
+        private void Interact()
+        {
+            if (requiredSeal != WellSealId.None)
+            {
+                var registry = VillageSealRegistry.Instance ?? FindAnyObjectByType<VillageSealRegistry>();
+                if (registry && registry.HasSeal(requiredSeal))
                 {
-                    quizUI.OpenQuiz(this);
+                    CompletePedestal(registry);
                 }
                 else
                 {
-                    Debug.LogError("PedestalQuizUI is missing; cannot open puzzle.", this);
+                    string hint = $"Săn Thủy Ảnh khắp làng để tìm {VillageSealRegistry.SealDisplayName(requiredSeal)}.";
+                    FindAnyObjectByType<GiengLangAdventure>()?.ShowExternalNotice(hint, 4.5f);
+                    HitEffect.Create(transform.position + Vector3.up * .4f, new Color(.5f, .75f, .95f), false);
                 }
+                return;
             }
+
+            if (quizUI != null) quizUI.OpenQuiz(this);
+            else Debug.LogError("PedestalQuizUI is missing; cannot open puzzle.", this);
         }
 
         public bool SubmitAnswer(int chosenIndex)
         {
             if (IsSolved) return true;
-            if (NeedsReview || chosenIndex < 0 || chosenIndex > 2) return false;
+            if (requiredSeal != WellSealId.None || NeedsReview || chosenIndex < 0 || chosenIndex > 2) return false;
 
             if (chosenIndex == correctOptionIndex)
             {
@@ -116,9 +132,15 @@ namespace SacredDrum.Gameplay
 
         public void SolvePedestal()
         {
+            if (requiredSeal == WellSealId.None) CompletePedestal(null);
+        }
+
+        private void CompletePedestal(VillageSealRegistry registry)
+        {
             if (IsSolved) return;
             IsSolved = true;
             ApplyVisual(true);
+            if (registry) registry.MarkPlaced(requiredSeal);
 
             if (sfxSource != null && correctClip != null)
             {

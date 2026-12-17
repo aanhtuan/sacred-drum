@@ -50,9 +50,15 @@ namespace SacredDrum.EditorTools
                 var movement = player.GetComponent<PlayerController>();
                 var combat = player.GetComponent<PlayerCombat>();
                 var body = player.GetComponent<Rigidbody2D>();
-                var enemies = UnityEngine.Object.FindObjectsByType<EnemyHealth>();
+                var enemies = UnityEngine.Object.FindObjectsByType<ScarecrowPatrol>()
+                    .Select(ai => ai.GetComponent<EnemyHealth>()).ToArray();
 
                 foreach (var ai in UnityEngine.Object.FindObjectsByType<ScarecrowPatrol>()) ai.enabled = false;
+                foreach (var rat in UnityEngine.Object.FindObjectsByType<FieldForager>())
+                {
+                    rat.enabled = false;
+                    rat.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
+                }
                 foreach (var e in enemies) e.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
                 player.Respawn();
                 Place(body, new Vector2(-10, -10));
@@ -60,14 +66,24 @@ namespace SacredDrum.EditorTools
                 var enemy = UnityEngine.Object.Instantiate(enemies[0], body.position + Vector2.down * .9f, Quaternion.identity);
                 var second = UnityEngine.Object.Instantiate(enemies[1], body.position + Vector2.up * 5, Quaternion.identity);
                 var attacker = UnityEngine.Object.Instantiate(enemies[2], body.position + Vector2.up * 10, Quaternion.identity);
-                // The controller starts facing down and the scene has open ground here.
-                Vector2 origin = body.position;
+                // Use the same open field cell as the farm rat fixture, and face the target with input.
+                Vector2 origin = new Vector2(4.5f, -31.42f);
+                Place(body, origin);
+                UnityEngine.InputSystem.InputSystem.QueueStateEvent(UnityEngine.InputSystem.Keyboard.current,
+                    new UnityEngine.InputSystem.LowLevel.KeyboardState(UnityEngine.InputSystem.Key.W));
+                await Wait(.08f);
+                UnityEngine.InputSystem.InputSystem.QueueStateEvent(UnityEngine.InputSystem.Keyboard.current,
+                    new UnityEngine.InputSystem.LowLevel.KeyboardState());
+                await Wait(.07f);
+                Place(body, origin);
                 Vector2 direction = movement.LastFacingDirection;
                 Place(enemy.GetComponent<Rigidbody2D>(), origin + direction * .9f);
                 int before = enemy.CurrentHealth;
                 Check("staff accepted", combat.TryAttack());
-                await Wait(.38f);
-                Check("staff removes exactly one health", enemy.CurrentHealth == before - 1);
+                await Wait(.2f);
+                Check("windup does not deal damage", enemy.CurrentHealth == before);
+                await Wait(.32f);
+                Check("staff removes 15 HP", enemy.CurrentHealth == before - 15);
                 Check("straw fragments spawned", UnityEngine.Object.FindObjectsByType<HitEffect>().Length > 0);
                 Check("Minh uses staff animation", player.GetComponent<MinhSpriteAnimation>().CurrentState == "StaffAttack");
                 Check("enemy knocked back", Vector2.Distance(enemy.transform.position, origin + direction * .9f) > .1f);
@@ -75,9 +91,11 @@ namespace SacredDrum.EditorTools
                 Place(enemy.GetComponent<Rigidbody2D>(), origin - direction * 2);
                 before = enemy.CurrentHealth;
                 combat.TryAttack();
-                await Wait(0.26f);
+                await Wait(0.5f);
                 Check("staff misses enemy behind player", enemy.CurrentHealth == before);
 
+                origin = new Vector2(-10, -10);
+                Place(body, origin);
                 await Wait(0.85f);
                 // The real trigger callback must apply damage on contact.
                 var trap = UnityEngine.Object.FindObjectsByType<HazardTrap>().First(t => t.name == "SawTrap");
@@ -85,9 +103,9 @@ namespace SacredDrum.EditorTools
                 await Wait(0.85f);
                 Place(body, (Vector2)trap.transform.position + Vector2.right * .15f);
                 await Wait(0.16f);
-                Check("saw trigger damages player", player.CurrentHealth == player.MaxHealth - 1);
+                Check("saw trigger damages player", player.CurrentHealth == player.MaxHealth - 20);
                 int hp = player.CurrentHealth;
-                player.TakeDamage(1, Vector2.right);
+                player.TakeDamage(15, Vector2.right);
                 Check("invulnerability rejects immediate second hit", player.CurrentHealth == hp);
 
                 Place(body, origin);
@@ -101,7 +119,7 @@ namespace SacredDrum.EditorTools
                     int beforeTrap = player.CurrentHealth;
                     while (!trigger.enabled) await Wait(.02f);
                     await Wait(.1f);
-                    Check(trapName + " activates and damages on contact", player.CurrentHealth == beforeTrap - 1);
+                    Check(trapName + " activates and damages on contact", player.CurrentHealth == beforeTrap - 15);
                     Place(body, origin);
                     player.Respawn();
                     Place(body, origin);
@@ -160,12 +178,12 @@ namespace SacredDrum.EditorTools
                 }
                 Check("claw has a visible attack animation before damage", sawWindup && player.CurrentHealth == healthBeforeClaw);
                 await Wait(0.55f);
-                Check("AI claw causes one damage", player.CurrentHealth == healthBeforeClaw - 1);
+                Check("AI claw causes 14 damage", player.CurrentHealth == healthBeforeClaw - 14);
                 aiAttack.enabled = false;
                 attacker.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
                 Place(body, origin);
                 await Wait(0.9f);
-                player.TakeDamage(1, Vector2.right);
+                player.TakeDamage(15, Vector2.right);
                 await Wait(0.07f);
                 Check("knockback survives FixedUpdate", body.linearVelocity.x > .1f);
                 await Wait(0.9f);
@@ -175,16 +193,27 @@ namespace SacredDrum.EditorTools
                 Place(second.GetComponent<Rigidbody2D>(), origin + new Vector2(.15f, 1.5f));
                 await Wait(0.35f);
                 Check("enemy colliders separate instead of overlapping", Physics2D.Distance(enemy.GetComponent<Collider2D>(), second.GetComponent<Collider2D>()).distance > -.02f);
-                enemy.TakeDamage(99, Vector2.right);
+                enemy.TakeDamage(enemy.MaxHealth, Vector2.right);
                 Check("zero health disables enemy collision", enemy.IsDead && !enemy.GetComponent<Collider2D>().enabled);
-                await Wait(1.3f);
+                float deathClipDuration = enemy.GetComponent<ScarecrowIdleVariation>().CurrentClipDuration;
+                await Wait(Mathf.Max(.2f, deathClipDuration) + .15f);
                 Check("dead enemy removed after animation", enemy == null);
                 player.Respawn();
                 await Wait(0.9f);
                 Place(body, origin);
-                player.TakeDamage(99, Vector2.right);
+                player.TakeDamage(player.MaxHealth, Vector2.right);
                 await Wait(0.85f);
-                Check("player death respawns with full health", player.CurrentHealth == player.MaxHealth);
+                Check("player death respawns with full health", player.CurrentHealth == 100);
+
+                // The concealed pit bypasses the still-active respawn immunity.
+                var pit = UnityEngine.Object.FindObjectsByType<FieldFlipPit>().First();
+                var pitData = new SerializedObject(pit);
+                Vector2 across = pitData.FindProperty("eastWestTravel").boolValue ? Vector2.up : Vector2.right;
+                float side = pitData.FindProperty("startOnUpperSide").boolValue ? 1f : -1f;
+                Vector2 feetOffset = (Vector2)player.GetComponent<Collider2D>().bounds.center - body.position;
+                Place(body, (Vector2)pit.transform.position + across * (.15f * side) - feetOffset);
+                await Wait(.07f);
+                Check("fatal pit defeats Minh immediately despite respawn immunity", player.IsDead);
             }
             catch (Exception error) { results.Add("FAIL exception " + error); }
             finally
