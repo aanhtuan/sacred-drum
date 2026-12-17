@@ -1,0 +1,6552 @@
+fileFormatVersion: 2
+guid: 9ae77ebe3948788b0a5c5fd28ae0a124
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7615730697611329647
+    second: MinhCloth_0
+  - first:
+      213: 8659296093112208083
+    second: MinhCloth_1
+  - first:
+      213: 1566785835365117129
+    second: MinhCloth_2
+  - first:
+      213: -3505174299422791141
+    second: MinhCloth_3
+  - first:
+      213: -5228893445295694115
+    second: MinhCloth_4
+  - first:
+      213: -8995636393100110969
+    second: MinhCloth_5
+  - first:
+      213: -8297146647097370221
+    second: MinhCloth_6
+  - first:
+      213: 4993828880197544627
+    second: MinhCloth_7
+  - first:
+      213: 2974861490326487883
+    second: MinhCloth_8
+  - first:
+      213: 8607054009175450759
+    second: MinhCloth_9
+  - first:
+      213: 1696468560395688298
+    second: MinhCloth_10
+  - first:
+      213: 4837166603724939054
+    second: MinhCloth_11
+  - first:
+      213: -7816095148380926132
+    second: MinhCloth_12
+  - first:
+      213: 2448692562587662194
+    second: MinhCloth_13
+  - first:
+      213: -7323175840618351330
+    second: MinhCloth_14
+  - first:
+      213: -6938381783587339282
+    second: MinhCloth_15
+  - first:
+      213: -9185663250697187786
+    second: MinhCloth_16
+  - first:
+      213: -8433930080050602081
+    second: MinhCloth_17
+  - first:
+      213: -1207894042497839442
+    second: MinhCloth_18
+  - first:
+      213: 7740301666372418164
+    second: MinhCloth_19
+  - first:
+      213: 1149699257833759702
+    second: MinhCloth_20
+  - first:
+      213: 7426499630660996054
+    second: MinhCloth_21
+  - first:
+      213: 8608885384031610381
+    second: MinhCloth_22
+  - first:
+      213: 3161805687174577103
+    second: MinhCloth_23
+  - first:
+      213: -4773426137904993907
+    second: MinhCloth_24
+  - first:
+      213: -6482059692512369414
+    second: MinhCloth_25
+  - first:
+      213: 948550177480133061
+    second: MinhCloth_26
+  - first:
+      213: -7760444383075453306
+    second: MinhCloth_27
+  - first:
+      213: -3118049430442371274
+    second: MinhCloth_28
+  - first:
+      213: 7620542911870059248
+    second: MinhCloth_29
+  - first:
+      213: -4785443742282650345
+    second: MinhCloth_30
+  - first:
+      213: -8556020589800625119
+    second: MinhCloth_31
+  - first:
+      213: 5917196126380669552
+    second: MinhCloth_32
+  - first:
+      213: -6016319031631777839
+    second: MinhCloth_33
+  - first:
+      213: 3226236501506203454
+    second: MinhCloth_34
+  - first:
+      213: 3253117440841598712
+    second: MinhCloth_35
+  - first:
+      213: 8824855073979929348
+    second: MinhCloth_36
+  - first:
+      213: 4711699603220598128
+    second: MinhCloth_37
+  - first:
+      213: 1110753339006317680
+    second: MinhCloth_38
+  - first:
+      213: 2682043540839279390
+    second: MinhCloth_39
+  - first:
+      213: -5226861895692148334
+    second: MinhCloth_40
+  - first:
+      213: -1988936700331340884
+    second: MinhCloth_41
+  - first:
+      213: -1596710074381066962
+    second: MinhCloth_42
+  - first:
+      213: -9115083699327468966
+    second: MinhCloth_43
+  - first:
+      213: 2962536620295113279
+    second: MinhCloth_44
+  - first:
+      213: -5894482897437855550
+    second: MinhCloth_45
+  - first:
+      213: 6685602642275773464
+    second: MinhCloth_46
+  - first:
+      213: -4463993856195199462
+    second: MinhCloth_47
+  - first:
+      213: 8481724005548108470
+    second: MinhCloth_48
+  - first:
+      213: -7861236823706976437
+    second: MinhCloth_49
+  - first:
+      213: -34515946102073052
+    second: MinhCloth_50
+  - first:
+      213: -187561663098654845
+    second: MinhCloth_51
+  - first:
+      213: -6518160898504919250
+    second: MinhCloth_52
+  - first:
+      213: -2578983077559352288
+    second: MinhCloth_53
+  - first:
+      213: -5672599949992661256
+    second: MinhCloth_54
+  - first:
+      213: 355004805010830858
+    second: MinhCloth_55
+  - first:
+      213: -6884136240117682059
+    second: MinhCloth_56
+  - first:
+      213: 4613604781337480552
+    second: MinhCloth_57
+  - first:
+      213: -7307025363651964093
+    second: MinhCloth_58
+  - first:
+      213: 4550004705877633059
+    second: MinhCloth_59
+  - first:
+      213: 8219405370932554714
+    second: MinhCloth_60
+  - first:
+      213: 5622149068194633128
+    second: MinhCloth_61
+  - first:
+      213: -6103265940181909090
+    second: MinhCloth_62
+  - first:
+      213: -9073216061589150120
+    second: MinhCloth_63
+  - first:
+      213: -6673844404223179758
+    second: MinhCloth_64
+  - first:
+      213: -2371851688907335765
+    second: MinhCloth_65
+  - first:
+      213: 9142965670793788021
+    second: MinhCloth_66
+  - first:
+      213: 1565753448836261342
+    second: MinhCloth_67
+  - first:
+      213: 9153274306790041379
+    second: MinhCloth_68
+  - first:
+      213: -2578463421947567800
+    second: MinhCloth_69
+  - first:
+      213: -8174856133162199183
+    second: MinhCloth_70
+  - first:
+      213: -4024718227065804331
+    second: MinhCloth_71
+  - first:
+      213: -8022169952246373280
+    second: MinhCloth_72
+  - first:
+      213: 7042348671840324032
+    second: MinhCloth_73
+  - first:
+      213: 1515860223704669004
+    second: MinhCloth_74
+  - first:
+      213: -3242854077869309993
+    second: MinhCloth_75
+  - first:
+      213: 7822458795919138313
+    second: MinhCloth_76
+  - first:
+      213: -775920522151929035
+    second: MinhCloth_77
+  - first:
+      213: 456541514791468031
+    second: MinhCloth_78
+  - first:
+      213: -6528515997954346242
+    second: MinhCloth_79
+  - first:
+      213: -7335526387208670454
+    second: MinhCloth_80
+  - first:
+      213: -8242410056460426507
+    second: MinhCloth_81
+  - first:
+      213: -6928127404841573707
+    second: MinhCloth_82
+  - first:
+      213: 8103040782372993991
+    second: MinhCloth_83
+  - first:
+      213: -9109611779221103346
+    second: MinhCloth_84
+  - first:
+      213: -6089851400928402062
+    second: MinhCloth_85
+  - first:
+      213: 2169017925753562306
+    second: MinhCloth_86
+  - first:
+      213: -6862038171195974861
+    second: MinhCloth_87
+  - first:
+      213: 2673985172769892698
+    second: MinhCloth_88
+  - first:
+      213: 1302705101428079676
+    second: MinhCloth_89
+  - first:
+      213: -7542896394250466404
+    second: MinhCloth_90
+  - first:
+      213: -1205730262060663903
+    second: MinhCloth_91
+  - first:
+      213: -2037402694801262231
+    second: MinhCloth_92
+  - first:
+      213: 3569649801252783925
+    second: MinhCloth_93
+  - first:
+      213: -7495958526539035380
+    second: MinhCloth_94
+  - first:
+      213: 5335490683983786322
+    second: MinhCloth_95
+  - first:
+      213: 1857565131735458151
+    second: MinhCloth_96
+  - first:
+      213: 7779469474482235291
+    second: MinhCloth_97
+  - first:
+      213: -6562989871506841947
+    second: MinhCloth_98
+  - first:
+      213: -898683459211173639
+    second: MinhCloth_99
+  - first:
+      213: -516490807381564521
+    second: MinhCloth_100
+  - first:
+      213: -4379238161195274470
+    second: MinhCloth_101
+  - first:
+      213: -7612600800980904336
+    second: MinhCloth_102
+  - first:
+      213: -4754246593823712039
+    second: MinhCloth_103
+  - first:
+      213: -4050315716494068170
+    second: MinhCloth_104
+  - first:
+      213: 479774659014528683
+    second: MinhCloth_105
+  - first:
+      213: -8075475514254887652
+    second: MinhCloth_106
+  - first:
+      213: -99804987137533140
+    second: MinhCloth_107
+  - first:
+      213: 8129029431129862441
+    second: MinhCloth_108
+  - first:
+      213: -4506952439580904068
+    second: MinhCloth_109
+  - first:
+      213: 4946830767611846468
+    second: MinhCloth_110
+  - first:
+      213: -2443660672164353395
+    second: MinhCloth_111
+  - first:
+      213: -7476283991118483080
+    second: MinhCloth_112
+  - first:
+      213: 4068548806811951214
+    second: MinhCloth_113
+  - first:
+      213: 4543364440124820143
+    second: MinhCloth_114
+  - first:
+      213: 7928683518645549372
+    second: MinhCloth_115
+  - first:
+      213: 5466299159770375504
+    second: MinhCloth_116
+  - first:
+      213: 8129859678365850063
+    second: MinhCloth_117
+  - first:
+      213: -1251835974080523723
+    second: MinhCloth_118
+  - first:
+      213: 5949644958756626172
+    second: MinhCloth_119
+  - first:
+      213: 8068358080889870060
+    second: MinhCloth_120
+  - first:
+      213: -1160068222165406565
+    second: MinhCloth_121
+  - first:
+      213: -1407070932157412273
+    second: MinhCloth_122
+  - first:
+      213: 9131202477985341819
+    second: MinhCloth_123
+  - first:
+      213: 6241340601393914757
+    second: MinhCloth_124
+  - first:
+      213: 8592588244768452266
+    second: MinhCloth_125
+  - first:
+      213: -3898196460705931810
+    second: MinhCloth_126
+  - first:
+      213: -892667274320461243
+    second: MinhCloth_127
+  - first:
+      213: -8523465485442251404
+    second: MinhCloth_128
+  - first:
+      213: 3393168421085834210
+    second: MinhCloth_129
+  - first:
+      213: -890401314263511929
+    second: MinhCloth_130
+  - first:
+      213: -197446605925992609
+    second: MinhCloth_131
+  - first:
+      213: -5870552317447637799
+    second: MinhCloth_132
+  - first:
+      213: 5602798441941104003
+    second: MinhCloth_133
+  - first:
+      213: 6569261026161993988
+    second: MinhCloth_134
+  - first:
+      213: -98780794745267107
+    second: MinhCloth_135
+  - first:
+      213: 2235522746079832295
+    second: MinhCloth_136
+  - first:
+      213: -4893185351260658569
+    second: MinhCloth_137
+  - first:
+      213: 4614032341516368576
+    second: MinhCloth_138
+  - first:
+      213: -1617826607852082126
+    second: MinhCloth_139
+  - first:
+      213: 1154346410413826624
+    second: MinhCloth_140
+  - first:
+      213: 7774849412792318763
+    second: MinhCloth_141
+  - first:
+      213: 2741753592395204741
+    second: MinhCloth_142
+  - first:
+      213: -6300394959736145009
+    second: MinhCloth_143
+  - first:
+      213: 8344827409210667666
+    second: MinhCloth_144
+  - first:
+      213: -2459150718377292398
+    second: MinhCloth_145
+  - first:
+      213: -3130220874328492744
+    second: MinhCloth_146
+  - first:
+      213: -3084335279116210444
+    second: MinhCloth_147
+  - first:
+      213: 8670075223736143032
+    second: MinhCloth_148
+  - first:
+      213: -406376354062793120
+    second: MinhCloth_149
+  - first:
+      213: -8684569075503702571
+    second: MinhCloth_150
+  - first:
+      213: 2538437492891842422
+    second: MinhCloth_151
+  - first:
+      213: -5440899525890537122
+    second: MinhCloth_152
+  - first:
+      213: 4640505366794456998
+    second: MinhCloth_153
+  - first:
+      213: -4445651192106709517
+    second: MinhCloth_154
+  - first:
+      213: 8252460774306739983
+    second: MinhCloth_155
+  - first:
+      213: 1702658539226411679
+    second: MinhCloth_156
+  - first:
+      213: 9049150968593199975
+    second: MinhCloth_157
+  - first:
+      213: 1982001993138666474
+    second: MinhCloth_158
+  - first:
+      213: 1567563906631702795
+    second: MinhCloth_159
+  - first:
+      213: 5398345642709068216
+    second: MinhCloth_160
+  - first:
+      213: -2438400600717719553
+    second: MinhCloth_161
+  - first:
+      213: -4381182496802713677
+    second: MinhCloth_162
+  - first:
+      213: -3134836350423606802
+    second: MinhCloth_163
+  - first:
+      213: 6387095827617035235
+    second: MinhCloth_164
+  - first:
+      213: 7804398488797702327
+    second: MinhCloth_165
+  - first:
+      213: -1474196010393350820
+    second: MinhCloth_166
+  - first:
+      213: -7241343391343245037
+    second: MinhCloth_167
+  - first:
+      213: -6844062191458775333
+    second: MinhCloth_168
+  - first:
+      213: -3465098753038997085
+    second: MinhCloth_169
+  - first:
+      213: 5175756669044852324
+    second: MinhCloth_170
+  - first:
+      213: -4072847894161714686
+    second: MinhCloth_171
+  - first:
+      213: -2015298346214719127
+    second: MinhCloth_172
+  - first:
+      213: -3706059603879061744
+    second: MinhCloth_173
+  - first:
+      213: 2481709486066575727
+    second: MinhCloth_174
+  - first:
+      213: -7555514645567579677
+    second: MinhCloth_175
+  - first:
+      213: 1909041518808784929
+    second: MinhCloth_176
+  - first:
+      213: -2666029428022253253
+    second: MinhCloth_177
+  - first:
+      213: 3793209065845967779
+    second: MinhCloth_178
+  - first:
+      213: 8118396792845197397
+    second: MinhCloth_179
+  - first:
+      213: -7805955423040523042
+    second: MinhCloth_180
+  - first:
+      213: -3915527870885011211
+    second: MinhCloth_181
+  - first:
+      213: 1243427385647148804
+    second: MinhCloth_182
+  - first:
+      213: -6742766746613496714
+    second: MinhCloth_183
+  - first:
+      213: 2989316832145976599
+    second: MinhCloth_184
+  - first:
+      213: 3436116582576265745
+    second: MinhCloth_185
+  - first:
+      213: 7004377627655215234
+    second: MinhCloth_186
+  - first:
+      213: 8799703699462674918
+    second: MinhCloth_187
+  - first:
+      213: -2795692630148319946
+    second: MinhCloth_188
+  - first:
+      213: 8048666631615795348
+    second: MinhCloth_189
+  - first:
+      213: -5393129317533358425
+    second: MinhCloth_190
+  - first:
+      213: -1607238088071282518
+    second: MinhCloth_191
+  - first:
+      213: 5830946998294167231
+    second: MinhCloth_192
+  - first:
+      213: 3607555425913064654
+    second: MinhCloth_193
+  - first:
+      213: 4400069556294134770
+    second: MinhCloth_194
+  - first:
+      213: 500574416843035156
+    second: MinhCloth_195
+  - first:
+      213: 5903535440458339702
+    second: MinhCloth_196
+  - first:
+      213: 2649418326689963819
+    second: MinhCloth_197
+  - first:
+      213: 2193264581536290294
+    second: MinhCloth_198
+  - first:
+      213: -631794954932376704
+    second: MinhCloth_199
+  - first:
+      213: -4026295799760274528
+    second: MinhCloth_200
+  - first:
+      213: 3013640583168372185
+    second: MinhCloth_201
+  - first:
+      213: 5818377465875849340
+    second: MinhCloth_202
+  - first:
+      213: -7505571162058257096
+    second: MinhCloth_203
+  - first:
+      213: -6817052926034132263
+    second: MinhCloth_204
+  - first:
+      213: -1129507392194548755
+    second: MinhCloth_205
+  - first:
+      213: -7564591350308851303
+    second: MinhCloth_206
+  - first:
+      213: -8982135574921354020
+    second: MinhCloth_207
+  - first:
+      213: -1785521676540635019
+    second: MinhCloth_208
+  - first:
+      213: -7754733962631591672
+    second: MinhCloth_209
+  - first:
+      213: 4507520087471315179
+    second: MinhCloth_210
+  - first:
+      213: 3786085789511891598
+    second: MinhCloth_211
+  - first:
+      213: -5021925370895368489
+    second: MinhCloth_212
+  - first:
+      213: 6290614321971246443
+    second: MinhCloth_213
+  - first:
+      213: -8601235180766138020
+    second: MinhCloth_214
+  - first:
+      213: 4295580727839907203
+    second: MinhCloth_215
+  - first:
+      213: 8572758337040875012
+    second: MinhCloth_216
+  - first:
+      213: 6903879235133331292
+    second: MinhCloth_217
+  - first:
+      213: 1818788664426379302
+    second: MinhCloth_218
+  - first:
+      213: 2643562188567334761
+    second: MinhCloth_219
+  - first:
+      213: -6437747257242391016
+    second: MinhCloth_220
+  - first:
+      213: -1670201158231568508
+    second: MinhCloth_221
+  - first:
+      213: -1397076271005310205
+    second: MinhCloth_222
+  - first:
+      213: -6653991800819508121
+    second: MinhCloth_223
+  - first:
+      213: 3824671061720075789
+    second: MinhCloth_224
+  - first:
+      213: 5326407821945661539
+    second: MinhCloth_225
+  - first:
+      213: 2140021747798218331
+    second: MinhCloth_226
+  - first:
+      213: -2113866250253454492
+    second: MinhCloth_227
+  - first:
+      213: -648098372240058961
+    second: MinhCloth_228
+  - first:
+      213: -7261479608586838076
+    second: MinhCloth_229
+  - first:
+      213: -3259229422766661472
+    second: MinhCloth_230
+  - first:
+      213: -4525320863638280148
+    second: MinhCloth_231
+  - first:
+      213: -3987533295802530011
+    second: MinhCloth_232
+  - first:
+      213: -2810812099239803998
+    second: MinhCloth_233
+  - first:
+      213: -9078471031931106998
+    second: MinhCloth_234
+  - first:
+      213: -429583064140088168
+    second: MinhCloth_235
+  - first:
+      213: 1916176575382660637
+    second: MinhCloth_236
+  - first:
+      213: -52209869118141004
+    second: MinhCloth_237
+  - first:
+      213: 1247797816064870127
+    second: MinhCloth_238
+  - first:
+      213: 4037916327155205224
+    second: MinhCloth_239
+  - first:
+      213: 4222243786588713138
+    second: MinhCloth_240
+  - first:
+      213: -3357602862470508319
+    second: MinhCloth_241
+  - first:
+      213: 4917591751912606764
+    second: MinhCloth_242
+  - first:
+      213: 8662706387794909718
+    second: MinhCloth_243
+  - first:
+      213: -8576735043459956525
+    second: MinhCloth_244
+  - first:
+      213: 469970419243974847
+    second: MinhCloth_245
+  - first:
+      213: 6666242867400550341
+    second: MinhCloth_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhCloth_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fb6d7c74d7f4690800000000000000
+      internalID: -7615730697611329647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da81e2faeffb2870800000000000000
+      internalID: 8659296093112208083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1497
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc2d048a675eb510800000000000000
+      internalID: 1566785835365117129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_3
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1494
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a631fbb8e1b5fc0800000000000000
+      internalID: -3505174299422791141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1499
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde18c88d1d3f67b0800000000000000
+      internalID: -5228893445295694115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_5
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1495
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78311b48c54192380800000000000000
+      internalID: -8995636393100110969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_6
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399107aa51d9adc80800000000000000
+      internalID: -8297146647097370221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_7
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bae24978e4ad4540800000000000000
+      internalID: 4993828880197544627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_8
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1495
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4346e293c4d84920800000000000000
+      internalID: 2974861490326487883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1491
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784218be406627770800000000000000
+      internalID: 8607054009175450759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_10
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1493
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69d00bda211b8710800000000000000
+      internalID: 1696468560395688298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_11
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1490
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f586ec561112340800000000000000
+      internalID: 4837166603724939054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_12
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fc91ebfd6a78390800000000000000
+      internalID: -7816095148380926132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_13
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1493
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277bd2579e08bf120800000000000000
+      internalID: 2448692562587662194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_14
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1496
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1578307f5ade5a90800000000000000
+      internalID: -7323175840618351330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_15
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1493
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee34c39678ae5bf90800000000000000
+      internalID: -6938381783587339282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_16
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1494
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e85d3f0f7f58080800000000000000
+      internalID: -9185663250697187786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_17
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1490
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f1a1ee649a4fa80800000000000000
+      internalID: -8433930080050602081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_18
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1496
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae0b9e94c2bc3fe0800000000000000
+      internalID: -1207894042497839442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_19
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1492
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47afd7e0b531b6b60800000000000000
+      internalID: 7740301666372418164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_20
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d326b5326d84ff00800000000000000
+      internalID: 1149699257833759702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1477
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db4e1a111a301760800000000000000
+      internalID: 7426499630660996054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_22
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1477
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06a14b15a7e87770800000000000000
+      internalID: 8608885384031610381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_23
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1477
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbb9d0458df0eb20800000000000000
+      internalID: 3161805687174577103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1477
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89ab90e73261cdb0800000000000000
+      internalID: -4773426137904993907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_25
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1477
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af42ce69d091b06a0800000000000000
+      internalID: -6482059692512369414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_26
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9465c5c5de92d00800000000000000
+      internalID: 948550177480133061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_27
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1477
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686bc9f33fc5d4490800000000000000
+      internalID: -7760444383075453306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_28
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1475
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6379f5a20967ab4d0800000000000000
+      internalID: -3118049430442371274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_29
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1475
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2c2a9276b91c960800000000000000
+      internalID: 7620542911870059248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d60a05540b69db0800000000000000
+      internalID: -4785443742282650345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1293
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c6106fa98e24980800000000000000
+      internalID: -8556020589800625119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07abc3bb68a1e1250800000000000000
+      internalID: 5917196126380669552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_33
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df6a2077bdb18ca0800000000000000
+      internalID: -6016319031631777839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_34
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1293
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f1da93105e5cc20800000000000000
+      internalID: 3226236501506203454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1289
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6cdf1a315652d20800000000000000
+      internalID: 3253117440841598712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_36
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1289
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40390e60fee287a70800000000000000
+      internalID: 8824855073979929348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_37
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1288
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d005253d1536140800000000000000
+      internalID: 4711699603220598128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_38
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074fc8cd6403a6f00800000000000000
+      internalID: 1110753339006317680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_39
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b2bdbe368883520800000000000000
+      internalID: 2682043540839279390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_40
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1294
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291ae398cc47677b0800000000000000
+      internalID: -5226861895692148334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_41
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1289
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab4300eb90e564e0800000000000000
+      internalID: -1988936700331340884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_42
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d9a37a5a857d9e0800000000000000
+      internalID: -1596710074381066962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_43
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5af1a35ba7b08180800000000000000
+      internalID: -9115083699327468966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_44
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ac6c62c5b0d1920800000000000000
+      internalID: 2962536620295113279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_45
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0f99bf807923ea0800000000000000
+      internalID: -5894482897437855550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_46
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1297
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ca24a6e2808cc50800000000000000
+      internalID: 6685602642275773464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_47
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1291
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e75f13d35bc02c0800000000000000
+      internalID: -4463993856195199462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_48
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1275
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba29918b0325b570800000000000000
+      internalID: 8481724005548108470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_49
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1275
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fb9bb62c647e290800000000000000
+      internalID: -7861236823706976437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_50
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429df7d0eef558ff0800000000000000
+      internalID: -34515946102073052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_51
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fe58149a5a56df0800000000000000
+      internalID: -187561663098654845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_52
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1275
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27f5cf8237da85a0800000000000000
+      internalID: -6518160898504919250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_53
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1275
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024c4541e8c953cd0800000000000000
+      internalID: -2578983077559352288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_54
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1275
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fee9c37660e641b0800000000000000
+      internalID: -5672599949992661256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_55
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1275
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a063a304dfa3de400800000000000000
+      internalID: 355004805010830858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_56
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1275
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57074663092a670a0800000000000000
+      internalID: -6884136240117682059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_57
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1275
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d0aadca11d60040800000000000000
+      internalID: 4613604781337480552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_58
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1275
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34351c2652b389a90800000000000000
+      internalID: -7307025363651964093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_59
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1275
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328213c4c2dd42f30800000000000000
+      internalID: 4550004705877633059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_60
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1095
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb6f57f2a1311270800000000000000
+      internalID: 8219405370932554714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_61
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1089
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5d8044ac2e50e40800000000000000
+      internalID: 5622149068194633128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_62
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1097
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9187b1c6f7dc4ba0800000000000000
+      internalID: -6103265940181909090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_63
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1090
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8562c9e5016751280800000000000000
+      internalID: -9073216061589150120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_64
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1099
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2148c08bfddb163a0800000000000000
+      internalID: -6673844404223179758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_65
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1093
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba794ce947d751fd0800000000000000
+      internalID: -2371851688907335765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_66
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1098
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a314906d652ee70800000000000000
+      internalID: 9142965670793788021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_67
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1101
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed56abb477caab510800000000000000
+      internalID: 1565753448836261342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_68
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3272ee36c76f60f70800000000000000
+      internalID: 9153274306790041379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_69
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8412a74dd25773cd0800000000000000
+      internalID: -2578463421947567800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_70
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1095
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17791fcb8a31d8e80800000000000000
+      internalID: -8174856133162199183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_71
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 1094
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9e3baa8145528c0800000000000000
+      internalID: -4024718227065804331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_72
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1098
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064ea848ee68ba090800000000000000
+      internalID: -8022169952246373280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_73
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1096
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c98c791ec27bb160800000000000000
+      internalID: 7042348671840324032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_74
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 1096
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b9f0397da690510800000000000000
+      internalID: 1515860223704669004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_75
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1095
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df3c26c5611ff2d0800000000000000
+      internalID: -3242854077869309993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_76
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ed3e864d4fe8c60800000000000000
+      internalID: 7822458795919138313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_77
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1075
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bd23765606b35f0800000000000000
+      internalID: -775920522151929035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_78
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1075
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb3d5eb616f55600800000000000000
+      internalID: 456541514791468031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_79
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1075
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2f9771a4d0665a0800000000000000
+      internalID: -6528515997954346242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_80
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1075
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a033ce9bd99f23a90800000000000000
+      internalID: -7335526387208670454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_81
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1075
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2a19b49b31d9d80800000000000000
+      internalID: -8242410056460426507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_82
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1081
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2e4c305d85adf90800000000000000
+      internalID: -6928127404841573707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_83
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1089
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb78d9e8a8c37070800000000000000
+      internalID: 8103040782372993991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_84
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ddfc10a58249180800000000000000
+      internalID: -9109611779221103346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_85
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1081
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2756fb09a608c7ba0800000000000000
+      internalID: -6089851400928402062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_86
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1081
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4eeffbf46e91e10800000000000000
+      internalID: 2169017925753562306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_87
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1081
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b51b2d3a425c0a0800000000000000
+      internalID: -6862038171195974861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_88
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a596c95e857eb1520800000000000000
+      internalID: 2673985172769892698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_89
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1081
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cb5b14363241210800000000000000
+      internalID: 1302705101428079676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_90
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1081
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b402381bf325790800000000000000
+      internalID: -7542896394250466404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_91
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 881
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab7fe207b2644fe0800000000000000
+      internalID: -1205730262060663903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_92
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 896
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96972ff2b01b9b3e0800000000000000
+      internalID: -2037402694801262231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_93
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 893
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5374738d491f98130800000000000000
+      internalID: 3569649801252783925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_94
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 900
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d84967f6109f790800000000000000
+      internalID: -7495958526539035380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_95
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 892
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251724922887b0a40800000000000000
+      internalID: 5335490683983786322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_96
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 903
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7616e3045a567c910800000000000000
+      internalID: 1857565131735458151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_97
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 899
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b972287054a36fb60800000000000000
+      internalID: 7779469474482235291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_98
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 902
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae195ceb739be4a0800000000000000
+      internalID: -6562989871506841947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_99
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 898
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0e230c72c3783f0800000000000000
+      internalID: -898683459211173639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_100
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 895
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7936440e85e05d8f0800000000000000
+      internalID: -516490807381564521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_101
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 894
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fee173812d933c0800000000000000
+      internalID: -4379238161195274470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_102
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 893
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076dda0a7eb9a5690800000000000000
+      internalID: -7612600800980904336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_103
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 881
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcd68879e5850eb0800000000000000
+      internalID: -4754246593823712039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_104
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 881
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636703ab0536ac7c0800000000000000
+      internalID: -4050315716494068170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_105
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 888
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae8bcaa28088a600800000000000000
+      internalID: 479774659014528683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_106
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 888
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15f8743ec52eef80800000000000000
+      internalID: -8075475514254887652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 888
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bdada94eb6d9ef0800000000000000
+      internalID: -99804987137533140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_108
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 881
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921f03bb23d10d070800000000000000
+      internalID: 8129029431129862441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_109
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 881
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75333392a61471c0800000000000000
+      internalID: -4506952439580904068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_110
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 881
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f1a7baf5ca6a440800000000000000
+      internalID: 4946830767611846468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_111
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 881
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a2d04d09f561ed0800000000000000
+      internalID: -2443660672164353395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_112
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 881
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87171753257ee3890800000000000000
+      internalID: -7476283991118483080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_113
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 881
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60ad5d6593667830800000000000000
+      internalID: 4068548806811951214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_114
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 881
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa08c2f2e54d0f30800000000000000
+      internalID: 4543364440124820143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_115
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 881
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39bc59f6a7580e60800000000000000
+      internalID: 7928683518645549372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_116
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 883
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0552126cf123cdb40800000000000000
+      internalID: 5466299159770375504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_117
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 881
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc994cabd4013d070800000000000000
+      internalID: 8129859678365850063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_118
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 881
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53210e760d590aee0800000000000000
+      internalID: -1251835974080523723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_119
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 881
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfed1624192619250800000000000000
+      internalID: 5949644958756626172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_120
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 881
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6d7143de098ff60800000000000000
+      internalID: 8068358080889870060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_121
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 881
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cac96291c96efe0800000000000000
+      internalID: -1160068222165406565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_122
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 697
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ccaf23174197ce0800000000000000
+      internalID: -1407070932157412273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_123
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 690
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71ab78464c88be70800000000000000
+      internalID: 9131202477985341819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_124
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 696
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583ae4c7532bd9650800000000000000
+      internalID: 6241340601393914757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_125
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 686
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeee9eab710f3770800000000000000
+      internalID: 8592588244768452266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_126
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 696
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd10f6f8f2d6e9c0800000000000000
+      internalID: -3898196460705931810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_127
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 687
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5424383f7db9c93f0800000000000000
+      internalID: -892667274320461243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_128
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 690
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47589ecdc4196b980800000000000000
+      internalID: -8523465485442251404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_129
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 683
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebe4e183b4f61f20800000000000000
+      internalID: 3393168421085834210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_130
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 682
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c48c3e8b8a4a3f0800000000000000
+      internalID: -890401314263511929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_131
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 685
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57bca7ab57824df0800000000000000
+      internalID: -197446605925992609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_132
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 692
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4ff2355cb978ea0800000000000000
+      internalID: -5870552317447637799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_133
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 692
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385f2008f7321cd40800000000000000
+      internalID: 5602798441941104003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_134
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 699
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409243d0914ba2b50800000000000000
+      internalID: 6569261026161993988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_135
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 693
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cd39af36f01aef0800000000000000
+      internalID: -98780794745267107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_136
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 689
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8e46fd71c260f10800000000000000
+      internalID: 2235522746079832295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_137
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 675
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774a6f529d9e71cb0800000000000000
+      internalID: -4893185351260658569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_138
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 681
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca3f3ae7f5580040800000000000000
+      internalID: 4614032341516368576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_139
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 675
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c2dc295435c89e0800000000000000
+      internalID: -1617826607852082126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_140
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 676
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042a67cb1ff050010800000000000000
+      internalID: 1154346410413826624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_141
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 667
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bf3a71950d5eb60800000000000000
+      internalID: 7774849412792318763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_142
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 673
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5880e58ad5aac0620800000000000000
+      internalID: 2741753592395204741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_143
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 673
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bf3404a208098a0800000000000000
+      internalID: -6300394959736145009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_144
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 682
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292f1fdd058cec370800000000000000
+      internalID: 8344827409210667666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_145
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 677
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d89f563775fddd0800000000000000
+      internalID: -2459150718377292398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_146
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 672
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835332d03b83f84d0800000000000000
+      internalID: -3130220874328492744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_147
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 682
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fea218b76d3235d0800000000000000
+      internalID: -3084335279116210444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_148
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 678
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc45beda7b425870800000000000000
+      internalID: 8670075223736143032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_149
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 677
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06608faebd24c5af0800000000000000
+      internalID: -406376354062793120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_150
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 677
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd524b40763a7780800000000000000
+      internalID: -8684569075503702571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_151
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 672
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677f95853775a3320800000000000000
+      internalID: 2538437492891842422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_152
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 672
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5904b455ba0e74b0800000000000000
+      internalID: -5440899525890537122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_153
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 672
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afc31e6b03666040800000000000000
+      internalID: 4640505366794456998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_154
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 664
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd003b7bcfdd42c0800000000000000
+      internalID: -4445651192106709517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_155
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 675
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07f56fc951a68270800000000000000
+      internalID: 8252460774306739983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_156
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 486
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92306c9bee01a710800000000000000
+      internalID: 1702658539226411679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_157
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76331e98cda059d70800000000000000
+      internalID: 9049150968593199975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_158
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb7529cf4c718b10800000000000000
+      internalID: 1982001993138666474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_159
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 496
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b099189511b11c510800000000000000
+      internalID: 1567563906631702795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_160
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 489
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9a378a2c6caea40800000000000000
+      internalID: 5398345642709068216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_161
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff70f16a29f092ed0800000000000000
+      internalID: -2438400600717719553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_162
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 492
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf4aed4bb9e233c0800000000000000
+      internalID: -4381182496802713677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_163
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 489
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9d408c2f2de74d0800000000000000
+      internalID: -3134836350423606802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_164
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 485
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e33e7f90d583a850800000000000000
+      internalID: 6387095827617035235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_165
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 491
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8e16a731bce4c60800000000000000
+      internalID: 7804398488797702327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_166
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 485
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dc4370a8a9a8be0800000000000000
+      internalID: -1474196010393350820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_167
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 503
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3190d564d84918b90800000000000000
+      internalID: -7241343391343245037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_168
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 498
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde0b61c2b10501a0800000000000000
+      internalID: -6844062191458775333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_169
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 479
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a926710b0f79efc0800000000000000
+      internalID: -3465098753038997085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_170
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 455
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4660746a44bf3d740800000000000000
+      internalID: 5175756669044852324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_171
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 479
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2021b4c4b665a77c0800000000000000
+      internalID: -4072847894161714686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_172
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 473
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9618075e4d83804e0800000000000000
+      internalID: -2015298346214719127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_173
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 486
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0171d520d6e619cc0800000000000000
+      internalID: -3706059603879061744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_174
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 472
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6927b001adc07220800000000000000
+      internalID: 2481709486066575727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_175
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 472
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9deafe57b652790800000000000000
+      internalID: -7555514645567579677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_176
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 477
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120e11695274e7a10800000000000000
+      internalID: 1909041518808784929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_177
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 477
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39eef54c5c500bd0800000000000000
+      internalID: -2666029428022253253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_178
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 476
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab4a805c8f24a430800000000000000
+      internalID: 3793209065845967779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_179
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 470
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5506537bed65aa070800000000000000
+      internalID: 8118396792845197397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_180
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 471
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4b22586ecaba390800000000000000
+      internalID: -7805955423040523042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_181
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 484
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0e1c3952049a9c0800000000000000
+      internalID: -3915527870885011211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_182
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 484
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fad798e9a814110800000000000000
+      internalID: 1243427385647148804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_183
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 460
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67449c06e51ec62a0800000000000000
+      internalID: -6742766746613496714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_184
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 471
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d282d12df2c7920800000000000000
+      internalID: 2989316832145976599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_185
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 469
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a994793d98faf20800000000000000
+      internalID: 3436116582576265745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_186
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 454
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2881511775c843160800000000000000
+      internalID: 7004377627655215234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_187
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 461
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9d92f44e3de1a70800000000000000
+      internalID: 8799703699462674918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_188
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 454
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635f4d67d54b339d0800000000000000
+      internalID: -2795692630148319946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_189
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 473
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490dff468ab92bf60800000000000000
+      internalID: 8048666631615795348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_190
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 460
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6eda0b571c725b0800000000000000
+      internalID: -5393129317533358425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_191
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 471
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa088037971f1b9e0800000000000000
+      internalID: -1607238088071282518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_192
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 460
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe3479b66fabe050800000000000000
+      internalID: 5830946998294167231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_193
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 471
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccc415db8c901230800000000000000
+      internalID: 3607555425913064654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_194
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 460
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb2ce9e2ff201d30800000000000000
+      internalID: 4400069556294134770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_195
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 453
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412d39ba7c562f600800000000000000
+      internalID: 500574416843035156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_196
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 460
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675d27f64329de150800000000000000
+      internalID: 5903535440458339702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_197
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 302
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fd3cf4eef94c420800000000000000
+      internalID: 2649418326689963819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_198
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 298
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f59ae8348a007e10800000000000000
+      internalID: 2193264581536290294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_199
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 295
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b2f5cf5d96b37f0800000000000000
+      internalID: -631794954932376704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_200
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 289
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab34a66d49bf18c0800000000000000
+      internalID: -4026295799760274528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_201
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 294
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dda378b42a92d920800000000000000
+      internalID: 3013640583168372185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_202
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 288
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70eaa66a770fb050800000000000000
+      internalID: 5818377465875849340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_203
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 285
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d0a195bcad6d790800000000000000
+      internalID: -7505571162058257096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_204
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 285
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2c2b86b76f461a0800000000000000
+      internalID: -6817052926034132263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_205
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 275
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debe01dd20f2350f0800000000000000
+      internalID: -1129507392194548755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_206
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 298
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99139ddee3c250790800000000000000
+      internalID: -7564591350308851303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_207
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 300
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4e964b84b095380800000000000000
+      internalID: -8982135574921354020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_208
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 288
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578190bce7d8837e0800000000000000
+      internalID: -1785521676540635019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_209
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 272
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809cfad1c86a16490800000000000000
+      internalID: -7754733962631591672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_210
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 291
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be85aaf33aded8e30800000000000000
+      internalID: 4507520087471315179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_211
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 293
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ab20d47f0ea8430800000000000000
+      internalID: 3786085789511891598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_212
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 287
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de72438b798e4ab0800000000000000
+      internalID: -5021925370895368489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_213
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 290
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65b4109560cc4750800000000000000
+      internalID: 6290614321971246443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_214
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 275
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5177d4ac2642a880800000000000000
+      internalID: -8601235180766138020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_215
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 294
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d59eab9e7fc9b30800000000000000
+      internalID: 4295580727839907203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_216
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 276
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ef690894e88f670800000000000000
+      internalID: 8572758337040875012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_217
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 295
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57515606918fcf50800000000000000
+      internalID: 6903879235133331292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_218
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 294
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62834a867a2ad3910800000000000000
+      internalID: 1818788664426379302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_219
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 288
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fc537edc1dfa420800000000000000
+      internalID: 2643562188567334761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_220
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 288
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e625a6af688a6a0800000000000000
+      internalID: -6437747257242391016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_221
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 275
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f492c45e042d8e0800000000000000
+      internalID: -1670201158231568508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_222
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 291
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303e99698869c9ce0800000000000000
+      internalID: -1397076271005310205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_223
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 280
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c9ac526b548a3a0800000000000000
+      internalID: -6653991800819508121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 280
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e8a801116f31530800000000000000
+      internalID: 3824671061720075789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_225
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 275
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368eeeb81b33be940800000000000000
+      internalID: 5326407821945661539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_226
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 274
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b569f19f072e2bd10800000000000000
+      internalID: 2140021747798218331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_227
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 269
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463b4fa58d90aa2e0800000000000000
+      internalID: -2113866250253454492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_228
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 271
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa55f17d6fd7107f0800000000000000
+      internalID: -648098372240058961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_229
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 280
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf507ad4ca0a3b90800000000000000
+      internalID: -7261479608586838076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_230
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 265
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0ed7eab14e4c2d0800000000000000
+      internalID: -3259229422766661472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_231
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 272
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c282d2496a4d231c0800000000000000
+      internalID: -4525320863638280148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_232
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 272
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527c5a5289f69a8c0800000000000000
+      internalID: -3987533295802530011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_233
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 279
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3017eb94dfdf8d0800000000000000
+      internalID: -2810812099239803998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_234
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 260
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49821e32bac20280800000000000000
+      internalID: -9078471031931106998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_235
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 265
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cf76caa70d90af0800000000000000
+      internalID: -429583064140088168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_236
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 272
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16ab966170a79a10800000000000000
+      internalID: 1916176575382660637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_237
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 260
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd81719663864ff0800000000000000
+      internalID: -52209869118141004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_238
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 73
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe60e0aa081115110800000000000000
+      internalID: 1247797816064870127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_239
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 89
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86406d8718f890830800000000000000
+      internalID: 4037916327155205224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_240
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b078be7a5c689a30800000000000000
+      internalID: 4222243786588713138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_241
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 86
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e05c956cf56761d0800000000000000
+      internalID: -3357602862470508319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_242
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 75
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c4423d4abce3440800000000000000
+      internalID: 4917591751912606764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_243
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ad50e009d183870800000000000000
+      internalID: 8662706387794909718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_244
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0cce16be059f880800000000000000
+      internalID: -8576735043459956525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_245
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 73
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb08af53b9ba58600800000000000000
+      internalID: 469970419243974847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCloth_246
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 73
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c724e19190438c50800000000000000
+      internalID: 6666242867400550341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhCloth_0: -7615730697611329647
+      MinhCloth_1: 8659296093112208083
+      MinhCloth_10: 1696468560395688298
+      MinhCloth_100: -516490807381564521
+      MinhCloth_101: -4379238161195274470
+      MinhCloth_102: -7612600800980904336
+      MinhCloth_103: -4754246593823712039
+      MinhCloth_104: -4050315716494068170
+      MinhCloth_105: 479774659014528683
+      MinhCloth_106: -8075475514254887652
+      MinhCloth_107: -99804987137533140
+      MinhCloth_108: 8129029431129862441
+      MinhCloth_109: -4506952439580904068
+      MinhCloth_11: 4837166603724939054
+      MinhCloth_110: 4946830767611846468
+      MinhCloth_111: -2443660672164353395
+      MinhCloth_112: -7476283991118483080
+      MinhCloth_113: 4068548806811951214
+      MinhCloth_114: 4543364440124820143
+      MinhCloth_115: 7928683518645549372
+      MinhCloth_116: 5466299159770375504
+      MinhCloth_117: 8129859678365850063
+      MinhCloth_118: -1251835974080523723
+      MinhCloth_119: 5949644958756626172
+      MinhCloth_12: -7816095148380926132
+      MinhCloth_120: 8068358080889870060
+      MinhCloth_121: -1160068222165406565
+      MinhCloth_122: -1407070932157412273
+      MinhCloth_123: 9131202477985341819
+      MinhCloth_124: 6241340601393914757
+      MinhCloth_125: 8592588244768452266
+      MinhCloth_126: -3898196460705931810
+      MinhCloth_127: -892667274320461243
+      MinhCloth_128: -8523465485442251404
+      MinhCloth_129: 3393168421085834210
+      MinhCloth_13: 2448692562587662194
+      MinhCloth_130: -890401314263511929
+      MinhCloth_131: -197446605925992609
+      MinhCloth_132: -5870552317447637799
+      MinhCloth_133: 5602798441941104003
+      MinhCloth_134: 6569261026161993988
+      MinhCloth_135: -98780794745267107
+      MinhCloth_136: 2235522746079832295
+      MinhCloth_137: -4893185351260658569
+      MinhCloth_138: 4614032341516368576
+      MinhCloth_139: -1617826607852082126
+      MinhCloth_14: -7323175840618351330
+      MinhCloth_140: 1154346410413826624
+      MinhCloth_141: 7774849412792318763
+      MinhCloth_142: 2741753592395204741
+      MinhCloth_143: -6300394959736145009
+      MinhCloth_144: 8344827409210667666
+      MinhCloth_145: -2459150718377292398
+      MinhCloth_146: -3130220874328492744
+      MinhCloth_147: -3084335279116210444
+      MinhCloth_148: 8670075223736143032
+      MinhCloth_149: -406376354062793120
+      MinhCloth_15: -6938381783587339282
+      MinhCloth_150: -8684569075503702571
+      MinhCloth_151: 2538437492891842422
+      MinhCloth_152: -5440899525890537122
+      MinhCloth_153: 4640505366794456998
+      MinhCloth_154: -4445651192106709517
+      MinhCloth_155: 8252460774306739983
+      MinhCloth_156: 1702658539226411679
+      MinhCloth_157: 9049150968593199975
+      MinhCloth_158: 1982001993138666474
+      MinhCloth_159: 1567563906631702795
+      MinhCloth_16: -9185663250697187786
+      MinhCloth_160: 5398345642709068216
+      MinhCloth_161: -2438400600717719553
+      MinhCloth_162: -4381182496802713677
+      MinhCloth_163: -3134836350423606802
+      MinhCloth_164: 6387095827617035235
+      MinhCloth_165: 7804398488797702327
+      MinhCloth_166: -1474196010393350820
+      MinhCloth_167: -7241343391343245037
+      MinhCloth_168: -6844062191458775333
+      MinhCloth_169: -3465098753038997085
+      MinhCloth_17: -8433930080050602081
+      MinhCloth_170: 5175756669044852324
+      MinhCloth_171: -4072847894161714686
+      MinhCloth_172: -2015298346214719127
+      MinhCloth_173: -3706059603879061744
+      MinhCloth_174: 2481709486066575727
+      MinhCloth_175: -7555514645567579677
+      MinhCloth_176: 1909041518808784929
+      MinhCloth_177: -2666029428022253253
+      MinhCloth_178: 3793209065845967779
+      MinhCloth_179: 8118396792845197397
+      MinhCloth_18: -1207894042497839442
+      MinhCloth_180: -7805955423040523042
+      MinhCloth_181: -3915527870885011211
+      MinhCloth_182: 1243427385647148804
+      MinhCloth_183: -6742766746613496714
+      MinhCloth_184: 2989316832145976599
+      MinhCloth_185: 3436116582576265745
+      MinhCloth_186: 7004377627655215234
+      MinhCloth_187: 8799703699462674918
+      MinhCloth_188: -2795692630148319946
+      MinhCloth_189: 8048666631615795348
+      MinhCloth_19: 7740301666372418164
+      MinhCloth_190: -5393129317533358425
+      MinhCloth_191: -1607238088071282518
+      MinhCloth_192: 5830946998294167231
+      MinhCloth_193: 3607555425913064654
+      MinhCloth_194: 4400069556294134770
+      MinhCloth_195: 500574416843035156
+      MinhCloth_196: 5903535440458339702
+      MinhCloth_197: 2649418326689963819
+      MinhCloth_198: 2193264581536290294
+      MinhCloth_199: -631794954932376704
+      MinhCloth_2: 1566785835365117129
+      MinhCloth_20: 1149699257833759702
+      MinhCloth_200: -4026295799760274528
+      MinhCloth_201: 3013640583168372185
+      MinhCloth_202: 5818377465875849340
+      MinhCloth_203: -7505571162058257096
+      MinhCloth_204: -6817052926034132263
+      MinhCloth_205: -1129507392194548755
+      MinhCloth_206: -7564591350308851303
+      MinhCloth_207: -8982135574921354020
+      MinhCloth_208: -1785521676540635019
+      MinhCloth_209: -7754733962631591672
+      MinhCloth_21: 7426499630660996054
+      MinhCloth_210: 4507520087471315179
+      MinhCloth_211: 3786085789511891598
+      MinhCloth_212: -5021925370895368489
+      MinhCloth_213: 6290614321971246443
+      MinhCloth_214: -8601235180766138020
+      MinhCloth_215: 4295580727839907203
+      MinhCloth_216: 8572758337040875012
+      MinhCloth_217: 6903879235133331292
+      MinhCloth_218: 1818788664426379302
+      MinhCloth_219: 2643562188567334761
+      MinhCloth_22: 8608885384031610381
+      MinhCloth_220: -6437747257242391016
+      MinhCloth_221: -1670201158231568508
+      MinhCloth_222: -1397076271005310205
+      MinhCloth_223: -6653991800819508121
+      MinhCloth_224: 3824671061720075789
+      MinhCloth_225: 5326407821945661539
+      MinhCloth_226: 2140021747798218331
+      MinhCloth_227: -2113866250253454492
+      MinhCloth_228: -648098372240058961
+      MinhCloth_229: -7261479608586838076
+      MinhCloth_23: 3161805687174577103
+      MinhCloth_230: -3259229422766661472
+      MinhCloth_231: -4525320863638280148
+      MinhCloth_232: -3987533295802530011
+      MinhCloth_233: -2810812099239803998
+      MinhCloth_234: -9078471031931106998
+      MinhCloth_235: -429583064140088168
+      MinhCloth_236: 1916176575382660637
+      MinhCloth_237: -52209869118141004
+      MinhCloth_238: 1247797816064870127
+      MinhCloth_239: 4037916327155205224
+      MinhCloth_24: -4773426137904993907
+      MinhCloth_240: 4222243786588713138
+      MinhCloth_241: -3357602862470508319
+      MinhCloth_242: 4917591751912606764
+      MinhCloth_243: 8662706387794909718
+      MinhCloth_244: -8576735043459956525
+      MinhCloth_245: 469970419243974847
+      MinhCloth_246: 6666242867400550341
+      MinhCloth_25: -6482059692512369414
+      MinhCloth_26: 948550177480133061
+      MinhCloth_27: -7760444383075453306
+      MinhCloth_28: -3118049430442371274
+      MinhCloth_29: 7620542911870059248
+      MinhCloth_3: -3505174299422791141
+      MinhCloth_30: -4785443742282650345
+      MinhCloth_31: -8556020589800625119
+      MinhCloth_32: 5917196126380669552
+      MinhCloth_33: -6016319031631777839
+      MinhCloth_34: 3226236501506203454
+      MinhCloth_35: 3253117440841598712
+      MinhCloth_36: 8824855073979929348
+      MinhCloth_37: 4711699603220598128
+      MinhCloth_38: 1110753339006317680
+      MinhCloth_39: 2682043540839279390
+      MinhCloth_4: -5228893445295694115
+      MinhCloth_40: -5226861895692148334
+      MinhCloth_41: -1988936700331340884
+      MinhCloth_42: -1596710074381066962
+      MinhCloth_43: -9115083699327468966
+      MinhCloth_44: 2962536620295113279
+      MinhCloth_45: -5894482897437855550
+      MinhCloth_46: 6685602642275773464
+      MinhCloth_47: -4463993856195199462
+      MinhCloth_48: 8481724005548108470
+      MinhCloth_49: -7861236823706976437
+      MinhCloth_5: -8995636393100110969
+      MinhCloth_50: -34515946102073052
+      MinhCloth_51: -187561663098654845
+      MinhCloth_52: -6518160898504919250
+      MinhCloth_53: -2578983077559352288
+      MinhCloth_54: -5672599949992661256
+      MinhCloth_55: 355004805010830858
+      MinhCloth_56: -6884136240117682059
+      MinhCloth_57: 4613604781337480552
+      MinhCloth_58: -7307025363651964093
+      MinhCloth_59: 4550004705877633059
+      MinhCloth_6: -8297146647097370221
+      MinhCloth_60: 8219405370932554714
+      MinhCloth_61: 5622149068194633128
+      MinhCloth_62: -6103265940181909090
+      MinhCloth_63: -9073216061589150120
+      MinhCloth_64: -6673844404223179758
+      MinhCloth_65: -2371851688907335765
+      MinhCloth_66: 9142965670793788021
+      MinhCloth_67: 1565753448836261342
+      MinhCloth_68: 9153274306790041379
+      MinhCloth_69: -2578463421947567800
+      MinhCloth_7: 4993828880197544627
+      MinhCloth_70: -8174856133162199183
+      MinhCloth_71: -4024718227065804331
+      MinhCloth_72: -8022169952246373280
+      MinhCloth_73: 7042348671840324032
+      MinhCloth_74: 1515860223704669004
+      MinhCloth_75: -3242854077869309993
+      MinhCloth_76: 7822458795919138313
+      MinhCloth_77: -775920522151929035
+      MinhCloth_78: 456541514791468031
+      MinhCloth_79: -6528515997954346242
+      MinhCloth_8: 2974861490326487883
+      MinhCloth_80: -7335526387208670454
+      MinhCloth_81: -8242410056460426507
+      MinhCloth_82: -6928127404841573707
+      MinhCloth_83: 8103040782372993991
+      MinhCloth_84: -9109611779221103346
+      MinhCloth_85: -6089851400928402062
+      MinhCloth_86: 2169017925753562306
+      MinhCloth_87: -6862038171195974861
+      MinhCloth_88: 2673985172769892698
+      MinhCloth_89: 1302705101428079676
+      MinhCloth_9: 8607054009175450759
+      MinhCloth_90: -7542896394250466404
+      MinhCloth_91: -1205730262060663903
+      MinhCloth_92: -2037402694801262231
+      MinhCloth_93: 3569649801252783925
+      MinhCloth_94: -7495958526539035380
+      MinhCloth_95: 5335490683983786322
+      MinhCloth_96: 1857565131735458151
+      MinhCloth_97: 7779469474482235291
+      MinhCloth_98: -6562989871506841947
+      MinhCloth_99: -898683459211173639
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

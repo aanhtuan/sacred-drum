@@ -1,0 +1,2184 @@
+fileFormatVersion: 2
+guid: 47228d290af8ff61a9490a598c7ad570
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6627768162358117625
+    second: MinhIronSword_0
+  - first:
+      213: -4700089323319415258
+    second: MinhIronSword_1
+  - first:
+      213: 1432765697534822520
+    second: MinhIronSword_2
+  - first:
+      213: 3307110253954903889
+    second: MinhIronSword_3
+  - first:
+      213: 2605144151224568965
+    second: MinhIronSword_4
+  - first:
+      213: -8663722347435129341
+    second: MinhIronSword_5
+  - first:
+      213: -2049397247551446795
+    second: MinhIronSword_6
+  - first:
+      213: 6178889104291166348
+    second: MinhIronSword_7
+  - first:
+      213: -144395885200376004
+    second: MinhIronSword_8
+  - first:
+      213: 2156412250455939952
+    second: MinhIronSword_9
+  - first:
+      213: 1976834145128238626
+    second: MinhIronSword_10
+  - first:
+      213: -539016472625575122
+    second: MinhIronSword_11
+  - first:
+      213: -428659973224526802
+    second: MinhIronSword_12
+  - first:
+      213: 8605430814728067246
+    second: MinhIronSword_13
+  - first:
+      213: -3876943375897223756
+    second: MinhIronSword_14
+  - first:
+      213: 7533857901724773898
+    second: MinhIronSword_15
+  - first:
+      213: 8999084120802103330
+    second: MinhIronSword_16
+  - first:
+      213: 1850771898904829884
+    second: MinhIronSword_17
+  - first:
+      213: -4302468025955226056
+    second: MinhIronSword_18
+  - first:
+      213: -1626166943459289801
+    second: MinhIronSword_19
+  - first:
+      213: -8709546408326192329
+    second: MinhIronSword_20
+  - first:
+      213: 2487556857441898716
+    second: MinhIronSword_21
+  - first:
+      213: 8844959897511738054
+    second: MinhIronSword_22
+  - first:
+      213: 1978772577187449466
+    second: MinhIronSword_23
+  - first:
+      213: -5124249870976576051
+    second: MinhIronSword_24
+  - first:
+      213: 4916198448949705642
+    second: MinhIronSword_25
+  - first:
+      213: -6967614101989259479
+    second: MinhIronSword_26
+  - first:
+      213: -2826879026326056817
+    second: MinhIronSword_27
+  - first:
+      213: -2263425359759024821
+    second: MinhIronSword_28
+  - first:
+      213: -6517071945167045361
+    second: MinhIronSword_29
+  - first:
+      213: -1204233694842522875
+    second: MinhIronSword_30
+  - first:
+      213: 8273822782440345593
+    second: MinhIronSword_31
+  - first:
+      213: 570128414633989085
+    second: MinhIronSword_32
+  - first:
+      213: 2114040163399781165
+    second: MinhIronSword_33
+  - first:
+      213: -4651321541328523733
+    second: MinhIronSword_34
+  - first:
+      213: -7893030594868213537
+    second: MinhIronSword_35
+  - first:
+      213: 7880192501172229766
+    second: MinhIronSword_36
+  - first:
+      213: -7473613926620764594
+    second: MinhIronSword_37
+  - first:
+      213: 5161435026077928181
+    second: MinhIronSword_38
+  - first:
+      213: -4639408260323486164
+    second: MinhIronSword_39
+  - first:
+      213: 8867224064516998331
+    second: MinhIronSword_40
+  - first:
+      213: -3418104697632587384
+    second: MinhIronSword_41
+  - first:
+      213: -2053712645157418607
+    second: MinhIronSword_42
+  - first:
+      213: -2023646320978104829
+    second: MinhIronSword_43
+  - first:
+      213: 7613188579067962123
+    second: MinhIronSword_44
+  - first:
+      213: -3136036652493036162
+    second: MinhIronSword_45
+  - first:
+      213: -6375231775539922388
+    second: MinhIronSword_46
+  - first:
+      213: 2117188782482646359
+    second: MinhIronSword_47
+  - first:
+      213: 852340718787732514
+    second: MinhIronSword_48
+  - first:
+      213: -6233138171479443652
+    second: MinhIronSword_49
+  - first:
+      213: 833347883565636002
+    second: MinhIronSword_50
+  - first:
+      213: -2909510636094824993
+    second: MinhIronSword_51
+  - first:
+      213: -7522853069085570303
+    second: MinhIronSword_52
+  - first:
+      213: -8303332559691039630
+    second: MinhIronSword_53
+  - first:
+      213: 7917290057755746248
+    second: MinhIronSword_54
+  - first:
+      213: -7017379077894498118
+    second: MinhIronSword_55
+  - first:
+      213: -6361927073921168496
+    second: MinhIronSword_56
+  - first:
+      213: -6130735846285820071
+    second: MinhIronSword_57
+  - first:
+      213: 45996215731743422
+    second: MinhIronSword_58
+  - first:
+      213: -4241137199085183065
+    second: MinhIronSword_59
+  - first:
+      213: 4649339474822555263
+    second: MinhIronSword_60
+  - first:
+      213: 1058139022173749164
+    second: MinhIronSword_61
+  - first:
+      213: 7430305517960590265
+    second: MinhIronSword_62
+  - first:
+      213: -5886611461541314557
+    second: MinhIronSword_63
+  - first:
+      213: 3821264664558943543
+    second: MinhIronSword_64
+  - first:
+      213: -1521283716076609880
+    second: MinhIronSword_65
+  - first:
+      213: -8163538002327931249
+    second: MinhIronSword_66
+  - first:
+      213: 3630604515755900478
+    second: MinhIronSword_67
+  - first:
+      213: -6493524095722528528
+    second: MinhIronSword_68
+  - first:
+      213: 8501453369325537549
+    second: MinhIronSword_69
+  - first:
+      213: -8137370981646295993
+    second: MinhIronSword_70
+  - first:
+      213: -6053083252184193220
+    second: MinhIronSword_71
+  - first:
+      213: 5866812434596358132
+    second: MinhIronSword_72
+  - first:
+      213: 1984421913970155871
+    second: MinhIronSword_73
+  - first:
+      213: -6874681117593874981
+    second: MinhIronSword_74
+  - first:
+      213: -1061777814963908267
+    second: MinhIronSword_75
+  - first:
+      213: -516797644190373680
+    second: MinhIronSword_76
+  - first:
+      213: -6733829193705497397
+    second: MinhIronSword_77
+  - first:
+      213: 2381847008978811416
+    second: MinhIronSword_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhIronSword_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1432
+        width: 87
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4cffa37009afb50800000000000000
+      internalID: 6627768162358117625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1432
+        width: 87
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ea0fe99ade5ceb0800000000000000
+      internalID: -4700089323319415258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1432
+        width: 87
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8788def8fc432e310800000000000000
+      internalID: 1432765697534822520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1432
+        width: 87
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fa800114735ed20800000000000000
+      internalID: 3307110253954903889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1432
+        width: 87
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c4d6a8dc4572420800000000000000
+      internalID: 2605144151224568965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_5
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1432
+        width: 87
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30604886d6644c780800000000000000
+      internalID: -8663722347435129341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1432
+        width: 87
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f06800cf041f83e0800000000000000
+      internalID: -2049397247551446795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_7
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1432
+        width: 87
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c887ec737e2dfb550800000000000000
+      internalID: 6178889104291166348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_8
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1430
+        width: 88
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f7a9b15b00ffdf0800000000000000
+      internalID: -144395885200376004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_9
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1431
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b1ab1448d1ded10800000000000000
+      internalID: 2156412250455939952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1231
+        width: 88
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e4b386e202f6b10800000000000000
+      internalID: 1976834145128238626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_11
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1230
+        width: 88
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b811dbf570588f0800000000000000
+      internalID: -539016472625575122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_12
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1229
+        width: 88
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c068686081d0af0800000000000000
+      internalID: -428659973224526802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_13
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1230
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea811138bb1ac6770800000000000000
+      internalID: 8605430814728067246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_14
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1230
+        width: 88
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd97516a84523ac0800000000000000
+      internalID: -3876943375897223756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_15
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1228
+        width: 88
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e239478d3ad8860800000000000000
+      internalID: 7533857901724773898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_16
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1231
+        width: 89
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2209444245b23ec70800000000000000
+      internalID: 8999084120802103330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_17
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1231
+        width: 88
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf5f7a7c334fa910800000000000000
+      internalID: 1850771898904829884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_18
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1230
+        width: 87
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e667730209a44c0800000000000000
+      internalID: -4302468025955226056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_19
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1243
+        width: 87
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73550add7c1be69e0800000000000000
+      internalID: -1626166943459289801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1033
+        width: 88
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73320f0dfa9712780800000000000000
+      internalID: -8709546408326192329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1032
+        width: 88
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0596e38c3958220800000000000000
+      internalID: 2487556857441898716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_22
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1033
+        width: 92
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca33c70a2c9fba70800000000000000
+      internalID: 8844959897511738054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_23
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1040
+        width: 87
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7aca8acc23067b10800000000000000
+      internalID: 1978772577187449466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_24
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1030
+        width: 81
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5991c44e103e8b0800000000000000
+      internalID: -5124249870976576051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_25
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1030
+        width: 81
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab39f23178d93440800000000000000
+      internalID: 4916198448949705642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_26
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1031
+        width: 81
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9278de6e3ef0e4f90800000000000000
+      internalID: -6967614101989259479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_27
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1031
+        width: 81
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8055d4c088e4c8d0800000000000000
+      internalID: -2826879026326056817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_28
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1032
+        width: 81
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4dd3ff90a2b690e0800000000000000
+      internalID: -2263425359759024821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_29
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1032
+        width: 81
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d77a44895be85a0800000000000000
+      internalID: -6517071945167045361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_30
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1030
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503fa58b5d3b94fe0800000000000000
+      internalID: -1204233694842522875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_31
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 832
+        width: 81
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff04e9ebf582d270800000000000000
+      internalID: 8273822782440345593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_32
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 827
+        width: 81
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd39d9eb5c089e700800000000000000
+      internalID: 570128414633989085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_33
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 827
+        width: 84
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b4a54f354965d10800000000000000
+      internalID: 2114040163399781165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_34
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 831
+        width: 83
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2eadf0b3bf237fb0800000000000000
+      internalID: -4651321541328523733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_35
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 837
+        width: 88
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd807973e72567290800000000000000
+      internalID: -7893030594868213537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_36
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 830
+        width: 88
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686511a24511c5d60800000000000000
+      internalID: 7880192501172229766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_37
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 832
+        width: 86
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e466b5b0bb3684890800000000000000
+      internalID: -7473613926620764594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_38
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 834
+        width: 84
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa42ac4fc911a740800000000000000
+      internalID: 5161435026077928181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_39
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 832
+        width: 83
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26d76394c28d9fb0800000000000000
+      internalID: -4639408260323486164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_40
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 834
+        width: 83
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4c45d5e45be0b70800000000000000
+      internalID: 8867224064516998331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_41
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 633
+        width: 73
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881048c23e37090d0800000000000000
+      internalID: -3418104697632587384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_42
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 634
+        width: 78
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1990aa2fa3fbf73e0800000000000000
+      internalID: -2053712645157418607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_43
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 650
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ee21f84609ae3e0800000000000000
+      internalID: -2023646320978104829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 635
+        width: 75
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03286f1daa77a960800000000000000
+      internalID: 7613188579067962123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_45
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 640
+        width: 76
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e752c8da74f8a74d0800000000000000
+      internalID: -3136036652493036162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_46
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 633
+        width: 76
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2af8224a70a687a0800000000000000
+      internalID: -6375231775539922388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_47
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 633
+        width: 80
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755e156faf3c16d10800000000000000
+      internalID: 2117188782482646359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_48
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 634
+        width: 76
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224a1fa2e5f14db00800000000000000
+      internalID: 852340718787732514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_49
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 641
+        width: 71
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c373a0d8bd17f79a0800000000000000
+      internalID: -6233138171479443652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_50
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 635
+        width: 84
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9d04e1c75a09b00800000000000000
+      internalID: 833347883565636002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_51
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 635
+        width: 89
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddd851ed775f97d0800000000000000
+      internalID: -2909510636094824993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_52
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 435
+        width: 95
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b82bfcdf4799790800000000000000
+      internalID: -7522853069085570303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_53
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 434
+        width: 111
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c3ea7a703a4cc80800000000000000
+      internalID: -8303332559691039630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_54
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 435
+        width: 107
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf53442c5ddfdd60800000000000000
+      internalID: 7917290057755746248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_55
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 435
+        width: 93
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab817d788e24d9e90800000000000000
+      internalID: -7017379077894498118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_56
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 435
+        width: 89
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b0dff7805e5b7a0800000000000000
+      internalID: -6361927073921168496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_57
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 435
+        width: 86
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f3166da304beaa0800000000000000
+      internalID: -6130735846285820071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_58
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 430
+        width: 88
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebae3b3805963a000800000000000000
+      internalID: 45996215731743422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_59
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 430
+        width: 88
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af15dc10347425c0800000000000000
+      internalID: -4241137199085183065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_60
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 430
+        width: 90
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76effc7e95c58040800000000000000
+      internalID: 4649339474822555263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_61
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 448
+        width: 93
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf35ab95d34fae00800000000000000
+      internalID: 1058139022173749164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_62
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 436
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b37aaa408fbd1760800000000000000
+      internalID: 7430305517960590265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_63
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3004618701e8e4ea0800000000000000
+      internalID: -5886611461541314557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_64
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 235
+        width: 94
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73db9cb67fbd70530800000000000000
+      internalID: 3821264664558943543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_65
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 236
+        width: 90
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aedaa4358053eae0800000000000000
+      internalID: -1521283716076609880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_66
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 234
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8677dc607945be80800000000000000
+      internalID: -8163538002327931249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_67
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 230
+        width: 93
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e3f81429f726230800000000000000
+      internalID: 3630604515755900478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_68
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 229
+        width: 88
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0e4063d3e52e5a0800000000000000
+      internalID: -6493524095722528528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_69
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 231
+        width: 82
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d094239fbca3bf570800000000000000
+      internalID: 8501453369325537549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_70
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 229
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c9661b430421f80800000000000000
+      internalID: -8137370981646295993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_71
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 227
+        width: 97
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37e1bd4ad02ffba0800000000000000
+      internalID: -6053083252184193220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_72
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 227
+        width: 91
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7e5f753da1b6150800000000000000
+      internalID: 5866812434596358132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_73
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 231
+        width: 144
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5121b287351a8b10800000000000000
+      internalID: 1984421913970155871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_74
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 231
+        width: 135
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd4bb972f93890a0800000000000000
+      internalID: -6874681117593874981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_75
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 32
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5519face3bec341f0800000000000000
+      internalID: -1061777814963908267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_76
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 84
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8264dd747f3d8f0800000000000000
+      internalID: -516797644190373680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_77
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 32
+        width: 82
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc57039602ac82a0800000000000000
+      internalID: -6733829193705497397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhIronSword_78
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 54
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a328f2c350e0120800000000000000
+      internalID: 2381847008978811416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhIronSword_0: 6627768162358117625
+      MinhIronSword_1: -4700089323319415258
+      MinhIronSword_10: 1976834145128238626
+      MinhIronSword_11: -539016472625575122
+      MinhIronSword_12: -428659973224526802
+      MinhIronSword_13: 8605430814728067246
+      MinhIronSword_14: -3876943375897223756
+      MinhIronSword_15: 7533857901724773898
+      MinhIronSword_16: 8999084120802103330
+      MinhIronSword_17: 1850771898904829884
+      MinhIronSword_18: -4302468025955226056
+      MinhIronSword_19: -1626166943459289801
+      MinhIronSword_2: 1432765697534822520
+      MinhIronSword_20: -8709546408326192329
+      MinhIronSword_21: 2487556857441898716
+      MinhIronSword_22: 8844959897511738054
+      MinhIronSword_23: 1978772577187449466
+      MinhIronSword_24: -5124249870976576051
+      MinhIronSword_25: 4916198448949705642
+      MinhIronSword_26: -6967614101989259479
+      MinhIronSword_27: -2826879026326056817
+      MinhIronSword_28: -2263425359759024821
+      MinhIronSword_29: -6517071945167045361
+      MinhIronSword_3: 3307110253954903889
+      MinhIronSword_30: -1204233694842522875
+      MinhIronSword_31: 8273822782440345593
+      MinhIronSword_32: 570128414633989085
+      MinhIronSword_33: 2114040163399781165
+      MinhIronSword_34: -4651321541328523733
+      MinhIronSword_35: -7893030594868213537
+      MinhIronSword_36: 7880192501172229766
+      MinhIronSword_37: -7473613926620764594
+      MinhIronSword_38: 5161435026077928181
+      MinhIronSword_39: -4639408260323486164
+      MinhIronSword_4: 2605144151224568965
+      MinhIronSword_40: 8867224064516998331
+      MinhIronSword_41: -3418104697632587384
+      MinhIronSword_42: -2053712645157418607
+      MinhIronSword_43: -2023646320978104829
+      MinhIronSword_44: 7613188579067962123
+      MinhIronSword_45: -3136036652493036162
+      MinhIronSword_46: -6375231775539922388
+      MinhIronSword_47: 2117188782482646359
+      MinhIronSword_48: 852340718787732514
+      MinhIronSword_49: -6233138171479443652
+      MinhIronSword_5: -8663722347435129341
+      MinhIronSword_50: 833347883565636002
+      MinhIronSword_51: -2909510636094824993
+      MinhIronSword_52: -7522853069085570303
+      MinhIronSword_53: -8303332559691039630
+      MinhIronSword_54: 7917290057755746248
+      MinhIronSword_55: -7017379077894498118
+      MinhIronSword_56: -6361927073921168496
+      MinhIronSword_57: -6130735846285820071
+      MinhIronSword_58: 45996215731743422
+      MinhIronSword_59: -4241137199085183065
+      MinhIronSword_6: -2049397247551446795
+      MinhIronSword_60: 4649339474822555263
+      MinhIronSword_61: 1058139022173749164
+      MinhIronSword_62: 7430305517960590265
+      MinhIronSword_63: -5886611461541314557
+      MinhIronSword_64: 3821264664558943543
+      MinhIronSword_65: -1521283716076609880
+      MinhIronSword_66: -8163538002327931249
+      MinhIronSword_67: 3630604515755900478
+      MinhIronSword_68: -6493524095722528528
+      MinhIronSword_69: 8501453369325537549
+      MinhIronSword_7: 6178889104291166348
+      MinhIronSword_70: -8137370981646295993
+      MinhIronSword_71: -6053083252184193220
+      MinhIronSword_72: 5866812434596358132
+      MinhIronSword_73: 1984421913970155871
+      MinhIronSword_74: -6874681117593874981
+      MinhIronSword_75: -1061777814963908267
+      MinhIronSword_76: -516797644190373680
+      MinhIronSword_77: -6733829193705497397
+      MinhIronSword_78: 2381847008978811416
+      MinhIronSword_8: -144395885200376004
+      MinhIronSword_9: 2156412250455939952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

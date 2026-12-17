@@ -1,0 +1,6552 @@
+fileFormatVersion: 2
+guid: 769f8b7bba39de6049c08c84abfd7c7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5759223508329961028
+    second: MinhBamboo_0
+  - first:
+      213: 8266707552392180663
+    second: MinhBamboo_1
+  - first:
+      213: 3177252022853425547
+    second: MinhBamboo_2
+  - first:
+      213: -3771670855286292836
+    second: MinhBamboo_3
+  - first:
+      213: 2771103500041752188
+    second: MinhBamboo_4
+  - first:
+      213: 5749792070118056170
+    second: MinhBamboo_5
+  - first:
+      213: -7444117976721423656
+    second: MinhBamboo_6
+  - first:
+      213: -5691443705611218128
+    second: MinhBamboo_7
+  - first:
+      213: -4562483837447605847
+    second: MinhBamboo_8
+  - first:
+      213: 757967270048182599
+    second: MinhBamboo_9
+  - first:
+      213: 4755101840451607782
+    second: MinhBamboo_10
+  - first:
+      213: 8984844064605393575
+    second: MinhBamboo_11
+  - first:
+      213: -2231992516025947588
+    second: MinhBamboo_12
+  - first:
+      213: 2989502270843037324
+    second: MinhBamboo_13
+  - first:
+      213: -2431420501303975062
+    second: MinhBamboo_14
+  - first:
+      213: -3293173148261337583
+    second: MinhBamboo_15
+  - first:
+      213: -2625463369189568928
+    second: MinhBamboo_16
+  - first:
+      213: 2112107408612594104
+    second: MinhBamboo_17
+  - first:
+      213: 1461377674970900755
+    second: MinhBamboo_18
+  - first:
+      213: -3036291380663129007
+    second: MinhBamboo_19
+  - first:
+      213: 3929374870048676248
+    second: MinhBamboo_20
+  - first:
+      213: 7149984427583377631
+    second: MinhBamboo_21
+  - first:
+      213: -6592797598295367064
+    second: MinhBamboo_22
+  - first:
+      213: -8021626528887820411
+    second: MinhBamboo_23
+  - first:
+      213: 4091824870466027677
+    second: MinhBamboo_24
+  - first:
+      213: 7928457642311362096
+    second: MinhBamboo_25
+  - first:
+      213: -7288840831516889567
+    second: MinhBamboo_26
+  - first:
+      213: 5184169252377766289
+    second: MinhBamboo_27
+  - first:
+      213: -8125760353417278049
+    second: MinhBamboo_28
+  - first:
+      213: -7424268137513447431
+    second: MinhBamboo_29
+  - first:
+      213: -5919827246936686654
+    second: MinhBamboo_30
+  - first:
+      213: -8286094167824152878
+    second: MinhBamboo_31
+  - first:
+      213: -5698291329168840874
+    second: MinhBamboo_32
+  - first:
+      213: -7620888167725466513
+    second: MinhBamboo_33
+  - first:
+      213: -4482740964040301071
+    second: MinhBamboo_34
+  - first:
+      213: 6943730232920086658
+    second: MinhBamboo_35
+  - first:
+      213: 6829560103904662667
+    second: MinhBamboo_36
+  - first:
+      213: -369656248195547186
+    second: MinhBamboo_37
+  - first:
+      213: 4065203262931322162
+    second: MinhBamboo_38
+  - first:
+      213: 47548153851959491
+    second: MinhBamboo_39
+  - first:
+      213: 1013232085209624523
+    second: MinhBamboo_40
+  - first:
+      213: -4534069027105740440
+    second: MinhBamboo_41
+  - first:
+      213: 4574935988602717097
+    second: MinhBamboo_42
+  - first:
+      213: 1649425359067572202
+    second: MinhBamboo_43
+  - first:
+      213: 7210499136125436176
+    second: MinhBamboo_44
+  - first:
+      213: 6285765502890037931
+    second: MinhBamboo_45
+  - first:
+      213: -2231892067043836249
+    second: MinhBamboo_46
+  - first:
+      213: -8724619684926201181
+    second: MinhBamboo_47
+  - first:
+      213: 3018038799324345675
+    second: MinhBamboo_48
+  - first:
+      213: 54031503703304195
+    second: MinhBamboo_49
+  - first:
+      213: 8815233180386361450
+    second: MinhBamboo_50
+  - first:
+      213: -3230534414879909193
+    second: MinhBamboo_51
+  - first:
+      213: 3444105143853754518
+    second: MinhBamboo_52
+  - first:
+      213: 9087131339458847013
+    second: MinhBamboo_53
+  - first:
+      213: -8107908814228184881
+    second: MinhBamboo_54
+  - first:
+      213: 1890069519949401036
+    second: MinhBamboo_55
+  - first:
+      213: 1777120849897038637
+    second: MinhBamboo_56
+  - first:
+      213: -7133344126581443239
+    second: MinhBamboo_57
+  - first:
+      213: -7134385880662016346
+    second: MinhBamboo_58
+  - first:
+      213: 6169684149281714759
+    second: MinhBamboo_59
+  - first:
+      213: 8921307963897368597
+    second: MinhBamboo_60
+  - first:
+      213: 8898832594331270141
+    second: MinhBamboo_61
+  - first:
+      213: -2528020349270505320
+    second: MinhBamboo_62
+  - first:
+      213: -9105154362746611233
+    second: MinhBamboo_63
+  - first:
+      213: -7563729963352422549
+    second: MinhBamboo_64
+  - first:
+      213: -6258273290368011846
+    second: MinhBamboo_65
+  - first:
+      213: 6479375475080306934
+    second: MinhBamboo_66
+  - first:
+      213: -6781865728842775520
+    second: MinhBamboo_67
+  - first:
+      213: 3254894162041465814
+    second: MinhBamboo_68
+  - first:
+      213: 7392871390602921783
+    second: MinhBamboo_69
+  - first:
+      213: -4080207879233114010
+    second: MinhBamboo_70
+  - first:
+      213: -784248097267639172
+    second: MinhBamboo_71
+  - first:
+      213: 1819096024257303949
+    second: MinhBamboo_72
+  - first:
+      213: 879340557651856690
+    second: MinhBamboo_73
+  - first:
+      213: 458688063484158446
+    second: MinhBamboo_74
+  - first:
+      213: 1098177904925261597
+    second: MinhBamboo_75
+  - first:
+      213: 5907462142140767555
+    second: MinhBamboo_76
+  - first:
+      213: 3402912037115267592
+    second: MinhBamboo_77
+  - first:
+      213: 2041480666226281200
+    second: MinhBamboo_78
+  - first:
+      213: 8282350060077970387
+    second: MinhBamboo_79
+  - first:
+      213: -230660156588970738
+    second: MinhBamboo_80
+  - first:
+      213: 5721296769037533437
+    second: MinhBamboo_81
+  - first:
+      213: 8034007539424862652
+    second: MinhBamboo_82
+  - first:
+      213: 1968777481398974369
+    second: MinhBamboo_83
+  - first:
+      213: 24021331675555809
+    second: MinhBamboo_84
+  - first:
+      213: 844321654305314427
+    second: MinhBamboo_85
+  - first:
+      213: 7281775078420754051
+    second: MinhBamboo_86
+  - first:
+      213: -6697824709520471058
+    second: MinhBamboo_87
+  - first:
+      213: 1961012481414870684
+    second: MinhBamboo_88
+  - first:
+      213: -2612103829166759495
+    second: MinhBamboo_89
+  - first:
+      213: 1695111452833756138
+    second: MinhBamboo_90
+  - first:
+      213: -308529335738926405
+    second: MinhBamboo_91
+  - first:
+      213: -6610803547273819384
+    second: MinhBamboo_92
+  - first:
+      213: -179178455563859241
+    second: MinhBamboo_93
+  - first:
+      213: 5764849696141603269
+    second: MinhBamboo_94
+  - first:
+      213: -1789137694633345930
+    second: MinhBamboo_95
+  - first:
+      213: 7959735220534181079
+    second: MinhBamboo_96
+  - first:
+      213: -3963077476377930210
+    second: MinhBamboo_97
+  - first:
+      213: -1439587803792380522
+    second: MinhBamboo_98
+  - first:
+      213: 2776178661869467443
+    second: MinhBamboo_99
+  - first:
+      213: -2398636889184685617
+    second: MinhBamboo_100
+  - first:
+      213: 528148963661383268
+    second: MinhBamboo_101
+  - first:
+      213: -8850295271143667177
+    second: MinhBamboo_102
+  - first:
+      213: -5936735191391186364
+    second: MinhBamboo_103
+  - first:
+      213: 9193456682763568982
+    second: MinhBamboo_104
+  - first:
+      213: 1541319050600742399
+    second: MinhBamboo_105
+  - first:
+      213: -6684851633396732845
+    second: MinhBamboo_106
+  - first:
+      213: 3214916734600288261
+    second: MinhBamboo_107
+  - first:
+      213: -4312073032918111527
+    second: MinhBamboo_108
+  - first:
+      213: -7339420116562081733
+    second: MinhBamboo_109
+  - first:
+      213: 5560902112667200354
+    second: MinhBamboo_110
+  - first:
+      213: -6266489147727956574
+    second: MinhBamboo_111
+  - first:
+      213: -4038885349337415797
+    second: MinhBamboo_112
+  - first:
+      213: -3850710682719814950
+    second: MinhBamboo_113
+  - first:
+      213: 5322764971590594228
+    second: MinhBamboo_114
+  - first:
+      213: 933911130068231969
+    second: MinhBamboo_115
+  - first:
+      213: 8381178158258631742
+    second: MinhBamboo_116
+  - first:
+      213: 8580349336303444642
+    second: MinhBamboo_117
+  - first:
+      213: 2951461538088830903
+    second: MinhBamboo_118
+  - first:
+      213: 5502599353146157044
+    second: MinhBamboo_119
+  - first:
+      213: -9043265546406002563
+    second: MinhBamboo_120
+  - first:
+      213: 5078419877947740708
+    second: MinhBamboo_121
+  - first:
+      213: 6312488917708963478
+    second: MinhBamboo_122
+  - first:
+      213: -8302538940173638924
+    second: MinhBamboo_123
+  - first:
+      213: -5480007227697621100
+    second: MinhBamboo_124
+  - first:
+      213: 764872111264795308
+    second: MinhBamboo_125
+  - first:
+      213: 2653416574411610615
+    second: MinhBamboo_126
+  - first:
+      213: 6970520001774949591
+    second: MinhBamboo_127
+  - first:
+      213: -6980336858943632036
+    second: MinhBamboo_128
+  - first:
+      213: -5461802172088006525
+    second: MinhBamboo_129
+  - first:
+      213: -5735986648109095001
+    second: MinhBamboo_130
+  - first:
+      213: -957990330183225170
+    second: MinhBamboo_131
+  - first:
+      213: 8119623732303800401
+    second: MinhBamboo_132
+  - first:
+      213: 7510644065701662186
+    second: MinhBamboo_133
+  - first:
+      213: 5661530303331428093
+    second: MinhBamboo_134
+  - first:
+      213: 1828521856541105131
+    second: MinhBamboo_135
+  - first:
+      213: -4289051826411309155
+    second: MinhBamboo_136
+  - first:
+      213: 1206097227735405932
+    second: MinhBamboo_137
+  - first:
+      213: -9158083994731276897
+    second: MinhBamboo_138
+  - first:
+      213: -8683440019662129461
+    second: MinhBamboo_139
+  - first:
+      213: -1440839531261948960
+    second: MinhBamboo_140
+  - first:
+      213: -6197481144610761008
+    second: MinhBamboo_141
+  - first:
+      213: 6984979979391857110
+    second: MinhBamboo_142
+  - first:
+      213: 5772723810664765931
+    second: MinhBamboo_143
+  - first:
+      213: -4825581396143498124
+    second: MinhBamboo_144
+  - first:
+      213: 797950610341060040
+    second: MinhBamboo_145
+  - first:
+      213: -9106720141777435402
+    second: MinhBamboo_146
+  - first:
+      213: -9149361274860478432
+    second: MinhBamboo_147
+  - first:
+      213: -7119020116406854192
+    second: MinhBamboo_148
+  - first:
+      213: 3035703513973056851
+    second: MinhBamboo_149
+  - first:
+      213: -5575422272145735212
+    second: MinhBamboo_150
+  - first:
+      213: -6190105603354721298
+    second: MinhBamboo_151
+  - first:
+      213: -8612268976982257076
+    second: MinhBamboo_152
+  - first:
+      213: -1339965105920839094
+    second: MinhBamboo_153
+  - first:
+      213: -4506459343589774496
+    second: MinhBamboo_154
+  - first:
+      213: 6746269850169806162
+    second: MinhBamboo_155
+  - first:
+      213: -4789352454793380096
+    second: MinhBamboo_156
+  - first:
+      213: 7105228700065148601
+    second: MinhBamboo_157
+  - first:
+      213: -3940541493504884128
+    second: MinhBamboo_158
+  - first:
+      213: -4029621080440584590
+    second: MinhBamboo_159
+  - first:
+      213: 6054935958149988881
+    second: MinhBamboo_160
+  - first:
+      213: 1534108601507893233
+    second: MinhBamboo_161
+  - first:
+      213: -3887854135532937339
+    second: MinhBamboo_162
+  - first:
+      213: 8729721368579447785
+    second: MinhBamboo_163
+  - first:
+      213: 7506822961253906506
+    second: MinhBamboo_164
+  - first:
+      213: 2920689358448693969
+    second: MinhBamboo_165
+  - first:
+      213: -4192315779579353553
+    second: MinhBamboo_166
+  - first:
+      213: -6251216700491522612
+    second: MinhBamboo_167
+  - first:
+      213: -5320547528313500032
+    second: MinhBamboo_168
+  - first:
+      213: -4253976853729585136
+    second: MinhBamboo_169
+  - first:
+      213: 6814932234123342407
+    second: MinhBamboo_170
+  - first:
+      213: -4196997701636720819
+    second: MinhBamboo_171
+  - first:
+      213: 5470425743202157728
+    second: MinhBamboo_172
+  - first:
+      213: -384153765807109809
+    second: MinhBamboo_173
+  - first:
+      213: -7934530610367623646
+    second: MinhBamboo_174
+  - first:
+      213: -1993456245858254054
+    second: MinhBamboo_175
+  - first:
+      213: -596530180597755767
+    second: MinhBamboo_176
+  - first:
+      213: -8647782696088544099
+    second: MinhBamboo_177
+  - first:
+      213: -439965308954181378
+    second: MinhBamboo_178
+  - first:
+      213: -3457228673082919532
+    second: MinhBamboo_179
+  - first:
+      213: 356700442360865741
+    second: MinhBamboo_180
+  - first:
+      213: 607949788657325439
+    second: MinhBamboo_181
+  - first:
+      213: -493225956648918789
+    second: MinhBamboo_182
+  - first:
+      213: 8315754547718231217
+    second: MinhBamboo_183
+  - first:
+      213: 6616710703005496442
+    second: MinhBamboo_184
+  - first:
+      213: -8966187199847943481
+    second: MinhBamboo_185
+  - first:
+      213: -2678532904039439707
+    second: MinhBamboo_186
+  - first:
+      213: 3255153969292112087
+    second: MinhBamboo_187
+  - first:
+      213: -5971672073465974975
+    second: MinhBamboo_188
+  - first:
+      213: -6566341133918183273
+    second: MinhBamboo_189
+  - first:
+      213: 1136916168442399544
+    second: MinhBamboo_190
+  - first:
+      213: 557386207709284137
+    second: MinhBamboo_191
+  - first:
+      213: -638721434972505930
+    second: MinhBamboo_192
+  - first:
+      213: 6738049239257387283
+    second: MinhBamboo_193
+  - first:
+      213: 2794362675954731691
+    second: MinhBamboo_194
+  - first:
+      213: 3075627650415637294
+    second: MinhBamboo_195
+  - first:
+      213: 4078995388854610620
+    second: MinhBamboo_196
+  - first:
+      213: -7730142709608955238
+    second: MinhBamboo_197
+  - first:
+      213: -8990915707387466855
+    second: MinhBamboo_198
+  - first:
+      213: 8603130050505509470
+    second: MinhBamboo_199
+  - first:
+      213: 3812354593546585136
+    second: MinhBamboo_200
+  - first:
+      213: 3418349579234084432
+    second: MinhBamboo_201
+  - first:
+      213: -797444297925911931
+    second: MinhBamboo_202
+  - first:
+      213: 4498425440174368836
+    second: MinhBamboo_203
+  - first:
+      213: -5476720832848830397
+    second: MinhBamboo_204
+  - first:
+      213: -3181617593605161519
+    second: MinhBamboo_205
+  - first:
+      213: 4439866911516443338
+    second: MinhBamboo_206
+  - first:
+      213: -5231630588047145829
+    second: MinhBamboo_207
+  - first:
+      213: 2893584205291429628
+    second: MinhBamboo_208
+  - first:
+      213: -5665148092848320196
+    second: MinhBamboo_209
+  - first:
+      213: 954315404008701267
+    second: MinhBamboo_210
+  - first:
+      213: -5585433144768081853
+    second: MinhBamboo_211
+  - first:
+      213: 3363885082769982756
+    second: MinhBamboo_212
+  - first:
+      213: -7738447363544689364
+    second: MinhBamboo_213
+  - first:
+      213: -2635718658005061416
+    second: MinhBamboo_214
+  - first:
+      213: 7971387148965904104
+    second: MinhBamboo_215
+  - first:
+      213: 4048156376200256704
+    second: MinhBamboo_216
+  - first:
+      213: 1752990877835257836
+    second: MinhBamboo_217
+  - first:
+      213: 6469041715927016135
+    second: MinhBamboo_218
+  - first:
+      213: 8597126836147141128
+    second: MinhBamboo_219
+  - first:
+      213: -252456886012183927
+    second: MinhBamboo_220
+  - first:
+      213: -2969895280255260483
+    second: MinhBamboo_221
+  - first:
+      213: 3009953753413723152
+    second: MinhBamboo_222
+  - first:
+      213: 3251308341342949398
+    second: MinhBamboo_223
+  - first:
+      213: 8616140784239840433
+    second: MinhBamboo_224
+  - first:
+      213: -1512791647794191391
+    second: MinhBamboo_225
+  - first:
+      213: -6418292305809840074
+    second: MinhBamboo_226
+  - first:
+      213: 4464096533795031510
+    second: MinhBamboo_227
+  - first:
+      213: -2998811043371814404
+    second: MinhBamboo_228
+  - first:
+      213: -3101450835921414511
+    second: MinhBamboo_229
+  - first:
+      213: 6679929622400381132
+    second: MinhBamboo_230
+  - first:
+      213: 7403619016548539707
+    second: MinhBamboo_231
+  - first:
+      213: -5392973096455024355
+    second: MinhBamboo_232
+  - first:
+      213: 4892325474596311715
+    second: MinhBamboo_233
+  - first:
+      213: 5687445408965054415
+    second: MinhBamboo_234
+  - first:
+      213: -5216674694285013439
+    second: MinhBamboo_235
+  - first:
+      213: 779905933807469225
+    second: MinhBamboo_236
+  - first:
+      213: 2395094000850260356
+    second: MinhBamboo_237
+  - first:
+      213: -4908265432504548195
+    second: MinhBamboo_238
+  - first:
+      213: -413327420477985072
+    second: MinhBamboo_239
+  - first:
+      213: -8500537043518014792
+    second: MinhBamboo_240
+  - first:
+      213: -8313903046001667081
+    second: MinhBamboo_241
+  - first:
+      213: 3124865905885070052
+    second: MinhBamboo_242
+  - first:
+      213: 2613236922659652468
+    second: MinhBamboo_243
+  - first:
+      213: -3365502621884622966
+    second: MinhBamboo_244
+  - first:
+      213: 2975113129751805432
+    second: MinhBamboo_245
+  - first:
+      213: 888194593767735222
+    second: MinhBamboo_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhBamboo_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9e9eb9bb02310b0800000000000000
+      internalID: -5759223508329961028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3ff5258be39b270800000000000000
+      internalID: 8266707552392180663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1497
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89d11881edd71c20800000000000000
+      internalID: 3177252022853425547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_3
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1494
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e77fc175558abc0800000000000000
+      internalID: -3771670855286292836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1499
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e84db83ffe47620800000000000000
+      internalID: 2771103500041752188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_5
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1495
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0aebf8c6d5bcf40800000000000000
+      internalID: 5749792070118056170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_6
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d28b6b042e21b890800000000000000
+      internalID: -7444117976721423656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_7
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03319e3ba1ee301b0800000000000000
+      internalID: -5691443705611218128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_8
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1495
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a179777f1dcea0c0800000000000000
+      internalID: -4562483837447605847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1491
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741389a5737d48a00800000000000000
+      internalID: 757967270048182599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_10
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1493
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec9ce62ee38df140800000000000000
+      internalID: 4755101840451607782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_11
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1490
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2d411b21490bc70800000000000000
+      internalID: 8984844064605393575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_12
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a61fcd1ae5601e0800000000000000
+      internalID: -2231992516025947588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_13
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1493
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86a2dce978dc7920800000000000000
+      internalID: 2989502270843037324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_14
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1496
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63ac20bfebd14ed0800000000000000
+      internalID: -2431420501303975062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_15
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1493
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116370a387c4c42d0800000000000000
+      internalID: -3293173148261337583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_16
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1494
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ec7acd9fa709bd0800000000000000
+      internalID: -2625463369189568928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_17
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1490
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b113d96f76bf4d10800000000000000
+      internalID: 2112107408612594104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_18
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1496
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319a35fa04bd74410800000000000000
+      internalID: 1461377674970900755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_19
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1492
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c6ef4831decd5d0800000000000000
+      internalID: -3036291380663129007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_20
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899199620a1f78630800000000000000
+      internalID: 3929374870048676248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1477
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd09ea364f8d93360800000000000000
+      internalID: 7149984427583377631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_22
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1477
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8626e85b38da184a0800000000000000
+      internalID: -6592797598295367064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_23
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1477
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58faac02c257da090800000000000000
+      internalID: -8021626528887820411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1477
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d908c3f4a0519c830800000000000000
+      internalID: 4091824870466027677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_25
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1477
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03623ba083a870e60800000000000000
+      internalID: 7928457642311362096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_26
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ea215b1e5d8da90800000000000000
+      internalID: -7288840831516889567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_27
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1477
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199aa77d77ed1f740800000000000000
+      internalID: 5184169252377766289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_28
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1475
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d4c9cb2008b3f80800000000000000
+      internalID: -8125760353417278049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_29
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1475
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff8242e673b7f890800000000000000
+      internalID: -7424268137513447431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cff8a6cb7c88dda0800000000000000
+      internalID: -5919827246936686654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1293
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6c7678141e10d80800000000000000
+      internalID: -8286094167824152878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657e33a1a3a9be0b0800000000000000
+      internalID: -5698291329168840874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_33
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cfeb1b69a2d3690800000000000000
+      internalID: -7620888167725466513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_34
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1293
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5294208da1ac1c0800000000000000
+      internalID: -4482740964040301071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1289
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288975d7bd51d5060800000000000000
+      internalID: 6943730232920086658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_36
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1289
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84da6ddab877ce50800000000000000
+      internalID: 6829560103904662667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_37
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1288
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecffc4dc997bedaf0800000000000000
+      internalID: -369656248195547186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_38
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235c7ca44d08a6830800000000000000
+      internalID: 4065203262931322162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_39
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c852144bcce8a000800000000000000
+      internalID: 47548153851959491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_40
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1294
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfa2f19639bf0e00800000000000000
+      internalID: 1013232085209624523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_41
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1289
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869e24c0e30c311c0800000000000000
+      internalID: -4534069027105740440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_42
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3c0d6ea007d7f30800000000000000
+      internalID: 4574935988602717097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_43
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae76eb200afe3e610800000000000000
+      internalID: 1649425359067572202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_44
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011840ee2c6d01460800000000000000
+      internalID: 7210499136125436176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_45
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba25a25eb668b3750800000000000000
+      internalID: 6285765502890037931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_46
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1297
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aef6d67df9b601e0800000000000000
+      internalID: -2231892067043836249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_47
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1291
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2e79f1f9cebe680800000000000000
+      internalID: -8724619684926201181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_48
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1275
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45f2183c4a32e920800000000000000
+      internalID: 3018038799324345675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_49
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1275
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3086ae8cd55ffb000800000000000000
+      internalID: 54031503703304195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_50
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a608a295fdff55a70800000000000000
+      internalID: 8815233180386361450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_51
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba9866d016da23d0800000000000000
+      internalID: -3230534414879909193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_52
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1275
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698af74716bebcf20800000000000000
+      internalID: 3444105143853754518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_53
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1275
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521a3cbbec9fb1e70800000000000000
+      internalID: 9087131339458847013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_54
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1275
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0aba814ebea7f80800000000000000
+      internalID: -8107908814228184881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_55
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1275
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb8061e630ea3a10800000000000000
+      internalID: 1890069519949401036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_56
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1275
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23ad055ff999a810800000000000000
+      internalID: 1777120849897038637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_57
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1275
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9557e7a9f45410d90800000000000000
+      internalID: -7133344126581443239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_58
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1275
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aef39457d19dfc90800000000000000
+      internalID: -7134385880662016346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_59
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1275
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7427b4e9b0f1f9550800000000000000
+      internalID: 6169684149281714759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_60
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1095
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51057f7735adecb70800000000000000
+      internalID: 8921307963897368597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_61
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1089
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb78c4b8110f7b70800000000000000
+      internalID: 8898832594331270141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_62
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1097
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898c5c8e2eaaaecd0800000000000000
+      internalID: -2528020349270505320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_63
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1090
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9d367295ef3a180800000000000000
+      internalID: -9105154362746611233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_64
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1099
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6786653cab380790800000000000000
+      internalID: -7563729963352422549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_65
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1093
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1bc44a9952629a0800000000000000
+      internalID: -6258273290368011846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_66
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1098
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f02a865aad5be950800000000000000
+      internalID: 6479375475080306934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_67
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1101
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0244eed2d09f1e1a0800000000000000
+      internalID: -6781865728842775520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_68
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db69f5cef4bb2d20800000000000000
+      internalID: 3254894162041465814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_69
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73709035c51c89660800000000000000
+      internalID: 7392871390602921783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_70
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1095
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6607f8c3d803067c0800000000000000
+      internalID: -4080207879233114010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_71
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 1094
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c169ab28acd15f0800000000000000
+      internalID: -784248097267639172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_72
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1098
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d859e22323abe3910800000000000000
+      internalID: 1819096024257303949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_73
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1096
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dce67049b043c00800000000000000
+      internalID: 879340557651856690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_74
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 1096
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee16fae0d569d5600800000000000000
+      internalID: 458688063484158446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_75
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1095
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fb0437cf28d3f00800000000000000
+      internalID: 1098177904925261597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_76
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d5e5ae4858bf150800000000000000
+      internalID: 5907462142140767555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_77
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1075
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a0826e772993f20800000000000000
+      internalID: 3402912037115267592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_78
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1075
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0face3689dbc45c10800000000000000
+      internalID: 2041480666226281200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_79
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1075
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3f1647f71d0f270800000000000000
+      internalID: 8282350060077970387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_80
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1075
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dada64fc78cccf0800000000000000
+      internalID: -230660156588970738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_81
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1075
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df082154911266f40800000000000000
+      internalID: 5721296769037533437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_82
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1081
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1aa368a478e7f60800000000000000
+      internalID: 8034007539424862652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_83
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1089
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7f29430b0825b10800000000000000
+      internalID: 1968777481398974369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_84
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7ad8d1647555000800000000000000
+      internalID: 24021331675555809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_85
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1081
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76d9093212a7bb00800000000000000
+      internalID: 844321654305314427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_86
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1081
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eaf837adf0e0560800000000000000
+      internalID: 7281775078420754051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_87
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1081
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebc23dc9eb8c03a0800000000000000
+      internalID: -6697824709520471058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_88
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9637d2467ae63b10800000000000000
+      internalID: 1961012481414870684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_89
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1081
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1e31a2861ffbbd0800000000000000
+      internalID: -2612103829166759495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_90
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1081
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae33ad0a2ee368710800000000000000
+      internalID: 1695111452833756138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_91
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 881
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba7e7c2432e7bbf0800000000000000
+      internalID: -308529335738926405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_92
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 896
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b0ad40335b144a0800000000000000
+      internalID: -6610803547273819384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_93
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 893
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da86bcd42e638df0800000000000000
+      internalID: -179178455563859241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_94
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 900
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1f902514cd00050800000000000000
+      internalID: 5764849696141603269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_95
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 892
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c3e19feb4bb27e0800000000000000
+      internalID: -1789137694633345930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_96
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 903
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcfa16b209a67e60800000000000000
+      internalID: 7959735220534181079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_97
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 899
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16542358025009c0800000000000000
+      internalID: -3963077476377930210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_98
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 902
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d68fb058e850ce0800000000000000
+      internalID: -1439587803792380522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_99
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 898
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337bfbdb8c7f68620800000000000000
+      internalID: 2776178661869467443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_100
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 895
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1bff2357456bed0800000000000000
+      internalID: -2398636889184685617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_101
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 894
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46607872fac545700800000000000000
+      internalID: 528148963661383268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_102
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 893
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a892e775f6d2580800000000000000
+      internalID: -8850295271143667177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_103
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 881
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442519f2cca7c9da0800000000000000
+      internalID: -5936735191391186364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_104
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 881
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657401ad428b59f70800000000000000
+      internalID: 9193456682763568982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_105
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 888
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd7990a28dd36510800000000000000
+      internalID: 1541319050600742399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_106
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 888
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ca2377bd2aa33a0800000000000000
+      internalID: -6684851633396732845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 888
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5081f4c9cbdad9c20800000000000000
+      internalID: 3214916734600288261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_108
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 881
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9daef534c607824c0800000000000000
+      internalID: -4312073032918111527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_109
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 881
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3806f63a44252a90800000000000000
+      internalID: -7339420116562081733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_110
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 881
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b6f30320b4c2d40800000000000000
+      internalID: 5560902112667200354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_111
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 881
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5b5d84255f809a0800000000000000
+      internalID: -6266489147727956574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_112
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 881
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fb6387c2ff2f7c0800000000000000
+      internalID: -4038885349337415797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_113
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 881
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adafea739078f8ac0800000000000000
+      internalID: -3850710682719814950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_114
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 881
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beac8a5a824ed940800000000000000
+      internalID: 5322764971590594228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_115
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 881
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1272087893be5fc00800000000000000
+      internalID: 933911130068231969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_116
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 883
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34b44a212def4470800000000000000
+      internalID: 8381178158258631742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_117
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 881
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2202fb246831770800000000000000
+      internalID: 8580349336303444642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_118
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 881
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b74302a1a2b5f820800000000000000
+      internalID: 2951461538088830903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_119
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 881
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7229925f82d5c40800000000000000
+      internalID: 5502599353146157044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_120
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 881
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7001f816eddf7280800000000000000
+      internalID: -9043265546406002563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_121
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 881
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4229b5de8fb2a7640800000000000000
+      internalID: 5078419877947740708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_122
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 697
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ef1a4c9377a9750800000000000000
+      internalID: 6312488917708963478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_123
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 690
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f22a1992d477cc80800000000000000
+      internalID: -8302538940173638924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_124
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 696
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4979282f57a13f3b0800000000000000
+      internalID: -5480007227697621100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_125
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 686
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa8a8af12f5d9a00800000000000000
+      internalID: 764872111264795308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_126
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 696
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f910f6e054d2d420800000000000000
+      internalID: 2653416574411610615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_127
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 687
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d41d8d92034cb060800000000000000
+      internalID: 6970520001774949591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_128
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 690
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d49163c9cd02f90800000000000000
+      internalID: -6980336858943632036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_129
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 683
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388cc33ccd7c334b0800000000000000
+      internalID: -5461802172088006525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_130
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 682
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7e21bb88ea560b0800000000000000
+      internalID: -5735986648109095001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_131
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 685
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea07b2fced884b2f0800000000000000
+      internalID: -957990330183225170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_132
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 692
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158acc1d3c2bea070800000000000000
+      internalID: 8119623732303800401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_133
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 692
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed0b821cfa2b3860800000000000000
+      internalID: 7510644065701662186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_134
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 699
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6ed2790dbc19e40800000000000000
+      internalID: 5661530303331428093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_135
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 693
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb9b2bc0f6306910800000000000000
+      internalID: 1828521856541105131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_136
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 689
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d977387961a3a74c0800000000000000
+      internalID: -4289051826411309155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_137
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 675
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6590c7d90becb010800000000000000
+      internalID: 1206097227735405932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_138
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 681
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f951aded023f7e080800000000000000
+      internalID: -9158083994731276897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_139
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 675
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6b0a71f493e7780800000000000000
+      internalID: -8683440019662129461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_140
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 676
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb8ac8841c110ce0800000000000000
+      internalID: -1440839531261948960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_141
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 667
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d65b411cbf1ef9a0800000000000000
+      internalID: -6197481144610761008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_142
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 673
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1fdd28842afe060800000000000000
+      internalID: 6984979979391857110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_143
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 673
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9dc1978b5dc1050800000000000000
+      internalID: 5772723810664765931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_144
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 682
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c12288947180db0800000000000000
+      internalID: -4825581396143498124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_145
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 677
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd5fa53ad3e21b00800000000000000
+      internalID: 797950610341060040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_146
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 672
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f40670d74e6e9180800000000000000
+      internalID: -9106720141777435402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_147
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 682
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020e93a5560f60180800000000000000
+      internalID: -9149361274860478432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_148
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 678
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd95bc1ce8243d90800000000000000
+      internalID: -7119020116406854192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_149
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 677
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355e4c9134cf02a20800000000000000
+      internalID: 3035703513973056851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_150
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 677
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1c3fbbbfe10a2b0800000000000000
+      internalID: -5575422272145735212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_151
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 672
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee303e510c3581aa0800000000000000
+      internalID: -6190105603354721298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_152
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 672
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c421bd4cef21b7880800000000000000
+      internalID: -8612268976982257076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_153
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 672
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a427b2ae5dc776de0800000000000000
+      internalID: -1339965105920839094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_154
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 664
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b679e6a17d571c0800000000000000
+      internalID: -4506459343589774496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_155
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 675
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d8c4a7fa09f9d50800000000000000
+      internalID: 6746269850169806162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_156
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 486
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f35e3415dc88db0800000000000000
+      internalID: -4789352454793380096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_157
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be2b4b8bd7da9260800000000000000
+      internalID: 7105228700065148601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_158
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06244f8b3626059c0800000000000000
+      internalID: -3940541493504884128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_159
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 496
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276c9e82af8e318c0800000000000000
+      internalID: -4029621080440584590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_160
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 489
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112054b6c24770450800000000000000
+      internalID: 6054935958149988881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_161
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffcfbf15af3a4510800000000000000
+      internalID: 1534108601507893233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_162
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 492
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f960133419b0ac0800000000000000
+      internalID: -3887854135532937339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_163
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 489
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb905a2553362970800000000000000
+      internalID: 8729721368579447785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_164
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 485
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48f84dd5b79d2860800000000000000
+      internalID: 7506822961253906506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_165
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 491
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2199d3f7f588820800000000000000
+      internalID: 2920689358448693969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_166
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 485
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2668e3a207e1d5c0800000000000000
+      internalID: -4192315779579353553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_167
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 503
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd963108873f39a0800000000000000
+      internalID: -6251216700491522612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_168
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 498
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e8a44663e9926b0800000000000000
+      internalID: -5320547528313500032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_169
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 479
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018d6be0796d6f4c0800000000000000
+      internalID: -4253976853729585136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_170
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 455
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742f74782c0839e50800000000000000
+      internalID: 6814932234123342407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_171
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 479
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47ffc6b3d441c5c0800000000000000
+      internalID: -4196997701636720819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_172
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 473
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a487b9da3bdaeb40800000000000000
+      internalID: 5470425743202157728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_173
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 486
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4940f17f263baaf0800000000000000
+      internalID: -384153765807109809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_174
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 472
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e0395e272e2e190800000000000000
+      internalID: -7934530610367623646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_175
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 472
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13c55e2b12d554e0800000000000000
+      internalID: -1993456245858254054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_176
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 477
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980dba716f2b8b7f0800000000000000
+      internalID: -596530180597755767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_177
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 477
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c5fd0b477ecf780800000000000000
+      internalID: -8647782696088544099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_178
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 476
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef08a4ee1ede4e9f0800000000000000
+      internalID: -439965308954181378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_179
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 470
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495f899c6d47500d0800000000000000
+      internalID: -3457228673082919532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_180
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 471
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3e426992143f400800000000000000
+      internalID: 356700442360865741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_181
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 484
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75913a9c1fdf6800800000000000000
+      internalID: 607949788657325439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_182
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 484
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf060fb0b95b729f0800000000000000
+      internalID: -493225956648918789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_183
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 460
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b49510d3be776370800000000000000
+      internalID: 8315754547718231217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_184
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 471
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74fa2ad35743db50800000000000000
+      internalID: 6616710703005496442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_185
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 469
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2b8632f34b19380800000000000000
+      internalID: -8966187199847943481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_186
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 454
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2a887e380f3dad0800000000000000
+      internalID: -2678532904039439707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_187
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 461
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0fbdcd941ac2d20800000000000000
+      internalID: 3255153969292112087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_188
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 454
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fa0f173eb502da0800000000000000
+      internalID: -5971672073465974975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_189
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 473
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79065c6578bafd4a0800000000000000
+      internalID: -6566341133918183273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_190
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 460
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b48674b3327cf00800000000000000
+      internalID: 1136916168442399544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_191
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 471
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927c6318dcb3cb700800000000000000
+      internalID: 557386207709284137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_192
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 460
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8390e2d3ec227f0800000000000000
+      internalID: -638721434972505930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_193
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 471
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3111709551c528d50800000000000000
+      internalID: 6738049239257387283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_194
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 460
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa44e17c0297c620800000000000000
+      internalID: 2794362675954731691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_195
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 453
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23b46c7d03deaa20800000000000000
+      internalID: 3075627650415637294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_196
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 460
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaa229d1b08b9830800000000000000
+      internalID: 4078995388854610620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_197
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 302
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92cea2692409b490800000000000000
+      internalID: -7730142709608955238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_198
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 298
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ba0bfccc9d93380800000000000000
+      internalID: -8990915707387466855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_199
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 295
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a8ed81335746770800000000000000
+      internalID: 8603130050505509470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_200
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 289
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0344c2add4438e430800000000000000
+      internalID: 3812354593546585136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_201
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 294
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0568a54c4da607f20800000000000000
+      internalID: 3418349579234084432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_202
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 288
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a17f5d2a8eee4f0800000000000000
+      internalID: -797444297925911931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_203
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 285
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4486c2aaa1e9d6e30800000000000000
+      internalID: 4498425440174368836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_204
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 285
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34060106b67cef3b0800000000000000
+      internalID: -5476720832848830397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_205
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 275
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddf702d7af98d3d0800000000000000
+      internalID: -3181617593605161519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_206
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 298
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2c2febe639d9d30800000000000000
+      internalID: 4439866911516443338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_207
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 300
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94c163d2b38567b0800000000000000
+      internalID: -5231630588047145829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_208
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 288
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe931cf083182820800000000000000
+      internalID: 2893584205291429628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_209
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 272
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c315bc523d95161b0800000000000000
+      internalID: -5665148092848320196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_210
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 291
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d3f93cdc86e3d00800000000000000
+      internalID: 954315404008701267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_211
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 293
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340d761d52e8c72b0800000000000000
+      internalID: -5585433144768081853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_212
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 287
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4258dbff8abeeae20800000000000000
+      internalID: 3363885082769982756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_213
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 290
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c255cd67f138b9490800000000000000
+      internalID: -7738447363544689364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_214
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 275
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d03dbd58db0c6bd0800000000000000
+      internalID: -2635718658005061416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_215
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 294
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eef935b06e00ae60800000000000000
+      internalID: 7971387148965904104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_216
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 276
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc16aea6c0fd2830800000000000000
+      internalID: 4048156376200256704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_217
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 295
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7eed76aefd35810800000000000000
+      internalID: 1752990877835257836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_218
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 294
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2630b8a27a6c950800000000000000
+      internalID: 6469041715927016135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_219
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 288
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a3785de412f4770800000000000000
+      internalID: 8597126836147141128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_220
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 288
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a742cbcc71f7cf0800000000000000
+      internalID: -252456886012183927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_221
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 275
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8a6405affc8c6d0800000000000000
+      internalID: -2969895280255260483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_222
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 291
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0142496cdf085c920800000000000000
+      internalID: 3009953753413723152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_223
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 280
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610d205d5b7fe1d20800000000000000
+      internalID: 3251308341342949398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 280
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc0f5b946ea29770800000000000000
+      internalID: 8616140784239840433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_225
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 275
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3ac0ee20c710be0800000000000000
+      internalID: -1512791647794191391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_226
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 274
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638e4974725ade6a0800000000000000
+      internalID: -6418292305809840074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_227
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 269
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9c7eb4528a3fd30800000000000000
+      internalID: 4464096533795031510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_228
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 271
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1fd439e351266d0800000000000000
+      internalID: -2998811043371814404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_229
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 280
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196d09c95ee65f4d0800000000000000
+      internalID: -3101450835921414511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_230
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 265
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0b8cb8990e3bc50800000000000000
+      internalID: 6679929622400381132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_231
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 272
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dd3bdf440feb660800000000000000
+      internalID: 7403619016548539707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_232
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 272
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d115f8eba8f4825b0800000000000000
+      internalID: -5392973096455024355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_233
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 279
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a258e6391805e340800000000000000
+      internalID: 4892325474596311715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_234
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 260
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfc9c0577dddee40800000000000000
+      internalID: 5687445408965054415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_235
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 265
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e4f523106aa97b0800000000000000
+      internalID: -5216674694285013439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_236
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 272
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a240de8058c2da00800000000000000
+      internalID: 779905933807469225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_237
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 260
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4815954dd451d3120800000000000000
+      internalID: 2395094000850260356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_238
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 73
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94cc30289652ebb0800000000000000
+      internalID: -4908265432504548195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_239
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 89
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de2b76a6e0934af0800000000000000
+      internalID: -413327420477985072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_240
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba3f01c896080a80800000000000000
+      internalID: -8500537043518014792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_241
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 86
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f358068a351f9c80800000000000000
+      internalID: -8313903046001667081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_242
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 75
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e242033cf0cd5b20800000000000000
+      internalID: 3124865905885070052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_243
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4734019b225144420800000000000000
+      internalID: 2613236922659652468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_244
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87dbe352355b41d0800000000000000
+      internalID: -3365502621884622966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_245
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 73
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdf471f0a9b94920800000000000000
+      internalID: 2975113129751805432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBamboo_246
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 73
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfb2f4f640835c00800000000000000
+      internalID: 888194593767735222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhBamboo_0: -5759223508329961028
+      MinhBamboo_1: 8266707552392180663
+      MinhBamboo_10: 4755101840451607782
+      MinhBamboo_100: -2398636889184685617
+      MinhBamboo_101: 528148963661383268
+      MinhBamboo_102: -8850295271143667177
+      MinhBamboo_103: -5936735191391186364
+      MinhBamboo_104: 9193456682763568982
+      MinhBamboo_105: 1541319050600742399
+      MinhBamboo_106: -6684851633396732845
+      MinhBamboo_107: 3214916734600288261
+      MinhBamboo_108: -4312073032918111527
+      MinhBamboo_109: -7339420116562081733
+      MinhBamboo_11: 8984844064605393575
+      MinhBamboo_110: 5560902112667200354
+      MinhBamboo_111: -6266489147727956574
+      MinhBamboo_112: -4038885349337415797
+      MinhBamboo_113: -3850710682719814950
+      MinhBamboo_114: 5322764971590594228
+      MinhBamboo_115: 933911130068231969
+      MinhBamboo_116: 8381178158258631742
+      MinhBamboo_117: 8580349336303444642
+      MinhBamboo_118: 2951461538088830903
+      MinhBamboo_119: 5502599353146157044
+      MinhBamboo_12: -2231992516025947588
+      MinhBamboo_120: -9043265546406002563
+      MinhBamboo_121: 5078419877947740708
+      MinhBamboo_122: 6312488917708963478
+      MinhBamboo_123: -8302538940173638924
+      MinhBamboo_124: -5480007227697621100
+      MinhBamboo_125: 764872111264795308
+      MinhBamboo_126: 2653416574411610615
+      MinhBamboo_127: 6970520001774949591
+      MinhBamboo_128: -6980336858943632036
+      MinhBamboo_129: -5461802172088006525
+      MinhBamboo_13: 2989502270843037324
+      MinhBamboo_130: -5735986648109095001
+      MinhBamboo_131: -957990330183225170
+      MinhBamboo_132: 8119623732303800401
+      MinhBamboo_133: 7510644065701662186
+      MinhBamboo_134: 5661530303331428093
+      MinhBamboo_135: 1828521856541105131
+      MinhBamboo_136: -4289051826411309155
+      MinhBamboo_137: 1206097227735405932
+      MinhBamboo_138: -9158083994731276897
+      MinhBamboo_139: -8683440019662129461
+      MinhBamboo_14: -2431420501303975062
+      MinhBamboo_140: -1440839531261948960
+      MinhBamboo_141: -6197481144610761008
+      MinhBamboo_142: 6984979979391857110
+      MinhBamboo_143: 5772723810664765931
+      MinhBamboo_144: -4825581396143498124
+      MinhBamboo_145: 797950610341060040
+      MinhBamboo_146: -9106720141777435402
+      MinhBamboo_147: -9149361274860478432
+      MinhBamboo_148: -7119020116406854192
+      MinhBamboo_149: 3035703513973056851
+      MinhBamboo_15: -3293173148261337583
+      MinhBamboo_150: -5575422272145735212
+      MinhBamboo_151: -6190105603354721298
+      MinhBamboo_152: -8612268976982257076
+      MinhBamboo_153: -1339965105920839094
+      MinhBamboo_154: -4506459343589774496
+      MinhBamboo_155: 6746269850169806162
+      MinhBamboo_156: -4789352454793380096
+      MinhBamboo_157: 7105228700065148601
+      MinhBamboo_158: -3940541493504884128
+      MinhBamboo_159: -4029621080440584590
+      MinhBamboo_16: -2625463369189568928
+      MinhBamboo_160: 6054935958149988881
+      MinhBamboo_161: 1534108601507893233
+      MinhBamboo_162: -3887854135532937339
+      MinhBamboo_163: 8729721368579447785
+      MinhBamboo_164: 7506822961253906506
+      MinhBamboo_165: 2920689358448693969
+      MinhBamboo_166: -4192315779579353553
+      MinhBamboo_167: -6251216700491522612
+      MinhBamboo_168: -5320547528313500032
+      MinhBamboo_169: -4253976853729585136
+      MinhBamboo_17: 2112107408612594104
+      MinhBamboo_170: 6814932234123342407
+      MinhBamboo_171: -4196997701636720819
+      MinhBamboo_172: 5470425743202157728
+      MinhBamboo_173: -384153765807109809
+      MinhBamboo_174: -7934530610367623646
+      MinhBamboo_175: -1993456245858254054
+      MinhBamboo_176: -596530180597755767
+      MinhBamboo_177: -8647782696088544099
+      MinhBamboo_178: -439965308954181378
+      MinhBamboo_179: -3457228673082919532
+      MinhBamboo_18: 1461377674970900755
+      MinhBamboo_180: 356700442360865741
+      MinhBamboo_181: 607949788657325439
+      MinhBamboo_182: -493225956648918789
+      MinhBamboo_183: 8315754547718231217
+      MinhBamboo_184: 6616710703005496442
+      MinhBamboo_185: -8966187199847943481
+      MinhBamboo_186: -2678532904039439707
+      MinhBamboo_187: 3255153969292112087
+      MinhBamboo_188: -5971672073465974975
+      MinhBamboo_189: -6566341133918183273
+      MinhBamboo_19: -3036291380663129007
+      MinhBamboo_190: 1136916168442399544
+      MinhBamboo_191: 557386207709284137
+      MinhBamboo_192: -638721434972505930
+      MinhBamboo_193: 6738049239257387283
+      MinhBamboo_194: 2794362675954731691
+      MinhBamboo_195: 3075627650415637294
+      MinhBamboo_196: 4078995388854610620
+      MinhBamboo_197: -7730142709608955238
+      MinhBamboo_198: -8990915707387466855
+      MinhBamboo_199: 8603130050505509470
+      MinhBamboo_2: 3177252022853425547
+      MinhBamboo_20: 3929374870048676248
+      MinhBamboo_200: 3812354593546585136
+      MinhBamboo_201: 3418349579234084432
+      MinhBamboo_202: -797444297925911931
+      MinhBamboo_203: 4498425440174368836
+      MinhBamboo_204: -5476720832848830397
+      MinhBamboo_205: -3181617593605161519
+      MinhBamboo_206: 4439866911516443338
+      MinhBamboo_207: -5231630588047145829
+      MinhBamboo_208: 2893584205291429628
+      MinhBamboo_209: -5665148092848320196
+      MinhBamboo_21: 7149984427583377631
+      MinhBamboo_210: 954315404008701267
+      MinhBamboo_211: -5585433144768081853
+      MinhBamboo_212: 3363885082769982756
+      MinhBamboo_213: -7738447363544689364
+      MinhBamboo_214: -2635718658005061416
+      MinhBamboo_215: 7971387148965904104
+      MinhBamboo_216: 4048156376200256704
+      MinhBamboo_217: 1752990877835257836
+      MinhBamboo_218: 6469041715927016135
+      MinhBamboo_219: 8597126836147141128
+      MinhBamboo_22: -6592797598295367064
+      MinhBamboo_220: -252456886012183927
+      MinhBamboo_221: -2969895280255260483
+      MinhBamboo_222: 3009953753413723152
+      MinhBamboo_223: 3251308341342949398
+      MinhBamboo_224: 8616140784239840433
+      MinhBamboo_225: -1512791647794191391
+      MinhBamboo_226: -6418292305809840074
+      MinhBamboo_227: 4464096533795031510
+      MinhBamboo_228: -2998811043371814404
+      MinhBamboo_229: -3101450835921414511
+      MinhBamboo_23: -8021626528887820411
+      MinhBamboo_230: 6679929622400381132
+      MinhBamboo_231: 7403619016548539707
+      MinhBamboo_232: -5392973096455024355
+      MinhBamboo_233: 4892325474596311715
+      MinhBamboo_234: 5687445408965054415
+      MinhBamboo_235: -5216674694285013439
+      MinhBamboo_236: 779905933807469225
+      MinhBamboo_237: 2395094000850260356
+      MinhBamboo_238: -4908265432504548195
+      MinhBamboo_239: -413327420477985072
+      MinhBamboo_24: 4091824870466027677
+      MinhBamboo_240: -8500537043518014792
+      MinhBamboo_241: -8313903046001667081
+      MinhBamboo_242: 3124865905885070052
+      MinhBamboo_243: 2613236922659652468
+      MinhBamboo_244: -3365502621884622966
+      MinhBamboo_245: 2975113129751805432
+      MinhBamboo_246: 888194593767735222
+      MinhBamboo_25: 7928457642311362096
+      MinhBamboo_26: -7288840831516889567
+      MinhBamboo_27: 5184169252377766289
+      MinhBamboo_28: -8125760353417278049
+      MinhBamboo_29: -7424268137513447431
+      MinhBamboo_3: -3771670855286292836
+      MinhBamboo_30: -5919827246936686654
+      MinhBamboo_31: -8286094167824152878
+      MinhBamboo_32: -5698291329168840874
+      MinhBamboo_33: -7620888167725466513
+      MinhBamboo_34: -4482740964040301071
+      MinhBamboo_35: 6943730232920086658
+      MinhBamboo_36: 6829560103904662667
+      MinhBamboo_37: -369656248195547186
+      MinhBamboo_38: 4065203262931322162
+      MinhBamboo_39: 47548153851959491
+      MinhBamboo_4: 2771103500041752188
+      MinhBamboo_40: 1013232085209624523
+      MinhBamboo_41: -4534069027105740440
+      MinhBamboo_42: 4574935988602717097
+      MinhBamboo_43: 1649425359067572202
+      MinhBamboo_44: 7210499136125436176
+      MinhBamboo_45: 6285765502890037931
+      MinhBamboo_46: -2231892067043836249
+      MinhBamboo_47: -8724619684926201181
+      MinhBamboo_48: 3018038799324345675
+      MinhBamboo_49: 54031503703304195
+      MinhBamboo_5: 5749792070118056170
+      MinhBamboo_50: 8815233180386361450
+      MinhBamboo_51: -3230534414879909193
+      MinhBamboo_52: 3444105143853754518
+      MinhBamboo_53: 9087131339458847013
+      MinhBamboo_54: -8107908814228184881
+      MinhBamboo_55: 1890069519949401036
+      MinhBamboo_56: 1777120849897038637
+      MinhBamboo_57: -7133344126581443239
+      MinhBamboo_58: -7134385880662016346
+      MinhBamboo_59: 6169684149281714759
+      MinhBamboo_6: -7444117976721423656
+      MinhBamboo_60: 8921307963897368597
+      MinhBamboo_61: 8898832594331270141
+      MinhBamboo_62: -2528020349270505320
+      MinhBamboo_63: -9105154362746611233
+      MinhBamboo_64: -7563729963352422549
+      MinhBamboo_65: -6258273290368011846
+      MinhBamboo_66: 6479375475080306934
+      MinhBamboo_67: -6781865728842775520
+      MinhBamboo_68: 3254894162041465814
+      MinhBamboo_69: 7392871390602921783
+      MinhBamboo_7: -5691443705611218128
+      MinhBamboo_70: -4080207879233114010
+      MinhBamboo_71: -784248097267639172
+      MinhBamboo_72: 1819096024257303949
+      MinhBamboo_73: 879340557651856690
+      MinhBamboo_74: 458688063484158446
+      MinhBamboo_75: 1098177904925261597
+      MinhBamboo_76: 5907462142140767555
+      MinhBamboo_77: 3402912037115267592
+      MinhBamboo_78: 2041480666226281200
+      MinhBamboo_79: 8282350060077970387
+      MinhBamboo_8: -4562483837447605847
+      MinhBamboo_80: -230660156588970738
+      MinhBamboo_81: 5721296769037533437
+      MinhBamboo_82: 8034007539424862652
+      MinhBamboo_83: 1968777481398974369
+      MinhBamboo_84: 24021331675555809
+      MinhBamboo_85: 844321654305314427
+      MinhBamboo_86: 7281775078420754051
+      MinhBamboo_87: -6697824709520471058
+      MinhBamboo_88: 1961012481414870684
+      MinhBamboo_89: -2612103829166759495
+      MinhBamboo_9: 757967270048182599
+      MinhBamboo_90: 1695111452833756138
+      MinhBamboo_91: -308529335738926405
+      MinhBamboo_92: -6610803547273819384
+      MinhBamboo_93: -179178455563859241
+      MinhBamboo_94: 5764849696141603269
+      MinhBamboo_95: -1789137694633345930
+      MinhBamboo_96: 7959735220534181079
+      MinhBamboo_97: -3963077476377930210
+      MinhBamboo_98: -1439587803792380522
+      MinhBamboo_99: 2776178661869467443
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

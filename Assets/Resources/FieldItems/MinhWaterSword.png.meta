@@ -1,0 +1,2184 @@
+fileFormatVersion: 2
+guid: ef2120740ebaf0b98a6908bd8fa17e3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 234896685953997153
+    second: MinhWaterSword_0
+  - first:
+      213: -3475114549089444806
+    second: MinhWaterSword_1
+  - first:
+      213: -8764764339883326513
+    second: MinhWaterSword_2
+  - first:
+      213: -201404791773855821
+    second: MinhWaterSword_3
+  - first:
+      213: -4011509494020369580
+    second: MinhWaterSword_4
+  - first:
+      213: 2227498909168831222
+    second: MinhWaterSword_5
+  - first:
+      213: 3611700664182685249
+    second: MinhWaterSword_6
+  - first:
+      213: 3116715310294907993
+    second: MinhWaterSword_7
+  - first:
+      213: 6450847666167034715
+    second: MinhWaterSword_8
+  - first:
+      213: -4611553634741663673
+    second: MinhWaterSword_9
+  - first:
+      213: -8230297320423439105
+    second: MinhWaterSword_10
+  - first:
+      213: -2885889106011218161
+    second: MinhWaterSword_11
+  - first:
+      213: -5943547036345143889
+    second: MinhWaterSword_12
+  - first:
+      213: 2259458456938520812
+    second: MinhWaterSword_13
+  - first:
+      213: -724390008430424670
+    second: MinhWaterSword_14
+  - first:
+      213: -1037045586743399652
+    second: MinhWaterSword_15
+  - first:
+      213: -3372031912416548241
+    second: MinhWaterSword_16
+  - first:
+      213: -720602844552749453
+    second: MinhWaterSword_17
+  - first:
+      213: 3726253634054734135
+    second: MinhWaterSword_18
+  - first:
+      213: -5509532428002406142
+    second: MinhWaterSword_19
+  - first:
+      213: 1879700184527988068
+    second: MinhWaterSword_20
+  - first:
+      213: 4549901699394338018
+    second: MinhWaterSword_21
+  - first:
+      213: 1131341291797572044
+    second: MinhWaterSword_22
+  - first:
+      213: -274368119866245820
+    second: MinhWaterSword_23
+  - first:
+      213: -4513501570013571693
+    second: MinhWaterSword_24
+  - first:
+      213: -2227393146658833788
+    second: MinhWaterSword_25
+  - first:
+      213: 5425375609057836977
+    second: MinhWaterSword_26
+  - first:
+      213: 6883848229824420878
+    second: MinhWaterSword_27
+  - first:
+      213: 5348406040002503885
+    second: MinhWaterSword_28
+  - first:
+      213: 8179185875783826587
+    second: MinhWaterSword_29
+  - first:
+      213: 5245880469905318632
+    second: MinhWaterSword_30
+  - first:
+      213: -115807778548576507
+    second: MinhWaterSword_31
+  - first:
+      213: 2601202322937949183
+    second: MinhWaterSword_32
+  - first:
+      213: -7422137241119704321
+    second: MinhWaterSword_33
+  - first:
+      213: -4094747312917217189
+    second: MinhWaterSword_34
+  - first:
+      213: 8134079889274419619
+    second: MinhWaterSword_35
+  - first:
+      213: 7542162037173338737
+    second: MinhWaterSword_36
+  - first:
+      213: 4155286568207421314
+    second: MinhWaterSword_37
+  - first:
+      213: -6319602450823499317
+    second: MinhWaterSword_38
+  - first:
+      213: -3551374516007006563
+    second: MinhWaterSword_39
+  - first:
+      213: -5659675945713205569
+    second: MinhWaterSword_40
+  - first:
+      213: 8224874183049988457
+    second: MinhWaterSword_41
+  - first:
+      213: 6592527251636890430
+    second: MinhWaterSword_42
+  - first:
+      213: -2924280992403290400
+    second: MinhWaterSword_43
+  - first:
+      213: -7295834355544041059
+    second: MinhWaterSword_44
+  - first:
+      213: 8406498927842856592
+    second: MinhWaterSword_45
+  - first:
+      213: 2080326379090423797
+    second: MinhWaterSword_46
+  - first:
+      213: 3378198315145253780
+    second: MinhWaterSword_47
+  - first:
+      213: 2433401105309981824
+    second: MinhWaterSword_48
+  - first:
+      213: -5900604817718111213
+    second: MinhWaterSword_49
+  - first:
+      213: 1555087789285889718
+    second: MinhWaterSword_50
+  - first:
+      213: 1298679993262920109
+    second: MinhWaterSword_51
+  - first:
+      213: 2276935804712139869
+    second: MinhWaterSword_52
+  - first:
+      213: -4568566247724743287
+    second: MinhWaterSword_53
+  - first:
+      213: 1877908469473017933
+    second: MinhWaterSword_54
+  - first:
+      213: 7484017024213966264
+    second: MinhWaterSword_55
+  - first:
+      213: -8735281636749774980
+    second: MinhWaterSword_56
+  - first:
+      213: -3063157968792260062
+    second: MinhWaterSword_57
+  - first:
+      213: 1057499981026071165
+    second: MinhWaterSword_58
+  - first:
+      213: 2546398524963716666
+    second: MinhWaterSword_59
+  - first:
+      213: -7070047506226037964
+    second: MinhWaterSword_60
+  - first:
+      213: -3954286163455050702
+    second: MinhWaterSword_61
+  - first:
+      213: -9055288206581525676
+    second: MinhWaterSword_62
+  - first:
+      213: 2658845174648148797
+    second: MinhWaterSword_63
+  - first:
+      213: 3063316630273818214
+    second: MinhWaterSword_64
+  - first:
+      213: 4329373761996715580
+    second: MinhWaterSword_65
+  - first:
+      213: -7558199537005312928
+    second: MinhWaterSword_66
+  - first:
+      213: -2759818911183793681
+    second: MinhWaterSword_67
+  - first:
+      213: 3411762485309189301
+    second: MinhWaterSword_68
+  - first:
+      213: 7449279840226042308
+    second: MinhWaterSword_69
+  - first:
+      213: 1377634810269255182
+    second: MinhWaterSword_70
+  - first:
+      213: 1207913299387986754
+    second: MinhWaterSword_71
+  - first:
+      213: -1678680644389592672
+    second: MinhWaterSword_72
+  - first:
+      213: -4691442905462835924
+    second: MinhWaterSword_73
+  - first:
+      213: 4936368397894166810
+    second: MinhWaterSword_74
+  - first:
+      213: -2098596838918531956
+    second: MinhWaterSword_75
+  - first:
+      213: -1066967244771692421
+    second: MinhWaterSword_76
+  - first:
+      213: 8089104678659904713
+    second: MinhWaterSword_77
+  - first:
+      213: -7858456905118759016
+    second: MinhWaterSword_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhWaterSword_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1432
+        width: 101
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16954359a45824300800000000000000
+      internalID: 234896685953997153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1432
+        width: 101
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c5bb3cab9e5cfc0800000000000000
+      internalID: -3475114549089444806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1432
+        width: 101
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc34e35454d4d5680800000000000000
+      internalID: -8764764339883326513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1432
+        width: 101
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bff142b867743df0800000000000000
+      internalID: -201404791773855821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1432
+        width: 101
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4531fcb7e514458c0800000000000000
+      internalID: -4011509494020369580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_5
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1432
+        width: 101
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa0492c47aa9ee10800000000000000
+      internalID: 2227498909168831222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1432
+        width: 101
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14eb6a35e965f1230800000000000000
+      internalID: 3611700664182685249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_7
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1432
+        width: 101
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c3628cf0cc04b20800000000000000
+      internalID: 3116715310294907993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_8
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1430
+        width: 102
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b533b0a36c3068950800000000000000
+      internalID: 6450847666167034715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_9
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1431
+        width: 102
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748cf8af6687000c0800000000000000
+      internalID: -4611553634741663673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1231
+        width: 102
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4cf4c613c18cd80800000000000000
+      internalID: -8230297320423439105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_11
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1230
+        width: 102
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f180fe52343f7d0800000000000000
+      internalID: -2885889106011218161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_12
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1229
+        width: 102
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad62d0f577448da0800000000000000
+      internalID: -5943547036345143889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_13
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1230
+        width: 102
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0a296de753b5f10800000000000000
+      internalID: 2259458456938520812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_14
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1230
+        width: 102
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad89a4102372f5f0800000000000000
+      internalID: -724390008430424670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_15
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1228
+        width: 102
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1be54a888cab91f0800000000000000
+      internalID: -1037045586743399652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_16
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1231
+        width: 103
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a612967d22431d0800000000000000
+      internalID: -3372031912416548241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_17
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1231
+        width: 102
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e1c42e787eff5f0800000000000000
+      internalID: -720602844552749453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_18
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1230
+        width: 101
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73147d800ff46b330800000000000000
+      internalID: 3726253634054734135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_19
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1243
+        width: 100
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201db6e82753a83b0800000000000000
+      internalID: -5509532428002406142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1033
+        width: 101
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465e607db59061a10800000000000000
+      internalID: 1879700184527988068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1032
+        width: 102
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec785b3d7f742f30800000000000000
+      internalID: 4549901699394338018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_22
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1033
+        width: 101
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9635929e453bf00800000000000000
+      internalID: 1131341291797572044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_23
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1040
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d3ead06af313cf0800000000000000
+      internalID: -274368119866245820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_24
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1030
+        width: 95
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3955c225c32dc51c0800000000000000
+      internalID: -4513501570013571693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_25
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1030
+        width: 95
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ab24efbb5b611e0800000000000000
+      internalID: -2227393146658833788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_26
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1031
+        width: 95
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bff5fe1f5eca4b40800000000000000
+      internalID: 5425375609057836977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_27
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1031
+        width: 95
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cd26a2e77588f50800000000000000
+      internalID: 6883848229824420878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_28
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1032
+        width: 95
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc427e0d4fa593a40800000000000000
+      internalID: 5348406040002503885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_29
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1032
+        width: 95
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cbcf5083e428170800000000000000
+      internalID: 8179185875783826587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_30
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1030
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2add65e7c1dc840800000000000000
+      internalID: 5245880469905318632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_31
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 832
+        width: 95
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f82616071946ef0800000000000000
+      internalID: -115807778548576507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_32
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 827
+        width: 95
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb23af1bb3591420800000000000000
+      internalID: 2601202322937949183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_33
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 827
+        width: 98
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffabcdcd0854ff890800000000000000
+      internalID: -7422137241119704321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_34
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 831
+        width: 97
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50859883098c27c0800000000000000
+      internalID: -4094747312917217189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_35
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 837
+        width: 102
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9b9d6209e02e070800000000000000
+      internalID: 8134079889274419619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_36
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 830
+        width: 102
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1724728a9642ba860800000000000000
+      internalID: 7542162037173338737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_37
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 832
+        width: 100
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f84fd3e1b8aa930800000000000000
+      internalID: 4155286568207421314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_38
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 834
+        width: 98
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc13afcbd034c48a0800000000000000
+      internalID: -6319602450823499317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_39
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 832
+        width: 97
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e070591bbf6bec0800000000000000
+      internalID: -3551374516007006563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_40
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 834
+        width: 97
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbef0ffa6bac471b0800000000000000
+      internalID: -5659675945713205569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_41
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 633
+        width: 76
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969c9f20e7f942270800000000000000
+      internalID: 8224874183049988457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_42
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 634
+        width: 79
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b26ed4b9c5d7b50800000000000000
+      internalID: 6592527251636890430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_43
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 650
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e600605eedda67d0800000000000000
+      internalID: -2924280992403290400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 635
+        width: 79
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99d4b10f4dffba90800000000000000
+      internalID: -7295834355544041059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_45
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 640
+        width: 80
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e86ce3c32e9a470800000000000000
+      internalID: 8406498927842856592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_46
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 633
+        width: 80
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff2f8ad1ddcedc10800000000000000
+      internalID: 2080326379090423797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_47
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 633
+        width: 84
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4935e0b1875c1ee20800000000000000
+      internalID: 3378198315145253780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_48
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 634
+        width: 80
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c5b0e996d25c120800000000000000
+      internalID: 2433401105309981824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_49
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 641
+        width: 75
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31414f75e27dc1ea0800000000000000
+      internalID: -5900604817718111213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_50
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 635
+        width: 98
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6deeaea18c49510800000000000000
+      internalID: 1555087789285889718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_51
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 635
+        width: 101
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1d75bb296d50210800000000000000
+      internalID: 1298679993262920109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_52
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 435
+        width: 106
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c3c38fc0d499f10800000000000000
+      internalID: 2276935804712139869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_53
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 434
+        width: 112
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9850787f3313990c0800000000000000
+      internalID: -4568566247724743287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_54
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 435
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4003abadcbaf0a10800000000000000
+      internalID: 1877908469473017933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_55
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 435
+        width: 104
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bddf3dd4d19cd760800000000000000
+      internalID: 7484017024213966264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_56
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 435
+        width: 103
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f698402ab06c680800000000000000
+      internalID: -8735281636749774980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_57
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 435
+        width: 100
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222fa338e0a7d75d0800000000000000
+      internalID: -3063157968792260062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_58
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 430
+        width: 102
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d729a0f31aefcae00800000000000000
+      internalID: 1057499981026071165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_59
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 430
+        width: 102
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e7a0197ff965320800000000000000
+      internalID: 2546398524963716666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_60
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 430
+        width: 104
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43bb246704522ed90800000000000000
+      internalID: -7070047506226037964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_61
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 448
+        width: 107
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cf40f5fad8f19c0800000000000000
+      internalID: -3954286163455050702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_62
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 436
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4539ce36a57255280800000000000000
+      internalID: -9055288206581525676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_63
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d331aa3699d16e420800000000000000
+      internalID: 2658845174648148797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_64
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 235
+        width: 108
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e740ebe36138a20800000000000000
+      internalID: 3063316630273818214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_65
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 236
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36f5bf9f76051c30800000000000000
+      internalID: 4329373761996715580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_66
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 234
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064c64fe091eb1790800000000000000
+      internalID: -7558199537005312928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_67
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 230
+        width: 107
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe11c7a825723b9d0800000000000000
+      internalID: -2759818911183793681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_68
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 229
+        width: 102
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcabd277e3095f20800000000000000
+      internalID: 3411762485309189301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_69
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 231
+        width: 82
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1e625fb88216760800000000000000
+      internalID: 7449279840226042308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_70
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 229
+        width: 94
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06cf489f875e1310800000000000000
+      internalID: 1377634810269255182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_71
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 227
+        width: 99
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243bd79febe53c010800000000000000
+      internalID: 1207913299387986754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_72
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 227
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1a5d319d024b8e0800000000000000
+      internalID: -1678680644389592672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_73
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 231
+        width: 149
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c257cd7a885a4eeb0800000000000000
+      internalID: -4691442905462835924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_74
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 231
+        width: 140
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1922f467e0818440800000000000000
+      internalID: 4936368397894166810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_75
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 32
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84d0893b4940e2e0800000000000000
+      internalID: -2098596838918531956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_76
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 84
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70f764a1fe5131f0800000000000000
+      internalID: -1066967244771692421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_77
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 32
+        width: 82
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4597ae8d5424070800000000000000
+      internalID: 8089104678659904713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterSword_78
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 54
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8974ea7a41721f290800000000000000
+      internalID: -7858456905118759016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhWaterSword_0: 234896685953997153
+      MinhWaterSword_1: -3475114549089444806
+      MinhWaterSword_10: -8230297320423439105
+      MinhWaterSword_11: -2885889106011218161
+      MinhWaterSword_12: -5943547036345143889
+      MinhWaterSword_13: 2259458456938520812
+      MinhWaterSword_14: -724390008430424670
+      MinhWaterSword_15: -1037045586743399652
+      MinhWaterSword_16: -3372031912416548241
+      MinhWaterSword_17: -720602844552749453
+      MinhWaterSword_18: 3726253634054734135
+      MinhWaterSword_19: -5509532428002406142
+      MinhWaterSword_2: -8764764339883326513
+      MinhWaterSword_20: 1879700184527988068
+      MinhWaterSword_21: 4549901699394338018
+      MinhWaterSword_22: 1131341291797572044
+      MinhWaterSword_23: -274368119866245820
+      MinhWaterSword_24: -4513501570013571693
+      MinhWaterSword_25: -2227393146658833788
+      MinhWaterSword_26: 5425375609057836977
+      MinhWaterSword_27: 6883848229824420878
+      MinhWaterSword_28: 5348406040002503885
+      MinhWaterSword_29: 8179185875783826587
+      MinhWaterSword_3: -201404791773855821
+      MinhWaterSword_30: 5245880469905318632
+      MinhWaterSword_31: -115807778548576507
+      MinhWaterSword_32: 2601202322937949183
+      MinhWaterSword_33: -7422137241119704321
+      MinhWaterSword_34: -4094747312917217189
+      MinhWaterSword_35: 8134079889274419619
+      MinhWaterSword_36: 7542162037173338737
+      MinhWaterSword_37: 4155286568207421314
+      MinhWaterSword_38: -6319602450823499317
+      MinhWaterSword_39: -3551374516007006563
+      MinhWaterSword_4: -4011509494020369580
+      MinhWaterSword_40: -5659675945713205569
+      MinhWaterSword_41: 8224874183049988457
+      MinhWaterSword_42: 6592527251636890430
+      MinhWaterSword_43: -2924280992403290400
+      MinhWaterSword_44: -7295834355544041059
+      MinhWaterSword_45: 8406498927842856592
+      MinhWaterSword_46: 2080326379090423797
+      MinhWaterSword_47: 3378198315145253780
+      MinhWaterSword_48: 2433401105309981824
+      MinhWaterSword_49: -5900604817718111213
+      MinhWaterSword_5: 2227498909168831222
+      MinhWaterSword_50: 1555087789285889718
+      MinhWaterSword_51: 1298679993262920109
+      MinhWaterSword_52: 2276935804712139869
+      MinhWaterSword_53: -4568566247724743287
+      MinhWaterSword_54: 1877908469473017933
+      MinhWaterSword_55: 7484017024213966264
+      MinhWaterSword_56: -8735281636749774980
+      MinhWaterSword_57: -3063157968792260062
+      MinhWaterSword_58: 1057499981026071165
+      MinhWaterSword_59: 2546398524963716666
+      MinhWaterSword_6: 3611700664182685249
+      MinhWaterSword_60: -7070047506226037964
+      MinhWaterSword_61: -3954286163455050702
+      MinhWaterSword_62: -9055288206581525676
+      MinhWaterSword_63: 2658845174648148797
+      MinhWaterSword_64: 3063316630273818214
+      MinhWaterSword_65: 4329373761996715580
+      MinhWaterSword_66: -7558199537005312928
+      MinhWaterSword_67: -2759818911183793681
+      MinhWaterSword_68: 3411762485309189301
+      MinhWaterSword_69: 7449279840226042308
+      MinhWaterSword_7: 3116715310294907993
+      MinhWaterSword_70: 1377634810269255182
+      MinhWaterSword_71: 1207913299387986754
+      MinhWaterSword_72: -1678680644389592672
+      MinhWaterSword_73: -4691442905462835924
+      MinhWaterSword_74: 4936368397894166810
+      MinhWaterSword_75: -2098596838918531956
+      MinhWaterSword_76: -1066967244771692421
+      MinhWaterSword_77: 8089104678659904713
+      MinhWaterSword_78: -7858456905118759016
+      MinhWaterSword_8: 6450847666167034715
+      MinhWaterSword_9: -4611553634741663673
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

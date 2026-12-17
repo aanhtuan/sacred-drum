@@ -1,0 +1,2158 @@
+fileFormatVersion: 2
+guid: 381f4689bc7c27397adb410a64189035
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4492354978853847740
+    second: MinhBronzeSpear_0
+  - first:
+      213: 5483573787364578845
+    second: MinhBronzeSpear_1
+  - first:
+      213: 7821011784049612181
+    second: MinhBronzeSpear_2
+  - first:
+      213: -145025062110403504
+    second: MinhBronzeSpear_3
+  - first:
+      213: 1385096236179857611
+    second: MinhBronzeSpear_4
+  - first:
+      213: 2517892004289279642
+    second: MinhBronzeSpear_5
+  - first:
+      213: -1400669466793109401
+    second: MinhBronzeSpear_6
+  - first:
+      213: 6200432773243204366
+    second: MinhBronzeSpear_7
+  - first:
+      213: 1581541708611799826
+    second: MinhBronzeSpear_8
+  - first:
+      213: 5453372889948418839
+    second: MinhBronzeSpear_9
+  - first:
+      213: -1922307754751386363
+    second: MinhBronzeSpear_10
+  - first:
+      213: 7630846462022823149
+    second: MinhBronzeSpear_11
+  - first:
+      213: -5488617583204781858
+    second: MinhBronzeSpear_12
+  - first:
+      213: 8866139302686251636
+    second: MinhBronzeSpear_13
+  - first:
+      213: -8637327946438402119
+    second: MinhBronzeSpear_14
+  - first:
+      213: -1470568995152041500
+    second: MinhBronzeSpear_15
+  - first:
+      213: -8046189534604890130
+    second: MinhBronzeSpear_16
+  - first:
+      213: 693272845727547290
+    second: MinhBronzeSpear_17
+  - first:
+      213: -5098969881735988097
+    second: MinhBronzeSpear_18
+  - first:
+      213: 2519180148005453462
+    second: MinhBronzeSpear_19
+  - first:
+      213: 1323130814227567848
+    second: MinhBronzeSpear_20
+  - first:
+      213: 5059825315538742437
+    second: MinhBronzeSpear_21
+  - first:
+      213: 1699685082649278372
+    second: MinhBronzeSpear_22
+  - first:
+      213: -640453788957175494
+    second: MinhBronzeSpear_23
+  - first:
+      213: -1974452654817730769
+    second: MinhBronzeSpear_24
+  - first:
+      213: 8021546452519352731
+    second: MinhBronzeSpear_25
+  - first:
+      213: -6554751209497346961
+    second: MinhBronzeSpear_26
+  - first:
+      213: -1224090258206109917
+    second: MinhBronzeSpear_27
+  - first:
+      213: -1393655144140484570
+    second: MinhBronzeSpear_28
+  - first:
+      213: -6850325835462100397
+    second: MinhBronzeSpear_29
+  - first:
+      213: -1629133817137437186
+    second: MinhBronzeSpear_30
+  - first:
+      213: 4242403383408486326
+    second: MinhBronzeSpear_31
+  - first:
+      213: -7507309664915588857
+    second: MinhBronzeSpear_32
+  - first:
+      213: -3488271941202297442
+    second: MinhBronzeSpear_33
+  - first:
+      213: 637012099509155411
+    second: MinhBronzeSpear_34
+  - first:
+      213: -2688753136531024194
+    second: MinhBronzeSpear_35
+  - first:
+      213: 801943755253862875
+    second: MinhBronzeSpear_36
+  - first:
+      213: 3454343825110751634
+    second: MinhBronzeSpear_37
+  - first:
+      213: -5904856876158586979
+    second: MinhBronzeSpear_38
+  - first:
+      213: 1480385547729116930
+    second: MinhBronzeSpear_39
+  - first:
+      213: 1369589337841801057
+    second: MinhBronzeSpear_40
+  - first:
+      213: 6118352486820841431
+    second: MinhBronzeSpear_41
+  - first:
+      213: 6383932511176405193
+    second: MinhBronzeSpear_42
+  - first:
+      213: -5482040960793021349
+    second: MinhBronzeSpear_43
+  - first:
+      213: 372167326335146220
+    second: MinhBronzeSpear_44
+  - first:
+      213: 5853803365526087458
+    second: MinhBronzeSpear_45
+  - first:
+      213: 6481635791171025986
+    second: MinhBronzeSpear_46
+  - first:
+      213: -3763432296397701827
+    second: MinhBronzeSpear_47
+  - first:
+      213: -199561722791655492
+    second: MinhBronzeSpear_48
+  - first:
+      213: -4439778864275846330
+    second: MinhBronzeSpear_49
+  - first:
+      213: 4040689991607858747
+    second: MinhBronzeSpear_50
+  - first:
+      213: -8073449261098306727
+    second: MinhBronzeSpear_51
+  - first:
+      213: 3951949590751800738
+    second: MinhBronzeSpear_52
+  - first:
+      213: 8002616906467456482
+    second: MinhBronzeSpear_53
+  - first:
+      213: 667364132721721276
+    second: MinhBronzeSpear_54
+  - first:
+      213: 5938494745931670865
+    second: MinhBronzeSpear_55
+  - first:
+      213: -3565740716591546426
+    second: MinhBronzeSpear_56
+  - first:
+      213: 7425977823025752098
+    second: MinhBronzeSpear_57
+  - first:
+      213: -7891725467307564956
+    second: MinhBronzeSpear_58
+  - first:
+      213: -2732019631450904301
+    second: MinhBronzeSpear_59
+  - first:
+      213: -4055050541943517822
+    second: MinhBronzeSpear_60
+  - first:
+      213: -2910702526166975169
+    second: MinhBronzeSpear_61
+  - first:
+      213: -1348657936701683070
+    second: MinhBronzeSpear_62
+  - first:
+      213: -2702183868801658737
+    second: MinhBronzeSpear_63
+  - first:
+      213: 8245154367626455512
+    second: MinhBronzeSpear_64
+  - first:
+      213: -7676499003371248498
+    second: MinhBronzeSpear_65
+  - first:
+      213: -4852985703398695135
+    second: MinhBronzeSpear_66
+  - first:
+      213: -2640311672235126903
+    second: MinhBronzeSpear_67
+  - first:
+      213: -1257997308111359212
+    second: MinhBronzeSpear_68
+  - first:
+      213: 4767694507467726455
+    second: MinhBronzeSpear_69
+  - first:
+      213: 6406504348683662878
+    second: MinhBronzeSpear_70
+  - first:
+      213: -2824645962164337553
+    second: MinhBronzeSpear_71
+  - first:
+      213: 6821885113306402767
+    second: MinhBronzeSpear_72
+  - first:
+      213: 2098202053324985470
+    second: MinhBronzeSpear_73
+  - first:
+      213: -6821911934732421003
+    second: MinhBronzeSpear_74
+  - first:
+      213: -5750599024693580366
+    second: MinhBronzeSpear_75
+  - first:
+      213: -1055249536469408170
+    second: MinhBronzeSpear_76
+  - first:
+      213: 5761275090857700912
+    second: MinhBronzeSpear_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhBronzeSpear_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1432
+        width: 89
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb28a8f3d0d085e30800000000000000
+      internalID: 4492354978853847740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1432
+        width: 89
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16528f6e41991c40800000000000000
+      internalID: 5483573787364578845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1432
+        width: 89
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595db64b7c0d98c60800000000000000
+      internalID: 7821011784049612181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1432
+        width: 89
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05461617974ccfdf0800000000000000
+      internalID: -145025062110403504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1432
+        width: 89
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc02b3130b9d83310800000000000000
+      internalID: 1385096236179857611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_5
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1432
+        width: 89
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a967572007951f220800000000000000
+      internalID: 2517892004289279642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1432
+        width: 89
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7689f008a82df8ce0800000000000000
+      internalID: -1400669466793109401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_7
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1432
+        width: 89
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03f9d681cc5c0650800000000000000
+      internalID: 6200432773243204366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_8
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1430
+        width: 90
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b454bfdc3c2f510800000000000000
+      internalID: 1581541708611799826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_9
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1431
+        width: 90
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713fe1d00c54eab40800000000000000
+      internalID: 5453372889948418839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1231
+        width: 90
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d901928479255e0800000000000000
+      internalID: -1922307754751386363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_11
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1230
+        width: 90
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decaa606d6636e960800000000000000
+      internalID: 7630846462022823149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_12
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1229
+        width: 90
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0bd15536384d3b0800000000000000
+      internalID: -5488617583204781858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_13
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1230
+        width: 90
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a5eb198bada0b70800000000000000
+      internalID: 8866139302686251636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_14
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1230
+        width: 90
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf1cf7cefb022880800000000000000
+      internalID: -8637327946438402119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_15
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1228
+        width: 90
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e962425a4d779be0800000000000000
+      internalID: -1470568995152041500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_16
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1231
+        width: 91
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefe862bf31365090800000000000000
+      internalID: -8046189534604890130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_17
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1231
+        width: 90
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fb306eafffe9900800000000000000
+      internalID: 693272845727547290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_18
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1230
+        width: 89
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cf5b678e1dc39b0800000000000000
+      internalID: -5098969881735988097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_19
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1243
+        width: 89
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eb4175ffce5f220800000000000000
+      internalID: 2519180148005453462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1033
+        width: 91
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4586d1774bc5210800000000000000
+      internalID: 1323130814227567848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1032
+        width: 90
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac273ef05c183640800000000000000
+      internalID: 5059825315538742437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_22
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1033
+        width: 94
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7375dc39e769710800000000000000
+      internalID: 1699685082649278372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_23
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1040
+        width: 89
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3197261ca6ac17f0800000000000000
+      internalID: -640453788957175494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_24
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1030
+        width: 83
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f13c385c55994e0800000000000000
+      internalID: -1974452654817730769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_25
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1030
+        width: 83
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99f5b3aff1425f60800000000000000
+      internalID: 8021546452519352731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_26
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1031
+        width: 83
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c39d6e088d805a0800000000000000
+      internalID: -6554751209497346961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_27
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1031
+        width: 83
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fcb9a4568230fe0800000000000000
+      internalID: -1224090258206109917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_28
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1032
+        width: 83
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6205c12c70eb8ace0800000000000000
+      internalID: -1393655144140484570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_29
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1032
+        width: 83
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ab99d72f0cee0a0800000000000000
+      internalID: -6850325835462100397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_30
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1030
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef562f1cc672469e0800000000000000
+      internalID: -1629133817137437186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_31
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 832
+        width: 83
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b76af5666b00ea30800000000000000
+      internalID: 4242403383408486326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_32
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 827
+        width: 83
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70979db92ada0d790800000000000000
+      internalID: -7507309664915588857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_33
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 827
+        width: 86
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dbca0b62b279fc0800000000000000
+      internalID: -3488271941202297442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_34
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 831
+        width: 85
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3567ed4212f17d800800000000000000
+      internalID: 637012099509155411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_35
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 837
+        width: 90
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6d9589441afaad0800000000000000
+      internalID: -2688753136531024194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_36
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 830
+        width: 90
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1dfb5b893112b00800000000000000
+      internalID: 801943755253862875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_37
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 832
+        width: 88
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2995ac3386b40ff20800000000000000
+      internalID: 3454343825110751634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_38
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 834
+        width: 86
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f6b07d4fbbd0ea0800000000000000
+      internalID: -5904856876158586979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_39
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 832
+        width: 85
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f140fefc26b8410800000000000000
+      internalID: 1480385547729116930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_40
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 834
+        width: 85
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16719321f32c10310800000000000000
+      internalID: 1369589337841801057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_41
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 633
+        width: 97
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7859b9b21c8e450800000000000000
+      internalID: 6118352486820841431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_42
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 634
+        width: 97
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0bcbe9bc8489850800000000000000
+      internalID: 6383932511176405193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_43
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 635
+        width: 97
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b547acf8ac0ebe3b0800000000000000
+      internalID: -5482040960793021349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_44
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 640
+        width: 97
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8963326343a2500800000000000000
+      internalID: 372167326335146220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_45
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 633
+        width: 97
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2272b2b6523ec3150800000000000000
+      internalID: 5853803365526087458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_46
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 633
+        width: 97
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cf430396563f950800000000000000
+      internalID: 6481635791171025986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_47
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 634
+        width: 97
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d7bf4144a95cbc0800000000000000
+      internalID: -3763432296397701827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_48
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 641
+        width: 97
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb70d32aba30b3df0800000000000000
+      internalID: -199561722791655492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_49
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 635
+        width: 86
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b0d8955acb262c0800000000000000
+      internalID: -4439778864275846330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_50
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 635
+        width: 91
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36334d832a631830800000000000000
+      internalID: 4040689991607858747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_51
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 434
+        width: 98
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95378180ca855ff80800000000000000
+      internalID: -8073449261098306727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_52
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 433
+        width: 113
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ade207e63528d630800000000000000
+      internalID: 3951949590751800738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_53
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 431
+        width: 109
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5378f3da10f0f60800000000000000
+      internalID: 8002616906467456482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_54
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 434
+        width: 95
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbff6b29424f24900800000000000000
+      internalID: 667364132721721276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_55
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 435
+        width: 91
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155e7c70285c96250800000000000000
+      internalID: 5938494745931670865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_56
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 435
+        width: 88
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cff96ad5b1f38ec0800000000000000
+      internalID: -3565740716591546426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_57
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 430
+        width: 90
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228e06b4c7f5e0760800000000000000
+      internalID: 7425977823025752098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_58
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 430
+        width: 90
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460aa38ef75fa7290800000000000000
+      internalID: -7891725467307564956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_59
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 430
+        width: 92
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319a9fbbe9ae51ad0800000000000000
+      internalID: -2732019631450904301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_60
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 448
+        width: 95
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d8335440199b7c0800000000000000
+      internalID: -4055050541943517822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_61
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 436
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d3cf8597b1b97d0800000000000000
+      internalID: -2910702526166975169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_62
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a826780ca984de0800000000000000
+      internalID: -1348657936701683070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_63
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 235
+        width: 96
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80594e861aef7ad0800000000000000
+      internalID: -2702183868801658737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_64
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 236
+        width: 92
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9a2a0763cac6270800000000000000
+      internalID: 8245154367626455512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_65
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 234
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84aa6904d8977590800000000000000
+      internalID: -7676499003371248498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_66
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 230
+        width: 95
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f1fd8073bb6acb0800000000000000
+      internalID: -4852985703398695135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_67
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 229
+        width: 90
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f8b18e58abb5bd0800000000000000
+      internalID: -2640311672235126903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_68
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 231
+        width: 93
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413ff990d12ba8ee0800000000000000
+      internalID: -1257997308111359212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_69
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 229
+        width: 93
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ed13be4e04a2240800000000000000
+      internalID: 4767694507467726455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_70
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 227
+        width: 99
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16f84313c978e850800000000000000
+      internalID: 6406504348683662878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_71
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 227
+        width: 99
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6404f88677dcc8d0800000000000000
+      internalID: -2824645962164337553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_72
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 231
+        width: 148
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf472ddd543cae50800000000000000
+      internalID: 6821885113306402767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_73
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 231
+        width: 140
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e745e6796af4e1d10800000000000000
+      internalID: 2098202053324985470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_74
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 32
+        width: 99
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578b6494d33b351a0800000000000000
+      internalID: -6821911934732421003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_75
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 84
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd6e6fa7a4c130b0800000000000000
+      internalID: -5750599024693580366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_76
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 32
+        width: 92
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656685533200b51f0800000000000000
+      internalID: -1055249536469408170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeSpear_77
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 54
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e21ebab2924ff40800000000000000
+      internalID: 5761275090857700912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhBronzeSpear_0: 4492354978853847740
+      MinhBronzeSpear_1: 5483573787364578845
+      MinhBronzeSpear_10: -1922307754751386363
+      MinhBronzeSpear_11: 7630846462022823149
+      MinhBronzeSpear_12: -5488617583204781858
+      MinhBronzeSpear_13: 8866139302686251636
+      MinhBronzeSpear_14: -8637327946438402119
+      MinhBronzeSpear_15: -1470568995152041500
+      MinhBronzeSpear_16: -8046189534604890130
+      MinhBronzeSpear_17: 693272845727547290
+      MinhBronzeSpear_18: -5098969881735988097
+      MinhBronzeSpear_19: 2519180148005453462
+      MinhBronzeSpear_2: 7821011784049612181
+      MinhBronzeSpear_20: 1323130814227567848
+      MinhBronzeSpear_21: 5059825315538742437
+      MinhBronzeSpear_22: 1699685082649278372
+      MinhBronzeSpear_23: -640453788957175494
+      MinhBronzeSpear_24: -1974452654817730769
+      MinhBronzeSpear_25: 8021546452519352731
+      MinhBronzeSpear_26: -6554751209497346961
+      MinhBronzeSpear_27: -1224090258206109917
+      MinhBronzeSpear_28: -1393655144140484570
+      MinhBronzeSpear_29: -6850325835462100397
+      MinhBronzeSpear_3: -145025062110403504
+      MinhBronzeSpear_30: -1629133817137437186
+      MinhBronzeSpear_31: 4242403383408486326
+      MinhBronzeSpear_32: -7507309664915588857
+      MinhBronzeSpear_33: -3488271941202297442
+      MinhBronzeSpear_34: 637012099509155411
+      MinhBronzeSpear_35: -2688753136531024194
+      MinhBronzeSpear_36: 801943755253862875
+      MinhBronzeSpear_37: 3454343825110751634
+      MinhBronzeSpear_38: -5904856876158586979
+      MinhBronzeSpear_39: 1480385547729116930
+      MinhBronzeSpear_4: 1385096236179857611
+      MinhBronzeSpear_40: 1369589337841801057
+      MinhBronzeSpear_41: 6118352486820841431
+      MinhBronzeSpear_42: 6383932511176405193
+      MinhBronzeSpear_43: -5482040960793021349
+      MinhBronzeSpear_44: 372167326335146220
+      MinhBronzeSpear_45: 5853803365526087458
+      MinhBronzeSpear_46: 6481635791171025986
+      MinhBronzeSpear_47: -3763432296397701827
+      MinhBronzeSpear_48: -199561722791655492
+      MinhBronzeSpear_49: -4439778864275846330
+      MinhBronzeSpear_5: 2517892004289279642
+      MinhBronzeSpear_50: 4040689991607858747
+      MinhBronzeSpear_51: -8073449261098306727
+      MinhBronzeSpear_52: 3951949590751800738
+      MinhBronzeSpear_53: 8002616906467456482
+      MinhBronzeSpear_54: 667364132721721276
+      MinhBronzeSpear_55: 5938494745931670865
+      MinhBronzeSpear_56: -3565740716591546426
+      MinhBronzeSpear_57: 7425977823025752098
+      MinhBronzeSpear_58: -7891725467307564956
+      MinhBronzeSpear_59: -2732019631450904301
+      MinhBronzeSpear_6: -1400669466793109401
+      MinhBronzeSpear_60: -4055050541943517822
+      MinhBronzeSpear_61: -2910702526166975169
+      MinhBronzeSpear_62: -1348657936701683070
+      MinhBronzeSpear_63: -2702183868801658737
+      MinhBronzeSpear_64: 8245154367626455512
+      MinhBronzeSpear_65: -7676499003371248498
+      MinhBronzeSpear_66: -4852985703398695135
+      MinhBronzeSpear_67: -2640311672235126903
+      MinhBronzeSpear_68: -1257997308111359212
+      MinhBronzeSpear_69: 4767694507467726455
+      MinhBronzeSpear_7: 6200432773243204366
+      MinhBronzeSpear_70: 6406504348683662878
+      MinhBronzeSpear_71: -2824645962164337553
+      MinhBronzeSpear_72: 6821885113306402767
+      MinhBronzeSpear_73: 2098202053324985470
+      MinhBronzeSpear_74: -6821911934732421003
+      MinhBronzeSpear_75: -5750599024693580366
+      MinhBronzeSpear_76: -1055249536469408170
+      MinhBronzeSpear_77: 5761275090857700912
+      MinhBronzeSpear_8: 1581541708611799826
+      MinhBronzeSpear_9: 5453372889948418839
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

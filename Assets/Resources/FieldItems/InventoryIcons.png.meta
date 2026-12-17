@@ -1,0 +1,447 @@
+fileFormatVersion: 2
+guid: 769235496db3e4314a4f72fc5899f128
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 49449925377696079
+    second: InventoryIcons_0
+  - first:
+      213: -5242333145168017657
+    second: InventoryIcons_1
+  - first:
+      213: 6361351448533257067
+    second: InventoryIcons_2
+  - first:
+      213: 1995977949585069193
+    second: InventoryIcons_3
+  - first:
+      213: 4365341006538210109
+    second: InventoryIcons_4
+  - first:
+      213: 6747789527102655765
+    second: InventoryIcons_5
+  - first:
+      213: 5064410620401808657
+    second: InventoryIcons_6
+  - first:
+      213: -1437952437997359938
+    second: InventoryIcons_7
+  - first:
+      213: -4405018193691067553
+    second: InventoryIcons_8
+  - first:
+      213: 8354394645767491671
+    second: InventoryIcons_9
+  - first:
+      213: -4657061687320056059
+    second: InventoryIcons_10
+  - first:
+      213: -4951202133866193321
+    second: InventoryIcons_11
+  - first:
+      213: 6647171601073070264
+    second: InventoryIcons_12
+  - first:
+      213: -8514206560054409010
+    second: InventoryIcons_13
+  - first:
+      213: 6492540091208897618
+    second: InventoryIcons_14
+  - first:
+      213: -5071398910344288834
+    second: InventoryIcons_15
+  - first:
+      213: -6189084773331380294
+    second: InventoryIcons_16
+  - first:
+      213: 7288705300499369083
+    second: InventoryIcons_17
+  - first:
+      213: -6128519055443647990
+    second: InventoryIcons_18
+  - first:
+      213: -5254033684794398665
+    second: InventoryIcons_19
+  - first:
+      213: 2362609207063131993
+    second: InventoryIcons_20
+  - first:
+      213: 2631682154712248977
+    second: InventoryIcons_21
+  - first:
+      213: -7591528679124825529
+    second: InventoryIcons_22
+  - first:
+      213: -4060623278744223681
+    second: InventoryIcons_23
+  - first:
+      213: 893632692210157393
+    second: InventoryIcons_24
+  - first:
+      213: 5762490177410961116
+    second: InventoryIcons_25
+  - first:
+      213: 1046211138648349600
+    second: InventoryIcons_26
+  - first:
+      213: -3864265988189399916
+    second: InventoryIcons_27
+  - first:
+      213: 3486653968441127383
+    second: InventoryIcons_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 640
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SmallElixir
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 433
+        width: 215
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f0f28f0dcb4fc989849afd986e55805
+      internalID: -1366310235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LargeElixir
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 413
+        width: 262
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b968984442dafbbea14be2f58737e88
+      internalID: -288978910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ward
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 416
+        width: 255
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18259b30048ccbe688212f6cc4e48177
+      internalID: 586700193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HerbalTea
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 433
+        width: 319
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4773cfeb3261a8638a02eb06dd86165d
+      internalID: 1619727306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BronzeShard
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 414
+        width: 341
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 292a97a80f6842cecb04e0d7048e7f3a
+      internalID: -1222982954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VitalStone
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 37
+        width: 335
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e93add4e3faa60c2fa4020327ad5baf3
+      internalID: -503687327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindFeather
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 36
+        width: 296
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f98c366329dab2f24a5f93c1125da197
+      internalID: 715562420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceGem
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 41
+        width: 246
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dadc511502db02325bef160f50e8d7f5
+      internalID: 1117533925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloodSeal
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 43
+        width: 322
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e85af0a06835168188ec797d8c42cac
+      internalID: 680421818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TempleKey
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 16
+        width: 343
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f702d88b639d47799b716d90aa498a1d
+      internalID: -95741070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bed48af02c99350a996deacb3f19e2c0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BloodSeal: 680421818
+      BronzeShard: -1222982954
+      HerbalTea: 1619727306
+      LargeElixir: -288978910
+      ResonanceGem: 1117533925
+      SmallElixir: -1366310235
+      TempleKey: -95741070
+      VitalStone: -503687327
+      Ward: 586700193
+      WindFeather: 715562420
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

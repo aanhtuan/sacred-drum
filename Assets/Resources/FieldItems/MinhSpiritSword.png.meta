@@ -1,0 +1,2184 @@
+fileFormatVersion: 2
+guid: f31c482cfdbfe58f2b1ca1f3489208df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1965876980992142654
+    second: MinhSpiritSword_0
+  - first:
+      213: 2263439691895747281
+    second: MinhSpiritSword_1
+  - first:
+      213: 7864783230436667470
+    second: MinhSpiritSword_2
+  - first:
+      213: -7159340743139917985
+    second: MinhSpiritSword_3
+  - first:
+      213: -1920453270009951558
+    second: MinhSpiritSword_4
+  - first:
+      213: -1040968028244147790
+    second: MinhSpiritSword_5
+  - first:
+      213: 637020344561617916
+    second: MinhSpiritSword_6
+  - first:
+      213: 9000035805603076580
+    second: MinhSpiritSword_7
+  - first:
+      213: 4179359010490033356
+    second: MinhSpiritSword_8
+  - first:
+      213: -7155827520719054890
+    second: MinhSpiritSword_9
+  - first:
+      213: -3373299369860317345
+    second: MinhSpiritSword_10
+  - first:
+      213: 5989600563588022269
+    second: MinhSpiritSword_11
+  - first:
+      213: 7958240709148633678
+    second: MinhSpiritSword_12
+  - first:
+      213: 8692298643715608758
+    second: MinhSpiritSword_13
+  - first:
+      213: -8614156679394588118
+    second: MinhSpiritSword_14
+  - first:
+      213: 7182588695529251782
+    second: MinhSpiritSword_15
+  - first:
+      213: -897237887792856924
+    second: MinhSpiritSword_16
+  - first:
+      213: -4313912009009311974
+    second: MinhSpiritSword_17
+  - first:
+      213: 4242526331776317994
+    second: MinhSpiritSword_18
+  - first:
+      213: 7016792404407176620
+    second: MinhSpiritSword_19
+  - first:
+      213: 3681112070664789670
+    second: MinhSpiritSword_20
+  - first:
+      213: -5563186965165537214
+    second: MinhSpiritSword_21
+  - first:
+      213: 7710960166692561315
+    second: MinhSpiritSword_22
+  - first:
+      213: 7294574612827617048
+    second: MinhSpiritSword_23
+  - first:
+      213: -2986468975880881474
+    second: MinhSpiritSword_24
+  - first:
+      213: 6524172853615331541
+    second: MinhSpiritSword_25
+  - first:
+      213: 63166548357564336
+    second: MinhSpiritSword_26
+  - first:
+      213: 3001114366681452151
+    second: MinhSpiritSword_27
+  - first:
+      213: 246069553273691422
+    second: MinhSpiritSword_28
+  - first:
+      213: -7530271921236103733
+    second: MinhSpiritSword_29
+  - first:
+      213: -5584802867570523767
+    second: MinhSpiritSword_30
+  - first:
+      213: 549683262968889635
+    second: MinhSpiritSword_31
+  - first:
+      213: 2463623702299371009
+    second: MinhSpiritSword_32
+  - first:
+      213: -5850979410088741341
+    second: MinhSpiritSword_33
+  - first:
+      213: -5206325082873611966
+    second: MinhSpiritSword_34
+  - first:
+      213: 6754923261396703487
+    second: MinhSpiritSword_35
+  - first:
+      213: -6557025524336212402
+    second: MinhSpiritSword_36
+  - first:
+      213: -5188971209184393034
+    second: MinhSpiritSword_37
+  - first:
+      213: 5775683715547728516
+    second: MinhSpiritSword_38
+  - first:
+      213: 5655602663941014377
+    second: MinhSpiritSword_39
+  - first:
+      213: -2356954963628782919
+    second: MinhSpiritSword_40
+  - first:
+      213: 4050479479274724465
+    second: MinhSpiritSword_41
+  - first:
+      213: 1055812195590698625
+    second: MinhSpiritSword_42
+  - first:
+      213: 1185276246981499875
+    second: MinhSpiritSword_43
+  - first:
+      213: -7414130721516959464
+    second: MinhSpiritSword_44
+  - first:
+      213: -1092614159136174904
+    second: MinhSpiritSword_45
+  - first:
+      213: 5725821688993598261
+    second: MinhSpiritSword_46
+  - first:
+      213: -401849834683895165
+    second: MinhSpiritSword_47
+  - first:
+      213: 954851918236932078
+    second: MinhSpiritSword_48
+  - first:
+      213: 6880270244750208373
+    second: MinhSpiritSword_49
+  - first:
+      213: -173483447079831872
+    second: MinhSpiritSword_50
+  - first:
+      213: -8096633057295573398
+    second: MinhSpiritSword_51
+  - first:
+      213: -1802201893297942321
+    second: MinhSpiritSword_52
+  - first:
+      213: -8380527210801070022
+    second: MinhSpiritSword_53
+  - first:
+      213: 5209506575651499751
+    second: MinhSpiritSword_54
+  - first:
+      213: 7610887663429865528
+    second: MinhSpiritSword_55
+  - first:
+      213: -7148109002926790284
+    second: MinhSpiritSword_56
+  - first:
+      213: -8838640428156495378
+    second: MinhSpiritSword_57
+  - first:
+      213: 7459033647077910932
+    second: MinhSpiritSword_58
+  - first:
+      213: -1377258332269796330
+    second: MinhSpiritSword_59
+  - first:
+      213: -4254157402543500312
+    second: MinhSpiritSword_60
+  - first:
+      213: -1708126634152660641
+    second: MinhSpiritSword_61
+  - first:
+      213: 8472596430431259462
+    second: MinhSpiritSword_62
+  - first:
+      213: 2435527846637513510
+    second: MinhSpiritSword_63
+  - first:
+      213: 4312672027585904331
+    second: MinhSpiritSword_64
+  - first:
+      213: -7047516618547273186
+    second: MinhSpiritSword_65
+  - first:
+      213: -1649832850666433908
+    second: MinhSpiritSword_66
+  - first:
+      213: -8325532777928294370
+    second: MinhSpiritSword_67
+  - first:
+      213: -8516214532340909363
+    second: MinhSpiritSword_68
+  - first:
+      213: 5914181868942974134
+    second: MinhSpiritSword_69
+  - first:
+      213: 1652769681525672738
+    second: MinhSpiritSword_70
+  - first:
+      213: 682135683121261701
+    second: MinhSpiritSword_71
+  - first:
+      213: 3558208507841658210
+    second: MinhSpiritSword_72
+  - first:
+      213: -1127900222072459804
+    second: MinhSpiritSword_73
+  - first:
+      213: -8746388689464803842
+    second: MinhSpiritSword_74
+  - first:
+      213: 3907009656916211255
+    second: MinhSpiritSword_75
+  - first:
+      213: -8898504131816172623
+    second: MinhSpiritSword_76
+  - first:
+      213: 4269142447017254993
+    second: MinhSpiritSword_77
+  - first:
+      213: -1139306780302385681
+    second: MinhSpiritSword_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhSpiritSword_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1432
+        width: 103
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d6724d2b2384b10800000000000000
+      internalID: 1965876980992142654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1432
+        width: 103
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d237f5586a596f10800000000000000
+      internalID: 2263439691895747281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1432
+        width: 103
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4070adbda2552d60800000000000000
+      internalID: 7864783230436667470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1432
+        width: 103
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ff923a689e4ac90800000000000000
+      internalID: -7159340743139917985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1432
+        width: 103
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abac1590ded2955e0800000000000000
+      internalID: -1920453270009951558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_5
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1432
+        width: 103
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b108f5f71dbd81f0800000000000000
+      internalID: -1040968028244147790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1432
+        width: 103
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbca48d0a627d800800000000000000
+      internalID: 637020344561617916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_7
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1432
+        width: 103
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e994c681ec86ec70800000000000000
+      internalID: 9000035805603076580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_8
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1430
+        width: 104
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4261970e0100a30800000000000000
+      internalID: 4179359010490033356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_9
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1431
+        width: 104
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7939978c461bc90800000000000000
+      internalID: -7155827520719054890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1231
+        width: 104
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f3d6a7812af21d0800000000000000
+      internalID: -3373299369860317345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_11
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1230
+        width: 104
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffb4237af55f1350800000000000000
+      internalID: 5989600563588022269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_12
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1229
+        width: 104
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a6bd9a2c9517e60800000000000000
+      internalID: 7958240709148633678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_13
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1230
+        width: 104
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0574c009f31a870800000000000000
+      internalID: 8692298643715608758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_14
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1230
+        width: 104
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a802dc32e547880800000000000000
+      internalID: -8614156679394588118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_15
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1228
+        width: 104
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3e1c41d5eada360800000000000000
+      internalID: 7182588695529251782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_16
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1231
+        width: 105
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0c51315ee5c83f0800000000000000
+      internalID: -897237887792856924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_17
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1231
+        width: 104
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f45b642e7e124c0800000000000000
+      internalID: -4313912009009311974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_18
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1230
+        width: 103
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ab4cb883b70ea30800000000000000
+      internalID: 4242526331776317994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_19
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1243
+        width: 102
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad4957e387a06160800000000000000
+      internalID: 7016792404407176620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1033
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae9066ccefe51330800000000000000
+      internalID: 3681112070664789670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1032
+        width: 104
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24889322ee69bc2b0800000000000000
+      internalID: -5563186965165537214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_22
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1033
+        width: 103
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1a5ecca65d20b60800000000000000
+      internalID: 7710960166692561315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_23
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1040
+        width: 100
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8173c2946f88b3560800000000000000
+      internalID: 7294574612827617048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_24
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1030
+        width: 97
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba35e71a4eed86d0800000000000000
+      internalID: -2986468975880881474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_25
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1030
+        width: 97
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d80df0d4a48a8a50800000000000000
+      internalID: 6524172853615331541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_26
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1031
+        width: 97
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b74a8c14a960e000800000000000000
+      internalID: 63166548357564336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_27
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1031
+        width: 97
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e8e5cad9916a920800000000000000
+      internalID: 3001114366681452151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_28
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1032
+        width: 97
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ddae874f63a6300800000000000000
+      internalID: 246069553273691422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_29
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1032
+        width: 97
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdaf90b5991f7790800000000000000
+      internalID: -7530271921236103733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_30
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1030
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98140e9a16bce72b0800000000000000
+      internalID: -5584802867570523767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_31
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 832
+        width: 97
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3210d3ce30ed0a700800000000000000
+      internalID: 549683262968889635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_32
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 827
+        width: 97
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10669c354bc803220800000000000000
+      internalID: 2463623702299371009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_33
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 827
+        width: 100
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3263981f9352dcea0800000000000000
+      internalID: -5850979410088741341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_34
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 831
+        width: 99
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249bc12ebea6fb7b0800000000000000
+      internalID: -5206325082873611966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_35
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 837
+        width: 104
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8d298caee4ebd50800000000000000
+      internalID: 6754923261396703487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_36
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 830
+        width: 104
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4645c6b604c005a0800000000000000
+      internalID: -6557025524336212402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_37
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 832
+        width: 102
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8c5d67d221df7b0800000000000000
+      internalID: -5188971209184393034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_38
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 834
+        width: 100
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a0b380db9572050800000000000000
+      internalID: 5775683715547728516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_39
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 832
+        width: 99
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96305fe78acbc7e40800000000000000
+      internalID: 5655602663941014377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_40
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 834
+        width: 99
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba0051c2f96a4fd0800000000000000
+      internalID: -2356954963628782919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_41
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 633
+        width: 78
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cdd2440a1363830800000000000000
+      internalID: 4050479479274724465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_42
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 634
+        width: 81
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18675b3199ff6ae00800000000000000
+      internalID: 1055812195590698625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_43
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 650
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb5a0e7772f27010800000000000000
+      internalID: 1185276246981499875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 635
+        width: 81
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819cba9f367bb1990800000000000000
+      internalID: -7414130721516959464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_45
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 640
+        width: 82
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc4020163146d0f0800000000000000
+      internalID: -1092614159136174904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_46
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 633
+        width: 82
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bc0bb4d74367f40800000000000000
+      internalID: 5725821688993598261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_47
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 633
+        width: 86
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382fd9654b75c6af0800000000000000
+      internalID: -401849834683895165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_48
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 634
+        width: 82
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7dc97b2c0504d00800000000000000
+      internalID: 954851918236932078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_49
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 641
+        width: 77
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57da6099551ab7f50800000000000000
+      internalID: 6880270244750208373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_50
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 635
+        width: 100
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6756a59b9a79df0800000000000000
+      internalID: -173483447079831872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_51
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 635
+        width: 103
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e5637d12bf2af80800000000000000
+      internalID: -8096633057295573398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_52
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 435
+        width: 108
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc090703dea4df6e0800000000000000
+      internalID: -1802201893297942321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_53
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 434
+        width: 114
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3005b957e262bb80800000000000000
+      internalID: -8380527210801070022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_54
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 435
+        width: 110
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eee4c021a2eb4840800000000000000
+      internalID: 5209506575651499751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_55
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 435
+        width: 106
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830d324710e4f9960800000000000000
+      internalID: 7610887663429865528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_56
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 435
+        width: 105
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479e6c0fbb0dccc90800000000000000
+      internalID: -7148109002926790284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_57
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 435
+        width: 102
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee953561c57d65580800000000000000
+      internalID: -8838640428156495378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_58
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 430
+        width: 104
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499e3c5159fc38760800000000000000
+      internalID: 7459033647077910932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_59
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 430
+        width: 104
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614ac1508def2ece0800000000000000
+      internalID: -1377258332269796330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_60
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 430
+        width: 106
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3dbc2c16236f4c0800000000000000
+      internalID: -4254157402543500312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_61
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 448
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5172f350e38b48e0800000000000000
+      internalID: -1708126634152660641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_62
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 436
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b09115095b49570800000000000000
+      internalID: 8472596430431259462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_63
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ba66b2cabbcc120800000000000000
+      internalID: 2435527846637513510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_64
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 235
+        width: 110
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce750d0c50b9db30800000000000000
+      internalID: 4312672027585904331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_65
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 236
+        width: 106
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12e3da89f0323e90800000000000000
+      internalID: -7047516618547273186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_66
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 234
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82d14573cd9a19e0800000000000000
+      internalID: -1649832850666433908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_67
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 230
+        width: 109
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1086bd8c04c57c80800000000000000
+      internalID: -8325532777928294370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_68
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 229
+        width: 104
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcafcc0f00450d980800000000000000
+      internalID: -8516214532340909363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_69
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 231
+        width: 82
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcd66b3315631250800000000000000
+      internalID: 5914181868942974134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_70
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 229
+        width: 94
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b8fd2c441dfe610800000000000000
+      internalID: 1652769681525672738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_71
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 227
+        width: 100
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58caf092ace677900800000000000000
+      internalID: 682135683121261701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_72
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 227
+        width: 94
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dbca229cb416130800000000000000
+      internalID: 3558208507841658210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_73
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 231
+        width: 151
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed694159b4e850f0800000000000000
+      internalID: -1127900222072459804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_74
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 231
+        width: 141
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdb4f8c3d59e9680800000000000000
+      internalID: -8746388689464803842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_75
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 32
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736f28e259c783630800000000000000
+      internalID: 3907009656916211255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_76
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 84
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b350ce63a9228480800000000000000
+      internalID: -8898504131816172623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_77
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 32
+        width: 82
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150610acf6a0f3b30800000000000000
+      internalID: 4269142447017254993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhSpiritSword_78
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 54
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedd1e5058e5030f0800000000000000
+      internalID: -1139306780302385681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhSpiritSword_0: 1965876980992142654
+      MinhSpiritSword_1: 2263439691895747281
+      MinhSpiritSword_10: -3373299369860317345
+      MinhSpiritSword_11: 5989600563588022269
+      MinhSpiritSword_12: 7958240709148633678
+      MinhSpiritSword_13: 8692298643715608758
+      MinhSpiritSword_14: -8614156679394588118
+      MinhSpiritSword_15: 7182588695529251782
+      MinhSpiritSword_16: -897237887792856924
+      MinhSpiritSword_17: -4313912009009311974
+      MinhSpiritSword_18: 4242526331776317994
+      MinhSpiritSword_19: 7016792404407176620
+      MinhSpiritSword_2: 7864783230436667470
+      MinhSpiritSword_20: 3681112070664789670
+      MinhSpiritSword_21: -5563186965165537214
+      MinhSpiritSword_22: 7710960166692561315
+      MinhSpiritSword_23: 7294574612827617048
+      MinhSpiritSword_24: -2986468975880881474
+      MinhSpiritSword_25: 6524172853615331541
+      MinhSpiritSword_26: 63166548357564336
+      MinhSpiritSword_27: 3001114366681452151
+      MinhSpiritSword_28: 246069553273691422
+      MinhSpiritSword_29: -7530271921236103733
+      MinhSpiritSword_3: -7159340743139917985
+      MinhSpiritSword_30: -5584802867570523767
+      MinhSpiritSword_31: 549683262968889635
+      MinhSpiritSword_32: 2463623702299371009
+      MinhSpiritSword_33: -5850979410088741341
+      MinhSpiritSword_34: -5206325082873611966
+      MinhSpiritSword_35: 6754923261396703487
+      MinhSpiritSword_36: -6557025524336212402
+      MinhSpiritSword_37: -5188971209184393034
+      MinhSpiritSword_38: 5775683715547728516
+      MinhSpiritSword_39: 5655602663941014377
+      MinhSpiritSword_4: -1920453270009951558
+      MinhSpiritSword_40: -2356954963628782919
+      MinhSpiritSword_41: 4050479479274724465
+      MinhSpiritSword_42: 1055812195590698625
+      MinhSpiritSword_43: 1185276246981499875
+      MinhSpiritSword_44: -7414130721516959464
+      MinhSpiritSword_45: -1092614159136174904
+      MinhSpiritSword_46: 5725821688993598261
+      MinhSpiritSword_47: -401849834683895165
+      MinhSpiritSword_48: 954851918236932078
+      MinhSpiritSword_49: 6880270244750208373
+      MinhSpiritSword_5: -1040968028244147790
+      MinhSpiritSword_50: -173483447079831872
+      MinhSpiritSword_51: -8096633057295573398
+      MinhSpiritSword_52: -1802201893297942321
+      MinhSpiritSword_53: -8380527210801070022
+      MinhSpiritSword_54: 5209506575651499751
+      MinhSpiritSword_55: 7610887663429865528
+      MinhSpiritSword_56: -7148109002926790284
+      MinhSpiritSword_57: -8838640428156495378
+      MinhSpiritSword_58: 7459033647077910932
+      MinhSpiritSword_59: -1377258332269796330
+      MinhSpiritSword_6: 637020344561617916
+      MinhSpiritSword_60: -4254157402543500312
+      MinhSpiritSword_61: -1708126634152660641
+      MinhSpiritSword_62: 8472596430431259462
+      MinhSpiritSword_63: 2435527846637513510
+      MinhSpiritSword_64: 4312672027585904331
+      MinhSpiritSword_65: -7047516618547273186
+      MinhSpiritSword_66: -1649832850666433908
+      MinhSpiritSword_67: -8325532777928294370
+      MinhSpiritSword_68: -8516214532340909363
+      MinhSpiritSword_69: 5914181868942974134
+      MinhSpiritSword_7: 9000035805603076580
+      MinhSpiritSword_70: 1652769681525672738
+      MinhSpiritSword_71: 682135683121261701
+      MinhSpiritSword_72: 3558208507841658210
+      MinhSpiritSword_73: -1127900222072459804
+      MinhSpiritSword_74: -8746388689464803842
+      MinhSpiritSword_75: 3907009656916211255
+      MinhSpiritSword_76: -8898504131816172623
+      MinhSpiritSword_77: 4269142447017254993
+      MinhSpiritSword_78: -1139306780302385681
+      MinhSpiritSword_8: 4179359010490033356
+      MinhSpiritSword_9: -7155827520719054890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

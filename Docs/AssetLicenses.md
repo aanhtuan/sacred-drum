@@ -169,3 +169,21 @@ Production 2D pixel-art atlas for Ma Nước, a small hostile water elemental in
 - [CorridorTrapSprites.png](../Assets/Art/Campaign/CorridorTrapSprites.png) là atlas RGBA được tạo bằng ImageGen tích hợp cho SacredDrum. Unity cắt bốn sprite gồm hố sập, hàng gai bật lên, phiến đá thu gai và bụi tre. Import dùng Point và giữ alpha.
 - [WellPathTiles.asset](../Assets/Art/Environment/GiengLang/WellPathTiles.asset) dùng lại sprite cỏ từ `Assets/Art/Level2.png`. Hàng cây đánh dấu mép đường; Tilemap va chạm bảo vệ vùng ngoài đường. Bẫy nước dùng lại cột nước Thủy Ảnh và các ngầm cạn dùng lại bọt nước trong atlas hiệu ứng thử thách.
 - Prompt ImageGen: “One RGBA sprite atlas for SacredDrum, top-down Vietnamese folklore pixel art game in late SNES visual style. Exact 2x2 equal grid of FOUR isolated sprites with 15% transparent padding in every cell, completely transparent background, no text, boxes, border or icons. Top left: a single rectangular overhead earthen trapdoor hole from a top-down RPG, black deep interior, dark umber layered soil edges, jagged broken wooden slats and moss, unmistakably a pit. Top right: one compact row of three pointed steel pressure trap spikes fully raised from a square bronze and grey stone floor mechanism, bright silver tips, clear silhouette. Bottom left: same square bronze and grey floor pressure mechanism with spikes completely retracted, narrow dark metal slots matching above, no spikes protruding. Bottom right: small tuft of dense tropical ornamental bamboo and ferns growing over dark moss and small scattered stone rubble, isometric top-down RPG view, rich forest green, compact opaque foliage with clear pixel silhouette. Hard-edged readable pixel clusters, no atmospheric lighting, no outer shadow glow, each sprite stands alone at game camera scale.”
+
+## Chuột Tro — boss Map 1
+
+- Project Owner cung cấp và cho phép dùng bộ GIF Chuột Tro trong SacredDrum. Bộ đang dùng là 11 GIF trong `SacredDrum_Rat_Boss_Transparent_GIFs(2).zip` do Project Owner gửi để thay bộ cũ.
+- [AshRat](../Assets/Art/Characters/AshRat/) chứa các dải PNG lấy trực tiếp từ GIF trong suốt bằng [script đóng gói](../Tools/import_ash_rat_transparent_gifs.py). Script giữ RGBA và độ phân giải từng khung, không sửa alpha, không đổi kích thước ảnh nguồn.
+- `FieldRat.png` là bộ sprite chuột nhỏ vẽ riêng cho SacredDrum bằng [script vẽ pixel](../Tools/draw_field_rat_sprites.py), không lấy khung từ GIF của boss.
+- [AshRatStride.png](../Assets/Resources/FieldArt/AshRatStride.png) gồm 16 khung di chuyển tạo từ hình Chuột Tro trong `Idle.png`, chỉnh riêng chân, thân và đuôi cho SacredDrum.
+- Biểu tượng `Loot.png`, nền đá và cụm đá trong hang được vẽ cho SacredDrum; chìa trên lưng dùng lại `BronzeKey.png` của Map 1.
+
+## Atlas vật phẩm Map 1
+
+- Nguồn: ảnh `Vietnamese dark fantasy inventory sprite atlas.png` do Project Owner cung cấp và chỉ định dùng cho giao diện SacredDrum.
+- Bản trong dự án: `Assets/Resources/FieldItems/InventoryIcons.png` giữ nguyên PNG nguồn. Unity cắt riêng 10 icon từ hai hàng qua menu **SacredDrum → LDtk Level 1 → Slice inventory icons**; không thay đổi pixel gốc.
+
+## Trang bị Minh — cả ba màn
+
+- Project Owner cung cấp `SacredDrum_Equipment_Complete_34.zip` cho SacredDrum. [Equipment.png](../Assets/Resources/FieldItems/Equipment.png) ghép 34 biểu tượng 64 px, gồm cả Gậy Gỗ mặc định. Giá và chỉ số lấy từ bảng CSV đi kèm.
+- Các lớp trang bị Minh dùng ảnh độ phân giải cao của bộ này. MinhUnarmed giữ khung và độ phân giải của 72 tư thế MinhChibi gốc, xử lý vùng gậy để thay vũ khí. Không thay đổi bản nguồn.

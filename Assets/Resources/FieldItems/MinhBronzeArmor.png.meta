@@ -1,0 +1,6552 @@
+fileFormatVersion: 2
+guid: 4e174c79c78deddffb5c875f5aeeb9c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2920011988080776845
+    second: MinhBronzeArmor_0
+  - first:
+      213: -8436151499011501953
+    second: MinhBronzeArmor_1
+  - first:
+      213: 932705872599653037
+    second: MinhBronzeArmor_2
+  - first:
+      213: 4198564162863255976
+    second: MinhBronzeArmor_3
+  - first:
+      213: -8648025212380600822
+    second: MinhBronzeArmor_4
+  - first:
+      213: -222326363079375752
+    second: MinhBronzeArmor_5
+  - first:
+      213: 6854851585017853851
+    second: MinhBronzeArmor_6
+  - first:
+      213: 8987287814962368062
+    second: MinhBronzeArmor_7
+  - first:
+      213: 1611293843506868416
+    second: MinhBronzeArmor_8
+  - first:
+      213: 5997296928482757647
+    second: MinhBronzeArmor_9
+  - first:
+      213: 2247698408454745907
+    second: MinhBronzeArmor_10
+  - first:
+      213: 2344337499212188603
+    second: MinhBronzeArmor_11
+  - first:
+      213: -5218666068339386231
+    second: MinhBronzeArmor_12
+  - first:
+      213: 8673481565479898917
+    second: MinhBronzeArmor_13
+  - first:
+      213: -2297482693371855422
+    second: MinhBronzeArmor_14
+  - first:
+      213: -8273902829594023572
+    second: MinhBronzeArmor_15
+  - first:
+      213: 7441511356362421681
+    second: MinhBronzeArmor_16
+  - first:
+      213: -982635903508398685
+    second: MinhBronzeArmor_17
+  - first:
+      213: 5862406884843857800
+    second: MinhBronzeArmor_18
+  - first:
+      213: 8446762410478992975
+    second: MinhBronzeArmor_19
+  - first:
+      213: -2227569631601906128
+    second: MinhBronzeArmor_20
+  - first:
+      213: -8281754405753570675
+    second: MinhBronzeArmor_21
+  - first:
+      213: 1849574366847014255
+    second: MinhBronzeArmor_22
+  - first:
+      213: 3243260365800366299
+    second: MinhBronzeArmor_23
+  - first:
+      213: -7162781192405257559
+    second: MinhBronzeArmor_24
+  - first:
+      213: -4588454035230130434
+    second: MinhBronzeArmor_25
+  - first:
+      213: 8387577242663797599
+    second: MinhBronzeArmor_26
+  - first:
+      213: 435779096564758187
+    second: MinhBronzeArmor_27
+  - first:
+      213: 3635402797668692165
+    second: MinhBronzeArmor_28
+  - first:
+      213: -4247333523183088022
+    second: MinhBronzeArmor_29
+  - first:
+      213: 8801478021747914226
+    second: MinhBronzeArmor_30
+  - first:
+      213: -3818007690673035842
+    second: MinhBronzeArmor_31
+  - first:
+      213: -7320486541759733868
+    second: MinhBronzeArmor_32
+  - first:
+      213: -4014521497000925349
+    second: MinhBronzeArmor_33
+  - first:
+      213: -8103975546740179776
+    second: MinhBronzeArmor_34
+  - first:
+      213: 6405604304119792541
+    second: MinhBronzeArmor_35
+  - first:
+      213: -3150465810503887265
+    second: MinhBronzeArmor_36
+  - first:
+      213: -8905872444086532318
+    second: MinhBronzeArmor_37
+  - first:
+      213: 3999110956112692803
+    second: MinhBronzeArmor_38
+  - first:
+      213: -1392545314609351818
+    second: MinhBronzeArmor_39
+  - first:
+      213: 1758228733570845792
+    second: MinhBronzeArmor_40
+  - first:
+      213: -3559179344466417121
+    second: MinhBronzeArmor_41
+  - first:
+      213: -589271013052830120
+    second: MinhBronzeArmor_42
+  - first:
+      213: 3180475126552836649
+    second: MinhBronzeArmor_43
+  - first:
+      213: 6000948419329006700
+    second: MinhBronzeArmor_44
+  - first:
+      213: -7394233853556092758
+    second: MinhBronzeArmor_45
+  - first:
+      213: -5029392342335529005
+    second: MinhBronzeArmor_46
+  - first:
+      213: 8278434362468155778
+    second: MinhBronzeArmor_47
+  - first:
+      213: 1571525318505137361
+    second: MinhBronzeArmor_48
+  - first:
+      213: 248021351504334066
+    second: MinhBronzeArmor_49
+  - first:
+      213: -8701070904015528222
+    second: MinhBronzeArmor_50
+  - first:
+      213: -2161590109970241739
+    second: MinhBronzeArmor_51
+  - first:
+      213: -8004462619547689076
+    second: MinhBronzeArmor_52
+  - first:
+      213: 1162810184505794569
+    second: MinhBronzeArmor_53
+  - first:
+      213: -1313037309495025503
+    second: MinhBronzeArmor_54
+  - first:
+      213: -1543804651254813013
+    second: MinhBronzeArmor_55
+  - first:
+      213: 5801114093644910189
+    second: MinhBronzeArmor_56
+  - first:
+      213: -5158137879095143992
+    second: MinhBronzeArmor_57
+  - first:
+      213: -618524593523420285
+    second: MinhBronzeArmor_58
+  - first:
+      213: 8225532608210728668
+    second: MinhBronzeArmor_59
+  - first:
+      213: 2457293537535050373
+    second: MinhBronzeArmor_60
+  - first:
+      213: 43293391346865887
+    second: MinhBronzeArmor_61
+  - first:
+      213: -6210145034567343365
+    second: MinhBronzeArmor_62
+  - first:
+      213: 6045212974558413146
+    second: MinhBronzeArmor_63
+  - first:
+      213: 4817720117948038992
+    second: MinhBronzeArmor_64
+  - first:
+      213: 607738688975345450
+    second: MinhBronzeArmor_65
+  - first:
+      213: 5766447703604131680
+    second: MinhBronzeArmor_66
+  - first:
+      213: 2380207999099003052
+    second: MinhBronzeArmor_67
+  - first:
+      213: 538190958257745387
+    second: MinhBronzeArmor_68
+  - first:
+      213: -3881775507223195198
+    second: MinhBronzeArmor_69
+  - first:
+      213: -6279960417250271853
+    second: MinhBronzeArmor_70
+  - first:
+      213: 9208064045294252389
+    second: MinhBronzeArmor_71
+  - first:
+      213: -8317838090630844951
+    second: MinhBronzeArmor_72
+  - first:
+      213: 5368462742672206285
+    second: MinhBronzeArmor_73
+  - first:
+      213: 1821015479523966937
+    second: MinhBronzeArmor_74
+  - first:
+      213: 3474374359325099700
+    second: MinhBronzeArmor_75
+  - first:
+      213: -3267279569366202370
+    second: MinhBronzeArmor_76
+  - first:
+      213: -2267850311221755618
+    second: MinhBronzeArmor_77
+  - first:
+      213: 4411610906937465946
+    second: MinhBronzeArmor_78
+  - first:
+      213: -7020038510403272764
+    second: MinhBronzeArmor_79
+  - first:
+      213: 6414038141355903219
+    second: MinhBronzeArmor_80
+  - first:
+      213: 6337069323842974181
+    second: MinhBronzeArmor_81
+  - first:
+      213: 3561665532041750458
+    second: MinhBronzeArmor_82
+  - first:
+      213: -8894854448706385190
+    second: MinhBronzeArmor_83
+  - first:
+      213: 5493636690793735616
+    second: MinhBronzeArmor_84
+  - first:
+      213: -5210554800677076487
+    second: MinhBronzeArmor_85
+  - first:
+      213: 9089020092106572355
+    second: MinhBronzeArmor_86
+  - first:
+      213: 4227759555905191053
+    second: MinhBronzeArmor_87
+  - first:
+      213: -7415507139132403686
+    second: MinhBronzeArmor_88
+  - first:
+      213: 3374642537072406395
+    second: MinhBronzeArmor_89
+  - first:
+      213: 8936795660927921895
+    second: MinhBronzeArmor_90
+  - first:
+      213: 8772133340720133636
+    second: MinhBronzeArmor_91
+  - first:
+      213: 7237670858337898556
+    second: MinhBronzeArmor_92
+  - first:
+      213: -3058129360987892452
+    second: MinhBronzeArmor_93
+  - first:
+      213: 1833624965440399894
+    second: MinhBronzeArmor_94
+  - first:
+      213: 7381158301533882235
+    second: MinhBronzeArmor_95
+  - first:
+      213: -7964905530136112122
+    second: MinhBronzeArmor_96
+  - first:
+      213: -5071501761759858668
+    second: MinhBronzeArmor_97
+  - first:
+      213: -3514513930654787498
+    second: MinhBronzeArmor_98
+  - first:
+      213: -4026937310730117609
+    second: MinhBronzeArmor_99
+  - first:
+      213: 7853899664720443096
+    second: MinhBronzeArmor_100
+  - first:
+      213: -1115793649661391622
+    second: MinhBronzeArmor_101
+  - first:
+      213: -7935536853230561407
+    second: MinhBronzeArmor_102
+  - first:
+      213: -6412522417475677648
+    second: MinhBronzeArmor_103
+  - first:
+      213: -413640962275524938
+    second: MinhBronzeArmor_104
+  - first:
+      213: -5640745388736484170
+    second: MinhBronzeArmor_105
+  - first:
+      213: -2909021058521568275
+    second: MinhBronzeArmor_106
+  - first:
+      213: -7319390427100926781
+    second: MinhBronzeArmor_107
+  - first:
+      213: 6323739070033442074
+    second: MinhBronzeArmor_108
+  - first:
+      213: -9023271244901966176
+    second: MinhBronzeArmor_109
+  - first:
+      213: -2024522520269526656
+    second: MinhBronzeArmor_110
+  - first:
+      213: -4170111529981043409
+    second: MinhBronzeArmor_111
+  - first:
+      213: 7825672603176371303
+    second: MinhBronzeArmor_112
+  - first:
+      213: -128086985761351904
+    second: MinhBronzeArmor_113
+  - first:
+      213: 3351434668750973528
+    second: MinhBronzeArmor_114
+  - first:
+      213: -4935027937470472899
+    second: MinhBronzeArmor_115
+  - first:
+      213: -2254145299554400023
+    second: MinhBronzeArmor_116
+  - first:
+      213: -2940725228701662479
+    second: MinhBronzeArmor_117
+  - first:
+      213: -6640795595594651886
+    second: MinhBronzeArmor_118
+  - first:
+      213: -4004838120845951011
+    second: MinhBronzeArmor_119
+  - first:
+      213: 4266459529704040245
+    second: MinhBronzeArmor_120
+  - first:
+      213: -5125248804368323414
+    second: MinhBronzeArmor_121
+  - first:
+      213: -1003570505659498919
+    second: MinhBronzeArmor_122
+  - first:
+      213: 1036983717863608425
+    second: MinhBronzeArmor_123
+  - first:
+      213: -5815625881312378821
+    second: MinhBronzeArmor_124
+  - first:
+      213: -4538215714091534288
+    second: MinhBronzeArmor_125
+  - first:
+      213: -657253459639954055
+    second: MinhBronzeArmor_126
+  - first:
+      213: -8419333749010518056
+    second: MinhBronzeArmor_127
+  - first:
+      213: 3452575384869092913
+    second: MinhBronzeArmor_128
+  - first:
+      213: -5050512272123538216
+    second: MinhBronzeArmor_129
+  - first:
+      213: -1513036678130092344
+    second: MinhBronzeArmor_130
+  - first:
+      213: -8845527680046484146
+    second: MinhBronzeArmor_131
+  - first:
+      213: 6297235931702730238
+    second: MinhBronzeArmor_132
+  - first:
+      213: -5535631482929108038
+    second: MinhBronzeArmor_133
+  - first:
+      213: 5548283604586818303
+    second: MinhBronzeArmor_134
+  - first:
+      213: 3153516783703169599
+    second: MinhBronzeArmor_135
+  - first:
+      213: -4639226242231573000
+    second: MinhBronzeArmor_136
+  - first:
+      213: 1533264973631506425
+    second: MinhBronzeArmor_137
+  - first:
+      213: 7927338104388564812
+    second: MinhBronzeArmor_138
+  - first:
+      213: -706787083165549467
+    second: MinhBronzeArmor_139
+  - first:
+      213: 3833717205579255810
+    second: MinhBronzeArmor_140
+  - first:
+      213: 6514822338764746648
+    second: MinhBronzeArmor_141
+  - first:
+      213: 5840084797730247959
+    second: MinhBronzeArmor_142
+  - first:
+      213: -2183493790645278441
+    second: MinhBronzeArmor_143
+  - first:
+      213: 1417418493502100835
+    second: MinhBronzeArmor_144
+  - first:
+      213: 365187820051074000
+    second: MinhBronzeArmor_145
+  - first:
+      213: 8298758378231577914
+    second: MinhBronzeArmor_146
+  - first:
+      213: 4975956977140212688
+    second: MinhBronzeArmor_147
+  - first:
+      213: 8205672049139156815
+    second: MinhBronzeArmor_148
+  - first:
+      213: 288926120111236222
+    second: MinhBronzeArmor_149
+  - first:
+      213: -8783271777501514836
+    second: MinhBronzeArmor_150
+  - first:
+      213: -3728297580600634924
+    second: MinhBronzeArmor_151
+  - first:
+      213: 1786587421573888034
+    second: MinhBronzeArmor_152
+  - first:
+      213: 7478845638777415126
+    second: MinhBronzeArmor_153
+  - first:
+      213: -6069485947028382540
+    second: MinhBronzeArmor_154
+  - first:
+      213: 1858147738521992769
+    second: MinhBronzeArmor_155
+  - first:
+      213: -1140323125169861905
+    second: MinhBronzeArmor_156
+  - first:
+      213: -5701647609105662217
+    second: MinhBronzeArmor_157
+  - first:
+      213: 2955843973009589243
+    second: MinhBronzeArmor_158
+  - first:
+      213: 5163198562478906480
+    second: MinhBronzeArmor_159
+  - first:
+      213: -8308327637646554575
+    second: MinhBronzeArmor_160
+  - first:
+      213: -1102197554306505895
+    second: MinhBronzeArmor_161
+  - first:
+      213: 6075359897067632975
+    second: MinhBronzeArmor_162
+  - first:
+      213: 4043805193624444274
+    second: MinhBronzeArmor_163
+  - first:
+      213: 7230761663528150563
+    second: MinhBronzeArmor_164
+  - first:
+      213: -5106711415888371776
+    second: MinhBronzeArmor_165
+  - first:
+      213: 5872683565281648987
+    second: MinhBronzeArmor_166
+  - first:
+      213: 4442960260539986266
+    second: MinhBronzeArmor_167
+  - first:
+      213: -7070151948400564915
+    second: MinhBronzeArmor_168
+  - first:
+      213: 2527162243617676906
+    second: MinhBronzeArmor_169
+  - first:
+      213: 8463750538193019789
+    second: MinhBronzeArmor_170
+  - first:
+      213: 4299141780873649484
+    second: MinhBronzeArmor_171
+  - first:
+      213: 2927201427610520996
+    second: MinhBronzeArmor_172
+  - first:
+      213: -876646743682858796
+    second: MinhBronzeArmor_173
+  - first:
+      213: -18562158607906965
+    second: MinhBronzeArmor_174
+  - first:
+      213: 3518165192543028493
+    second: MinhBronzeArmor_175
+  - first:
+      213: 450435767538869880
+    second: MinhBronzeArmor_176
+  - first:
+      213: -485244577166701494
+    second: MinhBronzeArmor_177
+  - first:
+      213: 8364114658872416186
+    second: MinhBronzeArmor_178
+  - first:
+      213: -6079154604469733116
+    second: MinhBronzeArmor_179
+  - first:
+      213: -3231524245459713568
+    second: MinhBronzeArmor_180
+  - first:
+      213: 4923113685315920205
+    second: MinhBronzeArmor_181
+  - first:
+      213: 7336924473595270081
+    second: MinhBronzeArmor_182
+  - first:
+      213: -4097710363364024991
+    second: MinhBronzeArmor_183
+  - first:
+      213: -8044137609144819729
+    second: MinhBronzeArmor_184
+  - first:
+      213: -8292619276216745496
+    second: MinhBronzeArmor_185
+  - first:
+      213: 168245690938375433
+    second: MinhBronzeArmor_186
+  - first:
+      213: 3325371442818962362
+    second: MinhBronzeArmor_187
+  - first:
+      213: -6062619916115474448
+    second: MinhBronzeArmor_188
+  - first:
+      213: -1050469052642410294
+    second: MinhBronzeArmor_189
+  - first:
+      213: -6776767395775637054
+    second: MinhBronzeArmor_190
+  - first:
+      213: -6707445994830390872
+    second: MinhBronzeArmor_191
+  - first:
+      213: -2686277461392307365
+    second: MinhBronzeArmor_192
+  - first:
+      213: -6363757867333052527
+    second: MinhBronzeArmor_193
+  - first:
+      213: -1163567873752565828
+    second: MinhBronzeArmor_194
+  - first:
+      213: 4303253553739525622
+    second: MinhBronzeArmor_195
+  - first:
+      213: -5777844350521895151
+    second: MinhBronzeArmor_196
+  - first:
+      213: 1527670967116165889
+    second: MinhBronzeArmor_197
+  - first:
+      213: 5399782934079202533
+    second: MinhBronzeArmor_198
+  - first:
+      213: 5047307552843128001
+    second: MinhBronzeArmor_199
+  - first:
+      213: -5171585359725896744
+    second: MinhBronzeArmor_200
+  - first:
+      213: -3118754708574429001
+    second: MinhBronzeArmor_201
+  - first:
+      213: 2254797211101770192
+    second: MinhBronzeArmor_202
+  - first:
+      213: -6491755752614927773
+    second: MinhBronzeArmor_203
+  - first:
+      213: -4417389969962761471
+    second: MinhBronzeArmor_204
+  - first:
+      213: -1671003030398293843
+    second: MinhBronzeArmor_205
+  - first:
+      213: -8583304984869565420
+    second: MinhBronzeArmor_206
+  - first:
+      213: 1529610453977260292
+    second: MinhBronzeArmor_207
+  - first:
+      213: 7659912575285055907
+    second: MinhBronzeArmor_208
+  - first:
+      213: -6907537849279787093
+    second: MinhBronzeArmor_209
+  - first:
+      213: 8666335597370783970
+    second: MinhBronzeArmor_210
+  - first:
+      213: -1443157590607603362
+    second: MinhBronzeArmor_211
+  - first:
+      213: 8179407569048712412
+    second: MinhBronzeArmor_212
+  - first:
+      213: -6865644167793843291
+    second: MinhBronzeArmor_213
+  - first:
+      213: -7968743940880112335
+    second: MinhBronzeArmor_214
+  - first:
+      213: 1587117708962459451
+    second: MinhBronzeArmor_215
+  - first:
+      213: -4023057397032671829
+    second: MinhBronzeArmor_216
+  - first:
+      213: -8941870254458462278
+    second: MinhBronzeArmor_217
+  - first:
+      213: 1459752393712431333
+    second: MinhBronzeArmor_218
+  - first:
+      213: 3321837060845953713
+    second: MinhBronzeArmor_219
+  - first:
+      213: -7755210612261028942
+    second: MinhBronzeArmor_220
+  - first:
+      213: -1794232720826927941
+    second: MinhBronzeArmor_221
+  - first:
+      213: -2743070441191571921
+    second: MinhBronzeArmor_222
+  - first:
+      213: 6743616361679652975
+    second: MinhBronzeArmor_223
+  - first:
+      213: -4907716954086618658
+    second: MinhBronzeArmor_224
+  - first:
+      213: -6810987384845060945
+    second: MinhBronzeArmor_225
+  - first:
+      213: -1111312079516782043
+    second: MinhBronzeArmor_226
+  - first:
+      213: -5071796376016128187
+    second: MinhBronzeArmor_227
+  - first:
+      213: 4298668930497417427
+    second: MinhBronzeArmor_228
+  - first:
+      213: -6918730574281046184
+    second: MinhBronzeArmor_229
+  - first:
+      213: -4114588587714911354
+    second: MinhBronzeArmor_230
+  - first:
+      213: 4790480250869673386
+    second: MinhBronzeArmor_231
+  - first:
+      213: -6297338886319367677
+    second: MinhBronzeArmor_232
+  - first:
+      213: 2800126703380971504
+    second: MinhBronzeArmor_233
+  - first:
+      213: 6484554311437609827
+    second: MinhBronzeArmor_234
+  - first:
+      213: 9184803527344002570
+    second: MinhBronzeArmor_235
+  - first:
+      213: -8739650721988012230
+    second: MinhBronzeArmor_236
+  - first:
+      213: -902287180072548056
+    second: MinhBronzeArmor_237
+  - first:
+      213: -2189934919326759847
+    second: MinhBronzeArmor_238
+  - first:
+      213: 3259101418572860473
+    second: MinhBronzeArmor_239
+  - first:
+      213: -1353714572807261896
+    second: MinhBronzeArmor_240
+  - first:
+      213: -3464613186974255738
+    second: MinhBronzeArmor_241
+  - first:
+      213: -194125347000486914
+    second: MinhBronzeArmor_242
+  - first:
+      213: 769609613143002994
+    second: MinhBronzeArmor_243
+  - first:
+      213: -3283708869018856719
+    second: MinhBronzeArmor_244
+  - first:
+      213: -8629323385168465740
+    second: MinhBronzeArmor_245
+  - first:
+      213: -6205405865625492876
+    second: MinhBronzeArmor_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhBronzeArmor_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379209651980a77d0800000000000000
+      internalID: -2920011988080776845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f705a0688e4ccea80800000000000000
+      internalID: -8436151499011501953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1497
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa1938ac03a1fc00800000000000000
+      internalID: 932705872599653037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_3
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1494
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a156267cdb444a30800000000000000
+      internalID: 4198564162863255976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1499
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06ae6773ea0cf780800000000000000
+      internalID: -8648025212380600822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_5
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1495
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8740378c9532aecf0800000000000000
+      internalID: -222326363079375752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_6
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b973301b233512f50800000000000000
+      internalID: 6854851585017853851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_7
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e4709a6a249bc70800000000000000
+      internalID: 8987287814962368062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_8
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1495
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c03003b6377c5610800000000000000
+      internalID: 1611293843506868416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1491
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c81ca08cdaa3350800000000000000
+      internalID: 5997296928482757647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_10
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1493
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fe72e2bcd613f10800000000000000
+      internalID: 2247698408454745907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_11
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1490
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb8b22e882c88020800000000000000
+      internalID: 2344337499212188603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_12
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9881f3b4cd29397b0800000000000000
+      internalID: -5218666068339386231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_13
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1493
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f045c97856e5870800000000000000
+      internalID: 8673481565479898917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_14
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1496
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd76f7b9a3bd10e0800000000000000
+      internalID: -2297482693371855422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_15
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1493
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69e2f7a6313d2d80800000000000000
+      internalID: -8273902829594023572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_16
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1494
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5740cd62f854760800000000000000
+      internalID: 7441511356362421681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_17
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1490
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad36db1ad9fc52f0800000000000000
+      internalID: -982635903508398685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_18
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1496
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8872ceb50047b5150800000000000000
+      internalID: 5862406884843857800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_19
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1492
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ef8b2d8ade83570800000000000000
+      internalID: 8446762410478992975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_20
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03eabe3e8351611e0800000000000000
+      internalID: -2227569631601906128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1477
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a38002f3c411d80800000000000000
+      internalID: -8281754405753570675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_22
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1477
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65959156120ba910800000000000000
+      internalID: 1849574366847014255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_23
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1477
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd062a18e10620d20800000000000000
+      internalID: 3243260365800366299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1477
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2f5de9470b89c90800000000000000
+      internalID: -7162781192405257559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_25
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1477
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe76e99d598250c0800000000000000
+      internalID: -4588454035230130434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_26
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53402b1019a66470800000000000000
+      internalID: 8387577242663797599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_27
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1477
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6784b87c23c0600800000000000000
+      internalID: 435779096564758187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_28
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1475
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0f082559b837230800000000000000
+      internalID: 3635402797668692165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_29
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1475
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e401cf9a07e05c0800000000000000
+      internalID: -4247333523183088022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f531b8e0a1252a70800000000000000
+      internalID: 8801478021747914226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1293
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb569b7eb36b30bc0800000000000000
+      internalID: -3818007690673035842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f126f9648686a90800000000000000
+      internalID: -7320486541759733868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_33
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b572714e7fd8948c0800000000000000
+      internalID: -4014521497000925349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_34
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1293
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc791c4d25e88f80800000000000000
+      internalID: -8103975546740179776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1289
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9306ce1d2745e850800000000000000
+      internalID: 6405604304119792541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_36
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1289
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5617e7890c4744d0800000000000000
+      internalID: -3150465810503887265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_37
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1288
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227484b823cf76480800000000000000
+      internalID: -8905872444086532318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_38
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3464874f932bf7730800000000000000
+      internalID: 3999110956112692803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_39
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67333151a6facace0800000000000000
+      internalID: -1392545314609351818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_40
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1294
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c006ab7bb766810800000000000000
+      internalID: 1758228733570845792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_41
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1289
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aeb295e314b9ec0800000000000000
+      internalID: -3559179344466417121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_42
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e2d8eb22d72d7f0800000000000000
+      internalID: -589271013052830120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_43
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ab527d641532c20800000000000000
+      internalID: 3180475126552836649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_44
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c1c810bc6a74350800000000000000
+      internalID: 6000948419329006700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_45
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa01f9c8c77626990800000000000000
+      internalID: -7394233853556092758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_46
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1297
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df550fbf42043ab0800000000000000
+      internalID: -5029392342335529005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_47
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1291
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2814d4f0138e2e270800000000000000
+      internalID: 8278434362468155778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_48
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1275
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4080d63fd2fc510800000000000000
+      internalID: 1571525318505137361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_49
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1275
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcc029ea16217300800000000000000
+      internalID: 248021351504334066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_50
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eedaa0fc169f3780800000000000000
+      internalID: -8701070904015528222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_51
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537e9316f3d7002e0800000000000000
+      internalID: -2161590109970241739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_52
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1275
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f97ff28af6ae090800000000000000
+      internalID: -8004462619547689076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_53
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1275
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900aca4b3b1232010800000000000000
+      internalID: 1162810184505794569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_54
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1275
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0e6b6168727cde0800000000000000
+      internalID: -1313037309495025503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_55
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1275
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae6c5f59dd439ae0800000000000000
+      internalID: -1543804651254813013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_56
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1275
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e87355882b18050800000000000000
+      internalID: 5801114093644910189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_57
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1275
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c11c0e8dec9a68b0800000000000000
+      internalID: -5158137879095143992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_58
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1275
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3839136c82f8a67f0800000000000000
+      internalID: -618524593523420285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_59
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1275
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6fac09356f62270800000000000000
+      internalID: 8225532608210728668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_60
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1095
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582c3adf37f0a1220800000000000000
+      internalID: 2457293537535050373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_61
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1089
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd61a5c2c1fc99000800000000000000
+      internalID: 43293391346865887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_62
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1097
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf225fa6ef121d9a0800000000000000
+      internalID: -6210145034567343365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_63
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1090
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a510324eb29e4e350800000000000000
+      internalID: 6045212974558413146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_64
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1099
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fbb810ceafbd240800000000000000
+      internalID: 4817720117948038992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_65
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1093
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2713a02e1f1f6800800000000000000
+      internalID: 607738688975345450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_66
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1098
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067f03d62a9860050800000000000000
+      internalID: 5766447703604131680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_67
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1101
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0e6d57092380120800000000000000
+      internalID: 2380207999099003052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_68
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beda74833d9087700800000000000000
+      internalID: 538190958257745387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_69
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c156222eb9212ac0800000000000000
+      internalID: -3881775507223195198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_70
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1095
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d984ee54919d8a0800000000000000
+      internalID: -6279960417250271853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_71
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 1094
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5617fc8767d99cf70800000000000000
+      internalID: 9208064045294252389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_72
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1098
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed2cbc835a119c80800000000000000
+      internalID: -8317838090630844951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_73
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1096
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc965eecb6c908a40800000000000000
+      internalID: 5368462742672206285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_74
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 1096
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df73833eeb854910800000000000000
+      internalID: 1821015479523966937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_75
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1095
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64c406215773030800000000000000
+      internalID: 3474374359325099700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_76
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7490eda8a48a2d0800000000000000
+      internalID: -3267279569366202370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_77
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1075
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e114ed3582af680e0800000000000000
+      internalID: -2267850311221755618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_78
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1075
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c1f330fb0393d30800000000000000
+      internalID: 4411610906937465946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_79
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1075
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfb9d52b20d39e90800000000000000
+      internalID: -7020038510403272764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_80
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1075
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8435fd4bd330950800000000000000
+      internalID: 6414038141355903219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_81
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1075
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e17fac89fac1f750800000000000000
+      internalID: 6337069323842974181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_82
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1081
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7e91e4ee39d6130800000000000000
+      internalID: 3561665532041750458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_83
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1089
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada8d0081012f8480800000000000000
+      internalID: -8894854448706385190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_84
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c520d7b6715d3c40800000000000000
+      internalID: 5493636690793735616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_85
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1081
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1cfe6f30460b7b0800000000000000
+      internalID: -5210554800677076487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_86
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1081
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342866a3e9fa22e70800000000000000
+      internalID: 9089020092106572355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_87
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1081
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cfd7d9ae40caa30800000000000000
+      internalID: 4227759555905191053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_88
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10d3a6cb83d61990800000000000000
+      internalID: -7415507139132403686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_89
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1081
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7faf12028325de20800000000000000
+      internalID: 3374642537072406395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_90
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1081
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee6cdfed40e50c70800000000000000
+      internalID: 8936795660927921895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_91
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 881
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406fbffebc0ecb970800000000000000
+      internalID: 8772133340720133636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_92
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 896
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c305d608c4f517460800000000000000
+      internalID: 7237670858337898556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_93
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 893
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15df118c875f85d0800000000000000
+      internalID: -3058129360987892452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_94
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 900
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61aec5ce038527910800000000000000
+      internalID: 1833624965440399894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_95
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 892
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b774ad14e542f6660800000000000000
+      internalID: 7381158301533882235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_96
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 903
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60451b6ce98f67190800000000000000
+      internalID: -7964905530136112122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_97
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 899
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410398484086e99b0800000000000000
+      internalID: -5071501761759858668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_98
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 902
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658d8256330f93fc0800000000000000
+      internalID: -3514513930654787498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_99
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 898
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e1a2df9d17d18c0800000000000000
+      internalID: -4026937310730117609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_100
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 895
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6b8312228aefc60800000000000000
+      internalID: 7853899664720443096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_101
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 894
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afccb4d5697e380f0800000000000000
+      internalID: -1115793649661391622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_102
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 893
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187db29b64f4fd190800000000000000
+      internalID: -7935536853230561407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_103
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 881
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032122816d42207a0800000000000000
+      internalID: -6412522417475677648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_104
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 881
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be34038cb3724af0800000000000000
+      internalID: -413640962275524938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_105
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 888
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc60f374fb08b1b0800000000000000
+      internalID: -5640745388736484170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_106
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 888
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debe0ba82c411a7d0800000000000000
+      internalID: -2909021058521568275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 888
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc2144bf2d4c6a90800000000000000
+      internalID: -7319390427100926781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_108
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 881
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a153a99fd2f62c750800000000000000
+      internalID: 6323739070033442074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_109
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 881
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae1f9f2c96e6c280800000000000000
+      internalID: -9023271244901966176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_110
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 881
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0896e838e7377e3e0800000000000000
+      internalID: -2024522520269526656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_111
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 881
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d18bd58a9c026c0800000000000000
+      internalID: -4170111529981043409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_112
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 881
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76485d835cf5a9c60800000000000000
+      internalID: 7825672603176371303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_113
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 881
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0271859a091f83ef0800000000000000
+      internalID: -128086985761351904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_114
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 881
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aa4d61310b28e20800000000000000
+      internalID: 3351434668750973528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_115
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 881
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d917edc32438bb0800000000000000
+      internalID: -4935027937470472899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_116
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 883
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e881f30bcaa7b0e0800000000000000
+      internalID: -2254145299554400023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_117
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 881
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f245313cf17037d0800000000000000
+      internalID: -2940725228701662479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_118
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 881
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2172a9a179727d3a0800000000000000
+      internalID: -6640795595594651886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_119
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 881
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfb80892f4fb68c0800000000000000
+      internalID: -4004838120845951011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_120
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 881
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537e69c6652853b30800000000000000
+      internalID: 4266459529704040245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_121
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 881
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac612efd557fd8b0800000000000000
+      internalID: -5125248804368323414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_122
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 697
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e3b1731f99212f0800000000000000
+      internalID: -1003570505659498919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_123
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 690
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960df1d723b146e00800000000000000
+      internalID: 1036983717863608425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_124
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 696
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30cecdc21fba4fa0800000000000000
+      internalID: -5815625881312378821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_125
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 686
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0387a7f3ad40501c0800000000000000
+      internalID: -4538215714091534288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_126
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 696
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97593c2f577f0e6f0800000000000000
+      internalID: -657253459639954055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_127
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 687
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df25c41094882b80800000000000000
+      internalID: -8419333749010518056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_128
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 690
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e316f15030aef20800000000000000
+      internalID: 3452575384869092913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_129
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 683
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d45356e8d9f8e9b0800000000000000
+      internalID: -5050512272123538216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_130
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 682
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c63beb582d900be0800000000000000
+      internalID: -1513036678130092344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_131
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 685
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45b1fbc07f5e3580800000000000000
+      internalID: -8845527680046484146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_132
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 692
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd97f737b6446750800000000000000
+      internalID: 6297235931702730238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_133
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 692
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbaa8cce7c7d23b0800000000000000
+      internalID: -5535631482929108038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_134
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 699
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa6584da867ffc40800000000000000
+      internalID: 5548283604586818303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_135
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 693
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a1cd58eca83cb20800000000000000
+      internalID: 3153516783703169599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_136
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 689
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5ed17ff482e9fb0800000000000000
+      internalID: -4639226242231573000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_137
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 675
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7cad3be50474510800000000000000
+      internalID: 1533264973631506425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_138
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 681
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47bf7e4100930e60800000000000000
+      internalID: 7927338104388564812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_139
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 675
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c351084ecf036f0800000000000000
+      internalID: -706787083165549467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_140
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 676
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200dadf8c79143530800000000000000
+      internalID: 3833717205579255810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_141
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 667
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f2adc666c496a50800000000000000
+      internalID: 6514822338764746648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_142
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 673
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715ded27e262c0150800000000000000
+      internalID: 5840084797730247959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_143
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 673
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719215f47fba2b1e0800000000000000
+      internalID: -2183493790645278441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_144
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 682
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365134b2c9eaba310800000000000000
+      internalID: 1417418493502100835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_145
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 677
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db81723368611500800000000000000
+      internalID: 365187820051074000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_146
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 672
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d3a4bb6cc1b2370800000000000000
+      internalID: 8298758378231577914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_147
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 682
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3a118c1862e0540800000000000000
+      internalID: 4975956977140212688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_148
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 678
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f478a40d04760e170800000000000000
+      internalID: 8205672049139156815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_149
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 677
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74ef8386c8720400800000000000000
+      internalID: 288926120111236222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_150
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 677
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3fe48aadc8b1680800000000000000
+      internalID: -8783271777501514836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_151
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 672
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1d9539a1d624cc0800000000000000
+      internalID: -3728297580600634924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_152
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 672
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b71f4bcb3bc810800000000000000
+      internalID: 1786587421573888034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_153
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 672
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5ae4ddb723ac760800000000000000
+      internalID: 7478845638777415126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_154
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 664
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcd52e40bad4cba0800000000000000
+      internalID: -6069485947028382540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_155
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 675
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e7cc6f58779c910800000000000000
+      internalID: 1858147738521992769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_156
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 486
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea461bc822cc20f0800000000000000
+      internalID: -1140323125169861905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_157
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe3dc845bdafd0b0800000000000000
+      internalID: -5701647609105662217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_158
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf347b6ce64450920800000000000000
+      internalID: 2955843973009589243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_159
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 496
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cdc5d9cbd57a740800000000000000
+      internalID: 5163198562478906480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_160
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 489
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a44807804e2bc80800000000000000
+      internalID: -8308327637646554575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_161
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953a14ff92534b0f0800000000000000
+      internalID: -1102197554306505895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_162
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 492
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49be5343a3005450800000000000000
+      internalID: 6075359897067632975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_163
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 489
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d5dda066b7e1830800000000000000
+      internalID: 4043805193624444274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_164
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 485
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326ab1a3c63d85460800000000000000
+      internalID: 7230761663528150563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_165
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 491
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf9a8516015129b0800000000000000
+      internalID: -5106711415888371776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_166
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 485
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5123ea7696ff7150800000000000000
+      internalID: 5872683565281648987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_167
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 503
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51b9a031d098ad30800000000000000
+      internalID: 4442960260539986266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_168
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 498
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d456c8f1346c1ed90800000000000000
+      internalID: -7070151948400564915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_169
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 479
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e5c9ccba8421320800000000000000
+      internalID: 2527162243617676906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_170
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 455
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8324888548457570800000000000000
+      internalID: 8463750538193019789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_171
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 479
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d93000cae99ab30800000000000000
+      internalID: 4299141780873649484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_172
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 473
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adcdbe70328f9820800000000000000
+      internalID: 2927201427610520996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_173
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 486
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0c7496e6685d3f0800000000000000
+      internalID: -876646743682858796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_174
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 472
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6749e9a0dd0ebff0800000000000000
+      internalID: -18562158607906965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_175
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 472
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05cba24a9803d030800000000000000
+      internalID: 3518165192543028493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_176
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 477
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876e84ea1f4404600800000000000000
+      internalID: 450435767538869880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_177
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 477
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c4bc4c0a01449f0800000000000000
+      internalID: -485244577166701494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_178
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 476
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab75abe97fd431470800000000000000
+      internalID: 8364114658872416186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_179
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 470
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409b6e1981182aba0800000000000000
+      internalID: -6079154604469733116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_180
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 471
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1cf42f1d15723d0800000000000000
+      internalID: -3231524245459713568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_181
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 484
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41ae1220d9625440800000000000000
+      internalID: 4923113685315920205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_182
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 484
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c31480afedf1d560800000000000000
+      internalID: 7336924473595270081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_183
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 460
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d104792220227c0800000000000000
+      internalID: -4097710363364024991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_184
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 471
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef1092d67b7d5090800000000000000
+      internalID: -8044137609144819729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_185
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 469
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e14b8754b2baec80800000000000000
+      internalID: -8292619276216745496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_186
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 454
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d3f53809ab55200800000000000000
+      internalID: 168245690938375433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_187
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 461
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3d37b65b7162e20800000000000000
+      internalID: 3325371442818962362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_188
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 454
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f78ab3be4f3ddba0800000000000000
+      internalID: -6062619916115474448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_189
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 473
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac045b556fbfb61f0800000000000000
+      internalID: -1050469052642410294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_190
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 460
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9185955f514f1a0800000000000000
+      internalID: -6776767395775637054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_191
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 471
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a99400c76d5ae2a0800000000000000
+      internalID: -6707445994830390872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_192
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 460
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bc291a1ec68bad0800000000000000
+      internalID: -2686277461392307365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_193
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 471
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1971401bfe36fa7a0800000000000000
+      internalID: -6363757867333052527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_194
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 460
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7fbe40f2d2adfe0800000000000000
+      internalID: -1163567873752565828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_195
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 453
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fde419be4a38bb30800000000000000
+      internalID: 4303253553739525622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_196
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 460
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11715afec29f0dfa0800000000000000
+      internalID: -5777844350521895151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_197
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 302
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103f2a096a0633510800000000000000
+      internalID: 1527670967116165889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_198
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 298
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4e10228f1efea40800000000000000
+      internalID: 5399782934079202533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_199
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 295
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc5c5f3a73ab0640800000000000000
+      internalID: 5047307552843128001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_200
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 289
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db5debf386da38b0800000000000000
+      internalID: -5171585359725896744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_201
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 294
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b028ddcd15f7b4d0800000000000000
+      internalID: -3118754708574429001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_202
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 288
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d13348fd16aa4f10800000000000000
+      internalID: 2254797211101770192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_203
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 285
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362e9cca986a8e5a0800000000000000
+      internalID: -6491755752614927773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_204
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 285
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1030ff50a3742b2c0800000000000000
+      internalID: -4417389969962761471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_205
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 275
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da82282e8976fc8e0800000000000000
+      internalID: -1671003030398293843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_206
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 298
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c8202b799f1e880800000000000000
+      internalID: -8583304984869565420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_207
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 300
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401e90a8a944a3510800000000000000
+      internalID: 1529610453977260292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_208
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 288
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1d96c37e97d4a60800000000000000
+      internalID: 7659912575285055907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_209
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 272
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafcc1d7cee7320a0800000000000000
+      internalID: -6907537849279787093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_210
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 291
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8bb914f42054870800000000000000
+      internalID: 8666335597370783970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_211
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 293
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59dce841dfd8fbe0800000000000000
+      internalID: -1443157590607603362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_212
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 287
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd43a4209d7138170800000000000000
+      internalID: 8179407569048712412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_213
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 290
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a36a60510558b0a0800000000000000
+      internalID: -6865644167793843291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_214
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 275
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1356bc12b95596190800000000000000
+      internalID: -7968743940880112335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_215
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 294
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f607bb523960610800000000000000
+      internalID: 1587117708962459451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_216
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 276
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba52cdacc9a3b28c0800000000000000
+      internalID: -4023057397032671829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_217
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 295
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf1f5f216818e380800000000000000
+      internalID: -8941870254458462278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_218
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 294
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e071476115124410800000000000000
+      internalID: 1459752393712431333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_219
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 288
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2637df439891e20800000000000000
+      internalID: 3321837060845953713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_220
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 288
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb77d97905ff5490800000000000000
+      internalID: -7755210612261028942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_221
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 275
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb47abeb8da9917e0800000000000000
+      internalID: -1794232720826927941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_222
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 291
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ef6e697f7aee9d0800000000000000
+      internalID: -2743070441191571921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_223
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 280
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f688d6b0a53269d50800000000000000
+      internalID: 6743616361679652975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 280
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed94185be6944ebb0800000000000000
+      internalID: -4907716954086618658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_225
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 275
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4b4a44f038a71a0800000000000000
+      internalID: -6810987384845060945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_226
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 274
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5223dc93d83d390f0800000000000000
+      internalID: -1111312079516782043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_227
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 269
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547f17a411c5d99b0800000000000000
+      internalID: -5071796376016128187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_228
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 271
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d09e41fd90f7ab30800000000000000
+      internalID: 4298668930497417427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_229
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 280
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857085f133bbbff90800000000000000
+      internalID: -6918730574281046184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_230
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 265
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6836060ca7b06e6c0800000000000000
+      internalID: -4114588587714911354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_231
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 272
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad6c9838643b7240800000000000000
+      internalID: 4790480250869673386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_232
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 272
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a1eaac5ab5b98a0800000000000000
+      internalID: -6297338886319367677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_233
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 279
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffbb19a66c0cd620800000000000000
+      internalID: 2800126703380971504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_234
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 260
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b67f32ac3cdf950800000000000000
+      internalID: 6484554311437609827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_235
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 265
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06181b152af67f70800000000000000
+      internalID: 9184803527344002570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_236
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 272
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a371be619f586b680800000000000000
+      internalID: -8739650721988012230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_237
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 260
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829036a179e6a73f0800000000000000
+      internalID: -902287180072548056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_238
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 73
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9540e4c2bc9cb91e0800000000000000
+      internalID: -2189934919326759847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_239
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 89
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cc1050977aa3d20800000000000000
+      internalID: 3259101418572860473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_240
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831bd80b4c3a63de0800000000000000
+      internalID: -1353714572807261896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_241
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 86
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685f34aa9a83befc0800000000000000
+      internalID: -3464613186974255738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_242
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 75
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3f22286045e4df0800000000000000
+      internalID: -194125347000486914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_243
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f4d179dd33eaa00800000000000000
+      internalID: 769609613143002994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_244
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2d4547e2ced62d0800000000000000
+      internalID: -3283708869018856719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_245
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 73
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0ff0fe91c7e3880800000000000000
+      internalID: -8629323385168465740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeArmor_246
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 73
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472644c2e38f1e9a0800000000000000
+      internalID: -6205405865625492876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhBronzeArmor_0: -2920011988080776845
+      MinhBronzeArmor_1: -8436151499011501953
+      MinhBronzeArmor_10: 2247698408454745907
+      MinhBronzeArmor_100: 7853899664720443096
+      MinhBronzeArmor_101: -1115793649661391622
+      MinhBronzeArmor_102: -7935536853230561407
+      MinhBronzeArmor_103: -6412522417475677648
+      MinhBronzeArmor_104: -413640962275524938
+      MinhBronzeArmor_105: -5640745388736484170
+      MinhBronzeArmor_106: -2909021058521568275
+      MinhBronzeArmor_107: -7319390427100926781
+      MinhBronzeArmor_108: 6323739070033442074
+      MinhBronzeArmor_109: -9023271244901966176
+      MinhBronzeArmor_11: 2344337499212188603
+      MinhBronzeArmor_110: -2024522520269526656
+      MinhBronzeArmor_111: -4170111529981043409
+      MinhBronzeArmor_112: 7825672603176371303
+      MinhBronzeArmor_113: -128086985761351904
+      MinhBronzeArmor_114: 3351434668750973528
+      MinhBronzeArmor_115: -4935027937470472899
+      MinhBronzeArmor_116: -2254145299554400023
+      MinhBronzeArmor_117: -2940725228701662479
+      MinhBronzeArmor_118: -6640795595594651886
+      MinhBronzeArmor_119: -4004838120845951011
+      MinhBronzeArmor_12: -5218666068339386231
+      MinhBronzeArmor_120: 4266459529704040245
+      MinhBronzeArmor_121: -5125248804368323414
+      MinhBronzeArmor_122: -1003570505659498919
+      MinhBronzeArmor_123: 1036983717863608425
+      MinhBronzeArmor_124: -5815625881312378821
+      MinhBronzeArmor_125: -4538215714091534288
+      MinhBronzeArmor_126: -657253459639954055
+      MinhBronzeArmor_127: -8419333749010518056
+      MinhBronzeArmor_128: 3452575384869092913
+      MinhBronzeArmor_129: -5050512272123538216
+      MinhBronzeArmor_13: 8673481565479898917
+      MinhBronzeArmor_130: -1513036678130092344
+      MinhBronzeArmor_131: -8845527680046484146
+      MinhBronzeArmor_132: 6297235931702730238
+      MinhBronzeArmor_133: -5535631482929108038
+      MinhBronzeArmor_134: 5548283604586818303
+      MinhBronzeArmor_135: 3153516783703169599
+      MinhBronzeArmor_136: -4639226242231573000
+      MinhBronzeArmor_137: 1533264973631506425
+      MinhBronzeArmor_138: 7927338104388564812
+      MinhBronzeArmor_139: -706787083165549467
+      MinhBronzeArmor_14: -2297482693371855422
+      MinhBronzeArmor_140: 3833717205579255810
+      MinhBronzeArmor_141: 6514822338764746648
+      MinhBronzeArmor_142: 5840084797730247959
+      MinhBronzeArmor_143: -2183493790645278441
+      MinhBronzeArmor_144: 1417418493502100835
+      MinhBronzeArmor_145: 365187820051074000
+      MinhBronzeArmor_146: 8298758378231577914
+      MinhBronzeArmor_147: 4975956977140212688
+      MinhBronzeArmor_148: 8205672049139156815
+      MinhBronzeArmor_149: 288926120111236222
+      MinhBronzeArmor_15: -8273902829594023572
+      MinhBronzeArmor_150: -8783271777501514836
+      MinhBronzeArmor_151: -3728297580600634924
+      MinhBronzeArmor_152: 1786587421573888034
+      MinhBronzeArmor_153: 7478845638777415126
+      MinhBronzeArmor_154: -6069485947028382540
+      MinhBronzeArmor_155: 1858147738521992769
+      MinhBronzeArmor_156: -1140323125169861905
+      MinhBronzeArmor_157: -5701647609105662217
+      MinhBronzeArmor_158: 2955843973009589243
+      MinhBronzeArmor_159: 5163198562478906480
+      MinhBronzeArmor_16: 7441511356362421681
+      MinhBronzeArmor_160: -8308327637646554575
+      MinhBronzeArmor_161: -1102197554306505895
+      MinhBronzeArmor_162: 6075359897067632975
+      MinhBronzeArmor_163: 4043805193624444274
+      MinhBronzeArmor_164: 7230761663528150563
+      MinhBronzeArmor_165: -5106711415888371776
+      MinhBronzeArmor_166: 5872683565281648987
+      MinhBronzeArmor_167: 4442960260539986266
+      MinhBronzeArmor_168: -7070151948400564915
+      MinhBronzeArmor_169: 2527162243617676906
+      MinhBronzeArmor_17: -982635903508398685
+      MinhBronzeArmor_170: 8463750538193019789
+      MinhBronzeArmor_171: 4299141780873649484
+      MinhBronzeArmor_172: 2927201427610520996
+      MinhBronzeArmor_173: -876646743682858796
+      MinhBronzeArmor_174: -18562158607906965
+      MinhBronzeArmor_175: 3518165192543028493
+      MinhBronzeArmor_176: 450435767538869880
+      MinhBronzeArmor_177: -485244577166701494
+      MinhBronzeArmor_178: 8364114658872416186
+      MinhBronzeArmor_179: -6079154604469733116
+      MinhBronzeArmor_18: 5862406884843857800
+      MinhBronzeArmor_180: -3231524245459713568
+      MinhBronzeArmor_181: 4923113685315920205
+      MinhBronzeArmor_182: 7336924473595270081
+      MinhBronzeArmor_183: -4097710363364024991
+      MinhBronzeArmor_184: -8044137609144819729
+      MinhBronzeArmor_185: -8292619276216745496
+      MinhBronzeArmor_186: 168245690938375433
+      MinhBronzeArmor_187: 3325371442818962362
+      MinhBronzeArmor_188: -6062619916115474448
+      MinhBronzeArmor_189: -1050469052642410294
+      MinhBronzeArmor_19: 8446762410478992975
+      MinhBronzeArmor_190: -6776767395775637054
+      MinhBronzeArmor_191: -6707445994830390872
+      MinhBronzeArmor_192: -2686277461392307365
+      MinhBronzeArmor_193: -6363757867333052527
+      MinhBronzeArmor_194: -1163567873752565828
+      MinhBronzeArmor_195: 4303253553739525622
+      MinhBronzeArmor_196: -5777844350521895151
+      MinhBronzeArmor_197: 1527670967116165889
+      MinhBronzeArmor_198: 5399782934079202533
+      MinhBronzeArmor_199: 5047307552843128001
+      MinhBronzeArmor_2: 932705872599653037
+      MinhBronzeArmor_20: -2227569631601906128
+      MinhBronzeArmor_200: -5171585359725896744
+      MinhBronzeArmor_201: -3118754708574429001
+      MinhBronzeArmor_202: 2254797211101770192
+      MinhBronzeArmor_203: -6491755752614927773
+      MinhBronzeArmor_204: -4417389969962761471
+      MinhBronzeArmor_205: -1671003030398293843
+      MinhBronzeArmor_206: -8583304984869565420
+      MinhBronzeArmor_207: 1529610453977260292
+      MinhBronzeArmor_208: 7659912575285055907
+      MinhBronzeArmor_209: -6907537849279787093
+      MinhBronzeArmor_21: -8281754405753570675
+      MinhBronzeArmor_210: 8666335597370783970
+      MinhBronzeArmor_211: -1443157590607603362
+      MinhBronzeArmor_212: 8179407569048712412
+      MinhBronzeArmor_213: -6865644167793843291
+      MinhBronzeArmor_214: -7968743940880112335
+      MinhBronzeArmor_215: 1587117708962459451
+      MinhBronzeArmor_216: -4023057397032671829
+      MinhBronzeArmor_217: -8941870254458462278
+      MinhBronzeArmor_218: 1459752393712431333
+      MinhBronzeArmor_219: 3321837060845953713
+      MinhBronzeArmor_22: 1849574366847014255
+      MinhBronzeArmor_220: -7755210612261028942
+      MinhBronzeArmor_221: -1794232720826927941
+      MinhBronzeArmor_222: -2743070441191571921
+      MinhBronzeArmor_223: 6743616361679652975
+      MinhBronzeArmor_224: -4907716954086618658
+      MinhBronzeArmor_225: -6810987384845060945
+      MinhBronzeArmor_226: -1111312079516782043
+      MinhBronzeArmor_227: -5071796376016128187
+      MinhBronzeArmor_228: 4298668930497417427
+      MinhBronzeArmor_229: -6918730574281046184
+      MinhBronzeArmor_23: 3243260365800366299
+      MinhBronzeArmor_230: -4114588587714911354
+      MinhBronzeArmor_231: 4790480250869673386
+      MinhBronzeArmor_232: -6297338886319367677
+      MinhBronzeArmor_233: 2800126703380971504
+      MinhBronzeArmor_234: 6484554311437609827
+      MinhBronzeArmor_235: 9184803527344002570
+      MinhBronzeArmor_236: -8739650721988012230
+      MinhBronzeArmor_237: -902287180072548056
+      MinhBronzeArmor_238: -2189934919326759847
+      MinhBronzeArmor_239: 3259101418572860473
+      MinhBronzeArmor_24: -7162781192405257559
+      MinhBronzeArmor_240: -1353714572807261896
+      MinhBronzeArmor_241: -3464613186974255738
+      MinhBronzeArmor_242: -194125347000486914
+      MinhBronzeArmor_243: 769609613143002994
+      MinhBronzeArmor_244: -3283708869018856719
+      MinhBronzeArmor_245: -8629323385168465740
+      MinhBronzeArmor_246: -6205405865625492876
+      MinhBronzeArmor_25: -4588454035230130434
+      MinhBronzeArmor_26: 8387577242663797599
+      MinhBronzeArmor_27: 435779096564758187
+      MinhBronzeArmor_28: 3635402797668692165
+      MinhBronzeArmor_29: -4247333523183088022
+      MinhBronzeArmor_3: 4198564162863255976
+      MinhBronzeArmor_30: 8801478021747914226
+      MinhBronzeArmor_31: -3818007690673035842
+      MinhBronzeArmor_32: -7320486541759733868
+      MinhBronzeArmor_33: -4014521497000925349
+      MinhBronzeArmor_34: -8103975546740179776
+      MinhBronzeArmor_35: 6405604304119792541
+      MinhBronzeArmor_36: -3150465810503887265
+      MinhBronzeArmor_37: -8905872444086532318
+      MinhBronzeArmor_38: 3999110956112692803
+      MinhBronzeArmor_39: -1392545314609351818
+      MinhBronzeArmor_4: -8648025212380600822
+      MinhBronzeArmor_40: 1758228733570845792
+      MinhBronzeArmor_41: -3559179344466417121
+      MinhBronzeArmor_42: -589271013052830120
+      MinhBronzeArmor_43: 3180475126552836649
+      MinhBronzeArmor_44: 6000948419329006700
+      MinhBronzeArmor_45: -7394233853556092758
+      MinhBronzeArmor_46: -5029392342335529005
+      MinhBronzeArmor_47: 8278434362468155778
+      MinhBronzeArmor_48: 1571525318505137361
+      MinhBronzeArmor_49: 248021351504334066
+      MinhBronzeArmor_5: -222326363079375752
+      MinhBronzeArmor_50: -8701070904015528222
+      MinhBronzeArmor_51: -2161590109970241739
+      MinhBronzeArmor_52: -8004462619547689076
+      MinhBronzeArmor_53: 1162810184505794569
+      MinhBronzeArmor_54: -1313037309495025503
+      MinhBronzeArmor_55: -1543804651254813013
+      MinhBronzeArmor_56: 5801114093644910189
+      MinhBronzeArmor_57: -5158137879095143992
+      MinhBronzeArmor_58: -618524593523420285
+      MinhBronzeArmor_59: 8225532608210728668
+      MinhBronzeArmor_6: 6854851585017853851
+      MinhBronzeArmor_60: 2457293537535050373
+      MinhBronzeArmor_61: 43293391346865887
+      MinhBronzeArmor_62: -6210145034567343365
+      MinhBronzeArmor_63: 6045212974558413146
+      MinhBronzeArmor_64: 4817720117948038992
+      MinhBronzeArmor_65: 607738688975345450
+      MinhBronzeArmor_66: 5766447703604131680
+      MinhBronzeArmor_67: 2380207999099003052
+      MinhBronzeArmor_68: 538190958257745387
+      MinhBronzeArmor_69: -3881775507223195198
+      MinhBronzeArmor_7: 8987287814962368062
+      MinhBronzeArmor_70: -6279960417250271853
+      MinhBronzeArmor_71: 9208064045294252389
+      MinhBronzeArmor_72: -8317838090630844951
+      MinhBronzeArmor_73: 5368462742672206285
+      MinhBronzeArmor_74: 1821015479523966937
+      MinhBronzeArmor_75: 3474374359325099700
+      MinhBronzeArmor_76: -3267279569366202370
+      MinhBronzeArmor_77: -2267850311221755618
+      MinhBronzeArmor_78: 4411610906937465946
+      MinhBronzeArmor_79: -7020038510403272764
+      MinhBronzeArmor_8: 1611293843506868416
+      MinhBronzeArmor_80: 6414038141355903219
+      MinhBronzeArmor_81: 6337069323842974181
+      MinhBronzeArmor_82: 3561665532041750458
+      MinhBronzeArmor_83: -8894854448706385190
+      MinhBronzeArmor_84: 5493636690793735616
+      MinhBronzeArmor_85: -5210554800677076487
+      MinhBronzeArmor_86: 9089020092106572355
+      MinhBronzeArmor_87: 4227759555905191053
+      MinhBronzeArmor_88: -7415507139132403686
+      MinhBronzeArmor_89: 3374642537072406395
+      MinhBronzeArmor_9: 5997296928482757647
+      MinhBronzeArmor_90: 8936795660927921895
+      MinhBronzeArmor_91: 8772133340720133636
+      MinhBronzeArmor_92: 7237670858337898556
+      MinhBronzeArmor_93: -3058129360987892452
+      MinhBronzeArmor_94: 1833624965440399894
+      MinhBronzeArmor_95: 7381158301533882235
+      MinhBronzeArmor_96: -7964905530136112122
+      MinhBronzeArmor_97: -5071501761759858668
+      MinhBronzeArmor_98: -3514513930654787498
+      MinhBronzeArmor_99: -4026937310730117609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

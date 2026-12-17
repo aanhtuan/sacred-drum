@@ -1,0 +1,6552 @@
+fileFormatVersion: 2
+guid: 5dee5c45269edaeb9aeb83f21af31b5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7597716008388244041
+    second: MinhLeather_0
+  - first:
+      213: 5678160386670692549
+    second: MinhLeather_1
+  - first:
+      213: 7647361918542726887
+    second: MinhLeather_2
+  - first:
+      213: -5461709360593654538
+    second: MinhLeather_3
+  - first:
+      213: -8060719951272555733
+    second: MinhLeather_4
+  - first:
+      213: 5079790651691050044
+    second: MinhLeather_5
+  - first:
+      213: -748403355411248234
+    second: MinhLeather_6
+  - first:
+      213: -5409702040557998168
+    second: MinhLeather_7
+  - first:
+      213: 7345948918934699760
+    second: MinhLeather_8
+  - first:
+      213: -2165059520386787294
+    second: MinhLeather_9
+  - first:
+      213: -9200611004110130104
+    second: MinhLeather_10
+  - first:
+      213: 3213244512413590355
+    second: MinhLeather_11
+  - first:
+      213: -6957204470507854404
+    second: MinhLeather_12
+  - first:
+      213: -386400944926770901
+    second: MinhLeather_13
+  - first:
+      213: 2257346149261417941
+    second: MinhLeather_14
+  - first:
+      213: -7674925070304986953
+    second: MinhLeather_15
+  - first:
+      213: 2578248643197220682
+    second: MinhLeather_16
+  - first:
+      213: -7013716892432100972
+    second: MinhLeather_17
+  - first:
+      213: 5636638302166262095
+    second: MinhLeather_18
+  - first:
+      213: 928762072536462493
+    second: MinhLeather_19
+  - first:
+      213: -3122049621928825622
+    second: MinhLeather_20
+  - first:
+      213: -7138872859631078667
+    second: MinhLeather_21
+  - first:
+      213: 5501406212183508409
+    second: MinhLeather_22
+  - first:
+      213: 7625454539449025825
+    second: MinhLeather_23
+  - first:
+      213: -8261146303879780989
+    second: MinhLeather_24
+  - first:
+      213: -6827822769854970735
+    second: MinhLeather_25
+  - first:
+      213: 3512342419255254291
+    second: MinhLeather_26
+  - first:
+      213: -4929366584962742305
+    second: MinhLeather_27
+  - first:
+      213: -5658664572828210563
+    second: MinhLeather_28
+  - first:
+      213: -1503490104455289742
+    second: MinhLeather_29
+  - first:
+      213: -7979041885126715095
+    second: MinhLeather_30
+  - first:
+      213: 8664248302010541514
+    second: MinhLeather_31
+  - first:
+      213: 572079470909234696
+    second: MinhLeather_32
+  - first:
+      213: -8374610770212762122
+    second: MinhLeather_33
+  - first:
+      213: -3007310667491228471
+    second: MinhLeather_34
+  - first:
+      213: -8844137220420796769
+    second: MinhLeather_35
+  - first:
+      213: 6312071482184872296
+    second: MinhLeather_36
+  - first:
+      213: -7111961492403746517
+    second: MinhLeather_37
+  - first:
+      213: -1482152861730904341
+    second: MinhLeather_38
+  - first:
+      213: 2703638594365174020
+    second: MinhLeather_39
+  - first:
+      213: -2469819222710460543
+    second: MinhLeather_40
+  - first:
+      213: -8117846183836069031
+    second: MinhLeather_41
+  - first:
+      213: 5104680761218729832
+    second: MinhLeather_42
+  - first:
+      213: -6369807934392334208
+    second: MinhLeather_43
+  - first:
+      213: 311351827027048860
+    second: MinhLeather_44
+  - first:
+      213: 6321085733355031525
+    second: MinhLeather_45
+  - first:
+      213: 571582997767998434
+    second: MinhLeather_46
+  - first:
+      213: 6589224693033150474
+    second: MinhLeather_47
+  - first:
+      213: 735297177586443258
+    second: MinhLeather_48
+  - first:
+      213: 815882809039380364
+    second: MinhLeather_49
+  - first:
+      213: 3384469128109083564
+    second: MinhLeather_50
+  - first:
+      213: 4072191063933711760
+    second: MinhLeather_51
+  - first:
+      213: -723057614502332186
+    second: MinhLeather_52
+  - first:
+      213: -8312907301494557432
+    second: MinhLeather_53
+  - first:
+      213: 2608042100679138826
+    second: MinhLeather_54
+  - first:
+      213: 3748114029783595567
+    second: MinhLeather_55
+  - first:
+      213: -4988806504774531796
+    second: MinhLeather_56
+  - first:
+      213: 4668165231274491578
+    second: MinhLeather_57
+  - first:
+      213: 8222139016508343175
+    second: MinhLeather_58
+  - first:
+      213: 5058549421135473424
+    second: MinhLeather_59
+  - first:
+      213: -938331821221216331
+    second: MinhLeather_60
+  - first:
+      213: -6216057436600700571
+    second: MinhLeather_61
+  - first:
+      213: -6023397736742494138
+    second: MinhLeather_62
+  - first:
+      213: 7169593429387594621
+    second: MinhLeather_63
+  - first:
+      213: 6484967138068006339
+    second: MinhLeather_64
+  - first:
+      213: 1765595112404505938
+    second: MinhLeather_65
+  - first:
+      213: -9183312276171815899
+    second: MinhLeather_66
+  - first:
+      213: 29790036617460272
+    second: MinhLeather_67
+  - first:
+      213: 3447387327768679187
+    second: MinhLeather_68
+  - first:
+      213: -2439504261782065966
+    second: MinhLeather_69
+  - first:
+      213: -6730790263117141818
+    second: MinhLeather_70
+  - first:
+      213: -8608879185634900945
+    second: MinhLeather_71
+  - first:
+      213: -6422716337959681839
+    second: MinhLeather_72
+  - first:
+      213: 7759564358034675454
+    second: MinhLeather_73
+  - first:
+      213: -580251602137673159
+    second: MinhLeather_74
+  - first:
+      213: -2289209763905146466
+    second: MinhLeather_75
+  - first:
+      213: -7260316360313710090
+    second: MinhLeather_76
+  - first:
+      213: 7714018035938287542
+    second: MinhLeather_77
+  - first:
+      213: -2553381890736638417
+    second: MinhLeather_78
+  - first:
+      213: -8528085491631497050
+    second: MinhLeather_79
+  - first:
+      213: -1652231091310423783
+    second: MinhLeather_80
+  - first:
+      213: -6864877974117708716
+    second: MinhLeather_81
+  - first:
+      213: 8850021157295428912
+    second: MinhLeather_82
+  - first:
+      213: -8512448559589513430
+    second: MinhLeather_83
+  - first:
+      213: 6016245712685318373
+    second: MinhLeather_84
+  - first:
+      213: 3229942434287662027
+    second: MinhLeather_85
+  - first:
+      213: 1889237453287487760
+    second: MinhLeather_86
+  - first:
+      213: -4329649775887433228
+    second: MinhLeather_87
+  - first:
+      213: 7631059848630037516
+    second: MinhLeather_88
+  - first:
+      213: 2778363807399451726
+    second: MinhLeather_89
+  - first:
+      213: 6736068978057128555
+    second: MinhLeather_90
+  - first:
+      213: 4087631259201971315
+    second: MinhLeather_91
+  - first:
+      213: 8897372563386699307
+    second: MinhLeather_92
+  - first:
+      213: -7909697944391806795
+    second: MinhLeather_93
+  - first:
+      213: -8438781312973936087
+    second: MinhLeather_94
+  - first:
+      213: 1818544067651180733
+    second: MinhLeather_95
+  - first:
+      213: 4086758566490724403
+    second: MinhLeather_96
+  - first:
+      213: 3274744945538921467
+    second: MinhLeather_97
+  - first:
+      213: 8400969337424900417
+    second: MinhLeather_98
+  - first:
+      213: -3272658570247285060
+    second: MinhLeather_99
+  - first:
+      213: -1713831874209248717
+    second: MinhLeather_100
+  - first:
+      213: 3175138950917703889
+    second: MinhLeather_101
+  - first:
+      213: -1246583520066315571
+    second: MinhLeather_102
+  - first:
+      213: -2186971521943350573
+    second: MinhLeather_103
+  - first:
+      213: 214126842622087784
+    second: MinhLeather_104
+  - first:
+      213: -9058925082919113940
+    second: MinhLeather_105
+  - first:
+      213: 4845784757838827446
+    second: MinhLeather_106
+  - first:
+      213: 278556868965197095
+    second: MinhLeather_107
+  - first:
+      213: 8312043780484483222
+    second: MinhLeather_108
+  - first:
+      213: -567726492078768771
+    second: MinhLeather_109
+  - first:
+      213: -3138878530635030324
+    second: MinhLeather_110
+  - first:
+      213: 7834401595680996312
+    second: MinhLeather_111
+  - first:
+      213: 9211175655671366787
+    second: MinhLeather_112
+  - first:
+      213: 6054710788182036921
+    second: MinhLeather_113
+  - first:
+      213: 2785578018500775893
+    second: MinhLeather_114
+  - first:
+      213: -6816025704398266305
+    second: MinhLeather_115
+  - first:
+      213: -1686030071642412617
+    second: MinhLeather_116
+  - first:
+      213: 3103031350561827918
+    second: MinhLeather_117
+  - first:
+      213: 4947797265076676655
+    second: MinhLeather_118
+  - first:
+      213: -5274416911014727198
+    second: MinhLeather_119
+  - first:
+      213: 7792064079570113664
+    second: MinhLeather_120
+  - first:
+      213: 2313371534119277918
+    second: MinhLeather_121
+  - first:
+      213: -3937902210937652719
+    second: MinhLeather_122
+  - first:
+      213: 4161641999489727512
+    second: MinhLeather_123
+  - first:
+      213: -5269715418933949401
+    second: MinhLeather_124
+  - first:
+      213: -6160336797850562523
+    second: MinhLeather_125
+  - first:
+      213: 5011097736865223621
+    second: MinhLeather_126
+  - first:
+      213: -5576579314521555237
+    second: MinhLeather_127
+  - first:
+      213: 1712493557587098501
+    second: MinhLeather_128
+  - first:
+      213: 3153508728607793140
+    second: MinhLeather_129
+  - first:
+      213: -4052116587194680671
+    second: MinhLeather_130
+  - first:
+      213: 1375159694978546672
+    second: MinhLeather_131
+  - first:
+      213: 7188544927471736186
+    second: MinhLeather_132
+  - first:
+      213: 1305513609580461062
+    second: MinhLeather_133
+  - first:
+      213: -6226122984299956435
+    second: MinhLeather_134
+  - first:
+      213: 887455902163224071
+    second: MinhLeather_135
+  - first:
+      213: 3105341717464466256
+    second: MinhLeather_136
+  - first:
+      213: -50493494604367377
+    second: MinhLeather_137
+  - first:
+      213: -8227503082856498582
+    second: MinhLeather_138
+  - first:
+      213: 3263105347649438102
+    second: MinhLeather_139
+  - first:
+      213: -2194822706376336964
+    second: MinhLeather_140
+  - first:
+      213: -2853218391284060579
+    second: MinhLeather_141
+  - first:
+      213: -7199148277794867883
+    second: MinhLeather_142
+  - first:
+      213: 5783555042561218634
+    second: MinhLeather_143
+  - first:
+      213: -8126016499977494131
+    second: MinhLeather_144
+  - first:
+      213: 4638363600592084472
+    second: MinhLeather_145
+  - first:
+      213: 6412940788931416259
+    second: MinhLeather_146
+  - first:
+      213: -9216658628760398986
+    second: MinhLeather_147
+  - first:
+      213: -7582466427394911896
+    second: MinhLeather_148
+  - first:
+      213: -3618128267489129376
+    second: MinhLeather_149
+  - first:
+      213: -9006832155587644724
+    second: MinhLeather_150
+  - first:
+      213: 4690220888171784513
+    second: MinhLeather_151
+  - first:
+      213: 3774631015203610134
+    second: MinhLeather_152
+  - first:
+      213: -5770204291317650555
+    second: MinhLeather_153
+  - first:
+      213: 8223692799634327546
+    second: MinhLeather_154
+  - first:
+      213: 8540686972325619290
+    second: MinhLeather_155
+  - first:
+      213: -6231705453501284829
+    second: MinhLeather_156
+  - first:
+      213: 7034665527382175354
+    second: MinhLeather_157
+  - first:
+      213: 890521626986659827
+    second: MinhLeather_158
+  - first:
+      213: -7046860336224378574
+    second: MinhLeather_159
+  - first:
+      213: -8051074485460111847
+    second: MinhLeather_160
+  - first:
+      213: 5555427637277744898
+    second: MinhLeather_161
+  - first:
+      213: 1598074259088099380
+    second: MinhLeather_162
+  - first:
+      213: 1736816812861621424
+    second: MinhLeather_163
+  - first:
+      213: -3643712800266771501
+    second: MinhLeather_164
+  - first:
+      213: -7484040818665276633
+    second: MinhLeather_165
+  - first:
+      213: 1358729269648566171
+    second: MinhLeather_166
+  - first:
+      213: -4718084377256382347
+    second: MinhLeather_167
+  - first:
+      213: 405859079202851216
+    second: MinhLeather_168
+  - first:
+      213: -4098416074041638491
+    second: MinhLeather_169
+  - first:
+      213: -5239471319385903174
+    second: MinhLeather_170
+  - first:
+      213: 3998390151027312026
+    second: MinhLeather_171
+  - first:
+      213: -9138573084591909487
+    second: MinhLeather_172
+  - first:
+      213: -3721337414102221059
+    second: MinhLeather_173
+  - first:
+      213: 5842783892589765864
+    second: MinhLeather_174
+  - first:
+      213: 4520404936150667800
+    second: MinhLeather_175
+  - first:
+      213: -3282313737267021307
+    second: MinhLeather_176
+  - first:
+      213: 8708953357059166670
+    second: MinhLeather_177
+  - first:
+      213: -3409843394046356023
+    second: MinhLeather_178
+  - first:
+      213: -8027542238680749269
+    second: MinhLeather_179
+  - first:
+      213: -6865408602213591118
+    second: MinhLeather_180
+  - first:
+      213: -7753601903925529304
+    second: MinhLeather_181
+  - first:
+      213: 7661618821357336230
+    second: MinhLeather_182
+  - first:
+      213: -6648393675368335084
+    second: MinhLeather_183
+  - first:
+      213: -2356873688442998424
+    second: MinhLeather_184
+  - first:
+      213: -4900070338370380759
+    second: MinhLeather_185
+  - first:
+      213: 873538707803246645
+    second: MinhLeather_186
+  - first:
+      213: -2596125925904261052
+    second: MinhLeather_187
+  - first:
+      213: -2549682409682728125
+    second: MinhLeather_188
+  - first:
+      213: 8947200470339769255
+    second: MinhLeather_189
+  - first:
+      213: 4484242357238917927
+    second: MinhLeather_190
+  - first:
+      213: -6367936760354224271
+    second: MinhLeather_191
+  - first:
+      213: -2229459248998638326
+    second: MinhLeather_192
+  - first:
+      213: -2071962800418431559
+    second: MinhLeather_193
+  - first:
+      213: -6362533076765148343
+    second: MinhLeather_194
+  - first:
+      213: -6658094236564773068
+    second: MinhLeather_195
+  - first:
+      213: 9115738336003558953
+    second: MinhLeather_196
+  - first:
+      213: -5910731123071667664
+    second: MinhLeather_197
+  - first:
+      213: 7559217288132811153
+    second: MinhLeather_198
+  - first:
+      213: -7341087000931441211
+    second: MinhLeather_199
+  - first:
+      213: -7249036858229455115
+    second: MinhLeather_200
+  - first:
+      213: 7019553431557865801
+    second: MinhLeather_201
+  - first:
+      213: 5330160540354370810
+    second: MinhLeather_202
+  - first:
+      213: -8910090006411253413
+    second: MinhLeather_203
+  - first:
+      213: 4124494114936263382
+    second: MinhLeather_204
+  - first:
+      213: 7753712265282795518
+    second: MinhLeather_205
+  - first:
+      213: -8751565827396303502
+    second: MinhLeather_206
+  - first:
+      213: 458945377317509716
+    second: MinhLeather_207
+  - first:
+      213: 2628607924707421061
+    second: MinhLeather_208
+  - first:
+      213: -7243422221278508439
+    second: MinhLeather_209
+  - first:
+      213: -8829361760093801143
+    second: MinhLeather_210
+  - first:
+      213: -6724927598458971607
+    second: MinhLeather_211
+  - first:
+      213: -1446482663660421562
+    second: MinhLeather_212
+  - first:
+      213: -1426865464024973514
+    second: MinhLeather_213
+  - first:
+      213: -932896929143830627
+    second: MinhLeather_214
+  - first:
+      213: -9035918712663952212
+    second: MinhLeather_215
+  - first:
+      213: 1823737631857576927
+    second: MinhLeather_216
+  - first:
+      213: -6182572927557895369
+    second: MinhLeather_217
+  - first:
+      213: -8069849157869610154
+    second: MinhLeather_218
+  - first:
+      213: 6949876566968063238
+    second: MinhLeather_219
+  - first:
+      213: 4422711931846780643
+    second: MinhLeather_220
+  - first:
+      213: -7237797012376040459
+    second: MinhLeather_221
+  - first:
+      213: 8755742334430514427
+    second: MinhLeather_222
+  - first:
+      213: 5737667109208567197
+    second: MinhLeather_223
+  - first:
+      213: -6432848064619906201
+    second: MinhLeather_224
+  - first:
+      213: -939685657988341459
+    second: MinhLeather_225
+  - first:
+      213: 6668871608377215658
+    second: MinhLeather_226
+  - first:
+      213: -4881067257556588639
+    second: MinhLeather_227
+  - first:
+      213: 7464455455773415871
+    second: MinhLeather_228
+  - first:
+      213: -7403881661928403183
+    second: MinhLeather_229
+  - first:
+      213: -8512166218444532556
+    second: MinhLeather_230
+  - first:
+      213: 6048621397088039723
+    second: MinhLeather_231
+  - first:
+      213: -4644246638928076510
+    second: MinhLeather_232
+  - first:
+      213: -7563843732688379055
+    second: MinhLeather_233
+  - first:
+      213: -7071393604612595688
+    second: MinhLeather_234
+  - first:
+      213: -9091032099432280519
+    second: MinhLeather_235
+  - first:
+      213: 8321750689512414130
+    second: MinhLeather_236
+  - first:
+      213: -8673570842783365035
+    second: MinhLeather_237
+  - first:
+      213: 1260936261147472179
+    second: MinhLeather_238
+  - first:
+      213: 167975513364236436
+    second: MinhLeather_239
+  - first:
+      213: 231434797460263501
+    second: MinhLeather_240
+  - first:
+      213: -5807560610973020910
+    second: MinhLeather_241
+  - first:
+      213: -39743448287431681
+    second: MinhLeather_242
+  - first:
+      213: 6055497360728194234
+    second: MinhLeather_243
+  - first:
+      213: -6099182768519045894
+    second: MinhLeather_244
+  - first:
+      213: -7740819688437562333
+    second: MinhLeather_245
+  - first:
+      213: -7534765026695131654
+    second: MinhLeather_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhLeather_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd48b77b8d7f8690800000000000000
+      internalID: -7597716008388244041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8833999c0ecce40800000000000000
+      internalID: 5678160386670692549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1497
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6c69fb523e02a60800000000000000
+      internalID: 7647361918542726887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_3
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1494
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fca36f164c1434b0800000000000000
+      internalID: -5461709360593654538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1499
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bce7e69e1922090800000000000000
+      internalID: -8060719951272555733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_5
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1495
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34256f0faa0f7640800000000000000
+      internalID: 5079790651691050044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_6
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b800c0d132d95f0800000000000000
+      internalID: -748403355411248234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_7
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afa5dbe7a0ece4b0800000000000000
+      internalID: -5409702040557998168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_8
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1495
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe744b0f9d02f560800000000000000
+      internalID: 7345948918934699760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1491
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22894c156d924f1e0800000000000000
+      internalID: -2165059520386787294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_10
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1493
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8443777e90dd05080800000000000000
+      internalID: -9200611004110130104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_11
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1490
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353a2ea0cdcb79c20800000000000000
+      internalID: 3213244512413590355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_12
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5ae99156b037f90800000000000000
+      internalID: -6957204470507854404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_13
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1493
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29b3c8436a33aaf0800000000000000
+      internalID: -386400944926770901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_14
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1496
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd92d1ec54b35f10800000000000000
+      internalID: 2257346149261417941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_15
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1493
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b83bb2ef403d7590800000000000000
+      internalID: -7674925070304986953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_16
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1494
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4737681b77c7c320800000000000000
+      internalID: 2578248643197220682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_17
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1490
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4919d6785a54aae90800000000000000
+      internalID: -7013716892432100972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_18
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1496
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f412bffebac593e40800000000000000
+      internalID: 5636638302166262095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_19
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1492
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9434662f20a3ec00800000000000000
+      internalID: 928762072536462493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_20
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec2ac109604ca4d0800000000000000
+      internalID: -3122049621928825622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1477
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2330125f0adec90800000000000000
+      internalID: -7138872859631078667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_22
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1477
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b543526dcbe85c40800000000000000
+      internalID: 5501406212183508409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_23
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1477
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125cfb2908e03d960800000000000000
+      internalID: 7625454539449025825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1477
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385e6bfb4338a5d80800000000000000
+      internalID: -8261146303879780989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_25
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1477
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194887dbd53be31a0800000000000000
+      internalID: -6827822769854970735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_26
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dde3532d85eb030800000000000000
+      internalID: 3512342419255254291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_27
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1477
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd78d97353f579bb0800000000000000
+      internalID: -4929366584962742305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_28
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1475
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7aac794d826871b0800000000000000
+      internalID: -5658664572828210563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_29
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1475
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274a0a047b7822be0800000000000000
+      internalID: -1503490104455289742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9291f052eafb44190800000000000000
+      internalID: -7979041885126715095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1293
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5ae1fece79d3870800000000000000
+      internalID: 8664248302010541514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e96de6f3f60f700800000000000000
+      internalID: 572079470909234696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_33
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdce4500e767cb80800000000000000
+      internalID: -8374610770212762122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_34
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1293
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c441fe91e2e346d0800000000000000
+      internalID: -3007310667491228471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1289
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ef1086e00534580800000000000000
+      internalID: -8844137220420796769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_36
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1289
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861b08cf19bf89750800000000000000
+      internalID: 6312071482184872296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_37
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1288
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29840514bc3d4d90800000000000000
+      internalID: -7111961492403746517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_38
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be663b533d55e6be0800000000000000
+      internalID: -1482152861730904341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_39
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4013c222af0458520800000000000000
+      internalID: 2703638594365174020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_40
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1294
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f59eaa08079bdd0800000000000000
+      internalID: -2469819222710460543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_41
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1289
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953d03fe7ed975f80800000000000000
+      internalID: -8117846183836069031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_42
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86786384b1877d640800000000000000
+      internalID: 5104680761218729832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_43
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088841fae65e997a0800000000000000
+      internalID: -6369807934392334208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_44
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99bd1a46d4225400800000000000000
+      internalID: 311351827027048860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_45
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb8a63ebf109b750800000000000000
+      internalID: 6321085733355031525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_46
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1297
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb4d9545bbaee700800000000000000
+      internalID: 571582997767998434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_47
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1291
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08297572f0a17b50800000000000000
+      internalID: 6589224693033150474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_48
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1275
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3236223ec443a00800000000000000
+      internalID: 735297177586443258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_49
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1275
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fd3239719925b00800000000000000
+      internalID: 815882809039380364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_50
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabc7368dbc08fe20800000000000000
+      internalID: 3384469128109083564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_51
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095f94f7234538830800000000000000
+      internalID: 4072191063933711760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_52
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1275
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e872773eee27f5f0800000000000000
+      internalID: -723057614502332186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_53
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1275
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8057aab5ade92ac80800000000000000
+      internalID: -8312907301494557432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_54
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1275
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e5e3af870a13420800000000000000
+      internalID: 2608042100679138826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_55
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1275
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ab8ea0ad9f30430800000000000000
+      internalID: 3748114029783595567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_56
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1275
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2581cd6ae234cab0800000000000000
+      internalID: -4988806504774531796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_57
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1275
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abef1fa7b87a8c040800000000000000
+      internalID: 4668165231274491578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_58
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1275
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7830cdc6fd7ea1270800000000000000
+      internalID: 8222139016508343175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_59
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1275
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ba98da5e3933640800000000000000
+      internalID: 5058549421135473424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_60
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1095
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bff9aa1e206af2f0800000000000000
+      internalID: -938331821221216331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_61
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1089
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5617dfb02b02cb9a0800000000000000
+      internalID: -6216057436600700571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_62
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1097
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6406298fba7986ca0800000000000000
+      internalID: -6023397736742494138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_63
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1090
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b4f96ec338f7360800000000000000
+      internalID: 7169593429387594621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_64
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1099
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c500a4d04b3ff950800000000000000
+      internalID: 6484967138068006339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_65
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1093
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25559047667a08810800000000000000
+      internalID: 1765595112404505938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_66
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1098
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5248b4dd3225e8080800000000000000
+      internalID: -9183312276171815899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_67
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1101
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03afd6661e5d96000800000000000000
+      internalID: 29790036617460272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_68
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313d5d2728497df20800000000000000
+      internalID: 3447387327768679187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_69
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcad688cc3252ed0800000000000000
+      internalID: -2439504261782065966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_70
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1095
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8ae3dbaed6792a0800000000000000
+      internalID: -6730790263117141818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_71
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 1094
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f244af11efd178880800000000000000
+      internalID: -8608879185634900945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_72
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1098
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0c0d6058dedd6a0800000000000000
+      internalID: -6422716337959681839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_73
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1096
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef65074fba28fab60800000000000000
+      internalID: 7759564358034675454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_74
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 1096
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9329b3efd3882f7f0800000000000000
+      internalID: -580251602137673159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_75
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1095
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91f31639d71b30e0800000000000000
+      internalID: -2289209763905146466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_76
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f95b82bcbc2e3b90800000000000000
+      internalID: -7260316360313710090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_77
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1075
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfde077882bd0b60800000000000000
+      internalID: 7714018035938287542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_78
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1075
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f263ab2e2b0909cd0800000000000000
+      internalID: -2553381890736638417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_79
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1075
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a06429dd6726a980800000000000000
+      internalID: -8528085491631497050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_80
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1075
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911169b83981219e0800000000000000
+      internalID: -1652231091310423783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_81
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1075
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c8f4eaadd0bb0a0800000000000000
+      internalID: -6864877974117708716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_82
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1081
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03519476a5791da70800000000000000
+      internalID: 8850021157295428912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_83
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1089
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27a1ecc225bdd980800000000000000
+      internalID: -8512448559589513430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_84
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0431aa99ffd7350800000000000000
+      internalID: 6016245712685318373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_85
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1081
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc33da0f78f03dc20800000000000000
+      internalID: 3229942434287662027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_86
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1081
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0197093447be73a10800000000000000
+      internalID: 1889237453287487760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_87
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1081
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f14162e77ef9e3c0800000000000000
+      internalID: -4329649775887433228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_88
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ce6515088f6e960800000000000000
+      internalID: 7631059848630037516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_89
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1081
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c98d4992bbe8620800000000000000
+      internalID: 2778363807399451726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_90
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1081
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6aaf9bdb035b7d50800000000000000
+      internalID: 6736068978057128555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_91
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 881
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374248919fe2ab830800000000000000
+      internalID: 4087631259201971315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_92
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 896
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e88f2c431d97b70800000000000000
+      internalID: 8897372563386699307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_93
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 893
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b093ef70ab1b3290800000000000000
+      internalID: -7909697944391806795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_94
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 900
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92aebfe3b1d63ea80800000000000000
+      internalID: -8438781312973936087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_95
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 892
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db81eb8c134cc3910800000000000000
+      internalID: 1818544067651180733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_96
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 903
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338d67e734517b830800000000000000
+      internalID: 4086758566490724403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_97
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 899
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf37ad87d2b327d20800000000000000
+      internalID: 3274744945538921467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_98
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 902
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141f8262a1d369470800000000000000
+      internalID: 8400969337424900417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_99
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 898
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6d541ae5e2592d0800000000000000
+      internalID: -3272658570247285060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_100
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 895
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a040d9dfe3738e0800000000000000
+      internalID: -1713831874209248717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_101
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 894
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8c4f1ad0c501c20800000000000000
+      internalID: 3175138950917703889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_102
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 893
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca5797a4ee33bee0800000000000000
+      internalID: -1246583520066315571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_103
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 881
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2dba4ecf056a1e0800000000000000
+      internalID: -2186971521943350573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_104
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 881
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8629d579a3bb8f200800000000000000
+      internalID: 214126842622087784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_105
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 888
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2beab122ab384280800000000000000
+      internalID: -9058925082919113940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_106
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 888
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf4cfc209faf3340800000000000000
+      internalID: 4845784757838827446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 888
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7256a681ff1add300800000000000000
+      internalID: 278556868965197095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_108
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 881
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698c54d77cf4a5370800000000000000
+      internalID: 8312043780484483222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_109
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 881
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7df01e63c70f18f0800000000000000
+      internalID: -567726492078768771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_110
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 881
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0266c5b967074d0800000000000000
+      internalID: -3138878530635030324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_111
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 881
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbb15a2eb269bc60800000000000000
+      internalID: 7834401595680996312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_112
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 881
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3848408b47ba4df70800000000000000
+      internalID: 9211175655671366787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_113
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 881
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1d053f167a60450800000000000000
+      internalID: 6054710788182036921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_114
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 881
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df00eef27c58a620800000000000000
+      internalID: 2785578018500775893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_115
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 881
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30e8651cbc9861a0800000000000000
+      internalID: -6816025704398266305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_116
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 883
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9a02335940a98e0800000000000000
+      internalID: -1686030071642412617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_117
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 881
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c6321a29e201b20800000000000000
+      internalID: 3103031350561827918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_118
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 881
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f286b85e56b1aa440800000000000000
+      internalID: 4947797265076676655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_119
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 881
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e177a5b3c18dc6b0800000000000000
+      internalID: -5274416911014727198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_120
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 881
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0849bd90ff8f22c60800000000000000
+      internalID: 7792064079570113664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_121
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 881
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e551eac472fba1020800000000000000
+      internalID: 2313371534119277918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_122
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 697
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11af5d49dc2c959c0800000000000000
+      internalID: -3937902210937652719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_123
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 690
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c7ee5695f11c930800000000000000
+      internalID: 4161641999489727512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_124
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 696
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c0b032fb53ed6b0800000000000000
+      internalID: -5269715418933949401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_125
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 686
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520995b3256128aa0800000000000000
+      internalID: -6160336797850562523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_126
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 696
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c39d9c77defa8540800000000000000
+      internalID: 5011097736865223621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_127
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 687
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdeb620d8a20c92b0800000000000000
+      internalID: -5576579314521555237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_128
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 690
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bbf1441dff3c710800000000000000
+      internalID: 1712493557587098501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_129
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 683
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffd2cc0b7383cb20800000000000000
+      internalID: 3153508728607793140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_130
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 682
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aafac7de6df3c7c0800000000000000
+      internalID: -4052116587194680671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_131
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 685
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb71a8e47c851310800000000000000
+      internalID: 1375159694978546672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_132
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 692
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7593e56687d2c360800000000000000
+      internalID: 7188544927471736186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_133
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 692
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c3b7406bd1e1210800000000000000
+      internalID: 1305513609580461062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_134
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 699
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27f7e8122e5899a0800000000000000
+      internalID: -6226122984299956435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_135
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 693
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706434ae070e05c00800000000000000
+      internalID: 887455902163224071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_136
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 689
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053cba7d6d3681b20800000000000000
+      internalID: 3105341717464466256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_137
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 675
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe973a62f6c9c4ff0800000000000000
+      internalID: -50493494604367377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_138
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 681
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a38ed898902dd80800000000000000
+      internalID: -8227503082856498582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_139
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 675
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69182576601e84d20800000000000000
+      internalID: 3263105347649438102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_140
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 676
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb91a71906c6a81e0800000000000000
+      internalID: -2194822706376336964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_141
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 667
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ee6e87df45768d0800000000000000
+      internalID: -2853218391284060579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_142
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 673
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555fba8b8cc771c90800000000000000
+      internalID: -7199148277794867883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_143
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 673
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48d7ca2ba0534050800000000000000
+      internalID: 5783555042561218634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_144
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 682
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81e0e7fb079a3f80800000000000000
+      internalID: -8126016499977494131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_145
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 677
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd9460ae17ce5040800000000000000
+      internalID: 4638363600592084472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_146
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 672
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0ded99ba75ff850800000000000000
+      internalID: 6412940788931416259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_147
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 682
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67392b02fc9d71080800000000000000
+      internalID: -9216658628760398986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_148
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 678
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8611dc935faa5c690800000000000000
+      internalID: -7582466427394911896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_149
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 677
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cc288a283d9cdc0800000000000000
+      internalID: -3618128267489129376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_150
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 677
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2f1aeefdd410380800000000000000
+      internalID: -9006832155587644724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_151
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 672
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149a8954c03071140800000000000000
+      internalID: 4690220888171784513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_152
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 672
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e1263d8ee226430800000000000000
+      internalID: 3774631015203610134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_153
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 672
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ba396d4cd1cefa0800000000000000
+      internalID: -5770204291317650555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_154
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 664
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af74420c70d602270800000000000000
+      internalID: 8223692799634327546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_155
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 675
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5666430d8d968670800000000000000
+      internalID: 8540686972325619290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_156
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 486
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ef03338e88489a0800000000000000
+      internalID: -6231705453501284829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_157
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7eec41a60720a160800000000000000
+      internalID: 7034665527382175354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_158
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffb75993b4cb5c00800000000000000
+      internalID: 890521626986659827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_159
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 496
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2316e8d2cd5843e90800000000000000
+      internalID: -7046860336224378574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_160
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 489
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e60f17966d44090800000000000000
+      internalID: -8051074485460111847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_161
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fd35f8008d81d40800000000000000
+      internalID: 5555427637277744898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_162
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 492
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43844a952108d2610800000000000000
+      internalID: 1598074259088099380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_163
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 489
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b40b8270b96a1810800000000000000
+      internalID: 1736816812861621424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_164
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 485
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d32e8c638eee6dc0800000000000000
+      internalID: -3643712800266771501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_165
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 491
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bbeee0788532890800000000000000
+      internalID: -7484040818665276633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_166
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 485
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b972457621d2bd210800000000000000
+      internalID: 1358729269648566171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_167
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 503
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5703051a14ff58eb0800000000000000
+      internalID: -4718084377256382347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_168
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 498
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099c0c4aea6e1a500800000000000000
+      internalID: 405859079202851216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_169
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 479
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a14ff48b408f17c0800000000000000
+      internalID: -4098416074041638491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_170
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 455
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfe72d4898a947b0800000000000000
+      internalID: -5239471319385903174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_171
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 479
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95476178a22d7730800000000000000
+      internalID: 3998390151027312026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_172
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 473
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19514f2a2344d2180800000000000000
+      internalID: -9138573084591909487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_173
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 486
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfef01f96572b5cc0800000000000000
+      internalID: -3721337414102221059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_174
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 472
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4ef217efcb51150800000000000000
+      internalID: 5842783892589765864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_175
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 472
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812de2cd654bbbe30800000000000000
+      internalID: 4520404936150667800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_176
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 477
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a70d0eb01e272d0800000000000000
+      internalID: -3282313737267021307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_177
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 477
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec115fcafea6cd870800000000000000
+      internalID: 8708953357059166670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_178
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 476
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5972ecf7dcda0d0800000000000000
+      internalID: -3409843394046356023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_179
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 470
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b6dfb9dd0789090800000000000000
+      internalID: -8027542238680749269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_180
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 471
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7d523304b29b0a0800000000000000
+      internalID: -6865408602213591118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_181
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 484
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825f9b2162ca56490800000000000000
+      internalID: -7753601903925529304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_182
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 484
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6737b99b9835a60800000000000000
+      internalID: 7661618821357336230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_183
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 460
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41977bc4d292cb3a0800000000000000
+      internalID: -6648393675368335084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_184
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 471
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861f3eb1ed3ba4fd0800000000000000
+      internalID: -2356873688442998424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_185
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 469
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c510b2df37ffbb0800000000000000
+      internalID: -4900070338370380759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_186
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 454
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5309a2893de6f1c00800000000000000
+      internalID: 873538707803246645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_187
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 461
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4406b4aa935b8fbd0800000000000000
+      internalID: -2596125925904261052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_188
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 454
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b8cc07b55bd9cd0800000000000000
+      internalID: -2549682409682728125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_189
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 473
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a35fc86c67da2c70800000000000000
+      internalID: 8947200470339769255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_190
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 460
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b6cf55aaa3b3e30800000000000000
+      internalID: 4484242357238917927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_191
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 471
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1774fe6514b80a7a0800000000000000
+      internalID: -6367936760354224271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_192
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 460
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d1a3e00ae5f01e0800000000000000
+      internalID: -2229459248998638326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_193
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 471
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd5c3d8fc8ee33e0800000000000000
+      internalID: -2071962800418431559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_194
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 460
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b7db770edb3b7a0800000000000000
+      internalID: -6362533076765148343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_195
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 453
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4372b746192b993a0800000000000000
+      internalID: -6658094236564773068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_196
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 460
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e07e628bb918e70800000000000000
+      internalID: 9115738336003558953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_197
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 302
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032b7762c5dd8fda0800000000000000
+      internalID: -5910731123071667664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_198
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 298
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199d527b21cb7e860800000000000000
+      internalID: 7559217288132811153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_199
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 295
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c56e3474483f1a90800000000000000
+      internalID: -7341087000931441211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_200
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 289
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6058d626f366b90800000000000000
+      internalID: -7249036858229455115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_201
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 294
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94181e1a7a67a6160800000000000000
+      internalID: 7019553431557865801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_202
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 288
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc50a365c888f940800000000000000
+      internalID: 5330160540354370810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_203
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 285
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59691bc850095480800000000000000
+      internalID: -8910090006411253413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_204
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 285
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d217f68b852d3930800000000000000
+      internalID: 4124494114936263382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_205
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 275
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef735ce6938ba9b60800000000000000
+      internalID: 7753712265282795518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_206
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 298
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275889d6f313c8680800000000000000
+      internalID: -8751565827396303502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_207
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 300
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a515a93608e5600800000000000000
+      internalID: 458945377317509716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_208
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 288
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b66f50bf0ba7420800000000000000
+      internalID: 2628607924707421061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_209
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 272
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a0686fdd13a7b90800000000000000
+      internalID: -7243422221278508439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_210
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 291
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945f038524ec77580800000000000000
+      internalID: -8829361760093801143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_211
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 293
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ad1a9baf14ca2a0800000000000000
+      internalID: -6724927598458971607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_212
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 287
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e72c26eaf0debe0800000000000000
+      internalID: -1446482663660421562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_213
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 290
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fb48a9b61c23ce0800000000000000
+      internalID: -1426865464024973514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_214
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 275
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9744568f2fad03f0800000000000000
+      internalID: -932896929143830627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_215
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 294
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca43c502ec7f99280800000000000000
+      internalID: -9035918712663952212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_216
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 276
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb026ea6b73f4910800000000000000
+      internalID: 1823737631857576927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_217
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 295
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bf6f6dda6133aa0800000000000000
+      internalID: -6182572927557895369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_218
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 294
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b523262f2220090800000000000000
+      internalID: -8069849157869610154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_219
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 288
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60551f66aebe27060800000000000000
+      internalID: 6949876566968063238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_220
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 288
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6eb99c111a06d30800000000000000
+      internalID: 4422711931846780643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_221
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 275
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb41f8f6fd2e8b90800000000000000
+      internalID: -7237797012376040459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_222
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 291
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc84946345a28970800000000000000
+      internalID: 8755742334430514427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_223
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 280
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9da1db16d940af40800000000000000
+      internalID: 5737667109208567197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 280
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b754694cee9b6a0800000000000000
+      internalID: -6432848064619906201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_225
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 275
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21631b6fd095f2f0800000000000000
+      internalID: -939685657988341459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_226
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 274
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa030605679c8c50800000000000000
+      internalID: 6668871608377215658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_227
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 269
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7ac84b037f24cb0800000000000000
+      internalID: -4881067257556588639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_228
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 271
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9d91b40b2179760800000000000000
+      internalID: 7464455455773415871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_229
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 280
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f8abd1bd0204990800000000000000
+      internalID: -7403881661928403183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_230
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 265
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b498887ce5bed980800000000000000
+      internalID: -8512166218444532556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_231
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 272
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23724a1d1501f350800000000000000
+      internalID: 6048621397088039723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_232
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 272
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221e365c9425c8fb0800000000000000
+      internalID: -4644246638928076510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_233
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 279
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1536b883334d70790800000000000000
+      internalID: -7563843732688379055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_234
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 260
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810e8128bfc5ddd90800000000000000
+      internalID: -7071393604612595688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_235
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 265
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e4aafc87a26d180800000000000000
+      internalID: -9091032099432280519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_236
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 272
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbdfbd592ccc7370800000000000000
+      internalID: 8321750689512414130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_237
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 260
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55846b5e54941a780800000000000000
+      internalID: -8673570842783365035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_238
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 73
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331ba1a49debf7110800000000000000
+      internalID: 1260936261147472179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_239
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 89
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4980a05e6d4c45200800000000000000
+      internalID: 167975513364236436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_240
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42984bd8b8363300800000000000000
+      internalID: 231434797460263501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_241
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 86
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d0763e466676fa0800000000000000
+      internalID: -5807560610973020910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_242
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 75
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3bdaa5b8dc27ff0800000000000000
+      internalID: -39743448287431681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_243
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcf48424c2790450800000000000000
+      internalID: 6055497360728194234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_244
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc1d3e36995b5ba0800000000000000
+      internalID: -6099182768519045894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_245
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 73
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32444588185139490800000000000000
+      internalID: -7740819688437562333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhLeather_246
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 73
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdcccd01232f6790800000000000000
+      internalID: -7534765026695131654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhLeather_0: -7597716008388244041
+      MinhLeather_1: 5678160386670692549
+      MinhLeather_10: -9200611004110130104
+      MinhLeather_100: -1713831874209248717
+      MinhLeather_101: 3175138950917703889
+      MinhLeather_102: -1246583520066315571
+      MinhLeather_103: -2186971521943350573
+      MinhLeather_104: 214126842622087784
+      MinhLeather_105: -9058925082919113940
+      MinhLeather_106: 4845784757838827446
+      MinhLeather_107: 278556868965197095
+      MinhLeather_108: 8312043780484483222
+      MinhLeather_109: -567726492078768771
+      MinhLeather_11: 3213244512413590355
+      MinhLeather_110: -3138878530635030324
+      MinhLeather_111: 7834401595680996312
+      MinhLeather_112: 9211175655671366787
+      MinhLeather_113: 6054710788182036921
+      MinhLeather_114: 2785578018500775893
+      MinhLeather_115: -6816025704398266305
+      MinhLeather_116: -1686030071642412617
+      MinhLeather_117: 3103031350561827918
+      MinhLeather_118: 4947797265076676655
+      MinhLeather_119: -5274416911014727198
+      MinhLeather_12: -6957204470507854404
+      MinhLeather_120: 7792064079570113664
+      MinhLeather_121: 2313371534119277918
+      MinhLeather_122: -3937902210937652719
+      MinhLeather_123: 4161641999489727512
+      MinhLeather_124: -5269715418933949401
+      MinhLeather_125: -6160336797850562523
+      MinhLeather_126: 5011097736865223621
+      MinhLeather_127: -5576579314521555237
+      MinhLeather_128: 1712493557587098501
+      MinhLeather_129: 3153508728607793140
+      MinhLeather_13: -386400944926770901
+      MinhLeather_130: -4052116587194680671
+      MinhLeather_131: 1375159694978546672
+      MinhLeather_132: 7188544927471736186
+      MinhLeather_133: 1305513609580461062
+      MinhLeather_134: -6226122984299956435
+      MinhLeather_135: 887455902163224071
+      MinhLeather_136: 3105341717464466256
+      MinhLeather_137: -50493494604367377
+      MinhLeather_138: -8227503082856498582
+      MinhLeather_139: 3263105347649438102
+      MinhLeather_14: 2257346149261417941
+      MinhLeather_140: -2194822706376336964
+      MinhLeather_141: -2853218391284060579
+      MinhLeather_142: -7199148277794867883
+      MinhLeather_143: 5783555042561218634
+      MinhLeather_144: -8126016499977494131
+      MinhLeather_145: 4638363600592084472
+      MinhLeather_146: 6412940788931416259
+      MinhLeather_147: -9216658628760398986
+      MinhLeather_148: -7582466427394911896
+      MinhLeather_149: -3618128267489129376
+      MinhLeather_15: -7674925070304986953
+      MinhLeather_150: -9006832155587644724
+      MinhLeather_151: 4690220888171784513
+      MinhLeather_152: 3774631015203610134
+      MinhLeather_153: -5770204291317650555
+      MinhLeather_154: 8223692799634327546
+      MinhLeather_155: 8540686972325619290
+      MinhLeather_156: -6231705453501284829
+      MinhLeather_157: 7034665527382175354
+      MinhLeather_158: 890521626986659827
+      MinhLeather_159: -7046860336224378574
+      MinhLeather_16: 2578248643197220682
+      MinhLeather_160: -8051074485460111847
+      MinhLeather_161: 5555427637277744898
+      MinhLeather_162: 1598074259088099380
+      MinhLeather_163: 1736816812861621424
+      MinhLeather_164: -3643712800266771501
+      MinhLeather_165: -7484040818665276633
+      MinhLeather_166: 1358729269648566171
+      MinhLeather_167: -4718084377256382347
+      MinhLeather_168: 405859079202851216
+      MinhLeather_169: -4098416074041638491
+      MinhLeather_17: -7013716892432100972
+      MinhLeather_170: -5239471319385903174
+      MinhLeather_171: 3998390151027312026
+      MinhLeather_172: -9138573084591909487
+      MinhLeather_173: -3721337414102221059
+      MinhLeather_174: 5842783892589765864
+      MinhLeather_175: 4520404936150667800
+      MinhLeather_176: -3282313737267021307
+      MinhLeather_177: 8708953357059166670
+      MinhLeather_178: -3409843394046356023
+      MinhLeather_179: -8027542238680749269
+      MinhLeather_18: 5636638302166262095
+      MinhLeather_180: -6865408602213591118
+      MinhLeather_181: -7753601903925529304
+      MinhLeather_182: 7661618821357336230
+      MinhLeather_183: -6648393675368335084
+      MinhLeather_184: -2356873688442998424
+      MinhLeather_185: -4900070338370380759
+      MinhLeather_186: 873538707803246645
+      MinhLeather_187: -2596125925904261052
+      MinhLeather_188: -2549682409682728125
+      MinhLeather_189: 8947200470339769255
+      MinhLeather_19: 928762072536462493
+      MinhLeather_190: 4484242357238917927
+      MinhLeather_191: -6367936760354224271
+      MinhLeather_192: -2229459248998638326
+      MinhLeather_193: -2071962800418431559
+      MinhLeather_194: -6362533076765148343
+      MinhLeather_195: -6658094236564773068
+      MinhLeather_196: 9115738336003558953
+      MinhLeather_197: -5910731123071667664
+      MinhLeather_198: 7559217288132811153
+      MinhLeather_199: -7341087000931441211
+      MinhLeather_2: 7647361918542726887
+      MinhLeather_20: -3122049621928825622
+      MinhLeather_200: -7249036858229455115
+      MinhLeather_201: 7019553431557865801
+      MinhLeather_202: 5330160540354370810
+      MinhLeather_203: -8910090006411253413
+      MinhLeather_204: 4124494114936263382
+      MinhLeather_205: 7753712265282795518
+      MinhLeather_206: -8751565827396303502
+      MinhLeather_207: 458945377317509716
+      MinhLeather_208: 2628607924707421061
+      MinhLeather_209: -7243422221278508439
+      MinhLeather_21: -7138872859631078667
+      MinhLeather_210: -8829361760093801143
+      MinhLeather_211: -6724927598458971607
+      MinhLeather_212: -1446482663660421562
+      MinhLeather_213: -1426865464024973514
+      MinhLeather_214: -932896929143830627
+      MinhLeather_215: -9035918712663952212
+      MinhLeather_216: 1823737631857576927
+      MinhLeather_217: -6182572927557895369
+      MinhLeather_218: -8069849157869610154
+      MinhLeather_219: 6949876566968063238
+      MinhLeather_22: 5501406212183508409
+      MinhLeather_220: 4422711931846780643
+      MinhLeather_221: -7237797012376040459
+      MinhLeather_222: 8755742334430514427
+      MinhLeather_223: 5737667109208567197
+      MinhLeather_224: -6432848064619906201
+      MinhLeather_225: -939685657988341459
+      MinhLeather_226: 6668871608377215658
+      MinhLeather_227: -4881067257556588639
+      MinhLeather_228: 7464455455773415871
+      MinhLeather_229: -7403881661928403183
+      MinhLeather_23: 7625454539449025825
+      MinhLeather_230: -8512166218444532556
+      MinhLeather_231: 6048621397088039723
+      MinhLeather_232: -4644246638928076510
+      MinhLeather_233: -7563843732688379055
+      MinhLeather_234: -7071393604612595688
+      MinhLeather_235: -9091032099432280519
+      MinhLeather_236: 8321750689512414130
+      MinhLeather_237: -8673570842783365035
+      MinhLeather_238: 1260936261147472179
+      MinhLeather_239: 167975513364236436
+      MinhLeather_24: -8261146303879780989
+      MinhLeather_240: 231434797460263501
+      MinhLeather_241: -5807560610973020910
+      MinhLeather_242: -39743448287431681
+      MinhLeather_243: 6055497360728194234
+      MinhLeather_244: -6099182768519045894
+      MinhLeather_245: -7740819688437562333
+      MinhLeather_246: -7534765026695131654
+      MinhLeather_25: -6827822769854970735
+      MinhLeather_26: 3512342419255254291
+      MinhLeather_27: -4929366584962742305
+      MinhLeather_28: -5658664572828210563
+      MinhLeather_29: -1503490104455289742
+      MinhLeather_3: -5461709360593654538
+      MinhLeather_30: -7979041885126715095
+      MinhLeather_31: 8664248302010541514
+      MinhLeather_32: 572079470909234696
+      MinhLeather_33: -8374610770212762122
+      MinhLeather_34: -3007310667491228471
+      MinhLeather_35: -8844137220420796769
+      MinhLeather_36: 6312071482184872296
+      MinhLeather_37: -7111961492403746517
+      MinhLeather_38: -1482152861730904341
+      MinhLeather_39: 2703638594365174020
+      MinhLeather_4: -8060719951272555733
+      MinhLeather_40: -2469819222710460543
+      MinhLeather_41: -8117846183836069031
+      MinhLeather_42: 5104680761218729832
+      MinhLeather_43: -6369807934392334208
+      MinhLeather_44: 311351827027048860
+      MinhLeather_45: 6321085733355031525
+      MinhLeather_46: 571582997767998434
+      MinhLeather_47: 6589224693033150474
+      MinhLeather_48: 735297177586443258
+      MinhLeather_49: 815882809039380364
+      MinhLeather_5: 5079790651691050044
+      MinhLeather_50: 3384469128109083564
+      MinhLeather_51: 4072191063933711760
+      MinhLeather_52: -723057614502332186
+      MinhLeather_53: -8312907301494557432
+      MinhLeather_54: 2608042100679138826
+      MinhLeather_55: 3748114029783595567
+      MinhLeather_56: -4988806504774531796
+      MinhLeather_57: 4668165231274491578
+      MinhLeather_58: 8222139016508343175
+      MinhLeather_59: 5058549421135473424
+      MinhLeather_6: -748403355411248234
+      MinhLeather_60: -938331821221216331
+      MinhLeather_61: -6216057436600700571
+      MinhLeather_62: -6023397736742494138
+      MinhLeather_63: 7169593429387594621
+      MinhLeather_64: 6484967138068006339
+      MinhLeather_65: 1765595112404505938
+      MinhLeather_66: -9183312276171815899
+      MinhLeather_67: 29790036617460272
+      MinhLeather_68: 3447387327768679187
+      MinhLeather_69: -2439504261782065966
+      MinhLeather_7: -5409702040557998168
+      MinhLeather_70: -6730790263117141818
+      MinhLeather_71: -8608879185634900945
+      MinhLeather_72: -6422716337959681839
+      MinhLeather_73: 7759564358034675454
+      MinhLeather_74: -580251602137673159
+      MinhLeather_75: -2289209763905146466
+      MinhLeather_76: -7260316360313710090
+      MinhLeather_77: 7714018035938287542
+      MinhLeather_78: -2553381890736638417
+      MinhLeather_79: -8528085491631497050
+      MinhLeather_8: 7345948918934699760
+      MinhLeather_80: -1652231091310423783
+      MinhLeather_81: -6864877974117708716
+      MinhLeather_82: 8850021157295428912
+      MinhLeather_83: -8512448559589513430
+      MinhLeather_84: 6016245712685318373
+      MinhLeather_85: 3229942434287662027
+      MinhLeather_86: 1889237453287487760
+      MinhLeather_87: -4329649775887433228
+      MinhLeather_88: 7631059848630037516
+      MinhLeather_89: 2778363807399451726
+      MinhLeather_9: -2165059520386787294
+      MinhLeather_90: 6736068978057128555
+      MinhLeather_91: 4087631259201971315
+      MinhLeather_92: 8897372563386699307
+      MinhLeather_93: -7909697944391806795
+      MinhLeather_94: -8438781312973936087
+      MinhLeather_95: 1818544067651180733
+      MinhLeather_96: 4086758566490724403
+      MinhLeather_97: 3274744945538921467
+      MinhLeather_98: 8400969337424900417
+      MinhLeather_99: -3272658570247285060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
