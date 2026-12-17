@@ -12,7 +12,9 @@ namespace SacredDrum.Gameplay
         [SerializeField] private ThreeStonePedestalManager pedestals;
         [SerializeField] private GiengLangPuzzleUnlock puzzle;
         [SerializeField] private DinhLangEncounter encounter;
+        [SerializeField] private DrumGuardianBoss drumBoss;
         [SerializeField] private GameObject fragment;
+        [SerializeField] private Transform gardenInscription;
         [SerializeField] private WellCheckpoint[] checkpoints = System.Array.Empty<WellCheckpoint>();
         [SerializeField] private Transform pathToCourtyard;
         [SerializeField] private AudioClip checkpointSound;
@@ -23,6 +25,7 @@ namespace SacredDrum.Gameplay
         private const int FragmentScore = 50;
         private Vector3 respawnPosition;
         private bool wasUnlocked;
+        private bool bossDefeated;
         private bool restoringPlayer;
         private int lastSolvedCount;
 
@@ -32,7 +35,7 @@ namespace SacredDrum.Gameplay
         private WellCheckpoint nearbyCheckpoint;
         public bool CheckpointActivated => activeCheckpoint;
         public bool IsGameOver => false;
-        internal bool IsExploring => !restoringPlayer && !IsGameOver && !encounter.IsInCourtyard;
+        internal bool IsExploring => !restoringPlayer && !IsGameOver && !(encounter && encounter.IsInCourtyard);
         internal int SolvedPedestals
         {
             get
@@ -52,21 +55,38 @@ namespace SacredDrum.Gameplay
         internal string Notice { get; private set; }
         internal string InteractionHint => !IsExploring ? null :
             fragment.activeSelf && IsNear(fragment.transform) ? "E  ·  Nhặt mảnh trống" :
+            gardenInscription && IsNear(gardenInscription) ? "E  ·  Đọc dấu khắc" :
             nearbyCheckpoint && nearbyCheckpoint != activeCheckpoint ? $"E  ·  Lưu tại {nearbyCheckpoint.CheckpointName}" :
             null;
         private float noticeUntil;
 
+        public void ShowExternalNotice(string text, float seconds = 4f) => ShowNotice(text, seconds);
+
         private void Start()
         {
+            VillageSealRegistry.Instance.DealSeals();
             respawnPosition = player.transform.position;
             playerStats.reloadSceneOnDeath = false;
             playerStats.Died += OnPlayerDied;
             fragment.SetActive(false);
+            if (!drumBoss) drumBoss = FindAnyObjectByType<DrumGuardianBoss>(FindObjectsInactive.Include);
+            if (drumBoss) drumBoss.Defeated += OnDrumBossDefeated;
         }
 
         private void OnDestroy()
         {
             if (playerStats) playerStats.Died -= OnPlayerDied;
+            if (drumBoss) drumBoss.Defeated -= OnDrumBossDefeated;
+        }
+
+        private void OnDrumBossDefeated()
+        {
+            bossDefeated = true;
+            if (puzzle.IsUnlocked && !HasFragment)
+            {
+                fragment.SetActive(true);
+                ShowNotice("Cua Đá đã gục. Nhấn E ở bệ trong hang để nhặt Mảnh Trống 2.");
+            }
         }
 
         private void Update()
@@ -78,19 +98,25 @@ namespace SacredDrum.Gameplay
             {
                 lastSolvedCount = SolvedPedestals;
                 ShowNotice(lastSolvedCount < 3
-                    ? $"Đã giải {lastSolvedCount}/3 bệ. Nước rút thêm một đoạn từ phía bắc. Bọt trắng báo dòng xiết."
+                    ? $"Đã mở {lastSolvedCount}/3 bệ. Nước rút thêm một đoạn từ phía bắc. Bọt trắng báo dòng xiết."
                     : "Bệ cuối đã mở. Chờ dòng nước rút khỏi lòng sông.");
             }
             if (puzzle.IsUnlocked && !wasUnlocked)
             {
                 wasUnlocked = true;
-                fragment.SetActive(!HasFragment);
-                ShowNotice(HasFragment ? "Lối về đình đã mở." : "Nước đã rút. Nhặt mảnh trống ở lối phía đông giếng bằng E.");
+                fragment.SetActive(bossDefeated && !HasFragment);
+                ShowNotice(HasFragment ? "Lối về đình đã mở." :
+                    "Nước đã cạn. Miệng hang Cua Đá lộ ở phía đông giếng, vào từ lối phía nam.", 6f);
             }
             if (quiz.IsOpen || !player.InteractPressed) return;
             if (fragment.activeSelf && IsNear(fragment.transform))
             {
                 CollectFragment();
+                return;
+            }
+            if (gardenInscription && IsNear(gardenInscription))
+            {
+                ShowNotice("Dấu khắc: ‘Khi nước lặng, bãi đá phía nam lộ vật quý. Cua Đá giữ mảnh đồng trong hang bờ đông.’", 7f);
                 return;
             }
             if (nearbyCheckpoint && nearbyCheckpoint != activeCheckpoint) ActivateCheckpoint(nearbyCheckpoint);
@@ -115,7 +141,7 @@ namespace SacredDrum.Gameplay
 
         private void CollectFragment()
         {
-            if (!puzzle.IsUnlocked || !fragment.activeSelf || HasFragment) return;
+            if (!puzzle.IsUnlocked || !bossDefeated || !fragment.activeSelf || HasFragment) return;
             DrumFragments.Record(DrumFragmentId.GiengLang);
             fragment.SetActive(false);
             playerStats.AddScore(FragmentScore);
@@ -148,6 +174,8 @@ namespace SacredDrum.Gameplay
         {
             yield return new WaitForSeconds(MinhSpriteAnimation.DefeatDuration);
             EncounterGroup.RetryFailed();
+            foreach (var guard in FindObjectsByType<WaterSpiritGuard>(FindObjectsSortMode.None))
+                guard.ExpediteRespawn();
             var body = player.GetComponent<Rigidbody2D>();
             player.transform.position = respawnPosition;
             body.position = respawnPosition;

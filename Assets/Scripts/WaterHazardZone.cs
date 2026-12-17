@@ -112,7 +112,7 @@ public class WaterHazardZone : MonoBehaviour
             yield return wait;
             if (activePlayer == null) yield break;
 
-            activePlayer.GetComponent<PlayerHealthAndScore>()?.TakeDamage(Mathf.CeilToInt(hazardDamagePerTick));
+            activePlayer.GetComponent<PlayerHealthAndScore>()?.TakeDamage(Mathf.CeilToInt(hazardDamagePerTick), water: true);
         }
     }
 

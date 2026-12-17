@@ -13,3 +13,20 @@
 #restart { height: 48px; width: 280px; font-size: 19px; -unity-font-style: bold; background-color: rgb(205, 167, 97); color: rgb(24, 25, 25); border-width: 0; border-radius: 5px; }
 #restart:hover { background-color: rgb(242, 208, 142); }
 #restart:active { background-color: rgb(176, 141, 79); }
+#field-summary { position: absolute; left: 25px; top: 24px; padding: 6px 10px; background-color: rgba(12, 16, 19, 0.84); border-radius: 5px; }
+#field-hp { width: 164px; height: 22px; }
+.field-buffs { flex-direction: row; }
+.field-buff { display: none; flex-direction: row; align-items: center; margin-top: 4px; margin-right: 5px; padding: 2px 4px; border-radius: 3px; background-color: rgb(35, 43, 45); }
+.field-buff-icon { width: 22px; height: 22px; }
+.field-buff-time { min-width: 26px; color: rgb(255, 229, 168); -unity-text-align: middle-center; }
+#field-hp .unity-progress-bar__progress { background-color: rgb(54, 135, 87); }
+#field-hp .unity-progress-bar__title, #keykeeper-hp .unity-progress-bar__title {
+    color: rgb(252, 244, 225); -unity-font-style: bold; -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(14, 17, 17);
+}
+#field-notice { position: absolute; left: 16%; right: 16%; bottom: 111px; white-space: normal; -unity-text-align: middle-center; -unity-text-outline-width: 1px; -unity-text-outline-color: rgb(11, 12, 14); color: rgb(255, 229, 168); }
+#keykeeper-status { display: none; position: absolute; align-self: center; width: 42%; max-width: 560px; top: 22px; padding: 6px 12px; background-color: rgba(12, 16, 19, 0.84); border-radius: 5px; }
+#keykeeper-name { -unity-text-align: middle-center; -unity-font-style: bold; color: rgb(246, 221, 173); }
+#keykeeper-hp { height: 26px; }
+#keykeeper-hp .unity-progress-bar__progress { background-color: rgb(159, 62, 45); }
+#keykeeper-move { -unity-text-align: middle-center; -unity-font-style: bold; color: rgb(255, 191, 141); }

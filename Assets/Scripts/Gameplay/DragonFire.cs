@@ -5,6 +5,7 @@ namespace SacredDrum.Gameplay
     // Damage and timing only. DragonFireView draws the breath separately.
     public sealed class DragonFire : MonoBehaviour
     {
+        private const int FireDamage = 20;
         public float length = 3;
         public float warningTime = 1;
         public float activeTime = 2.5f;
@@ -66,7 +67,7 @@ namespace SacredDrum.Gameplay
             }
             Vector2 side = new Vector2(-direction.y, direction.x);
             float sign = Vector2.Dot((Vector2)player.transform.position - Mouth, side) < 0 ? -1 : 1;
-            player.TakeDamage(1, side * sign);
+            player.TakeDamage(FireDamage, side * sign);
         }
     }
 }

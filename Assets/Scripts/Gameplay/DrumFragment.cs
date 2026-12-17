@@ -5,7 +5,12 @@ namespace SacredDrum.Gameplay
     [RequireComponent(typeof(Collider2D))]
     public sealed class DrumFragment : MonoBehaviour
     {
-        private void Awake() => GetComponent<Collider2D>().isTrigger = true;
+        private void Awake()
+        {
+            GetComponent<Collider2D>().isTrigger = true;
+            if (TryGetComponent<SpriteRenderer>(out var visual))
+                visual.sprite = Resources.Load<Sprite>("FieldArt/DrumPiece");
+        }
 
         private void OnTriggerEnter2D(Collider2D other)
         {

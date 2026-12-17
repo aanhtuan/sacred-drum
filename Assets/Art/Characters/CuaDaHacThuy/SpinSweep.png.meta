@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: f9535201e6c573ac8898d8a6fbe02338
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7411689275399604043
+    second: SpinSweep_0
+  - first:
+      213: 5422593663052993997
+    second: SpinSweep_1
+  - first:
+      213: 5710998981384289087
+    second: SpinSweep_2
+  - first:
+      213: -3085838212497368850
+    second: SpinSweep_3
+  - first:
+      213: -1466762843119818012
+    second: SpinSweep_4
+  - first:
+      213: -697473470652420859
+    second: SpinSweep_5
+  - first:
+      213: -3822915375384271665
+    second: SpinSweep_6
+  - first:
+      213: -6066498960315457464
+    second: SpinSweep_7
+  - first:
+      213: -7494899899501191109
+    second: SpinSweep_8
+  - first:
+      213: 365483687533966210
+    second: SpinSweep_9
+  - first:
+      213: 8893283987101616583
+    second: SpinSweep_10
+  - first:
+      213: -8985878770592982185
+    second: SpinSweep_11
+  - first:
+      213: -2260185909353660496
+    second: SpinSweep_12
+  - first:
+      213: 6323674417755747880
+    second: SpinSweep_13
+  - first:
+      213: 1457621413361512891
+    second: SpinSweep_14
+  - first:
+      213: 4681483431422036633
+    second: SpinSweep_15
+  - first:
+      213: -6934855307177822772
+    second: SpinSweep_16
+  - first:
+      213: -4834254715791015439
+    second: SpinSweep_17
+  - first:
+      213: 6002631891207582698
+    second: SpinSweep_18
+  - first:
+      213: 5037598635446149607
+    second: SpinSweep_19
+  - first:
+      213: 4756163820255081043
+    second: SpinSweep_20
+  - first:
+      213: 7104395668576959308
+    second: SpinSweep_21
+  - first:
+      213: 8341108596332802349
+    second: SpinSweep_22
+  - first:
+      213: 1424371159064032632
+    second: SpinSweep_23
+  - first:
+      213: 5920837141360572064
+    second: SpinSweep_24
+  - first:
+      213: 4900965195036713280
+    second: SpinSweep_25
+  - first:
+      213: 447675416279564916
+    second: SpinSweep_26
+  - first:
+      213: -3117222757443804653
+    second: SpinSweep_27
+  - first:
+      213: 6961224326127617234
+    second: SpinSweep_28
+  - first:
+      213: -27450405465460144
+    second: SpinSweep_29
+  - first:
+      213: 5641888150472799744
+    second: SpinSweep_30
+  - first:
+      213: 7935715008611316212
+    second: SpinSweep_31
+  - first:
+      213: 2829763305188985956
+    second: SpinSweep_32
+  - first:
+      213: -7992230350645160388
+    second: SpinSweep_33
+  - first:
+      213: -1695733158346381846
+    second: SpinSweep_34
+  - first:
+      213: 6131237204010772271
+    second: SpinSweep_35
+  - first:
+      213: -7311848023537459691
+    second: SpinSweep_36
+  - first:
+      213: -5099542261637265496
+    second: SpinSweep_37
+  - first:
+      213: 1202038986447622264
+    second: SpinSweep_38
+  - first:
+      213: -9087157658122893143
+    second: SpinSweep_39
+  - first:
+      213: 1095953669011964948
+    second: SpinSweep_40
+  - first:
+      213: -8889340748054938945
+    second: SpinSweep_41
+  - first:
+      213: -6120891634189011426
+    second: SpinSweep_42
+  - first:
+      213: 559488571009206709
+    second: SpinSweep_43
+  - first:
+      213: 4717953156037622494
+    second: SpinSweep_44
+  - first:
+      213: -8227505113779864205
+    second: SpinSweep_45
+  - first:
+      213: 3459828929215798850
+    second: SpinSweep_46
+  - first:
+      213: 2897563704315079810
+    second: SpinSweep_47
+  - first:
+      213: -1687926798761663179
+    second: SpinSweep_48
+  - first:
+      213: 6616976604553999347
+    second: SpinSweep_49
+  - first:
+      213: -2838289751222161172
+    second: SpinSweep_50
+  - first:
+      213: -41646353174900792
+    second: SpinSweep_51
+  - first:
+      213: 7970747826062543036
+    second: SpinSweep_52
+  - first:
+      213: 8733724509650147174
+    second: SpinSweep_53
+  - first:
+      213: -7092331175198924212
+    second: SpinSweep_54
+  - first:
+      213: 8721580213243413872
+    second: SpinSweep_55
+  - first:
+      213: 4666979915309964341
+    second: SpinSweep_56
+  - first:
+      213: -8932525480575743663
+    second: SpinSweep_57
+  - first:
+      213: -592987292370245842
+    second: SpinSweep_58
+  - first:
+      213: -7408987676386162352
+    second: SpinSweep_59
+  - first:
+      213: -2297465016699754632
+    second: SpinSweep_60
+  - first:
+      213: 1433821557169661602
+    second: SpinSweep_61
+  - first:
+      213: -4908228436107429578
+    second: SpinSweep_62
+  - first:
+      213: -2899985272046234575
+    second: SpinSweep_63
+  - first:
+      213: -7043098621507165506
+    second: SpinSweep_64
+  - first:
+      213: -4087581184482744690
+    second: SpinSweep_65
+  - first:
+      213: -2003719572702686829
+    second: SpinSweep_66
+  - first:
+      213: 116552523904732627
+    second: SpinSweep_67
+  - first:
+      213: 8953795990772055617
+    second: SpinSweep_68
+  - first:
+      213: 323578927581820279
+    second: SpinSweep_69
+  - first:
+      213: 4648592598074195690
+    second: SpinSweep_70
+  - first:
+      213: -5825975144659591114
+    second: SpinSweep_71
+  - first:
+      213: -8240539900997515246
+    second: SpinSweep_72
+  - first:
+      213: 3409287033154410348
+    second: SpinSweep_73
+  - first:
+      213: -126469229979972104
+    second: SpinSweep_74
+  - first:
+      213: 458384938984943488
+    second: SpinSweep_75
+  - first:
+      213: -983566568774746000
+    second: SpinSweep_76
+  - first:
+      213: -8033483566546572488
+    second: SpinSweep_77
+  - first:
+      213: -7897991288312942682
+    second: SpinSweep_78
+  - first:
+      213: -1720419764715493359
+    second: SpinSweep_79
+  - first:
+      213: -463480455181156746
+    second: SpinSweep_80
+  - first:
+      213: 4861228610349517619
+    second: SpinSweep_81
+  - first:
+      213: 4260185339659398777
+    second: SpinSweep_82
+  - first:
+      213: -5889160460581068206
+    second: SpinSweep_83
+  - first:
+      213: -7500300206829151450
+    second: SpinSweep_84
+  - first:
+      213: 18589382498692333
+    second: SpinSweep_85
+  - first:
+      213: -3646142979136492231
+    second: SpinSweep_86
+  - first:
+      213: -1838308898320466323
+    second: SpinSweep_87
+  - first:
+      213: -5499471801892753113
+    second: SpinSweep_88
+  - first:
+      213: 1811983423946054728
+    second: SpinSweep_89
+  - first:
+      213: -772151752605119935
+    second: SpinSweep_90
+  - first:
+      213: 7403763726449868045
+    second: SpinSweep_91
+  - first:
+      213: 7221239094019076088
+    second: SpinSweep_92
+  - first:
+      213: 2963702872733150681
+    second: SpinSweep_93
+  - first:
+      213: -5081672272908867977
+    second: SpinSweep_94
+  - first:
+      213: -282195116572597303
+    second: SpinSweep_95
+  - first:
+      213: -8863578451915790201
+    second: SpinSweep_96
+  - first:
+      213: -1160131638340468357
+    second: SpinSweep_97
+  - first:
+      213: 247031137351340632
+    second: SpinSweep_98
+  - first:
+      213: 7010357095418939204
+    second: SpinSweep_99
+  - first:
+      213: -7972243419792032430
+    second: SpinSweep_100
+  - first:
+      213: -975761885445782058
+    second: SpinSweep_101
+  - first:
+      213: -3405093289783392347
+    second: SpinSweep_102
+  - first:
+      213: -6792021557919835154
+    second: SpinSweep_103
+  - first:
+      213: -2794165896536659170
+    second: SpinSweep_104
+  - first:
+      213: 5090490883347384051
+    second: SpinSweep_105
+  - first:
+      213: -759922563245120438
+    second: SpinSweep_106
+  - first:
+      213: 4636927030717993886
+    second: SpinSweep_107
+  - first:
+      213: 3011708158867037232
+    second: SpinSweep_108
+  - first:
+      213: -3026294273774363650
+    second: SpinSweep_109
+  - first:
+      213: 483039619765276056
+    second: SpinSweep_110
+  - first:
+      213: 7026926734513129480
+    second: SpinSweep_111
+  - first:
+      213: -541899586400563735
+    second: SpinSweep_112
+  - first:
+      213: 7849541056498500973
+    second: SpinSweep_113
+  - first:
+      213: 4474335451371520417
+    second: SpinSweep_114
+  - first:
+      213: -2874917307638933626
+    second: SpinSweep_115
+  - first:
+      213: 4481561544512533644
+    second: SpinSweep_116
+  - first:
+      213: -3074051298292877921
+    second: SpinSweep_117
+  - first:
+      213: -2795146056446351854
+    second: SpinSweep_118
+  - first:
+      213: 151814931248957607
+    second: SpinSweep_119
+  - first:
+      213: 8630822871455214658
+    second: SpinSweep_120
+  - first:
+      213: -1370167535485467259
+    second: SpinSweep_121
+  - first:
+      213: 1051832756086329496
+    second: SpinSweep_122
+  - first:
+      213: -1897359128100497965
+    second: SpinSweep_123
+  - first:
+      213: 1523877795575257389
+    second: SpinSweep_124
+  - first:
+      213: 1156960692908842971
+    second: SpinSweep_125
+  - first:
+      213: 8608878800561711818
+    second: SpinSweep_126
+  - first:
+      213: -1014034019983192001
+    second: SpinSweep_127
+  - first:
+      213: -5676387211638445453
+    second: SpinSweep_128
+  - first:
+      213: 2578179197604428816
+    second: SpinSweep_129
+  - first:
+      213: -474259949950002898
+    second: SpinSweep_04
+  - first:
+      213: -6137893111620773209
+    second: SpinSweep_05
+  - first:
+      213: -4754016978507560717
+    second: SpinSweep_06
+  - first:
+      213: 3067348657607017803
+    second: SpinSweep_08
+  - first:
+      213: 6937300772193271155
+    second: SpinSweep_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 142
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpinSweep_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29190896171b69f0800000000000000
+      internalID: -474259949950002898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_05
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aad6842cb2d1daa0800000000000000
+      internalID: -6137893111620773209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_06
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f881e3feb6560eb0800000000000000
+      internalID: -4754016978507560717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4500f24a59619a20800000000000000
+      internalID: 3067348657607017803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_09
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d7f920c4e364060800000000000000
+      internalID: 6937300772193271155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c98cd9eaaa4b6b70800000000000000
+      internalID: 8893283987101616583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfb1a2f3e432a0e0800000000000000
+      internalID: -2260185909353660496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8267e81f06432c750800000000000000
+      internalID: 6323674417755747880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb17a60e3f28a3410800000000000000
+      internalID: 1457621413361512891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a05da8dd913727ebce8328732c81e5
+      internalID: -1851236666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_01
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76dfbc77c598e698b2c4f3db0ba56b4
+      internalID: -1157266880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_02
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d289be9ca7a6f7b1fae8fee6a0d44b80
+      internalID: -1280146990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_03
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c69b0d90a317cd71847b4f6f38bd35c
+      internalID: -1059502761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_07
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c381440cface514aa3578575a1e35d5
+      internalID: -1596711688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e040555072ab2ebb429edaae6a57f6
+      internalID: -1579128777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSweep_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea477a15a4c6c92a95faedcbf85a6f0
+      internalID: -1769510543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 635270a29c418f83da82cf11c82a8e99
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpinSweep_0: 7411689275399604043
+      SpinSweep_00: -1851236666
+      SpinSweep_01: -1157266880
+      SpinSweep_02: -1280146990
+      SpinSweep_03: -1059502761
+      SpinSweep_04: -474259949950002898
+      SpinSweep_05: -6137893111620773209
+      SpinSweep_06: -4754016978507560717
+      SpinSweep_07: -1596711688
+      SpinSweep_08: 3067348657607017803
+      SpinSweep_09: 6937300772193271155
+      SpinSweep_1: 5422593663052993997
+      SpinSweep_10: 8893283987101616583
+      SpinSweep_100: -7972243419792032430
+      SpinSweep_101: -975761885445782058
+      SpinSweep_102: -3405093289783392347
+      SpinSweep_103: -6792021557919835154
+      SpinSweep_104: -2794165896536659170
+      SpinSweep_105: 5090490883347384051
+      SpinSweep_106: -759922563245120438
+      SpinSweep_107: 4636927030717993886
+      SpinSweep_108: 3011708158867037232
+      SpinSweep_109: -3026294273774363650
+      SpinSweep_11: -8985878770592982185
+      SpinSweep_110: 483039619765276056
+      SpinSweep_111: 7026926734513129480
+      SpinSweep_112: -541899586400563735
+      SpinSweep_113: 7849541056498500973
+      SpinSweep_114: 4474335451371520417
+      SpinSweep_115: -2874917307638933626
+      SpinSweep_116: 4481561544512533644
+      SpinSweep_117: -3074051298292877921
+      SpinSweep_118: -2795146056446351854
+      SpinSweep_119: 151814931248957607
+      SpinSweep_12: -2260185909353660496
+      SpinSweep_120: 8630822871455214658
+      SpinSweep_121: -1370167535485467259
+      SpinSweep_122: 1051832756086329496
+      SpinSweep_123: -1897359128100497965
+      SpinSweep_124: 1523877795575257389
+      SpinSweep_125: 1156960692908842971
+      SpinSweep_126: 8608878800561711818
+      SpinSweep_127: -1014034019983192001
+      SpinSweep_128: -5676387211638445453
+      SpinSweep_129: 2578179197604428816
+      SpinSweep_13: 6323674417755747880
+      SpinSweep_14: 1457621413361512891
+      SpinSweep_15: 4681483431422036633
+      SpinSweep_16: -6934855307177822772
+      SpinSweep_17: -4834254715791015439
+      SpinSweep_18: 6002631891207582698
+      SpinSweep_19: 5037598635446149607
+      SpinSweep_2: 5710998981384289087
+      SpinSweep_20: 4756163820255081043
+      SpinSweep_21: 7104395668576959308
+      SpinSweep_22: 8341108596332802349
+      SpinSweep_23: 1424371159064032632
+      SpinSweep_24: 5920837141360572064
+      SpinSweep_25: 4900965195036713280
+      SpinSweep_26: 447675416279564916
+      SpinSweep_27: -3117222757443804653
+      SpinSweep_28: 6961224326127617234
+      SpinSweep_29: -27450405465460144
+      SpinSweep_3: -3085838212497368850
+      SpinSweep_30: 5641888150472799744
+      SpinSweep_31: 7935715008611316212
+      SpinSweep_32: 2829763305188985956
+      SpinSweep_33: -7992230350645160388
+      SpinSweep_34: -1695733158346381846
+      SpinSweep_35: 6131237204010772271
+      SpinSweep_36: -7311848023537459691
+      SpinSweep_37: -5099542261637265496
+      SpinSweep_38: 1202038986447622264
+      SpinSweep_39: -9087157658122893143
+      SpinSweep_4: -1466762843119818012
+      SpinSweep_40: 1095953669011964948
+      SpinSweep_41: -8889340748054938945
+      SpinSweep_42: -6120891634189011426
+      SpinSweep_43: 559488571009206709
+      SpinSweep_44: 4717953156037622494
+      SpinSweep_45: -8227505113779864205
+      SpinSweep_46: 3459828929215798850
+      SpinSweep_47: 2897563704315079810
+      SpinSweep_48: -1687926798761663179
+      SpinSweep_49: 6616976604553999347
+      SpinSweep_5: -697473470652420859
+      SpinSweep_50: -2838289751222161172
+      SpinSweep_51: -41646353174900792
+      SpinSweep_52: 7970747826062543036
+      SpinSweep_53: 8733724509650147174
+      SpinSweep_54: -7092331175198924212
+      SpinSweep_55: 8721580213243413872
+      SpinSweep_56: 4666979915309964341
+      SpinSweep_57: -8932525480575743663
+      SpinSweep_58: -592987292370245842
+      SpinSweep_59: -7408987676386162352
+      SpinSweep_6: -3822915375384271665
+      SpinSweep_60: -2297465016699754632
+      SpinSweep_61: 1433821557169661602
+      SpinSweep_62: -4908228436107429578
+      SpinSweep_63: -2899985272046234575
+      SpinSweep_64: -7043098621507165506
+      SpinSweep_65: -4087581184482744690
+      SpinSweep_66: -2003719572702686829
+      SpinSweep_67: 116552523904732627
+      SpinSweep_68: 8953795990772055617
+      SpinSweep_69: 323578927581820279
+      SpinSweep_7: -6066498960315457464
+      SpinSweep_70: 4648592598074195690
+      SpinSweep_71: -5825975144659591114
+      SpinSweep_72: -8240539900997515246
+      SpinSweep_73: 3409287033154410348
+      SpinSweep_74: -126469229979972104
+      SpinSweep_75: 458384938984943488
+      SpinSweep_76: -983566568774746000
+      SpinSweep_77: -8033483566546572488
+      SpinSweep_78: -7897991288312942682
+      SpinSweep_79: -1720419764715493359
+      SpinSweep_8: -7494899899501191109
+      SpinSweep_80: -463480455181156746
+      SpinSweep_81: 4861228610349517619
+      SpinSweep_82: 4260185339659398777
+      SpinSweep_83: -5889160460581068206
+      SpinSweep_84: -7500300206829151450
+      SpinSweep_85: 18589382498692333
+      SpinSweep_86: -3646142979136492231
+      SpinSweep_87: -1838308898320466323
+      SpinSweep_88: -5499471801892753113
+      SpinSweep_89: 1811983423946054728
+      SpinSweep_9: 365483687533966210
+      SpinSweep_90: -772151752605119935
+      SpinSweep_91: 7403763726449868045
+      SpinSweep_92: 7221239094019076088
+      SpinSweep_93: 2963702872733150681
+      SpinSweep_94: -5081672272908867977
+      SpinSweep_95: -282195116572597303
+      SpinSweep_96: -8863578451915790201
+      SpinSweep_97: -1160131638340468357
+      SpinSweep_98: 247031137351340632
+      SpinSweep_99: 7010357095418939204
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

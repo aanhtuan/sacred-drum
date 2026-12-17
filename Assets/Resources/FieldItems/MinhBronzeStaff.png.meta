@@ -1,0 +1,3484 @@
+fileFormatVersion: 2
+guid: d4a8e5ce2944719e2912fece87e83f3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6253549579934626294
+    second: MinhBronzeStaff_0
+  - first:
+      213: -4543920478168476438
+    second: MinhBronzeStaff_1
+  - first:
+      213: -2085025651779230246
+    second: MinhBronzeStaff_2
+  - first:
+      213: 9187564203641021552
+    second: MinhBronzeStaff_3
+  - first:
+      213: -4918040845893285504
+    second: MinhBronzeStaff_4
+  - first:
+      213: -8500584001872441751
+    second: MinhBronzeStaff_5
+  - first:
+      213: -8719728649586538897
+    second: MinhBronzeStaff_6
+  - first:
+      213: -7867370538897706189
+    second: MinhBronzeStaff_7
+  - first:
+      213: 4566747463455291920
+    second: MinhBronzeStaff_8
+  - first:
+      213: 8024373691840428606
+    second: MinhBronzeStaff_9
+  - first:
+      213: -8637325101798545200
+    second: MinhBronzeStaff_10
+  - first:
+      213: 5337960059146701255
+    second: MinhBronzeStaff_11
+  - first:
+      213: -893369910865368224
+    second: MinhBronzeStaff_12
+  - first:
+      213: -1704119976040333165
+    second: MinhBronzeStaff_13
+  - first:
+      213: 679323289755301023
+    second: MinhBronzeStaff_14
+  - first:
+      213: -9007241774616211032
+    second: MinhBronzeStaff_15
+  - first:
+      213: 2782244060080296904
+    second: MinhBronzeStaff_16
+  - first:
+      213: 5807879271027928778
+    second: MinhBronzeStaff_17
+  - first:
+      213: -8929588603412755850
+    second: MinhBronzeStaff_18
+  - first:
+      213: 1919508272458133934
+    second: MinhBronzeStaff_19
+  - first:
+      213: -8339051169067174942
+    second: MinhBronzeStaff_20
+  - first:
+      213: -6162310459531445402
+    second: MinhBronzeStaff_21
+  - first:
+      213: 880667841794518604
+    second: MinhBronzeStaff_22
+  - first:
+      213: 5750665460238302876
+    second: MinhBronzeStaff_23
+  - first:
+      213: -51105768334825838
+    second: MinhBronzeStaff_24
+  - first:
+      213: -1229535248539992475
+    second: MinhBronzeStaff_25
+  - first:
+      213: 2801844687642922634
+    second: MinhBronzeStaff_26
+  - first:
+      213: -3975534423375325371
+    second: MinhBronzeStaff_27
+  - first:
+      213: -4272198681206140169
+    second: MinhBronzeStaff_28
+  - first:
+      213: 2915880292199627553
+    second: MinhBronzeStaff_29
+  - first:
+      213: 2775527565718518167
+    second: MinhBronzeStaff_30
+  - first:
+      213: -7791552779030023803
+    second: MinhBronzeStaff_31
+  - first:
+      213: -2152657952754951196
+    second: MinhBronzeStaff_32
+  - first:
+      213: -2225930221974786868
+    second: MinhBronzeStaff_33
+  - first:
+      213: 5924326158623388163
+    second: MinhBronzeStaff_34
+  - first:
+      213: 8154429501099957407
+    second: MinhBronzeStaff_35
+  - first:
+      213: 5235878941687742000
+    second: MinhBronzeStaff_36
+  - first:
+      213: 4231197243369552342
+    second: MinhBronzeStaff_37
+  - first:
+      213: -6406949955418676246
+    second: MinhBronzeStaff_38
+  - first:
+      213: 4323890640352761559
+    second: MinhBronzeStaff_39
+  - first:
+      213: -5800300335426111323
+    second: MinhBronzeStaff_40
+  - first:
+      213: -5214151130375432943
+    second: MinhBronzeStaff_41
+  - first:
+      213: -117243713839029812
+    second: MinhBronzeStaff_42
+  - first:
+      213: -2162527829929484284
+    second: MinhBronzeStaff_43
+  - first:
+      213: 7009083494222872602
+    second: MinhBronzeStaff_44
+  - first:
+      213: -6429694546773468933
+    second: MinhBronzeStaff_45
+  - first:
+      213: 4504697028773377840
+    second: MinhBronzeStaff_46
+  - first:
+      213: -2450501926437217833
+    second: MinhBronzeStaff_47
+  - first:
+      213: 7811727706171811414
+    second: MinhBronzeStaff_48
+  - first:
+      213: -2253374108796465053
+    second: MinhBronzeStaff_49
+  - first:
+      213: -212926403548392160
+    second: MinhBronzeStaff_50
+  - first:
+      213: -4451500305763713378
+    second: MinhBronzeStaff_51
+  - first:
+      213: 4100183806785714654
+    second: MinhBronzeStaff_52
+  - first:
+      213: 6242630428102305725
+    second: MinhBronzeStaff_53
+  - first:
+      213: 3636576874808111095
+    second: MinhBronzeStaff_54
+  - first:
+      213: 6738582019781872862
+    second: MinhBronzeStaff_55
+  - first:
+      213: -233624075789606580
+    second: MinhBronzeStaff_56
+  - first:
+      213: 422348532248146735
+    second: MinhBronzeStaff_57
+  - first:
+      213: -5249660498683375682
+    second: MinhBronzeStaff_58
+  - first:
+      213: -3569986721205407000
+    second: MinhBronzeStaff_59
+  - first:
+      213: 24310080853658457
+    second: MinhBronzeStaff_60
+  - first:
+      213: -772069984386914490
+    second: MinhBronzeStaff_61
+  - first:
+      213: 5837001318605566448
+    second: MinhBronzeStaff_62
+  - first:
+      213: -6001580210033669014
+    second: MinhBronzeStaff_63
+  - first:
+      213: 540399280060154441
+    second: MinhBronzeStaff_64
+  - first:
+      213: 2255383209116176350
+    second: MinhBronzeStaff_65
+  - first:
+      213: 4583974485404993042
+    second: MinhBronzeStaff_66
+  - first:
+      213: -7208251277152880564
+    second: MinhBronzeStaff_67
+  - first:
+      213: -1518154881272174327
+    second: MinhBronzeStaff_68
+  - first:
+      213: 5914376863039484944
+    second: MinhBronzeStaff_69
+  - first:
+      213: 5845045283813360470
+    second: MinhBronzeStaff_70
+  - first:
+      213: 2631451656211531342
+    second: MinhBronzeStaff_71
+  - first:
+      213: 3776873387937041373
+    second: MinhBronzeStaff_72
+  - first:
+      213: -7649004321933600294
+    second: MinhBronzeStaff_73
+  - first:
+      213: -433226598847895517
+    second: MinhBronzeStaff_74
+  - first:
+      213: 3818175306132892532
+    second: MinhBronzeStaff_75
+  - first:
+      213: 1039236276910552970
+    second: MinhBronzeStaff_76
+  - first:
+      213: -6548121826954837064
+    second: MinhBronzeStaff_77
+  - first:
+      213: -1700772348674504063
+    second: MinhBronzeStaff_78
+  - first:
+      213: -4097228224700533152
+    second: MinhBronzeStaff_79
+  - first:
+      213: -8728977803471512565
+    second: MinhBronzeStaff_80
+  - first:
+      213: 6915188195881400765
+    second: MinhBronzeStaff_81
+  - first:
+      213: -5322304516340095314
+    second: MinhBronzeStaff_82
+  - first:
+      213: 7465994203046882809
+    second: MinhBronzeStaff_83
+  - first:
+      213: -7539767294231670477
+    second: MinhBronzeStaff_84
+  - first:
+      213: -2643560796042792560
+    second: MinhBronzeStaff_85
+  - first:
+      213: 8839292140744226857
+    second: MinhBronzeStaff_86
+  - first:
+      213: 203693221655152704
+    second: MinhBronzeStaff_87
+  - first:
+      213: -6569976478712211129
+    second: MinhBronzeStaff_88
+  - first:
+      213: 9179681352093932073
+    second: MinhBronzeStaff_89
+  - first:
+      213: -379263001617891554
+    second: MinhBronzeStaff_90
+  - first:
+      213: -1436656881506133104
+    second: MinhBronzeStaff_91
+  - first:
+      213: 3952580805842578885
+    second: MinhBronzeStaff_92
+  - first:
+      213: 454899997034195151
+    second: MinhBronzeStaff_93
+  - first:
+      213: 6556070310001519178
+    second: MinhBronzeStaff_94
+  - first:
+      213: -3605340764252899807
+    second: MinhBronzeStaff_95
+  - first:
+      213: -9085297425058447547
+    second: MinhBronzeStaff_96
+  - first:
+      213: 3567659578656938437
+    second: MinhBronzeStaff_97
+  - first:
+      213: 8121199512751507176
+    second: MinhBronzeStaff_98
+  - first:
+      213: 4721304124992321940
+    second: MinhBronzeStaff_99
+  - first:
+      213: -8436292066887636139
+    second: MinhBronzeStaff_100
+  - first:
+      213: 275763486771054430
+    second: MinhBronzeStaff_101
+  - first:
+      213: -6463662156505632689
+    second: MinhBronzeStaff_102
+  - first:
+      213: 3872376726569915785
+    second: MinhBronzeStaff_103
+  - first:
+      213: -2706186393409145997
+    second: MinhBronzeStaff_104
+  - first:
+      213: -1189775933958160206
+    second: MinhBronzeStaff_105
+  - first:
+      213: -2017653146814592948
+    second: MinhBronzeStaff_106
+  - first:
+      213: -4780786285321607655
+    second: MinhBronzeStaff_107
+  - first:
+      213: -2306883284607057279
+    second: MinhBronzeStaff_108
+  - first:
+      213: -9158861212127250113
+    second: MinhBronzeStaff_109
+  - first:
+      213: 6122387084737098150
+    second: MinhBronzeStaff_110
+  - first:
+      213: -1348272139263878456
+    second: MinhBronzeStaff_111
+  - first:
+      213: -6001548238379218258
+    second: MinhBronzeStaff_112
+  - first:
+      213: 3301683054679213072
+    second: MinhBronzeStaff_113
+  - first:
+      213: 7815478303964614237
+    second: MinhBronzeStaff_114
+  - first:
+      213: -8750631460300464702
+    second: MinhBronzeStaff_115
+  - first:
+      213: -6281789251886229792
+    second: MinhBronzeStaff_116
+  - first:
+      213: 838542032135496156
+    second: MinhBronzeStaff_117
+  - first:
+      213: 3913385609144424797
+    second: MinhBronzeStaff_118
+  - first:
+      213: -5330371537251134983
+    second: MinhBronzeStaff_119
+  - first:
+      213: -1225518706331985199
+    second: MinhBronzeStaff_120
+  - first:
+      213: 3691469112459851272
+    second: MinhBronzeStaff_121
+  - first:
+      213: -3293689149720339604
+    second: MinhBronzeStaff_122
+  - first:
+      213: -7258693828080688568
+    second: MinhBronzeStaff_123
+  - first:
+      213: 6521814215827678024
+    second: MinhBronzeStaff_124
+  - first:
+      213: -8131050280059619597
+    second: MinhBronzeStaff_125
+  - first:
+      213: 163015163921077004
+    second: MinhBronzeStaff_126
+  - first:
+      213: 3718176756571094878
+    second: MinhBronzeStaff_127
+  - first:
+      213: -372742491410658744
+    second: MinhBronzeStaff_128
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhBronzeStaff_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1432
+        width: 91
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e04be2acde639a0800000000000000
+      internalID: -6253549579934626294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4152b5660c0f0c0800000000000000
+      internalID: -4543920478168476438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_2
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1432
+        width: 91
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad52f1677308013e0800000000000000
+      internalID: -2085025651779230246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_3
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0742e1527f8c08f70800000000000000
+      internalID: 9187564203641021552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_4
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1432
+        width: 91
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0894ba558eb9fbbb0800000000000000
+      internalID: -4918040845893285504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_5
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e460963ebd70a80800000000000000
+      internalID: -8500584001872441751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_6
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1432
+        width: 91
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6609970efc4df680800000000000000
+      internalID: -8719728649586538897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_7
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333f0a09d2c71d290800000000000000
+      internalID: -7867370538897706189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_8
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1432
+        width: 91
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a3b225f98506f30800000000000000
+      internalID: 4566747463455291920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_9
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a73279b5d4c5f60800000000000000
+      internalID: 8024373691840428606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_10
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1432
+        width: 91
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8abb9159e022880800000000000000
+      internalID: -8637325101798545200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_11
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c989ae546e341a40800000000000000
+      internalID: 5337960059146701255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_12
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1432
+        width: 91
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06be8d1accc1a93f0800000000000000
+      internalID: -893369910865368224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_13
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390087d19efb958e0800000000000000
+      internalID: -1704119976040333165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_14
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1432
+        width: 91
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94b38dcee07d6900800000000000000
+      internalID: 679323289755301023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_15
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 1523
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a111f11459dff280800000000000000
+      internalID: -9007241774616211032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_16
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1430
+        width: 92
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3d68f4b348c9620800000000000000
+      internalID: 2782244060080296904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_17
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 1522
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace69ffec6bb99050800000000000000
+      internalID: 5807879271027928778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_18
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1431
+        width: 92
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ac437e97ab31480800000000000000
+      internalID: -8929588603412755850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_19
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 1522
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea17a439a9673aa10800000000000000
+      internalID: 1919508272458133934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1231
+        width: 92
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3f1f7d42db54c80800000000000000
+      internalID: -8339051169067174942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_21
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1322
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b34ff49431b7aa0800000000000000
+      internalID: -6162310459531445402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_22
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1230
+        width: 92
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ea5437cb2c83c00800000000000000
+      internalID: 880667841794518604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_23
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1322
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ebc9b84c77ecf40800000000000000
+      internalID: 5750665460238302876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_24
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1229
+        width: 92
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296ed60139f6a4ff0800000000000000
+      internalID: -51105768334825838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_25
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1322
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56eb3ffa430dfeee0800000000000000
+      internalID: -1229535248539992475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_26
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1230
+        width: 92
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e85ca06e622e620800000000000000
+      internalID: 2801844687642922634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_27
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1322
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5475066518014d8c0800000000000000
+      internalID: -3975534423375325371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_28
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1230
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2d0dc3fe916b4c0800000000000000
+      internalID: -4272198681206140169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_29
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 1322
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bfe104da9477820800000000000000
+      internalID: 2915880292199627553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_30
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1228
+        width: 92
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799f4fa9d97a48620800000000000000
+      internalID: 2775527565718518167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_31
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1322
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58135356708ded390800000000000000
+      internalID: -7791552779030023803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_32
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1231
+        width: 93
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb1f1b4ff83022e0800000000000000
+      internalID: -2152657952754951196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_33
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 1322
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccce260b148eb11e0800000000000000
+      internalID: -2225930221974786868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_34
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1231
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3023d4ab04f673250800000000000000
+      internalID: 5924326158623388163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_35
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 1321
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c570f5d6a5a2170800000000000000
+      internalID: 8154429501099957407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_36
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1230
+        width: 91
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03efe36182499a840800000000000000
+      internalID: 5235878941687742000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_37
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 1321
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d977a9997b38ba30800000000000000
+      internalID: 4231197243369552342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_38
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1243
+        width: 90
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3a09506f0f517a0800000000000000
+      internalID: -6406949955418676246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_39
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 1322
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6dcd1e0ab810c30800000000000000
+      internalID: 4323890640352761559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_40
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1033
+        width: 92
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8f8548391318fa0800000000000000
+      internalID: -5800300335426111323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_41
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1120
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11555c43c2d93a7b0800000000000000
+      internalID: -5214151130375432943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_42
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1032
+        width: 92
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc12a74a6777f5ef0800000000000000
+      internalID: -117243713839029812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_43
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1122
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400282075682df1e0800000000000000
+      internalID: -2162527829929484284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1033
+        width: 95
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1045326d44454160800000000000000
+      internalID: 7009083494222872602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_45
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1118
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf81d4d20e225c6a0800000000000000
+      internalID: -6429694546773468933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_46
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1040
+        width: 90
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0377bcca416e38e30800000000000000
+      internalID: 4504697028773377840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_47
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1122
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d99c413b711efdd0800000000000000
+      internalID: -2450501926437217833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_48
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1030
+        width: 85
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656a270e5f4d86c60800000000000000
+      internalID: 7811727706171811414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_49
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360df1bdf286ab0e0800000000000000
+      internalID: -2253374108796465053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_50
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1030
+        width: 85
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025523960988b0df0800000000000000
+      internalID: -212926403548392160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_51
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 1116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e39659e081932c0800000000000000
+      internalID: -4451500305763713378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_52
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1031
+        width: 85
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed97545d277c6e830800000000000000
+      internalID: 4100183806785714654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_53
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 1116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7251bac4742a650800000000000000
+      internalID: 6242630428102305725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_54
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1031
+        width: 85
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff66557667b77230800000000000000
+      internalID: 3636576874808111095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_55
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 1116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcceeaf4a0448d50800000000000000
+      internalID: 6738582019781872862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_56
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1032
+        width: 85
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41e49f042002ccf0800000000000000
+      internalID: -233624075789606580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_57
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 1116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23fe0c90cb7cd500800000000000000
+      internalID: 422348532248146735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_58
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1032
+        width: 85
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfc39027957527b0800000000000000
+      internalID: -5249660498683375682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_59
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 1116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2b0bdddfbd47ec0800000000000000
+      internalID: -3569986721205407000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_60
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1030
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b4eb5c3ed565000800000000000000
+      internalID: 24310080853658457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_61
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 832
+        width: 85
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64760e6907e0945f0800000000000000
+      internalID: -772069984386914490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_62
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 827
+        width: 85
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1b8f406c1310150800000000000000
+      internalID: 5837001318605566448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_63
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 827
+        width: 88
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ccde1c89a16bca0800000000000000
+      internalID: -6001580210033669014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_64
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 919
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942ccd43842ef7700800000000000000
+      internalID: 540399280060154441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_65
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 831
+        width: 87
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf00c3441bbc4f10800000000000000
+      internalID: 2255383209116176350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_66
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 919
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216c40ee18c8d9f30800000000000000
+      internalID: 4583974485404993042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_67
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 837
+        width: 92
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48fb8587a527fb90800000000000000
+      internalID: -7208251277152880564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_68
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 925
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9092fb3dd2e6eeae0800000000000000
+      internalID: -1518154881272174327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_69
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 830
+        width: 92
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014f145db66141250800000000000000
+      internalID: 5914376863039484944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_70
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 928
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65384cd97b5cd1150800000000000000
+      internalID: 5845045283813360470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_71
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 832
+        width: 90
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e460a1cd65bc48420800000000000000
+      internalID: 2631451656211531342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_72
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 922
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb0d99e5562a6430800000000000000
+      internalID: 3776873387937041373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_73
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 834
+        width: 88
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad958b9681749d590800000000000000
+      internalID: -7649004321933600294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_74
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 923
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328ab6424bedcf9f0800000000000000
+      internalID: -433226598847895517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_75
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 832
+        width: 87
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b283c1632ecf430800000000000000
+      internalID: 3818175306132892532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_76
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 919
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87f3f243eb1c6e00800000000000000
+      internalID: 1039236276910552970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_77
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 834
+        width: 87
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3006e44e56025a0800000000000000
+      internalID: -6548121826954837064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_78
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 916
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a03795f84a568e0800000000000000
+      internalID: -1700772348674504063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_79
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 916
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066350f33a8b327c0800000000000000
+      internalID: -4097228224700533152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_80
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 918
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c9fc39fe07cd680800000000000000
+      internalID: -8728977803471512565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_81
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 633
+        width: 80
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db93c72a60fa7ff50800000000000000
+      internalID: 6915188195881400765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_82
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 634
+        width: 81
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6671dbd306326b0800000000000000
+      internalID: -5322304516340095314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_83
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 635
+        width: 80
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd2cbfcb2a8c9760800000000000000
+      internalID: 7465994203046882809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_84
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 640
+        width: 80
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3319632e79d5d5790800000000000000
+      internalID: -7539767294231670477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_85
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 633
+        width: 80
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09178b1567f205bd0800000000000000
+      internalID: -2643560796042792560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_86
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 633
+        width: 82
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92836f29e597baa70800000000000000
+      internalID: 8839292140744226857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_87
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 634
+        width: 80
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04809e7e7e9a3d200800000000000000
+      internalID: 203693221655152704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_88
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 641
+        width: 80
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749dfaba331c2d4a0800000000000000
+      internalID: -6569976478712211129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_89
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 635
+        width: 88
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a16debd87c46f70800000000000000
+      internalID: 9179681352093932073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_90
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 721
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ffd183f469cbaf0800000000000000
+      internalID: -379263001617891554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_91
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 635
+        width: 94
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bd4b19d28ff0ce0800000000000000
+      internalID: -1436656881506133104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_92
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 435
+        width: 100
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd264e1d436ad630800000000000000
+      internalID: 3952580805842578885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_93
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 434
+        width: 114
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8ac8b1321205600800000000000000
+      internalID: 454899997034195151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_94
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 435
+        width: 109
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a202e1637dbfa50800000000000000
+      internalID: 6556070310001519178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_95
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 435
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12678744da147fdc0800000000000000
+      internalID: -3605340764252899807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_96
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 435
+        width: 93
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fbe9cb02a8ae180800000000000000
+      internalID: -9085297425058447547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_97
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 435
+        width: 90
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9dd590c7fd28130800000000000000
+      internalID: 3567659578656938437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_98
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 521
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e601abcdeb44b070800000000000000
+      internalID: 8121199512751507176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_99
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 430
+        width: 92
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499f0ce4611758140800000000000000
+      internalID: 4721304124992321940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_100
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 430
+        width: 92
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b67b300154cea80800000000000000
+      internalID: -8436292066887636139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_101
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 430
+        width: 94
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57030f1e65b3d300800000000000000
+      internalID: 275763486771054430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_102
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 448
+        width: 97
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40b85db3857c46a0800000000000000
+      internalID: -6463662156505632689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_103
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 530
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98590b7bd127db530800000000000000
+      internalID: 3872376726569915785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_104
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 515
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3733adc20d1b17ad0800000000000000
+      internalID: -2706186393409145997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_105
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 516
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b08d1e77111d7fe0800000000000000
+      internalID: -1189775933958160206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_106
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 509
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48ca28272bdff3e0800000000000000
+      internalID: -2017653146814592948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_107
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 516
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916a854043c37adb0800000000000000
+      internalID: -4780786285321607655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_108
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182c5b200ed4cffd0800000000000000
+      internalID: -2306883284607057279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_109
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 436
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f393d08d04035e080800000000000000
+      internalID: -9158861212127250113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_110
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 235
+        width: 98
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1b133ad9617f450800000000000000
+      internalID: 6122387084737098150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_111
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 334
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cade9ef1a9f94de0800000000000000
+      internalID: -1348272139263878456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_112
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 236
+        width: 94
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa090dbca736bca0800000000000000
+      internalID: -6001548238379218258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_113
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 230
+        width: 97
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014c413ce3fe1dd20800000000000000
+      internalID: 3301683054679213072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_114
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 229
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e4599fb18267c60800000000000000
+      internalID: 7815478303964614237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_115
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 231
+        width: 82
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdde68bc038f8680800000000000000
+      internalID: -8750631460300464702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_116
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 229
+        width: 94
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6547f25f992d8a0800000000000000
+      internalID: -6281789251886229792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_117
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 227
+        width: 98
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1aba2198913ab00800000000000000
+      internalID: 838542032135496156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_118
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 227
+        width: 91
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59dd2e3a732f4630800000000000000
+      internalID: 3913385609144424797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_119
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 231
+        width: 145
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f11b411457b606b0800000000000000
+      internalID: -5330371537251134983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_120
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 231
+        width: 137
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da5c7bca351efee0800000000000000
+      internalID: -1225518706331985199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_121
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 318
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806fe7b799bba3330800000000000000
+      internalID: 3691469112459851272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_122
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 316
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b5c564b277a42d0800000000000000
+      internalID: -3293689149720339604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_123
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 307
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8422eebeb60f34b90800000000000000
+      internalID: -7258693828080688568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_124
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 234
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8436089a973228a50800000000000000
+      internalID: 6521814215827678024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_125
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 32
+        width: 88
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6b436b9d4b82f80800000000000000
+      internalID: -8131050280059619597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_126
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 84
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03948a8d65234200800000000000000
+      internalID: 163015163921077004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_127
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 32
+        width: 82
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fb8837f0e999330800000000000000
+      internalID: 3718176756571094878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhBronzeStaff_128
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 54
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a06cecda0c3daf0800000000000000
+      internalID: -372742491410658744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhBronzeStaff_0: -6253549579934626294
+      MinhBronzeStaff_1: -4543920478168476438
+      MinhBronzeStaff_10: -8637325101798545200
+      MinhBronzeStaff_100: -8436292066887636139
+      MinhBronzeStaff_101: 275763486771054430
+      MinhBronzeStaff_102: -6463662156505632689
+      MinhBronzeStaff_103: 3872376726569915785
+      MinhBronzeStaff_104: -2706186393409145997
+      MinhBronzeStaff_105: -1189775933958160206
+      MinhBronzeStaff_106: -2017653146814592948
+      MinhBronzeStaff_107: -4780786285321607655
+      MinhBronzeStaff_108: -2306883284607057279
+      MinhBronzeStaff_109: -9158861212127250113
+      MinhBronzeStaff_11: 5337960059146701255
+      MinhBronzeStaff_110: 6122387084737098150
+      MinhBronzeStaff_111: -1348272139263878456
+      MinhBronzeStaff_112: -6001548238379218258
+      MinhBronzeStaff_113: 3301683054679213072
+      MinhBronzeStaff_114: 7815478303964614237
+      MinhBronzeStaff_115: -8750631460300464702
+      MinhBronzeStaff_116: -6281789251886229792
+      MinhBronzeStaff_117: 838542032135496156
+      MinhBronzeStaff_118: 3913385609144424797
+      MinhBronzeStaff_119: -5330371537251134983
+      MinhBronzeStaff_12: -893369910865368224
+      MinhBronzeStaff_120: -1225518706331985199
+      MinhBronzeStaff_121: 3691469112459851272
+      MinhBronzeStaff_122: -3293689149720339604
+      MinhBronzeStaff_123: -7258693828080688568
+      MinhBronzeStaff_124: 6521814215827678024
+      MinhBronzeStaff_125: -8131050280059619597
+      MinhBronzeStaff_126: 163015163921077004
+      MinhBronzeStaff_127: 3718176756571094878
+      MinhBronzeStaff_128: -372742491410658744
+      MinhBronzeStaff_13: -1704119976040333165
+      MinhBronzeStaff_14: 679323289755301023
+      MinhBronzeStaff_15: -9007241774616211032
+      MinhBronzeStaff_16: 2782244060080296904
+      MinhBronzeStaff_17: 5807879271027928778
+      MinhBronzeStaff_18: -8929588603412755850
+      MinhBronzeStaff_19: 1919508272458133934
+      MinhBronzeStaff_2: -2085025651779230246
+      MinhBronzeStaff_20: -8339051169067174942
+      MinhBronzeStaff_21: -6162310459531445402
+      MinhBronzeStaff_22: 880667841794518604
+      MinhBronzeStaff_23: 5750665460238302876
+      MinhBronzeStaff_24: -51105768334825838
+      MinhBronzeStaff_25: -1229535248539992475
+      MinhBronzeStaff_26: 2801844687642922634
+      MinhBronzeStaff_27: -3975534423375325371
+      MinhBronzeStaff_28: -4272198681206140169
+      MinhBronzeStaff_29: 2915880292199627553
+      MinhBronzeStaff_3: 9187564203641021552
+      MinhBronzeStaff_30: 2775527565718518167
+      MinhBronzeStaff_31: -7791552779030023803
+      MinhBronzeStaff_32: -2152657952754951196
+      MinhBronzeStaff_33: -2225930221974786868
+      MinhBronzeStaff_34: 5924326158623388163
+      MinhBronzeStaff_35: 8154429501099957407
+      MinhBronzeStaff_36: 5235878941687742000
+      MinhBronzeStaff_37: 4231197243369552342
+      MinhBronzeStaff_38: -6406949955418676246
+      MinhBronzeStaff_39: 4323890640352761559
+      MinhBronzeStaff_4: -4918040845893285504
+      MinhBronzeStaff_40: -5800300335426111323
+      MinhBronzeStaff_41: -5214151130375432943
+      MinhBronzeStaff_42: -117243713839029812
+      MinhBronzeStaff_43: -2162527829929484284
+      MinhBronzeStaff_44: 7009083494222872602
+      MinhBronzeStaff_45: -6429694546773468933
+      MinhBronzeStaff_46: 4504697028773377840
+      MinhBronzeStaff_47: -2450501926437217833
+      MinhBronzeStaff_48: 7811727706171811414
+      MinhBronzeStaff_49: -2253374108796465053
+      MinhBronzeStaff_5: -8500584001872441751
+      MinhBronzeStaff_50: -212926403548392160
+      MinhBronzeStaff_51: -4451500305763713378
+      MinhBronzeStaff_52: 4100183806785714654
+      MinhBronzeStaff_53: 6242630428102305725
+      MinhBronzeStaff_54: 3636576874808111095
+      MinhBronzeStaff_55: 6738582019781872862
+      MinhBronzeStaff_56: -233624075789606580
+      MinhBronzeStaff_57: 422348532248146735
+      MinhBronzeStaff_58: -5249660498683375682
+      MinhBronzeStaff_59: -3569986721205407000
+      MinhBronzeStaff_6: -8719728649586538897
+      MinhBronzeStaff_60: 24310080853658457
+      MinhBronzeStaff_61: -772069984386914490
+      MinhBronzeStaff_62: 5837001318605566448
+      MinhBronzeStaff_63: -6001580210033669014
+      MinhBronzeStaff_64: 540399280060154441
+      MinhBronzeStaff_65: 2255383209116176350
+      MinhBronzeStaff_66: 4583974485404993042
+      MinhBronzeStaff_67: -7208251277152880564
+      MinhBronzeStaff_68: -1518154881272174327
+      MinhBronzeStaff_69: 5914376863039484944
+      MinhBronzeStaff_7: -7867370538897706189
+      MinhBronzeStaff_70: 5845045283813360470
+      MinhBronzeStaff_71: 2631451656211531342
+      MinhBronzeStaff_72: 3776873387937041373
+      MinhBronzeStaff_73: -7649004321933600294
+      MinhBronzeStaff_74: -433226598847895517
+      MinhBronzeStaff_75: 3818175306132892532
+      MinhBronzeStaff_76: 1039236276910552970
+      MinhBronzeStaff_77: -6548121826954837064
+      MinhBronzeStaff_78: -1700772348674504063
+      MinhBronzeStaff_79: -4097228224700533152
+      MinhBronzeStaff_8: 4566747463455291920
+      MinhBronzeStaff_80: -8728977803471512565
+      MinhBronzeStaff_81: 6915188195881400765
+      MinhBronzeStaff_82: -5322304516340095314
+      MinhBronzeStaff_83: 7465994203046882809
+      MinhBronzeStaff_84: -7539767294231670477
+      MinhBronzeStaff_85: -2643560796042792560
+      MinhBronzeStaff_86: 8839292140744226857
+      MinhBronzeStaff_87: 203693221655152704
+      MinhBronzeStaff_88: -6569976478712211129
+      MinhBronzeStaff_89: 9179681352093932073
+      MinhBronzeStaff_9: 8024373691840428606
+      MinhBronzeStaff_90: -379263001617891554
+      MinhBronzeStaff_91: -1436656881506133104
+      MinhBronzeStaff_92: 3952580805842578885
+      MinhBronzeStaff_93: 454899997034195151
+      MinhBronzeStaff_94: 6556070310001519178
+      MinhBronzeStaff_95: -3605340764252899807
+      MinhBronzeStaff_96: -9085297425058447547
+      MinhBronzeStaff_97: 3567659578656938437
+      MinhBronzeStaff_98: 8121199512751507176
+      MinhBronzeStaff_99: 4721304124992321940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

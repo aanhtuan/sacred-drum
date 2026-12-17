@@ -1,0 +1,2054 @@
+fileFormatVersion: 2
+guid: 7671597c39d8a4a47a01ae64da8ab748
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5777039978020139684
+    second: MinhUnarmed_0
+  - first:
+      213: -8664833325923458869
+    second: MinhUnarmed_1
+  - first:
+      213: 8464638827375529738
+    second: MinhUnarmed_2
+  - first:
+      213: -6684856364883184865
+    second: MinhUnarmed_3
+  - first:
+      213: -8284341431403839355
+    second: MinhUnarmed_4
+  - first:
+      213: -996193420438478753
+    second: MinhUnarmed_5
+  - first:
+      213: 61087378543799656
+    second: MinhUnarmed_6
+  - first:
+      213: 3623783520380525241
+    second: MinhUnarmed_7
+  - first:
+      213: 3678107205369273712
+    second: MinhUnarmed_8
+  - first:
+      213: -5380048211403354376
+    second: MinhUnarmed_9
+  - first:
+      213: -478677627522564849
+    second: MinhUnarmed_10
+  - first:
+      213: -3172685109719145370
+    second: MinhUnarmed_11
+  - first:
+      213: 3145792250251034936
+    second: MinhUnarmed_12
+  - first:
+      213: 1587824226138097204
+    second: MinhUnarmed_13
+  - first:
+      213: -1998380243515175590
+    second: MinhUnarmed_14
+  - first:
+      213: 526669761185621968
+    second: MinhUnarmed_15
+  - first:
+      213: 4013854609933685122
+    second: MinhUnarmed_16
+  - first:
+      213: 6931451073295536185
+    second: MinhUnarmed_17
+  - first:
+      213: 8178883486665411290
+    second: MinhUnarmed_18
+  - first:
+      213: 4546891197877376575
+    second: MinhUnarmed_19
+  - first:
+      213: 2184207866695414372
+    second: MinhUnarmed_20
+  - first:
+      213: 6288706142816230112
+    second: MinhUnarmed_21
+  - first:
+      213: 7925655829122530517
+    second: MinhUnarmed_22
+  - first:
+      213: 6521081995888127370
+    second: MinhUnarmed_23
+  - first:
+      213: 2848189311899974902
+    second: MinhUnarmed_24
+  - first:
+      213: 4763078469893829739
+    second: MinhUnarmed_25
+  - first:
+      213: 7025212417357103032
+    second: MinhUnarmed_26
+  - first:
+      213: 1520449826254342807
+    second: MinhUnarmed_27
+  - first:
+      213: 5427959611244964258
+    second: MinhUnarmed_28
+  - first:
+      213: -149362450890639794
+    second: MinhUnarmed_29
+  - first:
+      213: -8511592471780968862
+    second: MinhUnarmed_30
+  - first:
+      213: 3670195644730403393
+    second: MinhUnarmed_31
+  - first:
+      213: 7060822609546384567
+    second: MinhUnarmed_32
+  - first:
+      213: 1504210881569678582
+    second: MinhUnarmed_33
+  - first:
+      213: 2312167107656419407
+    second: MinhUnarmed_34
+  - first:
+      213: -5670132975985207033
+    second: MinhUnarmed_35
+  - first:
+      213: -2049277594146497088
+    second: MinhUnarmed_36
+  - first:
+      213: -945352656669067818
+    second: MinhUnarmed_37
+  - first:
+      213: -6047511706345040355
+    second: MinhUnarmed_38
+  - first:
+      213: 7421256786126449535
+    second: MinhUnarmed_39
+  - first:
+      213: -9189799558857015402
+    second: MinhUnarmed_40
+  - first:
+      213: -2382708110243416554
+    second: MinhUnarmed_41
+  - first:
+      213: -7371531064839917856
+    second: MinhUnarmed_42
+  - first:
+      213: 751012054788903066
+    second: MinhUnarmed_43
+  - first:
+      213: -7702549147739448787
+    second: MinhUnarmed_44
+  - first:
+      213: -1008398704901545627
+    second: MinhUnarmed_45
+  - first:
+      213: -4290490065678690759
+    second: MinhUnarmed_46
+  - first:
+      213: 464915949304834116
+    second: MinhUnarmed_47
+  - first:
+      213: -4323392654453526012
+    second: MinhUnarmed_48
+  - first:
+      213: 1501618969626173693
+    second: MinhUnarmed_49
+  - first:
+      213: -3254590283038420203
+    second: MinhUnarmed_50
+  - first:
+      213: 6953859931838032742
+    second: MinhUnarmed_51
+  - first:
+      213: 3170912158426294542
+    second: MinhUnarmed_52
+  - first:
+      213: -2420777635141536444
+    second: MinhUnarmed_53
+  - first:
+      213: 7370622264089124175
+    second: MinhUnarmed_54
+  - first:
+      213: -4480182104376356630
+    second: MinhUnarmed_55
+  - first:
+      213: -3701648325551863088
+    second: MinhUnarmed_56
+  - first:
+      213: -3322849240010944063
+    second: MinhUnarmed_57
+  - first:
+      213: -6272940489623192959
+    second: MinhUnarmed_58
+  - first:
+      213: 2050183118491120398
+    second: MinhUnarmed_59
+  - first:
+      213: 603676081943490994
+    second: MinhUnarmed_60
+  - first:
+      213: 2652317313081845698
+    second: MinhUnarmed_61
+  - first:
+      213: -1254570878654939175
+    second: MinhUnarmed_62
+  - first:
+      213: -878701760316453664
+    second: MinhUnarmed_63
+  - first:
+      213: 7075627699009235174
+    second: MinhUnarmed_64
+  - first:
+      213: -5080113277735937245
+    second: MinhUnarmed_65
+  - first:
+      213: 2862490049957895538
+    second: MinhUnarmed_66
+  - first:
+      213: 4577689746339740519
+    second: MinhUnarmed_67
+  - first:
+      213: -5636823920322708411
+    second: MinhUnarmed_68
+  - first:
+      213: 3595817573244780194
+    second: MinhUnarmed_69
+  - first:
+      213: -6513583004909481474
+    second: MinhUnarmed_70
+  - first:
+      213: 1837901240263383805
+    second: MinhUnarmed_71
+  - first:
+      213: 3682130500369387345
+    second: MinhUnarmed_72
+  - first:
+      213: -234021168705697844
+    second: MinhUnarmed_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhUnarmed_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3608
+        width: 199
+        height: 424
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d01e08fb4d3dfa0800000000000000
+      internalID: -5777039978020139684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_1
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 3608
+        width: 201
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0ad529ff350c780800000000000000
+      internalID: -8664833325923458869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_2
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 3608
+        width: 200
+        height: 424
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f82b97a20787570800000000000000
+      internalID: 8464638827375529738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_3
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 3608
+        width: 202
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13f0a4dd8e9a33a0800000000000000
+      internalID: -6684856364883184865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_4
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 3603
+        width: 204
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5808f174c5b180d80800000000000000
+      internalID: -8284341431403839355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_5
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 3603
+        width: 206
+        height: 416
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50ee27bc5fcc22f0800000000000000
+      internalID: -996193420438478753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_6
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 3604
+        width: 202
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dec5aa5a609d000800000000000000
+      internalID: 61087378543799656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_7
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 3603
+        width: 204
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba123389e34a4230800000000000000
+      internalID: 3623783520380525241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3276
+        width: 150
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d17dd04034b0330800000000000000
+      internalID: 3678107205369273712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_9
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 3276
+        width: 151
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fec3dc08aa3655b0800000000000000
+      internalID: -5380048211403354376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_10
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 3276
+        width: 149
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d3791eb356b59f0800000000000000
+      internalID: -478677627522564849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_11
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 3275
+        width: 149
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664e40bc3bb58f3d0800000000000000
+      internalID: -3172685109719145370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_12
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 3274
+        width: 151
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831c36d626918ab20800000000000000
+      internalID: 3145792250251034936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_13
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 3278
+        width: 151
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43688b498b5190610800000000000000
+      internalID: 1587824226138097204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_14
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 3276
+        width: 149
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d8e13a1c35444e0800000000000000
+      internalID: -1998380243515175590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_15
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 3272
+        width: 149
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7a86d7b5b1f4700800000000000000
+      internalID: 526669761185621968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2829
+        width: 159
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281592d508314b730800000000000000
+      internalID: 4013854609933685122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_17
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 2829
+        width: 162
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930d7c9d606713060800000000000000
+      internalID: 6931451073295536185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_18
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 2829
+        width: 161
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada0002923b318170800000000000000
+      internalID: 8178883486665411290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_19
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 2859
+        width: 164
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36d4d9347dc91f30800000000000000
+      internalID: 4546891197877376575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_20
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2837
+        width: 168
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4627ef97b7ddf4e10800000000000000
+      internalID: 2184207866695414372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_21
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 2835
+        width: 162
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ead06bfae8f54750800000000000000
+      internalID: 6288706142816230112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_22
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 2836
+        width: 162
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc3ad21cf59dfd60800000000000000
+      internalID: 7925655829122530517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_23
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 2870
+        width: 164
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d6b1c66898f7a50800000000000000
+      internalID: 6521081995888127370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2379
+        width: 133
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcbcdcb61dc68720800000000000000
+      internalID: 2848189311899974902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_25
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 2381
+        width: 135
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64355be1aad91240800000000000000
+      internalID: 4763078469893829739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_26
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 2381
+        width: 135
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfbb30f8719e7160800000000000000
+      internalID: 7025212417357103032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_27
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 2382
+        width: 134
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ac1b0bf09b91510800000000000000
+      internalID: 1520449826254342807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_28
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2387
+        width: 130
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a96c63028cf35b40800000000000000
+      internalID: 5427959611244964258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_29
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 2387
+        width: 136
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46b1eb64ab5dedf0800000000000000
+      internalID: -149362450890639794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_30
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 2387
+        width: 136
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2663b964ebfb0e980800000000000000
+      internalID: -8511592471780968862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_31
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 2386
+        width: 136
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a675c4e772fe230800000000000000
+      internalID: 3670195644730403393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1926
+        width: 148
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b41f08e0c41df160800000000000000
+      internalID: 7060822609546384567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_33
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1933
+        width: 138
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4ec3fb3d700e410800000000000000
+      internalID: 1504210881569678582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_34
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1950
+        width: 142
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f480439ebb7761020800000000000000
+      internalID: 2312167107656419407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_35
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 1983
+        width: 18
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7095c299914af41b0800000000000000
+      internalID: -5670132975985207033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_36
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1932
+        width: 157
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd1bbab2e08f83e0800000000000000
+      internalID: -2049277594146497088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_37
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1939
+        width: 154
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5b4c774ce61e2f0800000000000000
+      internalID: -945352656669067818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_38
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 1941
+        width: 137
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d169948e42ce21ca0800000000000000
+      internalID: -6047511706345040355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_39
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 1939
+        width: 138
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b260c3ab99df660800000000000000
+      internalID: 7421256786126449535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_40
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 1941
+        width: 136
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f3949adf5477080800000000000000
+      internalID: -9189799558857015402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_41
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 1959
+        width: 15
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616bf7d099beeeed0800000000000000
+      internalID: -2382708110243416554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_42
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1372
+        width: 214
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eea5757d8f03b990800000000000000
+      internalID: -7371531064839917856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_43
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1372
+        width: 221
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a909abb1c712c6a00800000000000000
+      internalID: 751012054788903066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_44
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1376
+        width: 211
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a90082c5c0b1590800000000000000
+      internalID: -7702549147739448787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_45
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1393
+        width: 219
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561216a78b27102f0800000000000000
+      internalID: -1008398704901545627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_46
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1365
+        width: 226
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93611ea640e1574c0800000000000000
+      internalID: -4290490065678690759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_47
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1367
+        width: 224
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4486ab8b796b37600800000000000000
+      internalID: 464915949304834116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_48
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 1371
+        width: 213
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402b3ce79493004c0800000000000000
+      internalID: -4323392654453526012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_49
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 1395
+        width: 212
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df06e883f72d6d410800000000000000
+      internalID: 1501618969626173693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 924
+        width: 208
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5139e02916f55d2d0800000000000000
+      internalID: -3254590283038420203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_51
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 926
+        width: 216
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b270fc3c2118060800000000000000
+      internalID: 6953859931838032742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_52
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 925
+        width: 224
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0967f0dec7510c20800000000000000
+      internalID: 3170912158426294542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_53
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 923
+        width: 234
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445bd21119ba76ed0800000000000000
+      internalID: -2420777635141536444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_54
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 928
+        width: 237
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d1e90e5e5b94660800000000000000
+      internalID: 7370622264089124175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_55
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 928
+        width: 228
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0d593fc1233d1c0800000000000000
+      internalID: -4480182104376356630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_56
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 928
+        width: 218
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dacf08c57a11acc0800000000000000
+      internalID: -3701648325551863088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_57
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 928
+        width: 206
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c198fea83ed2e1d0800000000000000
+      internalID: -3322849240010944063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 459
+        width: 204
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a38d23cd902f8a0800000000000000
+      internalID: -6272940489623192959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_59
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 461
+        width: 233
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e037a261fa6b37c10800000000000000
+      internalID: 2050183118491120398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_60
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 461
+        width: 218
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b134a7b230b06800800000000000000
+      internalID: 603676081943490994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_61
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 520
+        width: 222
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7acdd2b8ceec420800000000000000
+      internalID: 2652317313081845698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_62
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 548
+        width: 224
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dff830de6ed69ee0800000000000000
+      internalID: -1254570878654939175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_63
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 483
+        width: 222
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecc3d097693ec3f0800000000000000
+      internalID: -878701760316453664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_64
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 464
+        width: 227
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e82c5a67eda13260800000000000000
+      internalID: 7075627699009235174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_65
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 464
+        width: 207
+        height: 401
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bddc5b3efcf79b0800000000000000
+      internalID: -5080113277735937245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 249
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d94d8c88b99b720800000000000000
+      internalID: 2862490049957895538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_67
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 11
+        width: 258
+        height: 401
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b37861298378f30800000000000000
+      internalID: 4577689746339740519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_68
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 14
+        width: 258
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c7db7728af5c1b0800000000000000
+      internalID: -5636823920322708411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_69
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 12
+        width: 246
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aebc5a0809e6e130800000000000000
+      internalID: 3595817573244780194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_70
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 17
+        width: 368
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1595974ca1b95a0800000000000000
+      internalID: -6513583004909481474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_71
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 19
+        width: 351
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa162eb079818910800000000000000
+      internalID: 1837901240263383805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_72
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 21
+        width: 258
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f062b6e2e891330800000000000000
+      internalID: 3682130500369387345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhUnarmed_73
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 19
+        width: 251
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc70069acf690ccf0800000000000000
+      internalID: -234021168705697844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhUnarmed_0: -5777039978020139684
+      MinhUnarmed_1: -8664833325923458869
+      MinhUnarmed_10: -478677627522564849
+      MinhUnarmed_11: -3172685109719145370
+      MinhUnarmed_12: 3145792250251034936
+      MinhUnarmed_13: 1587824226138097204
+      MinhUnarmed_14: -1998380243515175590
+      MinhUnarmed_15: 526669761185621968
+      MinhUnarmed_16: 4013854609933685122
+      MinhUnarmed_17: 6931451073295536185
+      MinhUnarmed_18: 8178883486665411290
+      MinhUnarmed_19: 4546891197877376575
+      MinhUnarmed_2: 8464638827375529738
+      MinhUnarmed_20: 2184207866695414372
+      MinhUnarmed_21: 6288706142816230112
+      MinhUnarmed_22: 7925655829122530517
+      MinhUnarmed_23: 6521081995888127370
+      MinhUnarmed_24: 2848189311899974902
+      MinhUnarmed_25: 4763078469893829739
+      MinhUnarmed_26: 7025212417357103032
+      MinhUnarmed_27: 1520449826254342807
+      MinhUnarmed_28: 5427959611244964258
+      MinhUnarmed_29: -149362450890639794
+      MinhUnarmed_3: -6684856364883184865
+      MinhUnarmed_30: -8511592471780968862
+      MinhUnarmed_31: 3670195644730403393
+      MinhUnarmed_32: 7060822609546384567
+      MinhUnarmed_33: 1504210881569678582
+      MinhUnarmed_34: 2312167107656419407
+      MinhUnarmed_35: -5670132975985207033
+      MinhUnarmed_36: -2049277594146497088
+      MinhUnarmed_37: -945352656669067818
+      MinhUnarmed_38: -6047511706345040355
+      MinhUnarmed_39: 7421256786126449535
+      MinhUnarmed_4: -8284341431403839355
+      MinhUnarmed_40: -9189799558857015402
+      MinhUnarmed_41: -2382708110243416554
+      MinhUnarmed_42: -7371531064839917856
+      MinhUnarmed_43: 751012054788903066
+      MinhUnarmed_44: -7702549147739448787
+      MinhUnarmed_45: -1008398704901545627
+      MinhUnarmed_46: -4290490065678690759
+      MinhUnarmed_47: 464915949304834116
+      MinhUnarmed_48: -4323392654453526012
+      MinhUnarmed_49: 1501618969626173693
+      MinhUnarmed_5: -996193420438478753
+      MinhUnarmed_50: -3254590283038420203
+      MinhUnarmed_51: 6953859931838032742
+      MinhUnarmed_52: 3170912158426294542
+      MinhUnarmed_53: -2420777635141536444
+      MinhUnarmed_54: 7370622264089124175
+      MinhUnarmed_55: -4480182104376356630
+      MinhUnarmed_56: -3701648325551863088
+      MinhUnarmed_57: -3322849240010944063
+      MinhUnarmed_58: -6272940489623192959
+      MinhUnarmed_59: 2050183118491120398
+      MinhUnarmed_6: 61087378543799656
+      MinhUnarmed_60: 603676081943490994
+      MinhUnarmed_61: 2652317313081845698
+      MinhUnarmed_62: -1254570878654939175
+      MinhUnarmed_63: -878701760316453664
+      MinhUnarmed_64: 7075627699009235174
+      MinhUnarmed_65: -5080113277735937245
+      MinhUnarmed_66: 2862490049957895538
+      MinhUnarmed_67: 4577689746339740519
+      MinhUnarmed_68: -5636823920322708411
+      MinhUnarmed_69: 3595817573244780194
+      MinhUnarmed_7: 3623783520380525241
+      MinhUnarmed_70: -6513583004909481474
+      MinhUnarmed_71: 1837901240263383805
+      MinhUnarmed_72: 3682130500369387345
+      MinhUnarmed_73: -234021168705697844
+      MinhUnarmed_8: 3678107205369273712
+      MinhUnarmed_9: -5380048211403354376
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,991 @@
+fileFormatVersion: 2
+guid: f729cdceb0a41385780193f07cc9e15d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1432401297749993009
+    second: Whirlpool_0
+  - first:
+      213: -3955021342301904399
+    second: Whirlpool_1
+  - first:
+      213: -5999119167313972361
+    second: Whirlpool_2
+  - first:
+      213: 2090762083533106007
+    second: Whirlpool_3
+  - first:
+      213: -4601087255684834855
+    second: Whirlpool_4
+  - first:
+      213: -4678396762766268682
+    second: Whirlpool_5
+  - first:
+      213: -4885007830631633588
+    second: Whirlpool_6
+  - first:
+      213: 2626976738224709238
+    second: Whirlpool_7
+  - first:
+      213: 4248878059772509723
+    second: Whirlpool_8
+  - first:
+      213: -3605106538438176775
+    second: Whirlpool_9
+  - first:
+      213: 5497448410752801812
+    second: Whirlpool_10
+  - first:
+      213: 559216292556999956
+    second: Whirlpool_11
+  - first:
+      213: -3477396709960376326
+    second: Whirlpool_12
+  - first:
+      213: -3449427031510435130
+    second: Whirlpool_13
+  - first:
+      213: -3090776293806293526
+    second: Whirlpool_14
+  - first:
+      213: -5247587444338580233
+    second: Whirlpool_15
+  - first:
+      213: -6435253585861913868
+    second: Whirlpool_16
+  - first:
+      213: -6801501585357172264
+    second: Whirlpool_17
+  - first:
+      213: -1694140387488243481
+    second: Whirlpool_18
+  - first:
+      213: -8648836207820465854
+    second: Whirlpool_19
+  - first:
+      213: -9093844578160512720
+    second: Whirlpool_20
+  - first:
+      213: -6672398027125424127
+    second: Whirlpool_21
+  - first:
+      213: 7352396933896017938
+    second: Whirlpool_22
+  - first:
+      213: 8666536300837082203
+    second: Whirlpool_23
+  - first:
+      213: -977310806176164964
+    second: Whirlpool_24
+  - first:
+      213: 8911198561558796359
+    second: Whirlpool_25
+  - first:
+      213: 2729714561074337399
+    second: Whirlpool_26
+  - first:
+      213: 6764728186520609294
+    second: Whirlpool_27
+  - first:
+      213: -4147327644727805861
+    second: Whirlpool_28
+  - first:
+      213: -5768395895935985860
+    second: Whirlpool_29
+  - first:
+      213: 5567962046263829808
+    second: Whirlpool_30
+  - first:
+      213: -6983691716164877965
+    second: Whirlpool_31
+  - first:
+      213: 8817331965066977636
+    second: Whirlpool_32
+  - first:
+      213: -4845821074804671533
+    second: Whirlpool_33
+  - first:
+      213: -7981229358071067668
+    second: Whirlpool_34
+  - first:
+      213: -7867874624314205024
+    second: Whirlpool_35
+  - first:
+      213: -1918195424611972236
+    second: Whirlpool_36
+  - first:
+      213: -334445482026871419
+    second: Whirlpool_37
+  - first:
+      213: 4574354502320173208
+    second: Whirlpool_38
+  - first:
+      213: -2880339902612754220
+    second: Whirlpool_39
+  - first:
+      213: -233371520223983530
+    second: Whirlpool_40
+  - first:
+      213: 8720688672249610158
+    second: Whirlpool_41
+  - first:
+      213: 1757296457829585260
+    second: Whirlpool_42
+  - first:
+      213: 2466760781455464938
+    second: Whirlpool_43
+  - first:
+      213: 5067860430948339373
+    second: Whirlpool_44
+  - first:
+      213: -8754117267115276807
+    second: Whirlpool_45
+  - first:
+      213: -413584396770006497
+    second: Whirlpool_46
+  - first:
+      213: -7527176843853085127
+    second: Whirlpool_47
+  - first:
+      213: -4069703529022656909
+    second: Whirlpool_48
+  - first:
+      213: -8241519997743291591
+    second: Whirlpool_49
+  - first:
+      213: 1828509430880348520
+    second: Whirlpool_50
+  - first:
+      213: 4827276917340085844
+    second: Whirlpool_51
+  - first:
+      213: -2455178956238057359
+    second: Whirlpool_52
+  - first:
+      213: 7065434300015727619
+    second: Whirlpool_53
+  - first:
+      213: 8602289583905343963
+    second: Whirlpool_54
+  - first:
+      213: -8942651268884450708
+    second: Whirlpool_55
+  - first:
+      213: -3907461437826937360
+    second: Whirlpool_56
+  - first:
+      213: -743389182229062200
+    second: Whirlpool_57
+  - first:
+      213: -5483295592053951117
+    second: Whirlpool_58
+  - first:
+      213: -8092326143916275775
+    second: Whirlpool_59
+  - first:
+      213: -9165433073956937209
+    second: Whirlpool_60
+  - first:
+      213: -4468172330429866426
+    second: Whirlpool_61
+  - first:
+      213: -801845850247984123
+    second: Whirlpool_62
+  - first:
+      213: -721685836253412288
+    second: Whirlpool_63
+  - first:
+      213: 2525769648072917155
+    second: Whirlpool_64
+  - first:
+      213: -313280588406644695
+    second: Whirlpool_65
+  - first:
+      213: 2102007128920278485
+    second: Whirlpool_66
+  - first:
+      213: -8304170533030415622
+    second: Whirlpool_67
+  - first:
+      213: 1009836957536441107
+    second: Whirlpool_68
+  - first:
+      213: 162366318665773823
+    second: Whirlpool_69
+  - first:
+      213: 4996455777678684720
+    second: Whirlpool_70
+  - first:
+      213: -1444515556131543944
+    second: Whirlpool_71
+  - first:
+      213: 8380480529254747954
+    second: Whirlpool_72
+  - first:
+      213: -1011215167866690052
+    second: Whirlpool_73
+  - first:
+      213: 1364560000396421090
+    second: Whirlpool_74
+  - first:
+      213: -3204550328988231488
+    second: Whirlpool_75
+  - first:
+      213: 3878664647204575040
+    second: Whirlpool_76
+  - first:
+      213: 105385519082723478
+    second: Whirlpool_77
+  - first:
+      213: -2544430826300838859
+    second: Whirlpool_78
+  - first:
+      213: -2627651146197880572
+    second: Whirlpool_79
+  - first:
+      213: 5657385890831481979
+    second: Whirlpool_80
+  - first:
+      213: 4225703162301311162
+    second: Whirlpool_81
+  - first:
+      213: 4635751320323657374
+    second: Whirlpool_82
+  - first:
+      213: -4339155212168644521
+    second: Whirlpool_83
+  - first:
+      213: -5592666431035422200
+    second: Whirlpool_84
+  - first:
+      213: -1796975125694771800
+    second: Whirlpool_85
+  - first:
+      213: 143029597025044974
+    second: Whirlpool_86
+  - first:
+      213: 5065830515570750054
+    second: Whirlpool_87
+  - first:
+      213: 5517538330746570628
+    second: Whirlpool_88
+  - first:
+      213: -5721841243837258299
+    second: Whirlpool_89
+  - first:
+      213: -1933552696393456979
+    second: Whirlpool_90
+  - first:
+      213: -6816677749982141548
+    second: Whirlpool_91
+  - first:
+      213: -4196579334516753737
+    second: Whirlpool_92
+  - first:
+      213: 2226852475246364042
+    second: Whirlpool_93
+  - first:
+      213: 8199373796889493553
+    second: Whirlpool_94
+  - first:
+      213: -4978759084732330329
+    second: Whirlpool_95
+  - first:
+      213: -414694617808332949
+    second: Whirlpool_96
+  - first:
+      213: -3780264825805183628
+    second: Whirlpool_97
+  - first:
+      213: -6408644539764886863
+    second: Whirlpool_98
+  - first:
+      213: 552464572520884494
+    second: Whirlpool_99
+  - first:
+      213: -5218356082811388444
+    second: Whirlpool_100
+  - first:
+      213: -2004065203712446402
+    second: Whirlpool_101
+  - first:
+      213: -3302632514682823309
+    second: Whirlpool_102
+  - first:
+      213: 8707073563599023027
+    second: Whirlpool_103
+  - first:
+      213: 4417630774718892580
+    second: Whirlpool_104
+  - first:
+      213: -5986040236617584925
+    second: Whirlpool_105
+  - first:
+      213: 4401115333468580497
+    second: Whirlpool_106
+  - first:
+      213: 8404085764742730609
+    second: Whirlpool_107
+  - first:
+      213: 5950815308382545846
+    second: Whirlpool_108
+  - first:
+      213: -6260226184635919047
+    second: Whirlpool_109
+  - first:
+      213: -5220353989737303866
+    second: Whirlpool_110
+  - first:
+      213: -554265623702796576
+    second: Whirlpool_111
+  - first:
+      213: 2042270230854190620
+    second: Whirlpool_112
+  - first:
+      213: 2133260729519427239
+    second: Whirlpool_113
+  - first:
+      213: -7957131078863776074
+    second: Whirlpool_114
+  - first:
+      213: 1323268938082483474
+    second: Whirlpool_115
+  - first:
+      213: 7877103150738253848
+    second: Whirlpool_116
+  - first:
+      213: -7229342585368494360
+    second: Whirlpool_117
+  - first:
+      213: -4317190154171220598
+    second: Whirlpool_118
+  - first:
+      213: -7480377416966846043
+    second: Whirlpool_119
+  - first:
+      213: -4449062326241583018
+    second: Whirlpool_120
+  - first:
+      213: 4459508855522645306
+    second: Whirlpool_04
+  - first:
+      213: 7937055742584759234
+    second: Whirlpool_05
+  - first:
+      213: 4712916679993184337
+    second: Whirlpool_06
+  - first:
+      213: 6252900357428773870
+    second: Whirlpool_08
+  - first:
+      213: 1498579960494257534
+    second: Whirlpool_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 142
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Whirlpool_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35d2263dab53ed30800000000000000
+      internalID: 4459508855522645306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_05
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c32d334526162e60800000000000000
+      internalID: 7937055742584759234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_06
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150d10710c4a76140800000000000000
+      internalID: 4712916679993184337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3847ceeb3c6c650800000000000000
+      internalID: 6252900357428773870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_09
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7577c4c8860cc410800000000000000
+      internalID: 1498579960494257534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_10
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cd4fde33cda4c40800000000000000
+      internalID: 5497448410752801812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff13b7cd1ecdbfc0800000000000000
+      internalID: -3477396709960376326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_13
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cab034046c2120d0800000000000000
+      internalID: -3449427031510435130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_14
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed3a7f165b5b15d0800000000000000
+      internalID: -3090776293806293526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c418c72c79c56bbb194f94ea4e8418
+      internalID: 721126698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_01
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee33dd7f0584d65af8a6ff84aea945e8
+      internalID: -1863510681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_02
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a8800941f78ef54bfc2fcea8b9b56c
+      internalID: -2020095805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_03
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 936
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d33d21fb0ffde0fb51e247bf753be6
+      internalID: 2050814233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_07
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 624
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d2205e95369a41e9b0a201f6a82d4e
+      internalID: 289204278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 312
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3ae401d19b2af4c89309f036b416f7
+      internalID: -1662452548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whirlpool_15
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6855a1cfeb56045a7b3bec347ccfbb
+      internalID: -1009189900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b8cb12fcd3290385bfee2883e013f05
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Whirlpool_0: 1432401297749993009
+      Whirlpool_00: 721126698
+      Whirlpool_01: -1863510681
+      Whirlpool_02: -2020095805
+      Whirlpool_03: 2050814233
+      Whirlpool_04: 4459508855522645306
+      Whirlpool_05: 7937055742584759234
+      Whirlpool_06: 4712916679993184337
+      Whirlpool_07: 289204278
+      Whirlpool_08: 6252900357428773870
+      Whirlpool_09: 1498579960494257534
+      Whirlpool_1: -3955021342301904399
+      Whirlpool_10: 5497448410752801812
+      Whirlpool_100: -5218356082811388444
+      Whirlpool_101: -2004065203712446402
+      Whirlpool_102: -3302632514682823309
+      Whirlpool_103: 8707073563599023027
+      Whirlpool_104: 4417630774718892580
+      Whirlpool_105: -5986040236617584925
+      Whirlpool_106: 4401115333468580497
+      Whirlpool_107: 8404085764742730609
+      Whirlpool_108: 5950815308382545846
+      Whirlpool_109: -6260226184635919047
+      Whirlpool_11: 559216292556999956
+      Whirlpool_110: -5220353989737303866
+      Whirlpool_111: -554265623702796576
+      Whirlpool_112: 2042270230854190620
+      Whirlpool_113: 2133260729519427239
+      Whirlpool_114: -7957131078863776074
+      Whirlpool_115: 1323268938082483474
+      Whirlpool_116: 7877103150738253848
+      Whirlpool_117: -7229342585368494360
+      Whirlpool_118: -4317190154171220598
+      Whirlpool_119: -7480377416966846043
+      Whirlpool_12: -3477396709960376326
+      Whirlpool_120: -4449062326241583018
+      Whirlpool_13: -3449427031510435130
+      Whirlpool_14: -3090776293806293526
+      Whirlpool_15: -5247587444338580233
+      Whirlpool_16: -6435253585861913868
+      Whirlpool_17: -6801501585357172264
+      Whirlpool_18: -1694140387488243481
+      Whirlpool_19: -8648836207820465854
+      Whirlpool_2: -5999119167313972361
+      Whirlpool_20: -9093844578160512720
+      Whirlpool_21: -6672398027125424127
+      Whirlpool_22: 7352396933896017938
+      Whirlpool_23: 8666536300837082203
+      Whirlpool_24: -977310806176164964
+      Whirlpool_25: 8911198561558796359
+      Whirlpool_26: 2729714561074337399
+      Whirlpool_27: 6764728186520609294
+      Whirlpool_28: -4147327644727805861
+      Whirlpool_29: -5768395895935985860
+      Whirlpool_3: 2090762083533106007
+      Whirlpool_30: 5567962046263829808
+      Whirlpool_31: -6983691716164877965
+      Whirlpool_32: 8817331965066977636
+      Whirlpool_33: -4845821074804671533
+      Whirlpool_34: -7981229358071067668
+      Whirlpool_35: -7867874624314205024
+      Whirlpool_36: -1918195424611972236
+      Whirlpool_37: -334445482026871419
+      Whirlpool_38: 4574354502320173208
+      Whirlpool_39: -2880339902612754220
+      Whirlpool_4: -4601087255684834855
+      Whirlpool_40: -233371520223983530
+      Whirlpool_41: 8720688672249610158
+      Whirlpool_42: 1757296457829585260
+      Whirlpool_43: 2466760781455464938
+      Whirlpool_44: 5067860430948339373
+      Whirlpool_45: -8754117267115276807
+      Whirlpool_46: -413584396770006497
+      Whirlpool_47: -7527176843853085127
+      Whirlpool_48: -4069703529022656909
+      Whirlpool_49: -8241519997743291591
+      Whirlpool_5: -4678396762766268682
+      Whirlpool_50: 1828509430880348520
+      Whirlpool_51: 4827276917340085844
+      Whirlpool_52: -2455178956238057359
+      Whirlpool_53: 7065434300015727619
+      Whirlpool_54: 8602289583905343963
+      Whirlpool_55: -8942651268884450708
+      Whirlpool_56: -3907461437826937360
+      Whirlpool_57: -743389182229062200
+      Whirlpool_58: -5483295592053951117
+      Whirlpool_59: -8092326143916275775
+      Whirlpool_6: -4885007830631633588
+      Whirlpool_60: -9165433073956937209
+      Whirlpool_61: -4468172330429866426
+      Whirlpool_62: -801845850247984123
+      Whirlpool_63: -721685836253412288
+      Whirlpool_64: 2525769648072917155
+      Whirlpool_65: -313280588406644695
+      Whirlpool_66: 2102007128920278485
+      Whirlpool_67: -8304170533030415622
+      Whirlpool_68: 1009836957536441107
+      Whirlpool_69: 162366318665773823
+      Whirlpool_7: 2626976738224709238
+      Whirlpool_70: 4996455777678684720
+      Whirlpool_71: -1444515556131543944
+      Whirlpool_72: 8380480529254747954
+      Whirlpool_73: -1011215167866690052
+      Whirlpool_74: 1364560000396421090
+      Whirlpool_75: -3204550328988231488
+      Whirlpool_76: 3878664647204575040
+      Whirlpool_77: 105385519082723478
+      Whirlpool_78: -2544430826300838859
+      Whirlpool_79: -2627651146197880572
+      Whirlpool_8: 4248878059772509723
+      Whirlpool_80: 5657385890831481979
+      Whirlpool_81: 4225703162301311162
+      Whirlpool_82: 4635751320323657374
+      Whirlpool_83: -4339155212168644521
+      Whirlpool_84: -5592666431035422200
+      Whirlpool_85: -1796975125694771800
+      Whirlpool_86: 143029597025044974
+      Whirlpool_87: 5065830515570750054
+      Whirlpool_88: 5517538330746570628
+      Whirlpool_89: -5721841243837258299
+      Whirlpool_9: -3605106538438176775
+      Whirlpool_90: -1933552696393456979
+      Whirlpool_91: -6816677749982141548
+      Whirlpool_92: -4196579334516753737
+      Whirlpool_93: 2226852475246364042
+      Whirlpool_94: 8199373796889493553
+      Whirlpool_95: -4978759084732330329
+      Whirlpool_96: -414694617808332949
+      Whirlpool_97: -3780264825805183628
+      Whirlpool_98: -6408644539764886863
+      Whirlpool_99: 552464572520884494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

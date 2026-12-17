@@ -38,6 +38,7 @@ namespace SacredDrum.Gameplay
             if (Instance != null && Instance != this) { Destroy(gameObject); return; }
             Instance = this;
             DrumFragments.Reset();
+            FieldInventory.ResetCarryOver();
         }
 
         private void Start()
@@ -67,6 +68,8 @@ namespace SacredDrum.Gameplay
         {
             if (!CanPlay || HasKey) return false;
             HasKey = true;
+            if (player && player.TryGetComponent<FieldInventory>(out var inventory))
+                inventory.ReceiveLoot(0, FieldItem.TempleKey);
             ShowMessage("Đã lấy chìa khóa. Tìm cổng vào phòng tím!");
             return true;
         }
@@ -74,7 +77,8 @@ namespace SacredDrum.Gameplay
         public bool OpenGate()
         {
             if (!CanPlay || GateOpen) return false;
-            if (!HasKey) { ShowMessage("Cần chìa khóa để mở cổng."); return false; }
+            if (!HasKey || (player && player.TryGetComponent<FieldInventory>(out var inventory) && !inventory.HasTempleKey))
+            { ShowMessage("Cần chìa khóa để mở cổng."); return false; }
             GateOpen = true;
             FindAnyObjectByType<LockedGate>()?.Open();
             ShowMessage("Cổng đã mở. Vào phòng tím lấy mảnh trống.");
@@ -121,7 +125,8 @@ namespace SacredDrum.Gameplay
         {
             State = state;
             player?.GetComponent<PlayerController>().ClearMotion();
-            foreach (var body in FindObjectsByType<Rigidbody2D>()) body.linearVelocity = Vector2.zero;
+            foreach (var body in FindObjectsByType<Rigidbody2D>())
+                if (body.bodyType != RigidbodyType2D.Static) body.linearVelocity = Vector2.zero;
             pausedByLevel = true;
             GameplayFlow.Read(this, true);
         }
@@ -140,6 +145,8 @@ namespace SacredDrum.Gameplay
                 ShowMessage("Chưa thể mở Giếng Làng. Hãy kiểm tra danh sách scene.");
                 return;
             }
+            if (player && player.TryGetComponent<FieldInventory>(out var inventory))
+                FieldInventory.SaveCarryOver(inventory);
             LoadScene(NextScene);
         }
 

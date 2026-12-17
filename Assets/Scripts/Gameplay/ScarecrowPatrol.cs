@@ -6,6 +6,10 @@ namespace SacredDrum.Gameplay
     [RequireComponent(typeof(Rigidbody2D), typeof(EnemyHealth))]
     public sealed class ScarecrowPatrol : MonoBehaviour
     {
+        public const int FieldMaxHealth = 75;
+        public const int FieldRewardGold = 24;
+        internal const int FieldClawDamage = 14;
+        internal const float FieldGearDropChance = .6f;
         [SerializeField] private Vector2[] patrolPoints;
         [SerializeField] private float patrolSpeed = 1.2f;
         [SerializeField] private float sightRange = 4f;
@@ -17,6 +21,7 @@ namespace SacredDrum.Gameplay
         private Rigidbody2D body;
         private EnemyHealth health;
         private PlayerHealth player;
+        private FieldInventory inventory;
         private ScarecrowIdleVariation visual;
         private ScarecrowIdleVariation.Facing facing;
         private Vector2 home;
@@ -63,9 +68,21 @@ namespace SacredDrum.Gameplay
         private float impactAt;
         private float nextAttack;
         private bool attacking;
+        private bool archer, spread, shooting;
+        private float nextShot;
+
+        internal void EnableStraw(bool fan)
+        {
+            archer = true;
+            spread = fan;
+            sightRange = 6f;
+            patrolSpeed = 1.65f;
+        }
+
         private float recoveryUntil;
         public bool IsCommitted => attacking;
         public bool IsRecovering => Time.time < recoveryUntil;
+        public void CancelAttack() => attacking = false;
         public void ResetForRetry()
         {
             if (worldRoute != null && worldRoute.Length > 0 && MapNavigation.Instance &&
@@ -82,6 +99,7 @@ namespace SacredDrum.Gameplay
 
         private void OnEnable() => ThrowingStone.NoiseCreated += HearNoise;
         private void OnDisable() => ThrowingStone.NoiseCreated -= HearNoise;
+        private void OnDestroy() { if (health) health.Died -= DropFieldLoot; }
         private void Start()
         {
             body = GetComponent<Rigidbody2D>();
@@ -89,16 +107,29 @@ namespace SacredDrum.Gameplay
             health = GetComponent<EnemyHealth>();
             visual = GetComponent<ScarecrowIdleVariation>();
             player = FindAnyObjectByType<PlayerHealth>();
-            if (player != null) stealth = player.GetComponent<PlayerStealth>();
+            if (player != null)
+            {
+                stealth = player.GetComponent<PlayerStealth>();
+                inventory = player.GetComponent<FieldInventory>();
+            }
+            if (!inventory && courtyardPlayer != null) inventory = courtyardPlayer.GetComponent<FieldInventory>();
+            if (health != null) health.Died += DropFieldLoot;
             if (worldRoute == null || worldRoute.Length == 0) home = body.position;
             if (patrolPoints == null || patrolPoints.Length == 0) patrolPoints = new[] { Vector2.zero, Vector2.right * 2 };
         }
+        private void DropFieldLoot()
+        {
+            if (!inventory) inventory = FindAnyObjectByType<FieldInventory>();
+            if (!inventory) return;
+            FieldLoot.Drop(inventory, body.position, FieldRewardGold, inventory.RollGearDrop(FieldGearDropChance), FieldForager.DefaultLootSprite);
+        }
         private void FixedUpdate()
         {
+            if (health.IsDead) { body.linearVelocity = Vector2.zero; return; }
             if (courtyard ? !courtyard.GuardsCanAttack : !Level1Manager.CanPlay)
             { body.linearVelocity = Vector2.zero; attacking = false; Play("Idle"); return; }
             if (Time.time < pausedUntil) { body.linearVelocity = Vector2.zero; return; }
-            if (health.IsDead) { body.linearVelocity = Vector2.zero; return; }
+            if (health.IsStaggered) { CancelAttack(); body.linearVelocity = Vector2.zero; Play("Idle"); return; }
             Transform targetPlayer = courtyard ? (courtyardPlayer ? courtyardPlayer.transform : null) : (player ? player.transform : null);
             if (!targetPlayer) return;
             Vector2 delta = (Vector2)targetPlayer.position - body.position;
@@ -118,12 +149,17 @@ namespace SacredDrum.Gameplay
                 if (Time.time < impactAt) return;
                 attacking = false;
                 recoveryUntil = Time.time + .65f;
+                if (shooting)
+                {
+                    if (!playerSafe) StrawDart.Fire(body.position + Vector2.up * .26f, attackDirection, spread);
+                    return;
+                }
                 AttackArc.Create(transform.position + Vector3.up * .3f, attackDirection, true);
                 if (delta.magnitude <= attackRange + .15f && Vector2.Dot(delta.normalized, attackDirection) > .4f
                     && CombatSight.IsClear(body.position, targetPlayer.position, gameObject, targetPlayer.gameObject))
                 {
                     if (courtyard) courtyardPlayer.TakeDamage(courtyardDamage, attackDirection, 2.4f);
-                    else player.TakeDamage(1, attackDirection);
+                    else player.TakeDamage(FieldClawDamage, attackDirection);
                 }
                 return;
             }
@@ -131,14 +167,17 @@ namespace SacredDrum.Gameplay
             if (health.IsHurt) { lastAction = null; return; }
             // Patrol origins move with the map; they must not make nearby players invisible.
             bool chasing = courtyard ? !playerSafe : Time.time < chaseUntil;
-            if (!escaping && chasing && visible && delta.magnitude <= attackRange && Time.time >= nextAttack)
+            bool ranged = archer && delta.magnitude > 1.65f && Time.time >= nextShot;
+            if (!escaping && chasing && visible && (delta.magnitude <= attackRange || ranged) && Time.time >= nextAttack)
             {
+                shooting = ranged;
+                if (shooting) nextShot = Time.time + (spread ? 3.6f : 2.6f);
                 attackDirection = delta.normalized;
                 Face(attackDirection);
                 Play("Attack");
                 CombatFeedback.Warning();
                 attacking = true;
-                impactAt = Time.time + .35f; // Windup gives the player time to step away.
+                impactAt = Time.time + (shooting ? .55f : .35f);
                 nextAttack = Time.time + 1.15f;
                 body.linearVelocity = Vector2.zero;
                 return;
@@ -203,6 +242,7 @@ namespace SacredDrum.Gameplay
         }
         private void HearNoise(Vector3 position)
         {
+            if (!health || health.IsDead) return;
             if (Vector2.Distance(transform.position, position) > sightRange * 1.5f) return;
             noise = position;
             investigateUntil = Time.time + chaseSeconds;

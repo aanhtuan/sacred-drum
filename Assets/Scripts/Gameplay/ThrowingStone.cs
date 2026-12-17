@@ -31,7 +31,7 @@ namespace SacredDrum.Gameplay
         {
             if ((!well && stones <= 0) || !Level1Manager.CanPlay) return false;
             PlayerController player = GetComponent<PlayerController>();
-            if (player == null || !player.CanControl) return false;
+            if (player == null || !player.CanControl || player.IsStunned) return false;
             Vector3 target = transform.position + (Vector3)player.LastFacingDirection * throwDistance;
             if (well)
             {

@@ -1,0 +1,6552 @@
+fileFormatVersion: 2
+guid: 71073065e9095507881a7cd78785cca0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2381695931321581256
+    second: MinhWaterArmor_0
+  - first:
+      213: -4250781340521963470
+    second: MinhWaterArmor_1
+  - first:
+      213: -6303068821338116712
+    second: MinhWaterArmor_2
+  - first:
+      213: 2685718879836517506
+    second: MinhWaterArmor_3
+  - first:
+      213: 5854339497673199445
+    second: MinhWaterArmor_4
+  - first:
+      213: 1832494722168183610
+    second: MinhWaterArmor_5
+  - first:
+      213: -3019598612331881030
+    second: MinhWaterArmor_6
+  - first:
+      213: -8358807675561493565
+    second: MinhWaterArmor_7
+  - first:
+      213: -3185401216263572165
+    second: MinhWaterArmor_8
+  - first:
+      213: -2608958983149238485
+    second: MinhWaterArmor_9
+  - first:
+      213: -4438791477978740884
+    second: MinhWaterArmor_10
+  - first:
+      213: -4411322560166235428
+    second: MinhWaterArmor_11
+  - first:
+      213: -7669074962280735029
+    second: MinhWaterArmor_12
+  - first:
+      213: -1404499598434066601
+    second: MinhWaterArmor_13
+  - first:
+      213: -1354033854899423854
+    second: MinhWaterArmor_14
+  - first:
+      213: -4028667507887086999
+    second: MinhWaterArmor_15
+  - first:
+      213: 1641638634576227704
+    second: MinhWaterArmor_16
+  - first:
+      213: 7277490881684822279
+    second: MinhWaterArmor_17
+  - first:
+      213: -4471361882035725154
+    second: MinhWaterArmor_18
+  - first:
+      213: -4465372711364071046
+    second: MinhWaterArmor_19
+  - first:
+      213: -1099605748481772440
+    second: MinhWaterArmor_20
+  - first:
+      213: 6078128371441935970
+    second: MinhWaterArmor_21
+  - first:
+      213: 8127339066199261890
+    second: MinhWaterArmor_22
+  - first:
+      213: 710521972473455491
+    second: MinhWaterArmor_23
+  - first:
+      213: 2540868630639714288
+    second: MinhWaterArmor_24
+  - first:
+      213: -6298299189265874353
+    second: MinhWaterArmor_25
+  - first:
+      213: 9220972556173251824
+    second: MinhWaterArmor_26
+  - first:
+      213: 1858359101577173158
+    second: MinhWaterArmor_27
+  - first:
+      213: 2734528009144169868
+    second: MinhWaterArmor_28
+  - first:
+      213: 3899030303179472581
+    second: MinhWaterArmor_29
+  - first:
+      213: 504147479555756334
+    second: MinhWaterArmor_30
+  - first:
+      213: 8677736838552117606
+    second: MinhWaterArmor_31
+  - first:
+      213: 4650035365319957769
+    second: MinhWaterArmor_32
+  - first:
+      213: -1743459980824287973
+    second: MinhWaterArmor_33
+  - first:
+      213: -2221662276250277839
+    second: MinhWaterArmor_34
+  - first:
+      213: -6604583497633059278
+    second: MinhWaterArmor_35
+  - first:
+      213: 3343020126556631059
+    second: MinhWaterArmor_36
+  - first:
+      213: -5569093875519352109
+    second: MinhWaterArmor_37
+  - first:
+      213: 1251642103939925422
+    second: MinhWaterArmor_38
+  - first:
+      213: 1299182111286137344
+    second: MinhWaterArmor_39
+  - first:
+      213: 3566463907652240718
+    second: MinhWaterArmor_40
+  - first:
+      213: -427485429607676777
+    second: MinhWaterArmor_41
+  - first:
+      213: -6024901033258327870
+    second: MinhWaterArmor_42
+  - first:
+      213: 2902922295317405759
+    second: MinhWaterArmor_43
+  - first:
+      213: -6498861809315926477
+    second: MinhWaterArmor_44
+  - first:
+      213: -3965557623887191660
+    second: MinhWaterArmor_45
+  - first:
+      213: 8633814041240899512
+    second: MinhWaterArmor_46
+  - first:
+      213: -1706808218815171915
+    second: MinhWaterArmor_47
+  - first:
+      213: 386675768590231997
+    second: MinhWaterArmor_48
+  - first:
+      213: -6956217780826484473
+    second: MinhWaterArmor_49
+  - first:
+      213: -7257955812012702877
+    second: MinhWaterArmor_50
+  - first:
+      213: 8923882297819522487
+    second: MinhWaterArmor_51
+  - first:
+      213: 512143013283237055
+    second: MinhWaterArmor_52
+  - first:
+      213: -1419220348425716290
+    second: MinhWaterArmor_53
+  - first:
+      213: -8892450282399420905
+    second: MinhWaterArmor_54
+  - first:
+      213: -8625749863496409965
+    second: MinhWaterArmor_55
+  - first:
+      213: 6429542963007720912
+    second: MinhWaterArmor_56
+  - first:
+      213: -4143569135594002455
+    second: MinhWaterArmor_57
+  - first:
+      213: 5759284318076730760
+    second: MinhWaterArmor_58
+  - first:
+      213: -6615927792802003475
+    second: MinhWaterArmor_59
+  - first:
+      213: -986912167695302258
+    second: MinhWaterArmor_60
+  - first:
+      213: 6430701814694957157
+    second: MinhWaterArmor_61
+  - first:
+      213: 1006762286821802605
+    second: MinhWaterArmor_62
+  - first:
+      213: 128716980492945129
+    second: MinhWaterArmor_63
+  - first:
+      213: -5636066066484432666
+    second: MinhWaterArmor_64
+  - first:
+      213: 3954073745125446749
+    second: MinhWaterArmor_65
+  - first:
+      213: 1033599889642923264
+    second: MinhWaterArmor_66
+  - first:
+      213: 4137212625102037959
+    second: MinhWaterArmor_67
+  - first:
+      213: -4388956453905548927
+    second: MinhWaterArmor_68
+  - first:
+      213: 4448350081231791372
+    second: MinhWaterArmor_69
+  - first:
+      213: -3025907731773099010
+    second: MinhWaterArmor_70
+  - first:
+      213: 1638778696585263811
+    second: MinhWaterArmor_71
+  - first:
+      213: 2909667316988549732
+    second: MinhWaterArmor_72
+  - first:
+      213: 9128717953137349381
+    second: MinhWaterArmor_73
+  - first:
+      213: -3051579779221319113
+    second: MinhWaterArmor_74
+  - first:
+      213: -5485312082127989131
+    second: MinhWaterArmor_75
+  - first:
+      213: -4949490305217508264
+    second: MinhWaterArmor_76
+  - first:
+      213: 4134936441855497381
+    second: MinhWaterArmor_77
+  - first:
+      213: -224497962854183851
+    second: MinhWaterArmor_78
+  - first:
+      213: -6888755708551714163
+    second: MinhWaterArmor_79
+  - first:
+      213: 2192872668084949108
+    second: MinhWaterArmor_80
+  - first:
+      213: 6553880153285790006
+    second: MinhWaterArmor_81
+  - first:
+      213: -9170252408849925344
+    second: MinhWaterArmor_82
+  - first:
+      213: 218770861991138067
+    second: MinhWaterArmor_83
+  - first:
+      213: -2832707814406763588
+    second: MinhWaterArmor_84
+  - first:
+      213: 4352825114679529766
+    second: MinhWaterArmor_85
+  - first:
+      213: 5909532755541748169
+    second: MinhWaterArmor_86
+  - first:
+      213: -364204811457891549
+    second: MinhWaterArmor_87
+  - first:
+      213: -5059748558313104656
+    second: MinhWaterArmor_88
+  - first:
+      213: -5761364321003732783
+    second: MinhWaterArmor_89
+  - first:
+      213: 6165903813622903601
+    second: MinhWaterArmor_90
+  - first:
+      213: 4616539143704946843
+    second: MinhWaterArmor_91
+  - first:
+      213: -3697552053130655304
+    second: MinhWaterArmor_92
+  - first:
+      213: -4560630077255438887
+    second: MinhWaterArmor_93
+  - first:
+      213: -8920151619474480375
+    second: MinhWaterArmor_94
+  - first:
+      213: -7069231065581387180
+    second: MinhWaterArmor_95
+  - first:
+      213: -1225353509231830215
+    second: MinhWaterArmor_96
+  - first:
+      213: -3106921098380299990
+    second: MinhWaterArmor_97
+  - first:
+      213: 5500066220800883915
+    second: MinhWaterArmor_98
+  - first:
+      213: 6790274232688909487
+    second: MinhWaterArmor_99
+  - first:
+      213: -599028334176864020
+    second: MinhWaterArmor_100
+  - first:
+      213: -1255089414264260796
+    second: MinhWaterArmor_101
+  - first:
+      213: -5397769878501353641
+    second: MinhWaterArmor_102
+  - first:
+      213: 1996461457262896176
+    second: MinhWaterArmor_103
+  - first:
+      213: 6313881415551062094
+    second: MinhWaterArmor_104
+  - first:
+      213: -2422447332173599264
+    second: MinhWaterArmor_105
+  - first:
+      213: 5759389933269330750
+    second: MinhWaterArmor_106
+  - first:
+      213: -386785661535954266
+    second: MinhWaterArmor_107
+  - first:
+      213: -6378000588753641217
+    second: MinhWaterArmor_108
+  - first:
+      213: 6341267214360099591
+    second: MinhWaterArmor_109
+  - first:
+      213: 3785935072081282924
+    second: MinhWaterArmor_110
+  - first:
+      213: 1387600321260061336
+    second: MinhWaterArmor_111
+  - first:
+      213: 6089058507401068513
+    second: MinhWaterArmor_112
+  - first:
+      213: -3890247180809479082
+    second: MinhWaterArmor_113
+  - first:
+      213: -5393808547529920626
+    second: MinhWaterArmor_114
+  - first:
+      213: 7493453123456697201
+    second: MinhWaterArmor_115
+  - first:
+      213: -1727759409490823937
+    second: MinhWaterArmor_116
+  - first:
+      213: 682616336489731752
+    second: MinhWaterArmor_117
+  - first:
+      213: 182352820354082935
+    second: MinhWaterArmor_118
+  - first:
+      213: 2092368304382501279
+    second: MinhWaterArmor_119
+  - first:
+      213: -5661638442388053564
+    second: MinhWaterArmor_120
+  - first:
+      213: 215320010903609822
+    second: MinhWaterArmor_121
+  - first:
+      213: -5948278259892452137
+    second: MinhWaterArmor_122
+  - first:
+      213: -9049666232034116428
+    second: MinhWaterArmor_123
+  - first:
+      213: -1892389870672968249
+    second: MinhWaterArmor_124
+  - first:
+      213: -2331525384372157021
+    second: MinhWaterArmor_125
+  - first:
+      213: -9215464232844931882
+    second: MinhWaterArmor_126
+  - first:
+      213: 7334736332919399257
+    second: MinhWaterArmor_127
+  - first:
+      213: -7773978955019383630
+    second: MinhWaterArmor_128
+  - first:
+      213: 6367576500001447121
+    second: MinhWaterArmor_129
+  - first:
+      213: 728797337228285299
+    second: MinhWaterArmor_130
+  - first:
+      213: 8428347222620156351
+    second: MinhWaterArmor_131
+  - first:
+      213: 2638792513820820480
+    second: MinhWaterArmor_132
+  - first:
+      213: 5619933417092464191
+    second: MinhWaterArmor_133
+  - first:
+      213: -5906930533245093199
+    second: MinhWaterArmor_134
+  - first:
+      213: 3840735167244869016
+    second: MinhWaterArmor_135
+  - first:
+      213: 8349906048950651345
+    second: MinhWaterArmor_136
+  - first:
+      213: 7325320509175325369
+    second: MinhWaterArmor_137
+  - first:
+      213: -4895026698722829818
+    second: MinhWaterArmor_138
+  - first:
+      213: -7672878022546339776
+    second: MinhWaterArmor_139
+  - first:
+      213: -5979614982281174153
+    second: MinhWaterArmor_140
+  - first:
+      213: 7151809730288562274
+    second: MinhWaterArmor_141
+  - first:
+      213: -7102269382512124484
+    second: MinhWaterArmor_142
+  - first:
+      213: 1484750064412511187
+    second: MinhWaterArmor_143
+  - first:
+      213: 7140610692595744452
+    second: MinhWaterArmor_144
+  - first:
+      213: 2504644484435676446
+    second: MinhWaterArmor_145
+  - first:
+      213: -1528111668840963792
+    second: MinhWaterArmor_146
+  - first:
+      213: -7153622677372196046
+    second: MinhWaterArmor_147
+  - first:
+      213: 4949720966342620034
+    second: MinhWaterArmor_148
+  - first:
+      213: 4358633910545698212
+    second: MinhWaterArmor_149
+  - first:
+      213: 4285263184210266753
+    second: MinhWaterArmor_150
+  - first:
+      213: 5017198461658956816
+    second: MinhWaterArmor_151
+  - first:
+      213: -4478257727791161575
+    second: MinhWaterArmor_152
+  - first:
+      213: 2842668431830765620
+    second: MinhWaterArmor_153
+  - first:
+      213: -3046885906274497148
+    second: MinhWaterArmor_154
+  - first:
+      213: 8114097154697151590
+    second: MinhWaterArmor_155
+  - first:
+      213: 4010550770714594262
+    second: MinhWaterArmor_156
+  - first:
+      213: 7112268927853207923
+    second: MinhWaterArmor_157
+  - first:
+      213: -2111357715325261253
+    second: MinhWaterArmor_158
+  - first:
+      213: 2234049633149906996
+    second: MinhWaterArmor_159
+  - first:
+      213: 8252350915039560092
+    second: MinhWaterArmor_160
+  - first:
+      213: -7438278605415099355
+    second: MinhWaterArmor_161
+  - first:
+      213: 2926425683028700077
+    second: MinhWaterArmor_162
+  - first:
+      213: -6156361608336137645
+    second: MinhWaterArmor_163
+  - first:
+      213: 8331304026185416433
+    second: MinhWaterArmor_164
+  - first:
+      213: 5422380303291160731
+    second: MinhWaterArmor_165
+  - first:
+      213: -1380770997321469393
+    second: MinhWaterArmor_166
+  - first:
+      213: -271353731214262436
+    second: MinhWaterArmor_167
+  - first:
+      213: -3735230988307867835
+    second: MinhWaterArmor_168
+  - first:
+      213: -5385121302735020860
+    second: MinhWaterArmor_169
+  - first:
+      213: -235282116481779989
+    second: MinhWaterArmor_170
+  - first:
+      213: -7949538081785412662
+    second: MinhWaterArmor_171
+  - first:
+      213: 8074053344125465970
+    second: MinhWaterArmor_172
+  - first:
+      213: -3861465808364585686
+    second: MinhWaterArmor_173
+  - first:
+      213: 2694502244754939993
+    second: MinhWaterArmor_174
+  - first:
+      213: -8638912946347327511
+    second: MinhWaterArmor_175
+  - first:
+      213: 8759823953510730790
+    second: MinhWaterArmor_176
+  - first:
+      213: 8340399131837552514
+    second: MinhWaterArmor_177
+  - first:
+      213: -912889912368221818
+    second: MinhWaterArmor_178
+  - first:
+      213: -3631957188000877783
+    second: MinhWaterArmor_179
+  - first:
+      213: 5308753237847743149
+    second: MinhWaterArmor_180
+  - first:
+      213: -1398550215756887146
+    second: MinhWaterArmor_181
+  - first:
+      213: -4449065650684302013
+    second: MinhWaterArmor_182
+  - first:
+      213: 4288346993820742059
+    second: MinhWaterArmor_183
+  - first:
+      213: -7974384815796556328
+    second: MinhWaterArmor_184
+  - first:
+      213: -5360714499300708384
+    second: MinhWaterArmor_185
+  - first:
+      213: 1541416606441512853
+    second: MinhWaterArmor_186
+  - first:
+      213: 8601135538945581591
+    second: MinhWaterArmor_187
+  - first:
+      213: -3250897252972700360
+    second: MinhWaterArmor_188
+  - first:
+      213: 5045231952036392765
+    second: MinhWaterArmor_189
+  - first:
+      213: 2024501218255005063
+    second: MinhWaterArmor_190
+  - first:
+      213: -3611753754783999322
+    second: MinhWaterArmor_191
+  - first:
+      213: -2161078032013371960
+    second: MinhWaterArmor_192
+  - first:
+      213: 6907972497693126971
+    second: MinhWaterArmor_193
+  - first:
+      213: -3418674124797647380
+    second: MinhWaterArmor_194
+  - first:
+      213: -807255725638966781
+    second: MinhWaterArmor_195
+  - first:
+      213: -9102067109505330913
+    second: MinhWaterArmor_196
+  - first:
+      213: 40929653237698774
+    second: MinhWaterArmor_197
+  - first:
+      213: 6992330694902412088
+    second: MinhWaterArmor_198
+  - first:
+      213: 3343516667088867108
+    second: MinhWaterArmor_199
+  - first:
+      213: -4360673499602518958
+    second: MinhWaterArmor_200
+  - first:
+      213: -2733066905740001218
+    second: MinhWaterArmor_201
+  - first:
+      213: -1785012318888564461
+    second: MinhWaterArmor_202
+  - first:
+      213: 3169959514689612218
+    second: MinhWaterArmor_203
+  - first:
+      213: 5547617548722047007
+    second: MinhWaterArmor_204
+  - first:
+      213: -2217967971670507724
+    second: MinhWaterArmor_205
+  - first:
+      213: -1699626711056064107
+    second: MinhWaterArmor_206
+  - first:
+      213: -2678920758495639890
+    second: MinhWaterArmor_207
+  - first:
+      213: 8112193007801321654
+    second: MinhWaterArmor_208
+  - first:
+      213: 4597423069332244251
+    second: MinhWaterArmor_209
+  - first:
+      213: 7812426056312417835
+    second: MinhWaterArmor_210
+  - first:
+      213: -1916511073779735671
+    second: MinhWaterArmor_211
+  - first:
+      213: 5263941753243128600
+    second: MinhWaterArmor_212
+  - first:
+      213: -208092645412615223
+    second: MinhWaterArmor_213
+  - first:
+      213: -4521726542096485090
+    second: MinhWaterArmor_214
+  - first:
+      213: 7611943676588718784
+    second: MinhWaterArmor_215
+  - first:
+      213: -5029363983350274807
+    second: MinhWaterArmor_216
+  - first:
+      213: -6250985346481078705
+    second: MinhWaterArmor_217
+  - first:
+      213: -7729976365737368184
+    second: MinhWaterArmor_218
+  - first:
+      213: 6526424531744150133
+    second: MinhWaterArmor_219
+  - first:
+      213: 7564860290120833987
+    second: MinhWaterArmor_220
+  - first:
+      213: -7840222293421273678
+    second: MinhWaterArmor_221
+  - first:
+      213: 5640996408698755508
+    second: MinhWaterArmor_222
+  - first:
+      213: -6698799179488889330
+    second: MinhWaterArmor_223
+  - first:
+      213: -7202348895633591969
+    second: MinhWaterArmor_224
+  - first:
+      213: -8253587116724568641
+    second: MinhWaterArmor_225
+  - first:
+      213: 3419551819618977736
+    second: MinhWaterArmor_226
+  - first:
+      213: 5869670186908059592
+    second: MinhWaterArmor_227
+  - first:
+      213: -5323479883250463114
+    second: MinhWaterArmor_228
+  - first:
+      213: -3412139194110822525
+    second: MinhWaterArmor_229
+  - first:
+      213: 3077993872837841019
+    second: MinhWaterArmor_230
+  - first:
+      213: -1934002296412969005
+    second: MinhWaterArmor_231
+  - first:
+      213: 282849870731481440
+    second: MinhWaterArmor_232
+  - first:
+      213: -3312529160564570781
+    second: MinhWaterArmor_233
+  - first:
+      213: -4800336509175815781
+    second: MinhWaterArmor_234
+  - first:
+      213: 1167307644741183082
+    second: MinhWaterArmor_235
+  - first:
+      213: 6174457350941813335
+    second: MinhWaterArmor_236
+  - first:
+      213: -6602776366664907412
+    second: MinhWaterArmor_237
+  - first:
+      213: -8094232331124577223
+    second: MinhWaterArmor_238
+  - first:
+      213: -3758860306936186763
+    second: MinhWaterArmor_239
+  - first:
+      213: -6946392829917696261
+    second: MinhWaterArmor_240
+  - first:
+      213: -2003354294740847189
+    second: MinhWaterArmor_241
+  - first:
+      213: -5825523726652382544
+    second: MinhWaterArmor_242
+  - first:
+      213: -504638687091334866
+    second: MinhWaterArmor_243
+  - first:
+      213: 3442022989454005364
+    second: MinhWaterArmor_244
+  - first:
+      213: -1348521005445944934
+    second: MinhWaterArmor_245
+  - first:
+      213: 1980741941324551357
+    second: MinhWaterArmor_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhWaterArmor_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce7a6da4db7d0120800000000000000
+      internalID: 2381695931321581256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230645474e03205c0800000000000000
+      internalID: -4250781340521963470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_2
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1497
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d2d455d400788a0800000000000000
+      internalID: -6303068821338116712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_3
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1494
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28437377717954520800000000000000
+      internalID: 2685718879836517506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1499
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f895961cace3150800000000000000
+      internalID: 5854339497673199445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_5
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1495
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bdc97ad345e6910800000000000000
+      internalID: 1832494722168183610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_6
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1496
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd12b38f0b3816d0800000000000000
+      internalID: -3019598612331881030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_7
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1492
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb3958b4bc8ffb80800000000000000
+      internalID: -8358807675561493565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_8
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1495
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b353385887e2bc3d0800000000000000
+      internalID: -3185401216263572165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1491
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2743dfa0ad1bcbd0800000000000000
+      internalID: -2608958983149238485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_10
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1493
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67cb032bae3662c0800000000000000
+      internalID: -4438791477978740884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_11
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1490
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2ff93f085d7c2c0800000000000000
+      internalID: -4411322560166235428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_12
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce1a6d44f8f19590800000000000000
+      internalID: -7669074962280735029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_13
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 1493
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f982c7e07328ce0800000000000000
+      internalID: -1404499598434066601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_14
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1496
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295fdd80261853de0800000000000000
+      internalID: -1354033854899423854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_15
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1493
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9626b321f3c4718c0800000000000000
+      internalID: -4028667507887086999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_16
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1494
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d297fe3a548c610800000000000000
+      internalID: 1641638634576227704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_17
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1490
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709d7fa2667def460800000000000000
+      internalID: 7277490881684822279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_18
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 1496
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cd90ffe0882f1c0800000000000000
+      internalID: -4471361882035725154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_19
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1492
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71fb657d2fc702c0800000000000000
+      internalID: -4465372711364071046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_20
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86434c0d56a6db0f0800000000000000
+      internalID: -1099605748481772440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1477
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266250fec89d95450800000000000000
+      internalID: 6078128371441935970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_22
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1477
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c246f9f1db1ac070800000000000000
+      internalID: 8127339066199261890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_23
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1477
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383e36e28f74cd900800000000000000
+      internalID: 710521972473455491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1477
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff9636be8af24320800000000000000
+      internalID: 2540868630639714288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_25
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1477
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f424da6d142f798a0800000000000000
+      internalID: -6298299189265874353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_26
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 1477
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4155e5fa977ff70800000000000000
+      internalID: 9220972556173251824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_27
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1477
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a81f92c1c73ac910800000000000000
+      internalID: 1858359101577173158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_28
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1475
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85f4657cbef2f520800000000000000
+      internalID: 2734528009144169868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_29
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1475
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cefe7d17632c1630800000000000000
+      internalID: 3899030303179472581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1297
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21545926771ff600800000000000000
+      internalID: 504147479555756334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1293
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66168349da38d6870800000000000000
+      internalID: 8677736838552117606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d56ee178e388040800000000000000
+      internalID: 4650035365319957769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_33
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15ebda726cfdc7e0800000000000000
+      internalID: -1743459980824287973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_34
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1293
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138673d3ee11b21e0800000000000000
+      internalID: -2221662276250277839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_35
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1289
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23eac2e2d4ec754a0800000000000000
+      internalID: -6604583497633059278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_36
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1289
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310b360d71bc46e20800000000000000
+      internalID: 3343020126556631059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_37
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1288
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d29dd460aa96b2b0800000000000000
+      internalID: -5569093875519352109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_38
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 1294
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5034facd9be5110800000000000000
+      internalID: 1251642103939925422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_39
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1290
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00290c13f3f970210800000000000000
+      internalID: 1299182111286137344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_40
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1294
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e450ddf2700ae7130800000000000000
+      internalID: 3566463907652240718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_41
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1289
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79444954444411af0800000000000000
+      internalID: -427485429607676777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_42
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0e0c97e60436ca0800000000000000
+      internalID: -6024901033258327870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_43
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30a4fe7270494820800000000000000
+      internalID: 2902922295317405759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_44
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1294
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e2f5bed976fc5a0800000000000000
+      internalID: -6498861809315926477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_45
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1288
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491acdbf95287f8c0800000000000000
+      internalID: -3965557623887191660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_46
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 1297
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf81f8602871d770800000000000000
+      internalID: 8633814041240899512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_47
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 1291
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2fdc1d7f23058e0800000000000000
+      internalID: -1706808218815171915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_48
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1275
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db96216109fbd5500800000000000000
+      internalID: 386675768590231997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_49
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1275
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701d491b8cc867f90800000000000000
+      internalID: -6956217780826484473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_50
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363408da4af864b90800000000000000
+      internalID: -7257955812012702877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_51
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1275
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5edea4baff7db70800000000000000
+      internalID: 8923882297819522487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_52
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1275
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc02fc6b5f7b1700800000000000000
+      internalID: 512143013283237055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_53
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1275
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd341acc9aed4ce0800000000000000
+      internalID: -1419220348425716290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_54
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 1275
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ea2c6159ba79480800000000000000
+      internalID: -8892450282399420905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_55
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1275
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c1ce8433e2b4880800000000000000
+      internalID: -8625749863496409965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_56
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1275
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd003a72435a3950800000000000000
+      internalID: 6429542963007720912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_57
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 1275
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7a5a223d51f76c0800000000000000
+      internalID: -4143569135594002455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_58
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1275
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88df073c2961def40800000000000000
+      internalID: 5759284318076730760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_59
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1275
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de50762a9b08f24a0800000000000000
+      internalID: -6615927792802003475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_60
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1095
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81c204cc98cd42f0800000000000000
+      internalID: -986912167695302258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_61
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1089
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5605a59aa317e3950800000000000000
+      internalID: 6430701814694957157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_62
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1097
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62064f37fcb8fd00800000000000000
+      internalID: 1006762286821802605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_63
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1090
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6c7da696b49c100800000000000000
+      internalID: 128716980492945129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_64
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1099
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0ff8016cba8c1b0800000000000000
+      internalID: -5636066066484432666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_65
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1093
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5496e12f11bfd630800000000000000
+      internalID: 3954073745125446749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_66
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1098
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005ac069f95185e00800000000000000
+      internalID: 1033599889642923264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_67
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1101
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3e77f66f45a6930800000000000000
+      internalID: 4137212625102037959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_68
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1893d4edb5b4713c0800000000000000
+      internalID: -4388956453905548927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_69
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05a66c94d6bbbd30800000000000000
+      internalID: 4448350081231791372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_70
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1095
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef37e8c23f0d106d0800000000000000
+      internalID: -3025907731773099010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_71
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 1094
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca317bba8c1eb610800000000000000
+      internalID: 1638778696585263811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_72
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1098
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a9aab3207316820800000000000000
+      internalID: 2909667316988549732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_73
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 1096
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5039b73cc98bfae70800000000000000
+      internalID: 9128717953137349381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_74
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 1096
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7329fb7db5c96a5d0800000000000000
+      internalID: -3051579779221319113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_75
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1095
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5765a9649b140e3b0800000000000000
+      internalID: -5485312082127989131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_76
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1081
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c454a7ac0ef4bb0800000000000000
+      internalID: -4949490305217508264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_77
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1075
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a45d9939ce326930800000000000000
+      internalID: 4134936441855497381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_78
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1075
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c074fca4c62ecf0800000000000000
+      internalID: -224497962854183851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_79
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1075
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8aa4576e293660a0800000000000000
+      internalID: -6888755708551714163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_80
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1075
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470ddd2c216ae6e10800000000000000
+      internalID: 2192872668084949108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_81
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1075
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6390515864f04fa50800000000000000
+      internalID: 6553880153285790006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_82
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1081
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b74dd2508bcb080800000000000000
+      internalID: -9170252408849925344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_83
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1089
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313103c90fa390300800000000000000
+      internalID: 218770861991138067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_84
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbcfc9404330b8d0800000000000000
+      internalID: -2832707814406763588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_85
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1081
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6215fd92167586c30800000000000000
+      internalID: 4352825114679529766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_86
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1081
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9e99a2bb0e20250800000000000000
+      internalID: 5909532755541748169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_87
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1081
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323709357a512faf0800000000000000
+      internalID: -364204811457891549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_88
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1081
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fad3f07e7928c9b0800000000000000
+      internalID: -5059748558313104656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_89
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1081
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d086f0dca58b00b0800000000000000
+      internalID: -5761364321003732783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_90
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1081
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1333832a9d0b19550800000000000000
+      internalID: 6165903813622903601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_91
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 881
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98283844ed311040800000000000000
+      internalID: 4616539143704946843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_92
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 896
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b981a68ff7afacc0800000000000000
+      internalID: -3697552053130655304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_93
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 893
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd2a35ab1365b0c0800000000000000
+      internalID: -4560630077255438887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_94
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 900
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9032992fc51453480800000000000000
+      internalID: -8920151619474480375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_95
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 892
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4528ddcdccb05ed90800000000000000
+      internalID: -7069231065581387180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_96
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 903
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b55fdb97baefee0800000000000000
+      internalID: -1225353509231830215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_97
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 899
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2130e1e8bff1e4d0800000000000000
+      internalID: -3106921098380299990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_98
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 902
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc36f35619245c40800000000000000
+      internalID: 5500066220800883915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_99
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 898
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac19ee2076eb3e50800000000000000
+      internalID: 6790274232688909487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_100
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 895
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce87ef267e2dfa7f0800000000000000
+      internalID: -599028334176864020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_101
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 894
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447fc65d3d6059ee0800000000000000
+      internalID: -1255089414264260796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_102
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 893
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7579f94e4e44715b0800000000000000
+      internalID: -5397769878501353641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_103
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 881
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034e9ef1e1bd4bb10800000000000000
+      internalID: 1996461457262896176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_104
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 881
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e409cdfe1b96f9750800000000000000
+      internalID: 6313881415551062094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_105
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 888
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed23be6cfcb16ed0800000000000000
+      internalID: -2422447332173599264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_106
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 888
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3baa7731a67def40800000000000000
+      internalID: 5759389933269330750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_107
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 888
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa5fe77d7cd1aaf0800000000000000
+      internalID: -386785661535954266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_108
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 881
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff06b12b14acc77a0800000000000000
+      internalID: -6378000588753641217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_109
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 881
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bb3c91fe4b00850800000000000000
+      internalID: 6341267214360099591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_110
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 881
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67091aa3e75a8430800000000000000
+      internalID: 3785935072081282924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_111
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 881
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8928ceee32fb14310800000000000000
+      internalID: 1387600321260061336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_112
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 881
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eff536837ea08450800000000000000
+      internalID: 6089058507401068513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_113
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 881
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cd26becc0130ac0800000000000000
+      internalID: -3890247180809479082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_114
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 881
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f630224b75525b0800000000000000
+      internalID: -5393808547529920626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_115
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 881
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1738dace9e71ef760800000000000000
+      internalID: 7493453123456697201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_116
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 883
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4f5fb98f3c508e0800000000000000
+      internalID: -1727759409490823937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_117
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 881
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6595ef0f3297900800000000000000
+      internalID: 682616336489731752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_118
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 881
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778eef88ce8d78200800000000000000
+      internalID: 182352820354082935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_119
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 881
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91610213e5990d10800000000000000
+      internalID: 2092368304382501279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_120
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 881
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1a3c255d1dd61b0800000000000000
+      internalID: -5661638442388053564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_121
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 881
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed161fab868fcf200800000000000000
+      internalID: 215320010903609822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_122
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 697
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d48eed1078737da0800000000000000
+      internalID: -5948278259892452137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_123
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 690
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc32c75280296280800000000000000
+      internalID: -9049666232034116428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_124
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 696
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c58dfd5071ecb5e0800000000000000
+      internalID: -1892389870672968249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_125
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 686
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a501bf0402c4afd0800000000000000
+      internalID: -2331525384372157021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_126
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 696
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcc5f81b181c1080800000000000000
+      internalID: -9215464232844931882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_127
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 687
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953efcc65d73ac560800000000000000
+      internalID: 7334736332919399257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_128
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 690
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc05b624574d1490800000000000000
+      internalID: -7773978955019383630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_129
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 683
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc16b2071d2e5850800000000000000
+      internalID: 6367576500001447121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_130
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 682
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3751ebe11553d1a00800000000000000
+      internalID: 728797337228285299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_131
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 685
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1bce7c42187f470800000000000000
+      internalID: 8428347222620156351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_132
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 692
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00400467fcfde9420800000000000000
+      internalID: 2638792513820820480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_133
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 692
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3eb42bcaa30efd40800000000000000
+      internalID: 5619933417092464191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_134
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 699
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba740de9fd560ea0800000000000000
+      internalID: -5906930533245093199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_135
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 693
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d1bf719480d4530800000000000000
+      internalID: 3840735167244869016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_136
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 689
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9c693df43d0e370800000000000000
+      internalID: 8349906048950651345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_137
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 675
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2674f1134c8a560800000000000000
+      internalID: 7325320509175325369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_138
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 681
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a9298072f511cb0800000000000000
+      internalID: -4895026698722829818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_139
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 675
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04849355716748590800000000000000
+      internalID: -7672878022546339776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_140
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 676
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773e68fdad3240da0800000000000000
+      internalID: -5979614982281174153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_141
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 667
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260380bce05504360800000000000000
+      internalID: 7151809730288562274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_142
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 673
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd5b3440abaf6d90800000000000000
+      internalID: -7102269382512124484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_143
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 673
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbcb892154ea9410800000000000000
+      internalID: 1484750064412511187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_144
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 682
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce7683a79b881360800000000000000
+      internalID: 7140610692595744452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_145
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 677
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d0e6f63e842c220800000000000000
+      internalID: 2504644484435676446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_146
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 672
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031ea91988e0bcae0800000000000000
+      internalID: -1528111668840963792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_147
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 682
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b2d02931a39bc90800000000000000
+      internalID: -7153622677372196046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_148
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 678
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283b7208ef0f0b440800000000000000
+      internalID: 4949720966342620034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_149
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 677
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad4c08d27afc7c30800000000000000
+      internalID: 4358633910545698212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_150
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 677
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a89e76920587b30800000000000000
+      internalID: 4285263184210266753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_151
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 672
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01481da2b6ba0a540800000000000000
+      internalID: 5017198461658956816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_152
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 672
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f1c5ac2580ad1c0800000000000000
+      internalID: -4478257727791161575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_153
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 672
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4305d7da0ef237720800000000000000
+      internalID: 2842668431830765620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_154
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 664
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d4d5d496947b5d0800000000000000
+      internalID: -3046885906274497148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_155
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 675
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6644bb23f501b9070800000000000000
+      internalID: 8114097154697151590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_156
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 486
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dbcc1a5da658a730800000000000000
+      internalID: 4010550770714594262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_157
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3712dbf48ead3b260800000000000000
+      internalID: 7112268927853207923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_158
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 481
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ae1482853f2b2e0800000000000000
+      internalID: -2111357715325261253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_159
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 496
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430fd7a0e40f00f10800000000000000
+      internalID: 2234049633149906996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_160
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 489
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c918dc43f6d368270800000000000000
+      internalID: 8252350915039560092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_161
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 497
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52458df940de5c890800000000000000
+      internalID: -7438278605415099355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_162
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 492
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab618267a0cc9820800000000000000
+      internalID: 2926425683028700077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_163
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 489
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352a54a2cb5309aa0800000000000000
+      internalID: -6156361608336137645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_164
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 485
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe3094eedcbe9370800000000000000
+      internalID: 8331304026185416433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_165
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 491
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b989eb6282a204b40800000000000000
+      internalID: 5422380303291160731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_166
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 485
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22fd74f71486dce0800000000000000
+      internalID: -1380770997321469393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_167
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 503
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f3f7a1835fb3cf0800000000000000
+      internalID: -271353731214262436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_168
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 498
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547d0ebc43bc92cc0800000000000000
+      internalID: -3735230988307867835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_169
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 479
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc171ee4b43445b0800000000000000
+      internalID: -5385121302735020860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_170
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 455
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6f911692c1cbcf0800000000000000
+      internalID: -235282116481779989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_171
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 479
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac38dbaab319da190800000000000000
+      internalID: -7949538081785412662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_172
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 473
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27537220dbccc0070800000000000000
+      internalID: 8074053344125465970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_173
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 486
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dbc146e41596ac0800000000000000
+      internalID: -3861465808364585686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_174
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 472
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9506c19f38bc46520800000000000000
+      internalID: 2694502244754939993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_175
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 472
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efb17b327a6c1880800000000000000
+      internalID: -8638912946347327511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_176
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 477
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c07f36975219970800000000000000
+      internalID: 8759823953510730790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_177
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 477
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287572232dc0fb370800000000000000
+      internalID: 8340399131837552514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_178
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 476
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681314e1673c453f0800000000000000
+      internalID: -912889912368221818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_179
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 470
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923f7c13e22b89dc0800000000000000
+      internalID: -3631957188000877783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_180
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 471
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa9e1e51fa7ca940800000000000000
+      internalID: 5308753237847743149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_181
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 484
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bc3451df9579ce0800000000000000
+      internalID: -1398550215756887146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_182
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 484
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34de194ec5eb142c0800000000000000
+      internalID: -4449065650684302013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_183
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 460
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1bc48ced4438b30800000000000000
+      internalID: 4288346993820742059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_184
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 471
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd6d28924b455190800000000000000
+      internalID: -7974384815796556328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_185
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 469
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef25eea09aea95b0800000000000000
+      internalID: -5360714499300708384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_186
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 454
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f95dd9c36346510800000000000000
+      internalID: 1541416606441512853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_187
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 461
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712e6dfa33f5d5770800000000000000
+      internalID: 8601135538945581591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_188
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 454
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dd4432c2e72e2d0800000000000000
+      internalID: -3250897252972700360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_189
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 473
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f6496cab3440640800000000000000
+      internalID: 5045231952036392765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_190
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 460
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7856f69b129781c10800000000000000
+      internalID: 2024501218255005063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_191
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 471
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa9aed881970edc0800000000000000
+      internalID: -3611753754783999322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_192
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 460
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c551f1dafe4202e0800000000000000
+      internalID: -2161078032013371960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_193
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 471
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31ba2bf26c0edf50800000000000000
+      internalID: 6907972497693126971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_194
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 460
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5ed941ffd6e80d0800000000000000
+      internalID: -3418674124797647380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_195
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 453
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302a36ec13d0cc4f0800000000000000
+      internalID: -807255725638966781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_196
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 460
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f111b205036fea180800000000000000
+      internalID: -9102067109505330913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_197
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 302
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d053028d49619000800000000000000
+      internalID: 40929653237698774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_198
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 298
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833f7b558bfb90160800000000000000
+      internalID: 6992330694902412088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_199
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 295
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f0e6aa1be866e20800000000000000
+      internalID: 3343516667088867108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_200
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 289
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c7bb25e86cb73c0800000000000000
+      internalID: -4360673499602518958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_201
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 294
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30cdff2122321ad0800000000000000
+      internalID: -2733066905740001218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_202
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 288
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31963fcd0cc5a37e0800000000000000
+      internalID: -1785012318888564461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_203
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 285
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9a1792265fdfb20800000000000000
+      internalID: 3169959514689612218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_204
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 285
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f180d4d94c81dfc40800000000000000
+      internalID: 5547617548722047007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_205
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 275
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fb26d81e13831e0800000000000000
+      internalID: -2217967971670507724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_206
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 298
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591ecb4e286b968e0800000000000000
+      internalID: -1699626711056064107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_207
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 300
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6827083cf82dad0800000000000000
+      internalID: -2678920758495639890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_208
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 288
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8c7637f8c449070800000000000000
+      internalID: 8112193007801321654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_209
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 272
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b170cb16ce35dcf30800000000000000
+      internalID: 4597423069332244251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_210
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 291
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ee1803b105b6c60800000000000000
+      internalID: 7812426056312417835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_211
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 293
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983a14f155f2765e0800000000000000
+      internalID: -1916511073779735671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_212
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 287
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813576092274d0940800000000000000
+      internalID: 5263941753243128600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_213
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 290
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb4fcd67d4bc1df0800000000000000
+      internalID: -208092645412615223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_214
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 275
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1532e6caa99f31c0800000000000000
+      internalID: -4521726542096485090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_215
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 294
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0caf95da17e03a960800000000000000
+      internalID: 7611943676588718784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_216
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 276
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90563469a1c143ab0800000000000000
+      internalID: -5029363983350274807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_217
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 295
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4eb2de42f90049a0800000000000000
+      internalID: -6250985346481078705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_218
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 294
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8852f06537b99b490800000000000000
+      internalID: -7729976365737368184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_219
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 288
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572510c7884829a50800000000000000
+      internalID: 6526424531744150133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_220
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 288
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb5c108a58cbf860800000000000000
+      internalID: 7564860290120833987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_221
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 275
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdc6880d5fe13390800000000000000
+      internalID: -7840222293421273678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_222
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 291
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b95ebfa858d84e40800000000000000
+      internalID: 5640996408698755508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_223
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 280
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06f2e453a51903a0800000000000000
+      internalID: -6698799179488889330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_224
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 280
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51355fc6dd1c0c90800000000000000
+      internalID: -7202348895633591969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_225
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 275
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd34e82f3e557d80800000000000000
+      internalID: -8253587116724568641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_226
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 274
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c70e6b2340b47f20800000000000000
+      internalID: 3419551819618977736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_227
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 269
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c70b57afe1457150800000000000000
+      internalID: 5869670186908059592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_228
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 271
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e0bed40433f16b0800000000000000
+      internalID: -5323479883250463114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_229
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 280
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38736d23b75a5a0d0800000000000000
+      internalID: -3412139194110822525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_230
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 265
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7014539e1b37ba20800000000000000
+      internalID: 3077993872837841019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_231
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 272
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7e38f782b0925e0800000000000000
+      internalID: -1934002296412969005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_232
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 272
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06117b57572ece300800000000000000
+      internalID: 282849870731481440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_233
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 279
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3650d6c67488702d0800000000000000
+      internalID: -3312529160564570781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_234
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 260
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91ac30d067c16db0800000000000000
+      internalID: -4800336509175815781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_235
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 265
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6665644e1c133010800000000000000
+      internalID: 1167307644741183082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_236
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 272
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75aafab3f3410b550800000000000000
+      internalID: 6174457350941813335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_237
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 260
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c650895a0e93e54a0800000000000000
+      internalID: -6602776366664907412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_238
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 73
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c66d574928baf80800000000000000
+      internalID: -8094232331124577223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_239
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 89
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578b0c45778d5dbc0800000000000000
+      internalID: -3758860306936186763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_240
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 97
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe6f665684799f90800000000000000
+      internalID: -6946392829917696261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_241
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 86
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5f7b612e7a234e0800000000000000
+      internalID: -2003354294740847189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_242
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 75
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2664a1905972fa0800000000000000
+      internalID: -5825523726652382544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_243
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21600ca9c92ff8f0800000000000000
+      internalID: -504638687091334866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_244
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474522b1ca584cf20800000000000000
+      internalID: 3442022989454005364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_245
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 73
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99ed325a47194de0800000000000000
+      internalID: -1348521005445944934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhWaterArmor_246
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 73
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db41e5c1d420d7b10800000000000000
+      internalID: 1980741941324551357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhWaterArmor_0: 2381695931321581256
+      MinhWaterArmor_1: -4250781340521963470
+      MinhWaterArmor_10: -4438791477978740884
+      MinhWaterArmor_100: -599028334176864020
+      MinhWaterArmor_101: -1255089414264260796
+      MinhWaterArmor_102: -5397769878501353641
+      MinhWaterArmor_103: 1996461457262896176
+      MinhWaterArmor_104: 6313881415551062094
+      MinhWaterArmor_105: -2422447332173599264
+      MinhWaterArmor_106: 5759389933269330750
+      MinhWaterArmor_107: -386785661535954266
+      MinhWaterArmor_108: -6378000588753641217
+      MinhWaterArmor_109: 6341267214360099591
+      MinhWaterArmor_11: -4411322560166235428
+      MinhWaterArmor_110: 3785935072081282924
+      MinhWaterArmor_111: 1387600321260061336
+      MinhWaterArmor_112: 6089058507401068513
+      MinhWaterArmor_113: -3890247180809479082
+      MinhWaterArmor_114: -5393808547529920626
+      MinhWaterArmor_115: 7493453123456697201
+      MinhWaterArmor_116: -1727759409490823937
+      MinhWaterArmor_117: 682616336489731752
+      MinhWaterArmor_118: 182352820354082935
+      MinhWaterArmor_119: 2092368304382501279
+      MinhWaterArmor_12: -7669074962280735029
+      MinhWaterArmor_120: -5661638442388053564
+      MinhWaterArmor_121: 215320010903609822
+      MinhWaterArmor_122: -5948278259892452137
+      MinhWaterArmor_123: -9049666232034116428
+      MinhWaterArmor_124: -1892389870672968249
+      MinhWaterArmor_125: -2331525384372157021
+      MinhWaterArmor_126: -9215464232844931882
+      MinhWaterArmor_127: 7334736332919399257
+      MinhWaterArmor_128: -7773978955019383630
+      MinhWaterArmor_129: 6367576500001447121
+      MinhWaterArmor_13: -1404499598434066601
+      MinhWaterArmor_130: 728797337228285299
+      MinhWaterArmor_131: 8428347222620156351
+      MinhWaterArmor_132: 2638792513820820480
+      MinhWaterArmor_133: 5619933417092464191
+      MinhWaterArmor_134: -5906930533245093199
+      MinhWaterArmor_135: 3840735167244869016
+      MinhWaterArmor_136: 8349906048950651345
+      MinhWaterArmor_137: 7325320509175325369
+      MinhWaterArmor_138: -4895026698722829818
+      MinhWaterArmor_139: -7672878022546339776
+      MinhWaterArmor_14: -1354033854899423854
+      MinhWaterArmor_140: -5979614982281174153
+      MinhWaterArmor_141: 7151809730288562274
+      MinhWaterArmor_142: -7102269382512124484
+      MinhWaterArmor_143: 1484750064412511187
+      MinhWaterArmor_144: 7140610692595744452
+      MinhWaterArmor_145: 2504644484435676446
+      MinhWaterArmor_146: -1528111668840963792
+      MinhWaterArmor_147: -7153622677372196046
+      MinhWaterArmor_148: 4949720966342620034
+      MinhWaterArmor_149: 4358633910545698212
+      MinhWaterArmor_15: -4028667507887086999
+      MinhWaterArmor_150: 4285263184210266753
+      MinhWaterArmor_151: 5017198461658956816
+      MinhWaterArmor_152: -4478257727791161575
+      MinhWaterArmor_153: 2842668431830765620
+      MinhWaterArmor_154: -3046885906274497148
+      MinhWaterArmor_155: 8114097154697151590
+      MinhWaterArmor_156: 4010550770714594262
+      MinhWaterArmor_157: 7112268927853207923
+      MinhWaterArmor_158: -2111357715325261253
+      MinhWaterArmor_159: 2234049633149906996
+      MinhWaterArmor_16: 1641638634576227704
+      MinhWaterArmor_160: 8252350915039560092
+      MinhWaterArmor_161: -7438278605415099355
+      MinhWaterArmor_162: 2926425683028700077
+      MinhWaterArmor_163: -6156361608336137645
+      MinhWaterArmor_164: 8331304026185416433
+      MinhWaterArmor_165: 5422380303291160731
+      MinhWaterArmor_166: -1380770997321469393
+      MinhWaterArmor_167: -271353731214262436
+      MinhWaterArmor_168: -3735230988307867835
+      MinhWaterArmor_169: -5385121302735020860
+      MinhWaterArmor_17: 7277490881684822279
+      MinhWaterArmor_170: -235282116481779989
+      MinhWaterArmor_171: -7949538081785412662
+      MinhWaterArmor_172: 8074053344125465970
+      MinhWaterArmor_173: -3861465808364585686
+      MinhWaterArmor_174: 2694502244754939993
+      MinhWaterArmor_175: -8638912946347327511
+      MinhWaterArmor_176: 8759823953510730790
+      MinhWaterArmor_177: 8340399131837552514
+      MinhWaterArmor_178: -912889912368221818
+      MinhWaterArmor_179: -3631957188000877783
+      MinhWaterArmor_18: -4471361882035725154
+      MinhWaterArmor_180: 5308753237847743149
+      MinhWaterArmor_181: -1398550215756887146
+      MinhWaterArmor_182: -4449065650684302013
+      MinhWaterArmor_183: 4288346993820742059
+      MinhWaterArmor_184: -7974384815796556328
+      MinhWaterArmor_185: -5360714499300708384
+      MinhWaterArmor_186: 1541416606441512853
+      MinhWaterArmor_187: 8601135538945581591
+      MinhWaterArmor_188: -3250897252972700360
+      MinhWaterArmor_189: 5045231952036392765
+      MinhWaterArmor_19: -4465372711364071046
+      MinhWaterArmor_190: 2024501218255005063
+      MinhWaterArmor_191: -3611753754783999322
+      MinhWaterArmor_192: -2161078032013371960
+      MinhWaterArmor_193: 6907972497693126971
+      MinhWaterArmor_194: -3418674124797647380
+      MinhWaterArmor_195: -807255725638966781
+      MinhWaterArmor_196: -9102067109505330913
+      MinhWaterArmor_197: 40929653237698774
+      MinhWaterArmor_198: 6992330694902412088
+      MinhWaterArmor_199: 3343516667088867108
+      MinhWaterArmor_2: -6303068821338116712
+      MinhWaterArmor_20: -1099605748481772440
+      MinhWaterArmor_200: -4360673499602518958
+      MinhWaterArmor_201: -2733066905740001218
+      MinhWaterArmor_202: -1785012318888564461
+      MinhWaterArmor_203: 3169959514689612218
+      MinhWaterArmor_204: 5547617548722047007
+      MinhWaterArmor_205: -2217967971670507724
+      MinhWaterArmor_206: -1699626711056064107
+      MinhWaterArmor_207: -2678920758495639890
+      MinhWaterArmor_208: 8112193007801321654
+      MinhWaterArmor_209: 4597423069332244251
+      MinhWaterArmor_21: 6078128371441935970
+      MinhWaterArmor_210: 7812426056312417835
+      MinhWaterArmor_211: -1916511073779735671
+      MinhWaterArmor_212: 5263941753243128600
+      MinhWaterArmor_213: -208092645412615223
+      MinhWaterArmor_214: -4521726542096485090
+      MinhWaterArmor_215: 7611943676588718784
+      MinhWaterArmor_216: -5029363983350274807
+      MinhWaterArmor_217: -6250985346481078705
+      MinhWaterArmor_218: -7729976365737368184
+      MinhWaterArmor_219: 6526424531744150133
+      MinhWaterArmor_22: 8127339066199261890
+      MinhWaterArmor_220: 7564860290120833987
+      MinhWaterArmor_221: -7840222293421273678
+      MinhWaterArmor_222: 5640996408698755508
+      MinhWaterArmor_223: -6698799179488889330
+      MinhWaterArmor_224: -7202348895633591969
+      MinhWaterArmor_225: -8253587116724568641
+      MinhWaterArmor_226: 3419551819618977736
+      MinhWaterArmor_227: 5869670186908059592
+      MinhWaterArmor_228: -5323479883250463114
+      MinhWaterArmor_229: -3412139194110822525
+      MinhWaterArmor_23: 710521972473455491
+      MinhWaterArmor_230: 3077993872837841019
+      MinhWaterArmor_231: -1934002296412969005
+      MinhWaterArmor_232: 282849870731481440
+      MinhWaterArmor_233: -3312529160564570781
+      MinhWaterArmor_234: -4800336509175815781
+      MinhWaterArmor_235: 1167307644741183082
+      MinhWaterArmor_236: 6174457350941813335
+      MinhWaterArmor_237: -6602776366664907412
+      MinhWaterArmor_238: -8094232331124577223
+      MinhWaterArmor_239: -3758860306936186763
+      MinhWaterArmor_24: 2540868630639714288
+      MinhWaterArmor_240: -6946392829917696261
+      MinhWaterArmor_241: -2003354294740847189
+      MinhWaterArmor_242: -5825523726652382544
+      MinhWaterArmor_243: -504638687091334866
+      MinhWaterArmor_244: 3442022989454005364
+      MinhWaterArmor_245: -1348521005445944934
+      MinhWaterArmor_246: 1980741941324551357
+      MinhWaterArmor_25: -6298299189265874353
+      MinhWaterArmor_26: 9220972556173251824
+      MinhWaterArmor_27: 1858359101577173158
+      MinhWaterArmor_28: 2734528009144169868
+      MinhWaterArmor_29: 3899030303179472581
+      MinhWaterArmor_3: 2685718879836517506
+      MinhWaterArmor_30: 504147479555756334
+      MinhWaterArmor_31: 8677736838552117606
+      MinhWaterArmor_32: 4650035365319957769
+      MinhWaterArmor_33: -1743459980824287973
+      MinhWaterArmor_34: -2221662276250277839
+      MinhWaterArmor_35: -6604583497633059278
+      MinhWaterArmor_36: 3343020126556631059
+      MinhWaterArmor_37: -5569093875519352109
+      MinhWaterArmor_38: 1251642103939925422
+      MinhWaterArmor_39: 1299182111286137344
+      MinhWaterArmor_4: 5854339497673199445
+      MinhWaterArmor_40: 3566463907652240718
+      MinhWaterArmor_41: -427485429607676777
+      MinhWaterArmor_42: -6024901033258327870
+      MinhWaterArmor_43: 2902922295317405759
+      MinhWaterArmor_44: -6498861809315926477
+      MinhWaterArmor_45: -3965557623887191660
+      MinhWaterArmor_46: 8633814041240899512
+      MinhWaterArmor_47: -1706808218815171915
+      MinhWaterArmor_48: 386675768590231997
+      MinhWaterArmor_49: -6956217780826484473
+      MinhWaterArmor_5: 1832494722168183610
+      MinhWaterArmor_50: -7257955812012702877
+      MinhWaterArmor_51: 8923882297819522487
+      MinhWaterArmor_52: 512143013283237055
+      MinhWaterArmor_53: -1419220348425716290
+      MinhWaterArmor_54: -8892450282399420905
+      MinhWaterArmor_55: -8625749863496409965
+      MinhWaterArmor_56: 6429542963007720912
+      MinhWaterArmor_57: -4143569135594002455
+      MinhWaterArmor_58: 5759284318076730760
+      MinhWaterArmor_59: -6615927792802003475
+      MinhWaterArmor_6: -3019598612331881030
+      MinhWaterArmor_60: -986912167695302258
+      MinhWaterArmor_61: 6430701814694957157
+      MinhWaterArmor_62: 1006762286821802605
+      MinhWaterArmor_63: 128716980492945129
+      MinhWaterArmor_64: -5636066066484432666
+      MinhWaterArmor_65: 3954073745125446749
+      MinhWaterArmor_66: 1033599889642923264
+      MinhWaterArmor_67: 4137212625102037959
+      MinhWaterArmor_68: -4388956453905548927
+      MinhWaterArmor_69: 4448350081231791372
+      MinhWaterArmor_7: -8358807675561493565
+      MinhWaterArmor_70: -3025907731773099010
+      MinhWaterArmor_71: 1638778696585263811
+      MinhWaterArmor_72: 2909667316988549732
+      MinhWaterArmor_73: 9128717953137349381
+      MinhWaterArmor_74: -3051579779221319113
+      MinhWaterArmor_75: -5485312082127989131
+      MinhWaterArmor_76: -4949490305217508264
+      MinhWaterArmor_77: 4134936441855497381
+      MinhWaterArmor_78: -224497962854183851
+      MinhWaterArmor_79: -6888755708551714163
+      MinhWaterArmor_8: -3185401216263572165
+      MinhWaterArmor_80: 2192872668084949108
+      MinhWaterArmor_81: 6553880153285790006
+      MinhWaterArmor_82: -9170252408849925344
+      MinhWaterArmor_83: 218770861991138067
+      MinhWaterArmor_84: -2832707814406763588
+      MinhWaterArmor_85: 4352825114679529766
+      MinhWaterArmor_86: 5909532755541748169
+      MinhWaterArmor_87: -364204811457891549
+      MinhWaterArmor_88: -5059748558313104656
+      MinhWaterArmor_89: -5761364321003732783
+      MinhWaterArmor_9: -2608958983149238485
+      MinhWaterArmor_90: 6165903813622903601
+      MinhWaterArmor_91: 4616539143704946843
+      MinhWaterArmor_92: -3697552053130655304
+      MinhWaterArmor_93: -4560630077255438887
+      MinhWaterArmor_94: -8920151619474480375
+      MinhWaterArmor_95: -7069231065581387180
+      MinhWaterArmor_96: -1225353509231830215
+      MinhWaterArmor_97: -3106921098380299990
+      MinhWaterArmor_98: 5500066220800883915
+      MinhWaterArmor_99: 6790274232688909487
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

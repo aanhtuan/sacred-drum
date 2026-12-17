@@ -6,6 +6,25 @@
             <ui:Label name="map-time" picking-mode="Ignore" />
             <ui:Label name="map-hint" picking-mode="Ignore" />
         </ui:VisualElement>
+        <ui:VisualElement name="field-summary" picking-mode="Ignore">
+            <ui:ProgressBar name="field-hp" picking-mode="Ignore" />
+            <ui:VisualElement class="field-buffs" picking-mode="Ignore">
+                <ui:VisualElement name="ward-buff" class="field-buff" picking-mode="Ignore">
+                    <ui:VisualElement class="field-buff-icon" picking-mode="Ignore" />
+                    <ui:Label class="field-buff-time" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="tea-buff" class="field-buff" picking-mode="Ignore">
+                    <ui:VisualElement class="field-buff-icon" picking-mode="Ignore" />
+                    <ui:Label class="field-buff-time" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="keykeeper-status" picking-mode="Ignore">
+            <ui:Label name="keykeeper-name" text="CHUỘT TRO · KẺ GIỮ CHÌA" picking-mode="Ignore" />
+            <ui:ProgressBar name="keykeeper-hp" picking-mode="Ignore" />
+            <ui:Label name="keykeeper-move" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Label name="field-notice" picking-mode="Ignore" />
         <ui:VisualElement name="result">
             <ui:VisualElement name="result-card" class="card">
                 <ui:Label name="result-title" />

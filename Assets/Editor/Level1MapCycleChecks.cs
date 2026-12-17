@@ -82,7 +82,7 @@ namespace SacredDrum.EditorTools
                 Key(UnityEngine.InputSystem.Key.W);
                 await Wait(.25f);
                 Key();
-                Check("active breath damages on real contact", player.CurrentHealth == hp - 1);
+                Check("active breath damages on real contact", player.CurrentHealth == hp - 20);
                 Check("active breath stops crossing", body.position.y < fire.Mouth.y - .4f);
                 Place(body, new Vector2(-10, -10));
                 while (fire.IsFiring) await Wait(.02f);

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 namespace SacredDrum.Gameplay
 {
@@ -6,8 +7,25 @@ namespace SacredDrum.Gameplay
     public sealed class LevelKey : MonoBehaviour
     {
         [SerializeField] private EncounterGroup guards;
-        public bool CanCollect => !guards || guards.State == EncounterState.Completed;
+        private bool hidden;
+        public bool CanCollect => !hidden && (!guards || guards.State == EncounterState.Completed);
         private void Awake() => GetComponent<Collider2D>().isTrigger = true;
+        public void HideUntilDefeat(Vector3 position)
+        {
+            transform.position = position;
+            SetHidden(true);
+        }
+
+        public void Drop() => SetHidden(false);
+
+        private void SetHidden(bool value)
+        {
+            hidden = value;
+            GetComponent<Collider2D>().enabled = !hidden;
+            GetComponent<SpriteRenderer>().enabled = !hidden;
+            if (TryGetComponent<Light2D>(out var glow)) glow.enabled = !hidden;
+        }
+
         private void OnTriggerEnter2D(Collider2D other) => TryCollect(other);
         private void OnTriggerStay2D(Collider2D other) => TryCollect(other);
         private void TryCollect(Collider2D other)

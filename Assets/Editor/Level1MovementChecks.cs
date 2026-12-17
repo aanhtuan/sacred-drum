@@ -81,22 +81,17 @@ namespace SacredDrum.EditorTools
                 Check("reused path search has no managed allocations", allocated == 0);
                 Check("path reaches safe room without solid cells", path.Count > 0 && path.Last() == new Vector2(41.5f,-5.5f) && path.All(p => !MapNavigation.IsSolid(navigation.Walls,navigation.Walls.WorldToCell(p))));
                 results.Add("MEASURE 100 searches=" + timer.Elapsed.TotalMilliseconds.ToString("F2") + " ms; allocated=" + allocated + " bytes (Editor)");
+                var lamps = UnityEngine.Object.FindObjectsByType<Lamp>();
+                var cave = UnityEngine.Object.FindAnyObjectByType<AshRatKeykeeper>();
                 foreach (var layout in cycle.layouts)
                 {
-                    var road = layout.layers.SelectMany(g => g.GetComponentsInChildren<Tilemap>()).First(m => m != layout.collision && m != layout.walls);
-                    var cells = new HashSet<Vector3Int>();
-                    foreach (var cell in road.cellBounds.allPositionsWithin) if (road.HasTile(cell)) cells.Add(cell);
-                    var seen = new HashSet<Vector3Int>();
-                    var queue = new Queue<Vector3Int>();
-                    queue.Enqueue(road.WorldToCell(new Vector2(5.5f,-32.5f)));
-                    while (queue.Count > 0)
-                    {
-                        var cell = queue.Dequeue();
-                        if (!cells.Contains(cell) || MapNavigation.IsSolid(layout.collision,cell) || !seen.Add(cell)) continue;
-                        foreach (var step in new[] {Vector3Int.up,Vector3Int.down,Vector3Int.left,Vector3Int.right}) queue.Enqueue(cell+step);
-                    }
-                    Check(road.transform.parent.name + " all rendered roads connected", seen.Count == cells.Count);
-                    Check(road.transform.parent.name + " all lamps/checkpoint on connected road", UnityEngine.Object.FindObjectsByType<Lamp>().All(lamp => seen.Contains(road.WorldToCell(lamp.transform.position))));
+                    var collision = layout.collision;
+                    var reachable = ReachableCells(collision, new Vector2(5.5f, -32.5f));
+                    string name = collision.transform.parent.name;
+                    Check(name + " all lamps reachable across the terrain",
+                        lamps.All(lamp => reachable.Contains(collision.WorldToCell(lamp.transform.position))));
+                    Check(name + " boss cave reachable across the terrain",
+                        cave && reachable.Contains(collision.WorldToCell(cave.transform.position)));
                 }
             }
             catch (Exception error) { results.Add("FAIL exception " + error); }
@@ -107,6 +102,22 @@ namespace SacredDrum.EditorTools
                 System.IO.File.WriteAllText("/tmp/sacreddrum-movement-checks.txt",report);
                 Debug.Log("Level 1 continuous movement\n" + report);
             }
+        }
+
+        private static HashSet<Vector3Int> ReachableCells(Tilemap collision, Vector2 start)
+        {
+            var reachable = new HashSet<Vector3Int>();
+            var pending = new Queue<Vector3Int>();
+            var directions = new[] { Vector3Int.up, Vector3Int.down, Vector3Int.left, Vector3Int.right };
+            var bounds = collision.cellBounds;
+            pending.Enqueue(collision.WorldToCell(start));
+            while (pending.Count > 0)
+            {
+                var cell = pending.Dequeue();
+                if (!bounds.Contains(cell) || MapNavigation.IsSolid(collision, cell) || !reachable.Add(cell)) continue;
+                foreach (var direction in directions) pending.Enqueue(cell + direction);
+            }
+            return reachable;
         }
     }
 }

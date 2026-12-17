@@ -36,11 +36,14 @@ namespace SacredDrum.Gameplay
         private PlayerController player;
         private MapNavigation navigation;
         private MapShiftView view;
+        private AshRatKeykeeper keeper;
         private void Start()
         {
             player = FindAnyObjectByType<PlayerController>();
             navigation = GetComponent<MapNavigation>();
             view = GetComponent<MapShiftView>();
+            keeper = FindAnyObjectByType<AshRatKeykeeper>();
+            if (keeper) FieldPopulation.Populate(this);
             Apply(0);
             RestartTimer();
         }
@@ -56,6 +59,11 @@ namespace SacredDrum.Gameplay
             foreach (var route in enemyRoutes)
                 if (route.enemy != null && ClosingOn(route.enemy.GetComponent<Collider2D>(), next.collision))
                     route.enemy.MoveToSafety(FindSharedSafePoint(route.enemy.transform.position, next.collision));
+            if (keeper && keeper.OnPatrol && keeper.gameObject.activeInHierarchy && ClosingOn(keeper.GetComponent<Collider2D>(), next.collision))
+            {
+                keeper.ClearPassage(FindSharedSafePoint(keeper.transform.position, next.collision));
+                return;
+            }
             if (Remaining > 0) return;
             WaitingForPlayer = player != null && ClosingOn(player.GetComponent<Collider2D>(), next.collision);
             if (WaitingForPlayer) return;
@@ -73,7 +81,14 @@ namespace SacredDrum.Gameplay
                     if (MapNavigation.IsSolid(future, new Vector3Int(x, y, 0))) return true;
             return false;
         }
-        private Vector2 FindSharedSafePoint(Vector2 from, Tilemap future)
+        internal Vector2 KeyDropPoint(Vector2 position)
+        {
+            var next = layouts[1 - CurrentLayout].collision;
+            return MapNavigation.IsSolid(next, next.WorldToCell(position))
+                ? FindSharedSafePoint(position, next, requireLineOfSight: false) : position;
+        }
+
+        private Vector2 FindSharedSafePoint(Vector2 from, Tilemap future, bool requireLineOfSight = true)
         {
             var current = layouts[CurrentLayout].collision;
             Vector3Int center = current.WorldToCell(from);
@@ -84,7 +99,7 @@ namespace SacredDrum.Gameplay
                         Vector3Int cell = center + new Vector3Int(x, y, 0);
                         if (!current.cellBounds.Contains(cell) || MapNavigation.IsSolid(current, cell) || MapNavigation.IsSolid(future, cell)) continue;
                         Vector2 point = current.GetCellCenterWorld(cell);
-                        if (CombatSight.IsClear(from, point, gameObject, gameObject)) return point;
+                        if (!requireLineOfSight || CombatSight.IsClear(from, point, gameObject, gameObject)) return point;
                     }
             return from;
         }

@@ -46,7 +46,7 @@ namespace SacredDrum.Gameplay
             blade.transform.position = position;
             blade.transform.Rotate(0f, 0f, -520f * Time.fixedDeltaTime);
             if ((feet.ClosestPoint(position) - position).sqrMagnitude <= bladeRadius * bladeRadius)
-                PlayerTrapFall.TryKill(player);
+                PlayerTrapFall.HitFieldHazard(player, 20, (Vector2)feet.bounds.center - position);
         }
 
         private int RetryCount => Level1Manager.Instance ? Level1Manager.Instance.RetryCount : well ? well.RetryCount : 0;

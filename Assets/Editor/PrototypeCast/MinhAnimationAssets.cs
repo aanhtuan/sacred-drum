@@ -1,4 +1,5 @@
 using System.Linq;
+using SacredDrum.Gameplay;
 using UnityEditor;
 using UnityEditor.Animations;
 using UnityEditor.U2D.Sprites;
@@ -26,7 +27,7 @@ namespace SacredDrum.EditorTools
             AddState(machine, "IdleSide", "Side", 0, new[] { 28, 22, 24, 22, 28, 22, 22, 28 }, true);
             AddState(machine, "RunSide", "Run", 0, new[] { 9, 8, 9, 8, 9, 8, 9, 8 }, true);
             AddState(machine, "Jump", "Jump", 0, new[] { 24, 18, 10, 13, 20, 12, 18, 26 }, false);
-            AddState(machine, "StaffAttack", "StaffAttack", 0, new[] { 26, 18, 20, 8, 10, 12, 20, 26 }, false);
+            AddState(machine, "StaffAttack", "StaffAttack", 0, new[] { 9, 9, 10, 8, 10, 9, 11, 16 }, false);
             AddState(machine, "CrouchDown", "Crouch", 0, new[] { 26, 16, 18, 24 }, false);
             AddState(machine, "CrouchHold", "Crouch", 4, new[] { 25 }, true);
             AddState(machine, "CrouchUp", "Crouch", 5, new[] { 18, 16, 26 }, false);
@@ -61,6 +62,10 @@ namespace SacredDrum.EditorTools
             }
             keys[delays.Length] = new ObjectReferenceKeyframe { time = tick / 100f, value = frames[first + (loop ? 0 : delays.Length - 1)] };
             AnimationUtility.SetObjectReferenceCurve(clip, EditorCurveBinding.PPtrCurve("", typeof(SpriteRenderer), "m_Sprite"), keys);
+            if (name == "StaffAttack")
+                AnimationUtility.SetAnimationEvents(clip, new[] {
+                    new AnimationEvent { time = keys[4].time, functionName = nameof(PlayerCombat.StaffImpact) }
+                });
             var settings = AnimationUtility.GetAnimationClipSettings(clip); settings.loopTime = loop;
             AnimationUtility.SetAnimationClipSettings(clip, settings);
             machine.AddState(name).motion = clip; EditorUtility.SetDirty(clip);

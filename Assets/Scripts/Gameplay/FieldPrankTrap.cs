@@ -59,7 +59,10 @@ namespace SacredDrum.Gameplay
                 phase = Phase.Ready;
 
             if (phase == Phase.Active && occupied && alive)
-                PlayerTrapFall.TryKill(player);
+            {
+                if (kind == PrankKind.CrumblingFloor) PlayerTrapFall.TryKill(player);
+                else PlayerTrapFall.HitFieldHazard(player, 15, eastWestTravel ? Vector2.right : Vector2.up);
+            }
         }
 
         private void OpenPit()

@@ -79,6 +79,7 @@ namespace SacredDrum.EditorTools
                         var hazard = item.AddComponent<HazardTrap>();
                         var data = new SerializedObject(hazard);
                         data.FindProperty("trapType").enumValueIndex = kind == "Saw" ? 2 : 0;
+                        data.FindProperty("damage").intValue = kind == "Saw" ? 20 : 15;
                         data.FindProperty("activeColor").colorValue = Color.white;
                         data.FindProperty("inactiveColor").colorValue = new Color(.45f, .45f, .45f, .4f);
                         data.ApplyModifiedPropertiesWithoutUndo();

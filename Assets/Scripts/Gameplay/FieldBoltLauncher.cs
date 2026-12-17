@@ -63,7 +63,7 @@ namespace SacredDrum.Gameplay
             }
             if (contact.collider)
             {
-                PlayerTrapFall.TryKill(contact.collider.GetComponentInParent<PlayerController>());
+                PlayerTrapFall.HitFieldHazard(contact.collider.GetComponentInParent<PlayerController>(), 15, direction);
                 bolt.enabled = false;
                 return;
             }

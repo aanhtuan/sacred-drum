@@ -17,6 +17,12 @@ namespace SacredDrum.Gameplay
             checkpointZone = GetComponent<Collider2D>();
             checkpointZone.isTrigger = true;
             sprite = GetComponent<SpriteRenderer>();
+            if (sprite)
+            {
+                sprite.sortingOrder = 41;
+                sprite.sprite = Resources.Load<Sprite>("FieldArt/Lantern");
+                litSprite = Resources.Load<Sprite>("FieldArt/LanternLit");
+            }
         }
 
         private void Update()

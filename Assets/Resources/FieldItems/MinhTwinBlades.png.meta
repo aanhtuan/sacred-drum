@@ -1,0 +1,2132 @@
+fileFormatVersion: 2
+guid: 23289e913d206661cb04e9ff24a9ea30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1655179874710298823
+    second: MinhTwinBlades_0
+  - first:
+      213: 648370525989602478
+    second: MinhTwinBlades_1
+  - first:
+      213: -2586696987685090218
+    second: MinhTwinBlades_2
+  - first:
+      213: -570719730260314936
+    second: MinhTwinBlades_3
+  - first:
+      213: -290086777871711520
+    second: MinhTwinBlades_4
+  - first:
+      213: 8288845665805970834
+    second: MinhTwinBlades_5
+  - first:
+      213: -4294966342405514979
+    second: MinhTwinBlades_6
+  - first:
+      213: 3228916381242425381
+    second: MinhTwinBlades_7
+  - first:
+      213: 8917721860283855918
+    second: MinhTwinBlades_8
+  - first:
+      213: 2503680342408883103
+    second: MinhTwinBlades_9
+  - first:
+      213: -8706514689069331222
+    second: MinhTwinBlades_10
+  - first:
+      213: 4787366154639321169
+    second: MinhTwinBlades_11
+  - first:
+      213: -3943098682913447833
+    second: MinhTwinBlades_12
+  - first:
+      213: 3995521179386872378
+    second: MinhTwinBlades_13
+  - first:
+      213: -8440203497193440620
+    second: MinhTwinBlades_14
+  - first:
+      213: 2208060726105275245
+    second: MinhTwinBlades_15
+  - first:
+      213: 6965404356776133675
+    second: MinhTwinBlades_16
+  - first:
+      213: -3180766393384554220
+    second: MinhTwinBlades_17
+  - first:
+      213: 2158675907928138325
+    second: MinhTwinBlades_18
+  - first:
+      213: -8214543575809265015
+    second: MinhTwinBlades_19
+  - first:
+      213: 419808714132898161
+    second: MinhTwinBlades_20
+  - first:
+      213: -3241760682804130356
+    second: MinhTwinBlades_21
+  - first:
+      213: -4171487776017865232
+    second: MinhTwinBlades_22
+  - first:
+      213: 2606112193462005119
+    second: MinhTwinBlades_23
+  - first:
+      213: -8733157848638444713
+    second: MinhTwinBlades_24
+  - first:
+      213: 1698662296713181099
+    second: MinhTwinBlades_25
+  - first:
+      213: 1528971907740212768
+    second: MinhTwinBlades_26
+  - first:
+      213: -8698514511884333663
+    second: MinhTwinBlades_27
+  - first:
+      213: 6201140027895452266
+    second: MinhTwinBlades_28
+  - first:
+      213: -8293296295497865400
+    second: MinhTwinBlades_29
+  - first:
+      213: -100637290751080952
+    second: MinhTwinBlades_30
+  - first:
+      213: 9005584368141940578
+    second: MinhTwinBlades_31
+  - first:
+      213: -1975238980546559451
+    second: MinhTwinBlades_32
+  - first:
+      213: 5129118936539349962
+    second: MinhTwinBlades_33
+  - first:
+      213: 6677699518034951502
+    second: MinhTwinBlades_34
+  - first:
+      213: 8489405257436578344
+    second: MinhTwinBlades_35
+  - first:
+      213: -4599178222495262228
+    second: MinhTwinBlades_36
+  - first:
+      213: -2386974718515952256
+    second: MinhTwinBlades_37
+  - first:
+      213: 3107702828076607854
+    second: MinhTwinBlades_38
+  - first:
+      213: 5335999983385663975
+    second: MinhTwinBlades_39
+  - first:
+      213: 780309391882178353
+    second: MinhTwinBlades_40
+  - first:
+      213: -3628972643776882980
+    second: MinhTwinBlades_41
+  - first:
+      213: 3724401763107792980
+    second: MinhTwinBlades_42
+  - first:
+      213: -1335404830492531856
+    second: MinhTwinBlades_43
+  - first:
+      213: -5667244325613050606
+    second: MinhTwinBlades_44
+  - first:
+      213: -4312056599464492109
+    second: MinhTwinBlades_45
+  - first:
+      213: -274791143751858599
+    second: MinhTwinBlades_46
+  - first:
+      213: -6176663329406301785
+    second: MinhTwinBlades_47
+  - first:
+      213: 5251058190393116844
+    second: MinhTwinBlades_48
+  - first:
+      213: -8456924797026617038
+    second: MinhTwinBlades_49
+  - first:
+      213: -1097311743217521511
+    second: MinhTwinBlades_50
+  - first:
+      213: -5454517842564500864
+    second: MinhTwinBlades_51
+  - first:
+      213: 4384990183640966041
+    second: MinhTwinBlades_52
+  - first:
+      213: 2192290947485190021
+    second: MinhTwinBlades_53
+  - first:
+      213: 1026776858839779802
+    second: MinhTwinBlades_54
+  - first:
+      213: 1006155109200397199
+    second: MinhTwinBlades_55
+  - first:
+      213: -6417200237113747753
+    second: MinhTwinBlades_56
+  - first:
+      213: -1417269215198615002
+    second: MinhTwinBlades_57
+  - first:
+      213: -3127513253019379662
+    second: MinhTwinBlades_58
+  - first:
+      213: 3179026942783222252
+    second: MinhTwinBlades_59
+  - first:
+      213: -5904076137707872352
+    second: MinhTwinBlades_60
+  - first:
+      213: -6752906715105227084
+    second: MinhTwinBlades_61
+  - first:
+      213: -7177829339269986603
+    second: MinhTwinBlades_62
+  - first:
+      213: -3735082499411449364
+    second: MinhTwinBlades_63
+  - first:
+      213: 2167098049287587090
+    second: MinhTwinBlades_64
+  - first:
+      213: 5917526964980670687
+    second: MinhTwinBlades_65
+  - first:
+      213: -3944324563404986014
+    second: MinhTwinBlades_66
+  - first:
+      213: 8434138954305786074
+    second: MinhTwinBlades_67
+  - first:
+      213: -8283606977522808079
+    second: MinhTwinBlades_68
+  - first:
+      213: -152862076336453458
+    second: MinhTwinBlades_69
+  - first:
+      213: -3391985692246095109
+    second: MinhTwinBlades_70
+  - first:
+      213: -7145279089613475337
+    second: MinhTwinBlades_71
+  - first:
+      213: 4999996732151269014
+    second: MinhTwinBlades_72
+  - first:
+      213: -6383877419636183043
+    second: MinhTwinBlades_73
+  - first:
+      213: -4006534461074303187
+    second: MinhTwinBlades_74
+  - first:
+      213: 7384275360347126936
+    second: MinhTwinBlades_75
+  - first:
+      213: -217905172570444728
+    second: MinhTwinBlades_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhTwinBlades_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1432
+        width: 80
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0ab77935168f610800000000000000
+      internalID: 1655179874710298823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1432
+        width: 80
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea48174ee897ff800800000000000000
+      internalID: 648370525989602478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1432
+        width: 80
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c057b6bc43a1cd0800000000000000
+      internalID: -2586696987685090218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_3
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1432
+        width: 80
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4f68bdd656418f0800000000000000
+      internalID: -570719730260314936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1432
+        width: 80
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e24beacc9769fbf0800000000000000
+      internalID: -290086777871711520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_5
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1432
+        width: 80
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29da6648735e70370800000000000000
+      internalID: 8288845665805970834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_6
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1432
+        width: 80
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1919a60ed63564c0800000000000000
+      internalID: -4294966342405514979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_7
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1432
+        width: 80
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5200569575a6fcc20800000000000000
+      internalID: 3228916381242425381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_8
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1430
+        width: 81
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2474f7a8cc12cb70800000000000000
+      internalID: 8917721860283855918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_9
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1431
+        width: 81
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9be860a10cdeb220800000000000000
+      internalID: 2503680342408883103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1231
+        width: 81
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec4d46f40f3c2780800000000000000
+      internalID: -8706514689069331222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_11
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1230
+        width: 81
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15821013724207240800000000000000
+      internalID: 4787366154639321169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_12
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1229
+        width: 81
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76022aaa3ac4749c0800000000000000
+      internalID: -3943098682913447833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_13
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1230
+        width: 81
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3287ede751f27730800000000000000
+      internalID: 3995521179386872378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_14
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1230
+        width: 81
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a76cd23af5eda80800000000000000
+      internalID: -8440203497193440620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_15
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1228
+        width: 81
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bfef5188b94ae10800000000000000
+      internalID: 2208060726105275245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_16
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1231
+        width: 82
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b248992bb561aa060800000000000000
+      internalID: 6965404356776133675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_17
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1231
+        width: 81
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41130d051d5abd3d0800000000000000
+      internalID: -3180766393384554220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_18
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1230
+        width: 80
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55220451d4825fd10800000000000000
+      internalID: 2158675907928138325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_19
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1243
+        width: 79
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982fbebe324100e80800000000000000
+      internalID: -8214543575809265015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1033
+        width: 80
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171418f1dc573d500800000000000000
+      internalID: 419808714132898161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1032
+        width: 81
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdc1a6a5d3f203d0800000000000000
+      internalID: -3241760682804130356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_22
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1033
+        width: 82
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5229d18f5eb16c0800000000000000
+      internalID: -4171487776017865232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_23
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1040
+        width: 78
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ded107b35ca2420800000000000000
+      internalID: 2606112193462005119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_24
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1030
+        width: 80
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bad78f4379dc680800000000000000
+      internalID: -8733157848638444713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_25
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1030
+        width: 80
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba730f4eb5cd29710800000000000000
+      internalID: 1698662296713181099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_26
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 1031
+        width: 80
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e186869dff73510800000000000000
+      internalID: 1528971907740212768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_27
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 1031
+        width: 80
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1adcd8d532ba84780800000000000000
+      internalID: -8698514511884333663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_28
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1032
+        width: 80
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a621a251000ee0650800000000000000
+      internalID: 6201140027895452266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_29
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 1032
+        width: 80
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84769c185fa48ec80800000000000000
+      internalID: -8293296295497865400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_30
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1030
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806cf91dae67a9ef0800000000000000
+      internalID: -100637290751080952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_31
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 832
+        width: 80
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26739e9e4434afc70800000000000000
+      internalID: 9005584368141940578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_32
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 827
+        width: 80
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522840acc9a8694e0800000000000000
+      internalID: -1975238980546559451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_33
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 827
+        width: 83
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3482f5f7a4e2740800000000000000
+      internalID: 5129118936539349962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_34
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 831
+        width: 82
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d3549e454fbac50800000000000000
+      internalID: 6677699518034951502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_35
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 837
+        width: 87
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82247d35a1d60d570800000000000000
+      internalID: 8489405257436578344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_36
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 830
+        width: 87
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9157d26cf6c20c0800000000000000
+      internalID: -4599178222495262228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_37
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 832
+        width: 85
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085c407e323cfded0800000000000000
+      internalID: -2386974718515952256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_38
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 834
+        width: 83
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69abfeb147c02b20800000000000000
+      internalID: 3107702828076607854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_39
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 832
+        width: 82
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9513ba6b74d0a40800000000000000
+      internalID: 5335999983385663975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_40
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 834
+        width: 82
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fc906f14734da00800000000000000
+      internalID: 780309391882178353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_41
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 633
+        width: 101
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6911c8b9c43adc0800000000000000
+      internalID: -3628972643776882980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_42
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 634
+        width: 100
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458e0eabbabbfa330800000000000000
+      internalID: 3724401763107792980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_43
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 650
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073e627c160b77de0800000000000000
+      internalID: -1335404830492531856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 635
+        width: 95
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2156c7cef47e951b0800000000000000
+      internalID: -5667244325613050606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_45
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 640
+        width: 102
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b34a897e5f7824c0800000000000000
+      internalID: -4312056599464492109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_46
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 633
+        width: 102
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9564f3129eebf2cf0800000000000000
+      internalID: -274791143751858599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_47
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 633
+        width: 102
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a94e816d65184aa0800000000000000
+      internalID: -6176663329406301785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_48
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 634
+        width: 100
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca889455a918fd840800000000000000
+      internalID: 5251058190393116844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_49
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 641
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239390d24b7f2aa80800000000000000
+      internalID: -8456924797026617038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_50
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 635
+        width: 77
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ca7a988c095c0f0800000000000000
+      internalID: -1097311743217521511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_51
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 635
+        width: 80
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082b9e4ebe8ad44b0800000000000000
+      internalID: -5454517842564500864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_52
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 435
+        width: 86
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993ae7fd65d9adc30800000000000000
+      internalID: 4384990183640966041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_53
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 434
+        width: 97
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587c82160059c6e10800000000000000
+      internalID: 2192290947485190021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_54
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 435
+        width: 93
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad98cbeec18df3e00800000000000000
+      internalID: 1026776858839779802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_55
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 435
+        width: 84
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8385d0bdb496fd00800000000000000
+      internalID: 1006155109200397199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_56
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 435
+        width: 82
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d65846526681f6a0800000000000000
+      internalID: -6417200237113747753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_57
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 435
+        width: 79
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a6df46829d45ce0800000000000000
+      internalID: -1417269215198615002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_58
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 430
+        width: 81
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23814734447d894d0800000000000000
+      internalID: -3127513253019379662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_59
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 430
+        width: 81
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce17df7492c2e1c20800000000000000
+      internalID: 3179026942783222252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_60
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 430
+        width: 83
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afdf0da802801ea0800000000000000
+      internalID: -5904076137707872352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_61
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 448
+        width: 86
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be8dccfe1bd842a0800000000000000
+      internalID: -6752906715105227084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_62
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 436
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d68f66ee3a336c90800000000000000
+      internalID: -7177829339269986603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_63
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce96dcf81425a2cc0800000000000000
+      internalID: -3735082499411449364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_64
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 235
+        width: 87
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2158a3da134131e10800000000000000
+      internalID: 2167098049287587090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_65
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 236
+        width: 83
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0e7781c674f1250800000000000000
+      internalID: 5917526964980670687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_66
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 234
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269e56f15b1f249c0800000000000000
+      internalID: -3944324563404986014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_67
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 230
+        width: 86
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad05ea561b41c0570800000000000000
+      internalID: 8434138954305786074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_68
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 229
+        width: 81
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa4ec5a757ba0d80800000000000000
+      internalID: -8283606977522808079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_69
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 231
+        width: 95
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8465060cce0edf0800000000000000
+      internalID: -152862076336453458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_70
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 229
+        width: 85
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfac6720cfe3de0d0800000000000000
+      internalID: -3391985692246095109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_71
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 227
+        width: 90
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1ff8a768ed6dc90800000000000000
+      internalID: -7145279089613475337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_72
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 227
+        width: 91
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6968df9698e836540800000000000000
+      internalID: 4999996732151269014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_73
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 231
+        width: 125
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffa2f06f49e767a0800000000000000
+      internalID: -6383877419636183043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_74
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 231
+        width: 118
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d271e4b922ee568c0800000000000000
+      internalID: -4006534461074303187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_75
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 32
+        width: 92
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cf82111573a7660800000000000000
+      internalID: 7384275360347126936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhTwinBlades_76
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 32
+        width: 93
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ce73a6668d9fcf0800000000000000
+      internalID: -217905172570444728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhTwinBlades_0: 1655179874710298823
+      MinhTwinBlades_1: 648370525989602478
+      MinhTwinBlades_10: -8706514689069331222
+      MinhTwinBlades_11: 4787366154639321169
+      MinhTwinBlades_12: -3943098682913447833
+      MinhTwinBlades_13: 3995521179386872378
+      MinhTwinBlades_14: -8440203497193440620
+      MinhTwinBlades_15: 2208060726105275245
+      MinhTwinBlades_16: 6965404356776133675
+      MinhTwinBlades_17: -3180766393384554220
+      MinhTwinBlades_18: 2158675907928138325
+      MinhTwinBlades_19: -8214543575809265015
+      MinhTwinBlades_2: -2586696987685090218
+      MinhTwinBlades_20: 419808714132898161
+      MinhTwinBlades_21: -3241760682804130356
+      MinhTwinBlades_22: -4171487776017865232
+      MinhTwinBlades_23: 2606112193462005119
+      MinhTwinBlades_24: -8733157848638444713
+      MinhTwinBlades_25: 1698662296713181099
+      MinhTwinBlades_26: 1528971907740212768
+      MinhTwinBlades_27: -8698514511884333663
+      MinhTwinBlades_28: 6201140027895452266
+      MinhTwinBlades_29: -8293296295497865400
+      MinhTwinBlades_3: -570719730260314936
+      MinhTwinBlades_30: -100637290751080952
+      MinhTwinBlades_31: 9005584368141940578
+      MinhTwinBlades_32: -1975238980546559451
+      MinhTwinBlades_33: 5129118936539349962
+      MinhTwinBlades_34: 6677699518034951502
+      MinhTwinBlades_35: 8489405257436578344
+      MinhTwinBlades_36: -4599178222495262228
+      MinhTwinBlades_37: -2386974718515952256
+      MinhTwinBlades_38: 3107702828076607854
+      MinhTwinBlades_39: 5335999983385663975
+      MinhTwinBlades_4: -290086777871711520
+      MinhTwinBlades_40: 780309391882178353
+      MinhTwinBlades_41: -3628972643776882980
+      MinhTwinBlades_42: 3724401763107792980
+      MinhTwinBlades_43: -1335404830492531856
+      MinhTwinBlades_44: -5667244325613050606
+      MinhTwinBlades_45: -4312056599464492109
+      MinhTwinBlades_46: -274791143751858599
+      MinhTwinBlades_47: -6176663329406301785
+      MinhTwinBlades_48: 5251058190393116844
+      MinhTwinBlades_49: -8456924797026617038
+      MinhTwinBlades_5: 8288845665805970834
+      MinhTwinBlades_50: -1097311743217521511
+      MinhTwinBlades_51: -5454517842564500864
+      MinhTwinBlades_52: 4384990183640966041
+      MinhTwinBlades_53: 2192290947485190021
+      MinhTwinBlades_54: 1026776858839779802
+      MinhTwinBlades_55: 1006155109200397199
+      MinhTwinBlades_56: -6417200237113747753
+      MinhTwinBlades_57: -1417269215198615002
+      MinhTwinBlades_58: -3127513253019379662
+      MinhTwinBlades_59: 3179026942783222252
+      MinhTwinBlades_6: -4294966342405514979
+      MinhTwinBlades_60: -5904076137707872352
+      MinhTwinBlades_61: -6752906715105227084
+      MinhTwinBlades_62: -7177829339269986603
+      MinhTwinBlades_63: -3735082499411449364
+      MinhTwinBlades_64: 2167098049287587090
+      MinhTwinBlades_65: 5917526964980670687
+      MinhTwinBlades_66: -3944324563404986014
+      MinhTwinBlades_67: 8434138954305786074
+      MinhTwinBlades_68: -8283606977522808079
+      MinhTwinBlades_69: -152862076336453458
+      MinhTwinBlades_7: 3228916381242425381
+      MinhTwinBlades_70: -3391985692246095109
+      MinhTwinBlades_71: -7145279089613475337
+      MinhTwinBlades_72: 4999996732151269014
+      MinhTwinBlades_73: -6383877419636183043
+      MinhTwinBlades_74: -4006534461074303187
+      MinhTwinBlades_75: 7384275360347126936
+      MinhTwinBlades_76: -217905172570444728
+      MinhTwinBlades_8: 8917721860283855918
+      MinhTwinBlades_9: 2503680342408883103
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
