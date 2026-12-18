@@ -91,7 +91,7 @@ namespace SacredDrum.Gameplay
                 }
                 else
                 {
-                    string hint = $"Săn Thủy Ảnh khắp làng để tìm {VillageSealRegistry.SealDisplayName(requiredSeal)}.";
+                    string hint = $"Còn thiếu {VillageSealRegistry.SealDisplayName(requiredSeal)}.";
                     FindAnyObjectByType<GiengLangAdventure>()?.ShowExternalNotice(hint, 4.5f);
                     HitEffect.Create(transform.position + Vector3.up * .4f, new Color(.5f, .75f, .95f), false);
                 }
@@ -128,6 +128,12 @@ namespace SacredDrum.Gameplay
             }
 
             return false;
+        }
+
+        internal void RestorePlaced()
+        {
+            IsSolved = true;
+            ApplyVisual(true);
         }
 
         public void SolvePedestal()

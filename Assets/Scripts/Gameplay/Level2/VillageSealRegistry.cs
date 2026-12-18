@@ -102,7 +102,7 @@ namespace SacredDrum.Gameplay
             _ => ""
         };
 
-        private Sprite GetIcon(WellSealId id) => id switch
+        internal Sprite GetIcon(WellSealId id) => id switch
         {
             WellSealId.XoayThuy => iconXoayThuy,
             WellSealId.LienHoa => iconLienHoa,
@@ -110,44 +110,5 @@ namespace SacredDrum.Gameplay
             _ => null
         };
 
-        private void OnGUI()
-        {
-            if (Event.current.type != EventType.Repaint || FieldInventoryView.IsOpen) return;
-            var adventure = FindAnyObjectByType<GiengLangAdventure>();
-            if (adventure && !adventure.IsExploring) return;
-
-            const float slot = 38f;
-            const float gap = 8f;
-            float totalW = 3 * slot + 2 * gap + 16f;
-            float x0 = 16f;
-            float y0 = 64f;
-
-            Color prev = GUI.color;
-            GUI.color = new Color(.06f, .07f, .08f, .78f);
-            GUI.DrawTexture(new Rect(x0, y0, totalW, slot + 14f), Texture2D.whiteTexture);
-
-            WellSealId[] order = { WellSealId.XoayThuy, WellSealId.LienHoa, WellSealId.NhatCo };
-            for (int i = 0; i < order.Length; i++)
-            {
-                var id = order[i];
-                float sx = x0 + 8f + i * (slot + gap);
-                float sy = y0 + 7f;
-                bool has = HasSeal(id);
-                bool done = IsPlaced(id);
-
-                GUI.color = done ? new Color(1f, .84f, .32f, 1f) : has ? new Color(.58f, .92f, 1f, 1f) : new Color(.28f, .3f, .32f, .85f);
-                GUI.DrawTexture(new Rect(sx - 2f, sy - 2f, slot + 4f, slot + 4f), Texture2D.whiteTexture);
-                GUI.color = new Color(.09f, .1f, .12f, 1f);
-                GUI.DrawTexture(new Rect(sx, sy, slot, slot), Texture2D.whiteTexture);
-
-                var sprite = GetIcon(id);
-                if (sprite && sprite.texture)
-                {
-                    GUI.color = has ? Color.white : new Color(.45f, .45f, .45f, .35f);
-                    GUI.DrawTexture(new Rect(sx + 3f, sy + 3f, slot - 6f, slot - 6f), sprite.texture);
-                }
-            }
-            GUI.color = prev;
-        }
     }
 }

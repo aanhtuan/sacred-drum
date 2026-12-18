@@ -7,18 +7,12 @@ namespace SacredDrum.Gameplay
 {
     [DisallowMultipleComponent]
     [RequireComponent(typeof(AudioSource), typeof(DinhLangDisplay))]
-    public sealed class DinhLangEncounter : MonoBehaviour
+    public sealed partial class DinhLangEncounter : MonoBehaviour
     {
-        private enum Phase { Outside, Checkpoint, Intro, Windup, Wave, Recovery, Exposed, Dissolving, Defeated, Ending }
-        private enum Attack { Slam, Wave }
-
+        private enum Phase { Outside, Checkpoint, Intro, Attacking, Recovery, Exposed, Dissolving, Defeated, Ending }
         private const int MaxHealth = 100;
         private const int AttacksPerCycle = 3;
-        private const int HitsToWin = 3;
-        private const float SlamRadius = 2.45f;
-        private const float WaveWidth = 3.6f;
-        private const float WaveSpeed = 8f;
-        private const float WaveThickness = 0.9f;
+        private const float Armor = 8f;
         private const float InteractionRange = 1.6f;
         private const string EndingScene = "Assets/Scenes/Ending.unity";
 
@@ -41,12 +35,7 @@ namespace SacredDrum.Gameplay
 
         [Header("Encounter")]
         [SerializeField] private Transform weakPoint;
-        [SerializeField] private ThuyAnhVisual bossVisual;
-        [SerializeField] private SpriteRenderer circle;
-        [SerializeField] private SpriteRenderer lane;
-        [SerializeField] private SpriteRenderer wave;
-        [SerializeField] private SpriteRenderer foamDirection;
-        [SerializeField] private SpriteRenderer puddle;
+        [SerializeField] private BronzeWarlord warlord;
         [SerializeField] private GameObject fragments;
         [SerializeField] private SpriteRenderer restoredDrum;
         [SerializeField] private InputActionAsset inputActions;
@@ -55,43 +44,45 @@ namespace SacredDrum.Gameplay
         [SerializeField] private PedestalQuizUI levelQuiz;
         [SerializeField] private GiengLangPuzzleUnlock levelPuzzle;
         [SerializeField] private bool startInCourtyard;
-
-        private static readonly Color SlamWarning = new(1f, 0.22f, 0.21f, 0.86f);
-        private static readonly Color WaveWarning = new(0.32f, 0.73f, 1f, 0.67f);
+        [SerializeField] private Transform villageGate;
+        [SerializeField] private Sprite moonlight;
+        [SerializeField] private Sprite dawn;
+        private Sprite harvest;
+        private SpriteRenderer transition;
+        internal bool IsVillageJourney => villageGate != null;
 
         private InputAction interactAction;
         private Rigidbody2D body;
         private Collider2D playerCollider;
         private PlayerHealthAndScore playerStats;
         private AudioSource sound;
+        private AudioSource courtyardMusic, battleMusic, victoryMusic;
         private Phase phase;
-        private Attack attack;
-        private Vector2 target;
         private float remaining;
-        private Vector2 waveDirection;
-        private Vector2 waveCenter;
-        private float waveDistance;
-        private float waveTravelLength;
-        private Vector2 puddleCenter;
-        private float puddleRadius;
-        private float puddleUntil;
         private float messageTime;
         private int attacks;
-        private int hits;
-        private const int SegmentHP = 75;
-        private float segmentDamage;
-        private int fallbackHealth = MaxHealth;
-        private bool waveHit;
-        private bool secondWave;
-        private bool pendingSecondWave;
-        private bool waveFromWest;
+        private float nextPoison, poisonDamage;
+        private int poisonTicks;
+        private float bossHealth = BossHealthMax;
         private string message;
         private EnemyHealth[] guards;
+        private readonly CheckpointRest rest = new();
+        private readonly CheckpointRest altarRest = new();
+        private readonly CheckpointRest gateRest = new();
+        private SpriteRenderer gateLamp, bridgeLamp, altarLamp;
+        private Sprite lampOff, lampOn;
+        private Transform activeRest;
+        private bool gateLit;
+        private string RestName => activeRest == encounterEntrance ? "sân đình" : activeRest == checkpoint ? "cầu An Mộc" : "cổng làng";
+        private bool AtAltar => CampaignRun.Current.reachedAltar;
         private bool courtyardCleared;
         private bool respawning;
 
+        [SerializeField] private AnMocBridge bridge;
+        [SerializeField] private AnMocTrap[] traps;
+        private bool BridgeReady => !bridge || bridge.Restored;
         private Vector2 Feet => playerCollider.bounds.center;
-        private bool InCombat => phase is Phase.Intro or Phase.Windup or Phase.Wave or Phase.Recovery or Phase.Exposed;
+        private bool InCombat => phase is Phase.Intro or Phase.Attacking or Phase.Recovery or Phase.Exposed;
         private bool CanEnterCourtyard => DrumFragments.HasBoth && (!levelPuzzle || levelPuzzle.IsUnlocked);
 
         private void Awake()
@@ -99,23 +90,127 @@ namespace SacredDrum.Gameplay
             body = player.GetComponent<Rigidbody2D>();
             playerCollider = player.GetComponent<Collider2D>();
             playerStats = player.GetComponent<PlayerHealthAndScore>();
-            if (playerStats) playerStats.Died += OnPlayerDied;
+            if (playerStats)
+            {
+                playerStats.reloadSceneOnDeath = false;
+                playerStats.Died += OnPlayerDied;
+            }
             sound = GetComponent<AudioSource>();
             interactAction = inputActions.FindAction("Player/Interact", true).Clone();
-            ClearAttackVisuals();
         }
 
         private void Start()
         {
             if (startInCourtyard)
             {
+                courtyardMusic = CreateMusic("DinhLangCourtyard", true);
+                battleMusic = CreateMusic("DinhLangThuyAnh", true);
+                victoryMusic = CreateMusic("DinhLangVictory", false);
                 if (!DrumFragments.HasBoth)
                 {
                     DrumFragments.Record(DrumFragmentId.CanhDong);
                     DrumFragments.Record(DrumFragmentId.GiengLang);
                 }
+                if (villageGate)
+                {
+                    harvest = courtyardBackdrop.sprite;
+                    transition = new GameObject("Ánh sáng An Mộc").AddComponent<SpriteRenderer>();
+                    transition.transform.SetParent(courtyardBackdrop.transform, false);
+                    transition.sortingOrder = courtyardBackdrop.sortingOrder + 1;
+                }
+                courtyardCleared = AtAltar;
+                var saved = FieldInventory.LoadedPoint;
+                activeRest = saved?.point switch
+                {
+                    "Gate" when villageGate => villageGate,
+                    "Bridge" => checkpoint,
+                    "Altar" => encounterEntrance,
+                    _ => AtAltar ? encounterEntrance : villageGate && !CampaignRun.Current.reachedVillageBridge ? villageGate : checkpoint
+                };
+                gateLit = saved?.point == "Gate";
+                if (saved != null) RestFor(activeRest).Restore(saved.rest);
+                lampOff = Resources.Load<Sprite>("FieldArt/Lantern");
+                lampOn = Resources.Load<Sprite>("FieldArt/LanternLit");
+                if (villageGate) gateLamp = MakeLamp(villageGate, "Đèn cổng làng", -1.25f);
+                bridgeLamp = MakeLamp(checkpoint, "Đèn cầu An Mộc", -.9f);
+                altarLamp = MakeLamp(encounterEntrance, "Đèn sân đình", -2.25f);
+                if (bridge) bridge.Begin(bridgeLamp);
                 EnterCourtyard();
+                if (villageGate) Notify(saved != null || CampaignRun.Current.reachedVillageBridge ?
+                    $"Minh trở lại {RestName}." : "Hai mảnh trống đã về làng. Minh còn nhớ tiếng trống dưới gốc đa…");
             }
+        }
+
+        private SpriteRenderer MakeLamp(Transform point, string label, float offset)
+        {
+            var lamp = new GameObject(label).AddComponent<SpriteRenderer>();
+            lamp.transform.SetParent(point, false);
+            lamp.transform.position = point.position + Vector3.right * offset;
+            lamp.sortingOrder = 140;
+            return lamp;
+        }
+
+        private CheckpointRest RestFor(Transform point) =>
+            point == checkpoint ? rest : point == encounterEntrance ? altarRest : gateRest;
+
+        private void RefreshLamps()
+        {
+            void Paint(SpriteRenderer lamp, Transform point, bool lit)
+            {
+                if (!lamp) return;
+                lamp.sprite = lit ? lampOn : lampOff;
+                lamp.color = Lamp.Tint(activeRest == point && lit, lit);
+                if (lamp.sprite) lamp.transform.localScale = Vector3.one * (1.35f / (lamp.sprite.bounds.size.y * point.lossyScale.y));
+            }
+            Paint(gateLamp, villageGate, gateLit);
+            Paint(bridgeLamp, checkpoint, CampaignRun.Current.reachedVillageBridge);
+            Paint(altarLamp, encounterEntrance, AtAltar);
+            if (altarLamp) altarLamp.enabled = true;
+        }
+
+        private void SaveRest(Transform point)
+        {
+            activeRest = point;
+            if (point == villageGate) gateLit = true;
+            if (point == checkpoint || bridge && bridge.Restored) CampaignRun.Current.reachedVillageBridge = true;
+            var lamp = point == checkpoint ? bridgeLamp : point == encounterEntrance ? altarLamp : gateLamp;
+            bool first = lamp && lamp.sprite != lampOn;
+            RefreshLamps();
+            if (first) HitEffect.Create(lamp.transform.position + Vector3.up * .4f, GoldLight, false);
+            var timer = RestFor(point);
+            string heal = timer.Heal(player);
+            player.GetComponent<FieldInventory>().SaveCheckpoint(point == checkpoint ? "Bridge" : point == encounterEntrance ? "Altar" : "Gate", timer);
+            Notify($"Đã lưu tại {RestName}. {heal}");
+        }
+
+        private static readonly Color GoldLight = new(1f, .85f, .4f);
+
+        private AudioSource CreateMusic(string track, bool loop)
+        {
+            var source = gameObject.AddComponent<AudioSource>();
+            source.playOnAwake = false;
+            source.loop = loop;
+            source.volume = 0f;
+            source.clip = Resources.Load<AudioClip>(track);
+            return source;
+        }
+
+        private void LateUpdate()
+        {
+            if (!courtyardMusic) return;
+            float gain = GameplayFlow.IsReading || respawning ? .08f : .32f;
+            FadeLoop(courtyardMusic, phase == Phase.Checkpoint ? gain : 0f);
+            FadeLoop(battleMusic, InCombat ? gain : 0f);
+            victoryMusic.volume = Mathf.MoveTowards(victoryMusic.volume,
+                phase == Phase.Ending && remaining < 1f ? 0f : gain, Time.unscaledDeltaTime * .85f);
+        }
+
+        private static void FadeLoop(AudioSource source, float target)
+        {
+            if (!source.clip) return;
+            if (target > 0f && !source.isPlaying) source.Play();
+            source.volume = Mathf.MoveTowards(source.volume, target, Time.unscaledDeltaTime * .45f);
+            if (source.volume == 0f && source.isPlaying) source.Stop();
         }
 
         private void OnEnable()
@@ -125,31 +220,79 @@ namespace SacredDrum.Gameplay
 
         private void OnDisable()
         {
+            if (courtyardMusic) courtyardMusic.Stop();
+            if (battleMusic) battleMusic.Stop();
+            if (victoryMusic) victoryMusic.Stop();
             interactAction?.Disable();
-            ClearAttackVisuals();
-            ClearPuddle();
+            if (warlord) warlord.Hide();
         }
 
         private void OnDestroy()
         {
             if (playerStats) playerStats.Died -= OnPlayerDied;
+            ReleaseFinaleSprites();
             interactAction?.Dispose();
         }
 
         private void Update()
         {
             if (Time.deltaTime <= 0f || respawning) return;
-            UpdatePuddle();
             if (messageTime > 0f) messageTime -= Time.deltaTime;
 
-            if (interactAction.WasPressedThisFrame()) Interact();
-
-            if (phase == Phase.Wave)
+            if (phase == Phase.Defeated)
             {
-                UpdateWave(Time.deltaTime);
+                fragments.transform.position = restoredDrum.transform.position +
+                    Vector3.up * (.24f + .10f * Mathf.Sin(Time.time * 3f));
+                if (IsNear(restoredDrum.transform) && player.CanControl && DrumFragments.HasBoth)
+                    RestoreDrum();
                 return;
             }
 
+            if (bridge && phase == Phase.Checkpoint && player.CanControl)
+            {
+                if (bridge.Approach(Feet)) Notify("Cầu tan trong sương… Hai đốm sáng bay về hiên nhà và gốc đa.");
+                if (AtSafePoint) StopTraps();
+                else foreach (var trap in traps) trap.Tick(player, Feet);
+            }
+
+            if (respawning) return;
+            if (BridgeReady && villageGate && phase == Phase.Checkpoint && !CampaignRun.Current.reachedVillageBridge && IsNear(checkpoint))
+            {
+                SaveRest(checkpoint);
+            }
+
+            if (phase == Phase.Checkpoint && BridgeReady && !AtAltar && GuardsRemaining == 0 && IsNear(encounterEntrance))
+                SaveAltar();
+
+            if (CanTrain && Keyboard.current != null && Keyboard.current.rKey.wasPressedThisFrame)
+            {
+                warlord.Hide();
+                ResetGuards();
+                Notify("Lính đã trở lại quanh hồ sen.");
+            }
+            else if (interactAction.WasPressedThisFrame()) Interact();
+
+            if (phase == Phase.Attacking)
+            {
+                if (warlord.Tick(player, playerCollider, arena, playerStats) && !respawning)
+                {
+                    attacks++;
+                    SetPhase(Phase.Recovery, .4f);
+                }
+                return;
+            }
+            if (phase is Phase.Intro or Phase.Recovery or Phase.Exposed ||
+                (phase == Phase.Checkpoint && BridgeReady && GuardsRemaining == 0))
+                warlord.Idle(Time.time, phase == Phase.Exposed);
+            else if (phase == Phase.Dissolving)
+                warlord.Fall(BronzeWarlord.DeathDuration - remaining);
+
+            if (phase == Phase.Exposed && poisonTicks > 0 && Time.time >= nextPoison)
+            {
+                nextPoison += 1;
+                poisonTicks--;
+                DamageCore(poisonDamage);
+            }
             if (remaining > 0f)
             {
                 remaining -= Time.deltaTime;
@@ -157,24 +300,53 @@ namespace SacredDrum.Gameplay
             }
         }
 
+        private void SaveAltar()
+        {
+            var run = CampaignRun.Current;
+            run.reachedVillageBridge = run.reachedAltar = courtyardCleared = true;
+            StopTraps();
+            SaveRest(encounterEntrance);
+        }
+
         private void Interact()
         {
             if ((levelQuiz && levelQuiz.IsOpen) || (playerStats && playerStats.currentHP == 0)) return;
+            if (phase == Phase.Checkpoint && gateLamp && IsNear(gateLamp.transform))
+            {
+                SaveRest(villageGate);
+                return;
+            }
+            if (phase == Phase.Checkpoint && !BridgeReady)
+            {
+                string memory = bridge.Recall(Feet);
+                if (memory != null) Notify(memory);
+                return;
+            }
             if (phase == Phase.Outside && IsNear(trailEntrance))
             {
                 if (CanEnterCourtyard) EnterCourtyard();
                 else Notify(DrumFragments.HasBoth ? "Cần giải đủ ba bệ đá ở giếng." : "Cần mang đủ hai mảnh trống về đình.");
             }
+            else if (phase == Phase.Checkpoint && (IsNear(checkpoint) || bridgeLamp && IsNear(bridgeLamp.transform)))
+                SaveRest(checkpoint);
+            else if (phase == Phase.Checkpoint && altarLamp && IsNear(altarLamp.transform) && !IsNear(encounterEntrance))
+            {
+                if (GuardsRemaining == 0) SaveAltar();
+                else Notify($"Còn {GuardsRemaining} lính canh quanh hồ sen.");
+            }
             else if (phase == Phase.Checkpoint && IsNear(encounterEntrance))
             {
-                if (GuardsRemaining == 0) StartEncounter();
-                else Notify("Dọn lính canh hai bên sân trước khi gặp Thủy Ảnh.");
-            }
-            else if (phase == Phase.Defeated && IsNear(restoredDrum.transform))
-            {
-                RestoreDrum();
+                if (GuardsRemaining == 0)
+                {
+                    if (!AtAltar) SaveAltar();
+                    StartEncounter();
+                }
+                else Notify($"Còn {GuardsRemaining} lính canh quanh hồ sen.");
             }
         }
+
+        private bool CanTrain => BridgeReady && phase == Phase.Checkpoint && GuardsRemaining == 0 &&
+            player.CanControl && IsNear(checkpoint);
 
         private bool IsNear(Transform marker) => marker && Vector2.Distance(Feet, marker.position) <= InteractionRange;
 
@@ -189,38 +361,63 @@ namespace SacredDrum.Gameplay
         private void ResetAtCheckpoint(bool respawn = true)
         {
             SetPhase(Phase.Checkpoint);
-            fallbackHealth = MaxHealth;
-            if (playerStats && respawn) playerStats.RestoreHealth(.45f);
-            segmentDamage = 0;
+            RefreshLamps();
+            if (playerStats && respawn) playerStats.RestoreHealth(CheckpointRest.RespawnProtection);
+            bossHealth = BossHealthMax;
             attacks = 0;
-            hits = 0;
-            secondWave = pendingSecondWave = false;
-            waveFromWest = true;
             arenaGate.SetActive(false);
-            player.transform.position = checkpoint.position;
-            body.position = checkpoint.position;
+            var spawn = activeRest ? activeRest : checkpoint;
+            player.transform.position = spawn.position;
+            body.position = spawn.position;
+            if (villageGate)
+            {
+                courtyardBackdrop.sprite = harvest;
+                transition.enabled = false;
+            }
             body.linearVelocity = Vector2.zero;
             player.ClearMotion();
             player.SetSpeedMultiplier(1f);
             player.GetComponent<PlayerCombat>()?.ResetAttack();
             Physics2D.SyncTransforms();
-            bossVisual.Hide();
-            ClearAttackVisuals();
-            ClearPuddle();
+            if (warlord) warlord.Hide();
             FrameCourtyard();
             if (!courtyardCleared) ResetGuards();
         }
 
+        private void StopTraps()
+        {
+            if (!bridge) return;
+            foreach (var trap in traps) trap.Disarm();
+            player.GetComponent<FieldInventory>()?.ClearPoison();
+        }
+
         private void StartEncounter()
         {
+            StopTraps();
             courtyardCleared = true;
             messageTime = 0f;
             arenaGate.SetActive(true);
-            bossVisual.Show(ThuyAnhVisual.Pose.Standing);
+            if (moonlight) StartCoroutine(ChangeLight(moonlight, 2.2f));
+            if (altarLamp) altarLamp.enabled = false;
+            warlord.Idle(0, false);
             Rect fightBounds = Rect.MinMaxRect(arena.xMin - 8f, arena.yMin - .8f, arena.xMax + 8f, arena.yMax + 3.1f);
             view.orthographicSize = Mathf.Min(courtyardZoom + .85f, courtyardCameraBounds.width / (2f * view.aspect));
             levelCamera.SetBounds(fightBounds);
             SetPhase(Phase.Intro, 2.4f);
+        }
+
+        private IEnumerator ChangeLight(Sprite next, float duration)
+        {
+            transition.sprite = next;
+            transition.enabled = true;
+            for (float elapsed = 0f; elapsed < duration; elapsed += Time.deltaTime)
+            {
+                if (!transition.enabled) yield break;
+                transition.color = new Color(1f, 1f, 1f, Mathf.SmoothStep(0, 1, elapsed / duration));
+                yield return null;
+            }
+            courtyardBackdrop.sprite = next;
+            transition.enabled = false;
         }
 
         private void ResetGuards()
@@ -261,7 +458,9 @@ namespace SacredDrum.Gameplay
             }
         }
 
-        internal bool GuardsCanAttack => phase == Phase.Checkpoint;
+        private bool AtSafePoint => (bridge && bridge.IsSafe(Feet)) || (gateLamp && IsNear(gateLamp.transform)) ||
+            (AtAltar && (IsNear(encounterEntrance) || altarLamp && IsNear(altarLamp.transform)));
+        internal bool GuardsCanAttack => phase == Phase.Checkpoint && !respawning && !AtSafePoint;
         internal bool HasCourtyardGuards => GuardsRemaining > 0;
 
         internal Vector2 RouteViaBridge(Vector2 from, Vector2 destination)
@@ -291,12 +490,8 @@ namespace SacredDrum.Gameplay
                 case Phase.Exposed:
                     BeginAttack();
                     break;
-                case Phase.Windup:
-                    ReleaseAttack();
-                    break;
                 case Phase.Recovery:
-                    if (pendingSecondWave) { pendingSecondWave = false; secondWave = true; Telegraph(); }
-                    else if (attacks == AttacksPerCycle) ExposeCore();
+                    if (attacks == AttacksPerCycle) ExposeCore();
                     else BeginAttack();
                     break;
                 case Phase.Dissolving:
@@ -310,228 +505,112 @@ namespace SacredDrum.Gameplay
 
         private void BeginAttack()
         {
-            secondWave = false;
-            attack = AttackFor(hits, attacks);
-            Telegraph();
-        }
-        private static Attack AttackFor(int round, int slot)
-        {
-            return round == 1 ? (slot == 1 ? Attack.Slam : Attack.Wave) : (slot == 1 ? Attack.Wave : Attack.Slam);
-        }
-        private void Telegraph()
-        {
-            ClearAttackVisuals();
-            bossVisual.Show(ThuyAnhVisual.Pose.Gathering);
-            CombatFeedback.Warning();
-            target = Feet;
-            if (attack == Attack.Slam)
-            {
-                var diameter = Vector2.one * (2f * SlamRadius);
-                ShowCue(circle, target, diameter, SlamWarning);
-                SetPhase(Phase.Windup, 1.15f);
-            }
-            else
-            {
-                TelegraphWave();
-                SetPhase(Phase.Windup, 1.05f);
-            }
-        }
-
-        private void TelegraphWave()
-        {
-            const float margin = WaveWidth * .62f;
-            Vector2 end;
-            if (hits == 0)
-            {
-                float x = Mathf.Clamp(target.x, arena.xMin + margin, arena.xMax - margin);
-                waveCenter = new Vector2(x, arena.yMax);
-                end = new Vector2(x, arena.yMin);
-            }
-            else
-            {
-                waveCenter = new Vector2(waveFromWest ? arena.xMin : arena.xMax, sideBridgeY);
-                float oppositeSide = waveFromWest ? arena.xMax : arena.xMin;
-                float targetHeight = Mathf.Clamp(target.y * 2f - sideBridgeY, arena.yMin + margin, arena.yMax - margin);
-                end = new Vector2(oppositeSide, targetHeight);
-                waveFromWest = !waveFromWest;
-            }
-
-            waveTravelLength = Vector2.Distance(waveCenter, end);
-            waveDirection = (end - waveCenter).normalized;
-            float angle = Mathf.Atan2(waveDirection.y, waveDirection.x) * Mathf.Rad2Deg;
-            Vector2 center = (waveCenter + end) * .5f;
-            ShowCue(lane, center, new Vector2(WaveWidth, waveTravelLength), WaveWarning);
-            lane.transform.rotation = Quaternion.Euler(0f, 0f, angle + 90f);
-            if (!foamDirection) return;
-            ShowCue(foamDirection, center, new Vector2(waveTravelLength * .95f, WaveWidth * .82f), Color.white);
-            foamDirection.transform.rotation = Quaternion.Euler(0f, 0f, angle);
-        }
-
-        private void ReleaseAttack()
-        {
-            if (!secondWave) attacks++;
-            if (attack == Attack.Wave)
-            {
-                lane.enabled = false;
-                if (foamDirection) foamDirection.enabled = false;
-                waveHit = false;
-                waveDistance = 0f;
-                bossVisual.Show(ThuyAnhVisual.Pose.Wave);
-                SetPhase(Phase.Wave);
-                ShowCue(wave, waveCenter, new Vector2(WaveWidth, WaveThickness), Color.white);
-                wave.transform.rotation = lane.transform.rotation;
-                return;
-            }
-
-            circle.color = new Color(1f, 0.33f, 0.22f, 1f);
-            bossVisual.Show(ThuyAnhVisual.Pose.Slam);
-            bossVisual.StrikeWater(target);
-            LeavePuddle(target);
-            SetPhase(Phase.Recovery, 0.38f);
-            if (Vector2.Distance(Feet, target) <= SlamRadius + PlayerRadius()) Hurt(25);
-        }
-
-        private void UpdateWave(float deltaTime)
-        {
-            float previous = waveDistance;
-            waveDistance += WaveSpeed * deltaTime;
-            wave.transform.position = waveCenter + waveDirection * waveDistance;
-            Vector2 offset = Feet - waveCenter;
-            Vector2 cross = new Vector2(-waveDirection.y, waveDirection.x);
-            float along = Vector2.Dot(offset, waveDirection);
-            float margin = WaveThickness * 0.5f + PlayerRadius();
-            if (!waveHit && Mathf.Abs(Vector2.Dot(offset, cross)) <= WaveWidth * 0.5f + PlayerRadius()
-                && along >= previous - margin && along <= waveDistance + margin)
-            {
-                waveHit = true;
-                Hurt(20);
-            }
-            if (phase == Phase.Wave && waveDistance > waveTravelLength + WaveThickness)
-            {
-                ClearAttackVisuals();
-                pendingSecondWave = hits >= 2 && attacks == 2 && !secondWave;
-                SetPhase(Phase.Recovery, 0.35f);
-            }
-        }
-
-        private float PlayerRadius() => playerCollider.bounds.extents.x;
-
-        private void LeavePuddle(Vector2 landing)
-        {
-            if (!puddle) return;
-            const float radius = 1.85f;
-            Vector2 core = weakPoint.position;
-            puddleCenter = landing;
-            if (Vector2.Distance(core, landing) < radius + 1.25f) puddleCenter.y = Mathf.Min(landing.y, core.y - radius - 1.25f);
-            puddleCenter.x = Mathf.Clamp(puddleCenter.x, arena.xMin + radius, arena.xMax - radius);
-            puddleCenter.y = Mathf.Clamp(puddleCenter.y, arena.yMin + radius, arena.yMax - radius);
-            puddleRadius = radius;
-            puddleUntil = Time.time + 5.2f;
-            ShowCue(puddle, puddleCenter, new Vector2(radius * 2f, radius * 2f), Color.white);
-        }
-
-        private void UpdatePuddle()
-        {
-            if (!puddle || !puddle.enabled) return;
-            float duration = puddleUntil - Time.time;
-            if (duration <= 0f)
-            {
-                ClearPuddle();
-                return;
-            }
-            player.PuddleSpeed = Vector2.SqrMagnitude(Feet - puddleCenter) < puddleRadius * puddleRadius ? .64f : 1f;
-            puddle.color = new Color(1f, 1f, 1f, Mathf.Lerp(.6f, .94f, Mathf.Clamp01(duration / .7f)));
-        }
-
-        private void ClearPuddle()
-        {
-            if (puddle) puddle.enabled = false;
-            if (player) player.PuddleSpeed = 1f;
-        }
-
-        private void Hurt(int damage)
-        {
-            if (playerStats)
-            {
-                int before = Health;
-                playerStats.TakeDamage(damage, water: true);
-                if (InCombat && Health < before) Notify("Trúng đòn!");
-                return;
-            }
-            fallbackHealth = Mathf.Max(fallbackHealth - damage, 0);
-            if (fallbackHealth > 0) Notify("Trúng đòn!");
-            else OnPlayerDied();
+            warlord.Pursue();
+            SetPhase(Phase.Attacking);
         }
 
         private void OnPlayerDied()
         {
             if (!IsInCourtyard || respawning) return;
             respawning = true;
+            StopTraps();
+            SoulLives.LoseLife();
             player.SetInputBlocked(true);
-            ClearAttackVisuals();
-            ClearPuddle();
+            if (warlord) warlord.Hide();
             StartCoroutine(Respawn());
         }
 
         private IEnumerator Respawn()
         {
             yield return new WaitForSeconds(MinhSpriteAnimation.DefeatDuration);
+            if (!SoulLives.CanRespawn(this)) yield break;
             ResetAtCheckpoint();
             player.SetInputBlocked(false);
             respawning = false;
-            Notify("Đã hồi sinh ở lối vào đình. Hai mảnh trống vẫn được giữ.");
+            Notify($"Đã hồi sinh tại {RestName}.");
         }
 
         private void ExposeCore()
         {
             messageTime = 0f;
             attacks = 0;
-            ClearAttackVisuals();
-            bossVisual.Show(ThuyAnhVisual.Pose.Exhausted);
-            if (puddle && puddle.enabled) puddleUntil = Time.time + 2.6f;
+            warlord.Clear();
+            warlord.Idle(Time.time, true);
             SetPhase(Phase.Exposed, 4.8f);
         }
 
         // Only called by the normal staff overlap after its windup, wall check and cooldown.
-        public bool ReceiveStaffHit(float damage)
+        public float ReceiveStaffHit(float damage)
         {
-            if (phase != Phase.Exposed || GameplayFlow.IsReading || !player.CanControl) return false;
-            CombatFeedback.Impact(false);
-            HitEffect.Create(weakPoint.position, new Color(1f, .85f, .35f), true);
-            segmentDamage += damage;
-            if (segmentDamage < SegmentHP) return true;
-            segmentDamage = 0;
-            hits++;
-            if (hits < HitsToWin)
+            if (GameplayFlow.IsReading || !player.CanControl || damage <= 0) return 0;
+            var inventory = player.GetComponent<FieldInventory>();
+            float armor = Armor * (1f - (inventory ? inventory.Pierce : 0f));
+            float dealt = Mathf.Min(bossHealth, Mathf.Max(0f, damage - armor));
+            return DamageCore(dealt) ? dealt : 0;
+        }
+
+        internal void ReactToWeapon(float stagger, float poison)
+        {
+            if (!IsWeakPointExposed) return;
+            remaining += stagger;
+            if (poison <= 0) return;
+            poisonDamage = poison;
+            nextPoison = Time.time + 1;
+            poisonTicks = 3;
+        }
+
+        internal void TryWave(Vector2 center, float damage)
+        {
+            if (IsWeakPointExposed && Vector2.Distance(center, weakPoint.GetComponent<Collider2D>().ClosestPoint(center)) <= 1.65f &&
+                CombatSight.IsClear(player.transform.position, weakPoint.position, player.gameObject, weakPoint.gameObject))
+                DamageCore(damage - Armor);
+        }
+
+        internal bool TryCharm(FieldItem id, float damage, float range)
+        {
+            if (phase != Phase.Exposed || respawning || Health <= 0 || !weakPoint ||
+                Vector2.Distance(player.transform.position, weakPoint.GetComponent<Collider2D>().ClosestPoint(player.transform.position)) > range ||
+                !CombatSight.IsClear(player.transform.position, weakPoint.position, player.gameObject, weakPoint.gameObject))
+                return false;
+            if (id == FieldItem.BindingCharm)
             {
-                Notify($"Đã đánh trúng mảnh trống ({hits}/{HitsToWin}).");
-                BeginAttack();
+                remaining += .5f;
+                Notify("Trấn Yểm · Điểm yếu mở thêm 0,5 giây.");
                 return true;
             }
+            return id == FieldItem.FireCharm && DamageCore(damage - Armor);
+        }
+
+        private bool DamageCore(float damage)
+        {
+            if (phase != Phase.Exposed || respawning || damage <= 0) return false;
+            CombatFeedback.Impact(false);
+            HitEffect.Create(weakPoint.position, new Color(1f, .85f, .35f), true);
+            bossHealth = Mathf.Max(0, bossHealth - damage);
+            warlord.Flinch(Feet);
+            if (bossHealth > 0) return true;
             messageTime = 0f;
-            ClearPuddle();
-            bossVisual.Show(ThuyAnhVisual.Pose.Dissolve);
-            SetPhase(Phase.Dissolving, ThuyAnhVisual.DissolveDuration);
+            CampaignRun.Current.BossDefeated();
+            warlord.Clear();
+            warlord.Fall(0);
+            SetPhase(Phase.Dissolving, BronzeWarlord.DeathDuration);
             return true;
         }
 
         private void CompleteVictory()
         {
             SetPhase(Phase.Defeated);
+            if (victoryMusic && victoryMusic.clip) victoryMusic.Play();
             arenaGate.SetActive(false);
-            bossVisual.Hide();
+            warlord.Hide();
             fragments.SetActive(true);
+            var echo = fragments.GetComponent<SpriteRenderer>();
+            pairedPieces = echo.sprite;
+            echo.sprite = Resources.Load<Sprite>("FieldArt/BronzeSun");
+            echo.sortingOrder = 155;
+            echo.transform.localScale = Vector3.one * (.82f / echo.sprite.bounds.size.y);
+            Notify("Hồn trống đã trở về bệ đá.");
             FrameCourtyard();
-        }
-
-        private void RestoreDrum()
-        {
-            fragments.SetActive(false);
-            restoredDrum.enabled = true;
-            courtyardBackdrop.color = daylightCourtyard;
-            view.backgroundColor = daylightBackground;
-            if (drumSound) sound.PlayOneShot(drumSound);
-            SetPhase(Phase.Ending, drumSound ? Mathf.Max(1.2f, drumSound.length) : 1.5f);
         }
 
         private void FrameCourtyard()
@@ -542,25 +621,9 @@ namespace SacredDrum.Gameplay
 
         private void SetPhase(Phase next, float duration = 0f)
         {
+            if (next != Phase.Exposed) poisonTicks = 0;
             phase = next;
             remaining = duration;
-            if (next != Phase.Wave && next != Phase.Windup && next != Phase.Recovery) ClearAttackVisuals();
-        }
-
-        private void ClearAttackVisuals()
-        {
-            circle.enabled = false;
-            lane.enabled = false;
-            wave.enabled = false;
-            if (foamDirection) foamDirection.enabled = false;
-        }
-
-        private static void ShowCue(SpriteRenderer cue, Vector2 position, Vector2 size, Color tint)
-        {
-            cue.transform.position = new Vector3(position.x, position.y, 0f);
-            cue.transform.localScale = new Vector3(size.x / cue.sprite.bounds.size.x, size.y / cue.sprite.bounds.size.y, 1f);
-            cue.color = tint;
-            cue.enabled = true;
         }
 
         private void Notify(string text)
@@ -576,19 +639,9 @@ namespace SacredDrum.Gameplay
                 if (messageTime > 0f) return message;
                 return phase switch
                 {
-                    Phase.Outside when IsNear(trailEntrance) => CanEnterCourtyard
-                        ? "E  Về đình làng"
-                        : "Lối về đình làng  •  Cần đủ hai mảnh trống",
-                    Phase.Checkpoint when GuardsRemaining > 0 => $"Hạ lính canh hai bên sân  •  Còn {GuardsRemaining}",
-                    Phase.Checkpoint => IsNear(encounterEntrance) ? "E  Triệu hồi Thủy Ảnh" : "Đi tới bậc đá giữa sân đình.",
-                    Phase.Intro => "THỦY ẢNH   Ngươi không thể thoát khỏi nỗi sợ!",
-                    Phase.Windup => attack == Attack.Slam ? "Đập đất  •  Rời chỗ nước tụ" :
-                        waveDirection == Vector2.down ? "Sóng từ đình  •  Né sang hai bên" :
-                        waveDirection.x > 0f ? "Sóng từ cầu tây  •  Bước ra khỏi dải bọt" : "Sóng từ cầu đông  •  Bước ra khỏi dải bọt",
-                    Phase.Exposed => "Thủy Ảnh đã mệt  •  Vòng qua vũng nước rồi đánh mảnh trống",
-                    Phase.Dissolving => "Thủy Ảnh đang tan vào nước.",
-                    Phase.Defeated => IsNear(restoredDrum.transform) ? "E  Ghép trống cổ" : "Thủy Ảnh đã tan biến  •  Đến bệ trống",
-                    Phase.Ending => "Minh đánh một tiếng trống.",
+                    Phase.Intro => "QUỶ TRỐNG ĐỒNG   Không ai được đánh thức tiếng trống này!",
+                    Phase.Dissolving => "Quỷ Trống Đồng đã gục ngã.",
+                    Phase.Ending => FinaleLine,
                     _ => null
                 };
             }
@@ -598,10 +651,11 @@ namespace SacredDrum.Gameplay
         internal bool IsWeakPointExposed => phase == Phase.Exposed;
         internal bool IsDefeated => phase == Phase.Defeated;
         internal bool IsBossActive => InCombat;
-        internal const int BossHealthMax = HitsToWin * SegmentHP;
-        internal int BossHealthRemaining => (HitsToWin - hits) * SegmentHP - Mathf.FloorToInt(segmentDamage);
-        internal float SegmentRemaining => SegmentHP - segmentDamage;
-        internal int Health => playerStats ? playerStats.currentHP : fallbackHealth;
+        internal const int BossHealthMax = 750;
+        internal int BossHealthRemaining => Mathf.CeilToInt(bossHealth);
+        internal string BossAction => phase == Phase.Attacking ? warlord.ActionName :
+            IsWeakPointExposed ? "Lộ điểm yếu" : "Hộ giáp";
+        internal int Health => playerStats ? playerStats.currentHP : MaxHealth;
 
 #if UNITY_EDITOR
         [ContextMenu("Chơi thử từ lối vào đình (Play Mode)")]

@@ -112,6 +112,7 @@ namespace SacredDrum.Gameplay
                 hitCooldownTimer -= Time.deltaTime;
             }
 
+            if (isTrapActive && (!strikeVisual || trapMode != TrapMode.PeriodicCycle || activeDuration - timer < TrapStrikeVisual.ImpactTime))
             if (!isTrapActive || playerTransform == null || hitCooldownTimer > 0f) return;
             if (strikeVisual && trapMode == TrapMode.PeriodicCycle &&
                 (struckPlayer || activeDuration - timer >= TrapStrikeVisual.ImpactTime)) return;
@@ -152,7 +153,7 @@ namespace SacredDrum.Gameplay
             var stats = playerTransform.GetComponentInParent<PlayerHealthAndScore>();
             if (stats != null)
             {
-                if (hpDamage > 0) stats.TakeDamage(hpDamage);
+                if (hpDamage > 0) stats.TakeDamage(hpDamage, water: true);
                 if (scorePenalty > 0) stats.AddScore(-scorePenalty);
             }
 

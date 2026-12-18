@@ -7,6 +7,7 @@ namespace SacredDrum.Gameplay
     {
         private SpriteRenderer sprite;
         private Color normalColor;
+        internal Color NormalColor => normalColor;
         private Coroutine flashing;
         private void Awake()
         {

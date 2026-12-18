@@ -103,11 +103,11 @@ namespace SacredDrum.Gameplay
             else target.GetComponent<PlayerHealthAndScore>()?.TakeDamage(damage, recoil, 2.4f);
         }
 
-        internal static bool TryKill(PlayerController target)
+        internal static bool TryHeavyHit(PlayerController target)
         {
             if (!target || !target.CanControl) return false;
-            if (target.TryGetComponent<PlayerHealth>(out var field)) return field.TriggerFatalTrap();
-            return target.TryGetComponent<PlayerHealthAndScore>(out var well) && well.TriggerFatalTrap();
+            if (target.TryGetComponent<PlayerHealth>(out var field)) return field.HeavyTrap();
+            return target.TryGetComponent<PlayerHealthAndScore>(out var well) && well.HeavyTrap();
         }
     }
 }

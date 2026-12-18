@@ -6,10 +6,11 @@ namespace SacredDrum.Gameplay
     [RequireComponent(typeof(EnemyHealth), typeof(SpriteRenderer), typeof(Rigidbody2D))]
     public sealed class DrumGuardianBoss : MonoBehaviour
     {
-        public const int BossMaxHealth = 280;
+        public const int BossMaxHealth = 620;
+        public const int BossArmor = 7;
         public const int BossRewardGold = 45;
-        private const int QuickDamage = 24;
-        private const int HeavyDamage = 34;
+        private const int QuickDamage = 32;
+        private const int HeavyDamage = 44;
         private const float AttackPixelsPerUnit = 142f;
         private const float FootContactPadding = 10f;
 
@@ -106,6 +107,7 @@ namespace SacredDrum.Gameplay
             body = GetComponent<Rigidbody2D>();
             spriteRenderer = GetComponent<SpriteRenderer>();
             health = GetComponent<EnemyHealth>();
+            health.ConfigureHealth(BossMaxHealth, BossArmor);
             home = body.position;
             health.Damaged += OnDamaged;
             health.Died += OnDied;
@@ -164,6 +166,7 @@ namespace SacredDrum.Gameplay
                 delta.sqrMagnitude <= engageRange * engageRange && (target - home).sqrMagnitude <= 8.5f * 8.5f &&
                 CombatSight.IsClear(body.position, target, gameObject, player.gameObject);
 
+            if (!activeAttack && health.ApplyRecoil()) return;
             if (health.IsStaggered)
             {
                 StopAttack();
@@ -192,7 +195,13 @@ namespace SacredDrum.Gameplay
 
             if (Time.time >= readyAt && TryBeginAttack(target)) return;
 
-            if (Time.time < readyAt && delta.sqrMagnitude < 1.6f * 1.6f)
+            if (delta.sqrMagnitude < 1.55f * 1.55f)
+            {
+                moveDir = -delta.normalized;
+                body.linearVelocity = moveDir * moveSpeed * .6f;
+                return;
+            }
+            if (Time.time < readyAt && delta.sqrMagnitude < 1.95f * 1.95f)
             {
                 body.linearVelocity = Vector2.zero;
                 return;
@@ -332,11 +341,9 @@ namespace SacredDrum.Gameplay
 
             bool spin = currentAttack == AttackKind.SpinSweep;
             bool launch = spin || currentAttack is AttackKind.WaterSlam or AttackKind.Whirlpool;
-            float stun = spin ? .72f : launch ? .85f : .14f;
-            player.ReactToCrab(direction, stun, launch, spin);
+            float stun = spin ? .72f : launch ? .68f : .22f;
+            player.ReactToBoss(direction, stun, launch, spin);
             HitEffect.Create(target + Vector2.up * .2f, launch ? Color.cyan : new Color(1f, .68f, .34f), false);
-            CombatFeedback.Impact(false);
-            GameplayFlow.HitStop(launch ? .065f : .035f);
         }
 
         private static bool IsInContact(AttackKind attack, ContactPose pose, Vector2 target, bool flipped)
@@ -398,7 +405,7 @@ namespace SacredDrum.Gameplay
             {
                 shieldNoticeAt = Time.time + 2.5f;
                 FindAnyObjectByType<GiengLangAdventure>()?.ShowExternalNotice(
-                    "Giáp Hắc Thủy đang bảo vệ Cua Đá! Hãy thu 3 Ấn và mở đủ 3 Bệ Đá để rút cạn nước.", 4f);
+                    "Giáp Hắc Thủy đang bảo vệ Cua Đá!", 4f);
             }
             return true;
         }
@@ -418,12 +425,13 @@ namespace SacredDrum.Gameplay
             var inventory = FindAnyObjectByType<FieldInventory>();
             if (inventory)
             {
+                FieldLoot.DropPair(inventory, body.position);
                 inventory.ReceiveLoot(0, FieldItem.WaterJade);
                 FieldLoot.Drop(inventory, body.position, BossRewardGold, FieldItem.CrabShell, FieldForager.DefaultLootSprite);
                 FieldLoot.Drop(inventory, body.position + Vector2.right * .65f, 0, FieldItem.WaterCore, FieldForager.DefaultLootSprite);
             }
             FindAnyObjectByType<GiengLangAdventure>()?.ShowExternalNotice(
-                "Cua Đá Hắc Thủy đã bị đánh bại! Hãy nhặt Mảnh Trống thứ hai rồi đi cổng Đông sang Đình Làng.", 5f);
+                "Cua Đá Hắc Thủy đã bị đánh bại!", 5f);
             Defeated?.Invoke();
         }
 
@@ -445,26 +453,5 @@ namespace SacredDrum.Gameplay
             spriteRenderer.sprite = set.frames[idx];
         }
 
-        private void OnGUI()
-        {
-            if (Event.current.type != EventType.Repaint || !IsInCombat || FieldInventoryView.IsOpen) return;
-            float w = Mathf.Min(420f, Screen.width * 0.45f);
-            float x = (Screen.width - w) * 0.5f;
-            float y = 20f;
-            Color prev = GUI.color;
-            GUI.color = new Color(.05f, .07f, .1f, .86f);
-            GUI.DrawTexture(new Rect(x - 6f, y - 4f, w + 12f, 38f), Texture2D.whiteTexture);
-            GUI.color = new Color(.18f, .68f, .92f, 1f);
-            float ratio = Mathf.Clamp01(health.HealthRemaining / Mathf.Max(1f, health.MaxHealth));
-            GUI.DrawTexture(new Rect(x, y + 18f, w * ratio, 12f), Texture2D.whiteTexture);
-            GUI.color = prev;
-
-            var style = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 13, fontStyle = FontStyle.Bold };
-            style.normal.textColor = new Color(.94f, .92f, .82f);
-            string label = string.IsNullOrEmpty(MoveLabel)
-                ? $"Cua Đá Hắc Thủy   ·   {health.CurrentHealth} / {health.MaxHealth}"
-                : $"Cua Đá Hắc Thủy   ·   {MoveLabel}   ({health.CurrentHealth} / {health.MaxHealth})";
-            GUI.Label(new Rect(x, y - 2f, w, 18f), label, style);
-        }
     }
 }

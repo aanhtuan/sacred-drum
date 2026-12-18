@@ -7,24 +7,24 @@ using UnityEngine.UI;
 
 namespace SacredDrum.Gameplay
 {
-    internal sealed class FieldInventoryCanvas
+    internal sealed partial class FieldInventoryCanvas
     {
-        private static readonly Color Paper = new(.94f, .88f, .74f);
-        private static readonly Color Muted = new(.74f, .68f, .56f);
-        private static readonly Color Gold = new(.98f, .77f, .38f);
-        private static readonly Color Frame = new(.34f, .26f, .16f);
-        private static readonly Color Panel = new(.092f, .080f, .075f);
-        private static readonly Color Recess = new(.052f, .048f, .046f, .96f);
+        private static readonly Color Paper = new(1f, .94f, .81f);
+        private static readonly Color Muted = new(.74f, .81f, .87f);
+        private static readonly Color Gold = new(1f, .793f, .43f);
+        private static readonly Color Frame = new(.57f, .36f, .21f);
+        private static readonly Color Panel = new(.067f, .119f, .18f);
+        private static readonly Color Recess = new(.032f, .064f, .109f, .96f);
         private static readonly Color Empty = new(.29f, .25f, .21f);
         private readonly Font font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        private readonly Slot[] quick = new Slot[4], worn = new Slot[6], bag = new Slot[16];
+        private readonly Slot[] worn = new Slot[6], bag = new Slot[16];
         private readonly System.Collections.Generic.List<Button> prices = new();
         private readonly System.Collections.Generic.List<FieldItem> products = new();
         private readonly Text bagLabel, pageLabel, summary;
         private int bagPage, shopPage;
         private FieldItem? selection;
-        private readonly RectTransform overlay, shop, pack, belt;
-        private readonly Text title, wallet, shortcuts, detailsName, detailsTag, detailsStats, detailsText, actionText;
+        private readonly RectTransform overlay, shop, pack;
+        private readonly Text title, wallet, detailsName, detailsTag, detailsStats, detailsText, actionText;
         private readonly Image detailsIcon;
         private readonly Button action;
         private readonly FieldInventory inventory;
@@ -33,12 +33,12 @@ namespace SacredDrum.Gameplay
         {
             public Button button;
             public Image border, art, cooldown;
-            public Text equipped, count, timer, key;
+            public Text equipped, count, timer;
             public FieldItem? item;
         }
 
         public FieldInventoryCanvas(Transform parent, FieldInventory inventory, UnityAction close, Action<FieldItem> select,
-            Action<FieldItem> useQuick, UnityAction buyOrUse)
+            UnityAction buyOrUse)
         {
             this.inventory = inventory;
             Canvas canvas = new GameObject("Field UI Canvas", typeof(RectTransform), typeof(Canvas),
@@ -53,31 +53,22 @@ namespace SacredDrum.Gameplay
             EnsureEventSystem(parent);
 
             RectTransform root = (RectTransform)canvas.transform;
-            belt = Box(root, "field-belt", 0, 0, 322, 92);
-            belt.anchorMin = belt.anchorMax = new Vector2(.5f, 0);
-            belt.pivot = new Vector2(.5f, 0);
-            belt.anchoredPosition = new Vector2(0, 12);
-            Fill(belt, Recess);
-            shortcuts = Label(belt, "field-shortcuts", "", 0, 0, 322, 22, 14, Gold, TextAnchor.MiddleCenter);
-            for (int i = 0; i < quick.Length; i++)
-            {
-                FieldItem id = (FieldItem)i;
-                quick[i] = MakeSlot(belt, $"quick-{i + 1}", 12 + i * 79, 22, 64, () => useQuick(id));
-                quick[i].key.text = (i + 1).ToString();
-            }
-            belt.gameObject.SetActive(false);
-
+            CreateCampaignHud(root);
+            CreateSoulHud(root);
+            CreateStoryPanels(root);
             overlay = Stretch(root, "field-modal");
             Fill(overlay, new Color(.015f, .021f, .029f, .73f), true);
             var card = Box(overlay, "field-card", 0, 0, 868, 548);
             card.anchorMin = card.anchorMax = new Vector2(.5f, .5f);
             card.pivot = new Vector2(.5f, .5f);
             card.anchoredPosition = Vector2.zero;
-            Fill(card, Frame);
+            Decorate(card);
             var surface = Box(card, "surface", 2, 2, 864, 544);
-            Fill(surface, Panel);
+            Fill(surface, Color.clear);
             Fill(Box(surface, "heading-rule", 24, 73, 816, 1), Frame);
-            title = Label(surface, "field-title", "", 26, 13, 540, 52, 34, Paper);
+            Art(Box(surface, "Emblem", 25, 13, 50, 50), "BronzeSun");
+            title = Label(surface, "field-title", "", 88, 13, 468, 52, 29, Gold);
+            title.fontStyle = FontStyle.Bold;
             wallet = Label(surface, "field-wallet", "", 562, 13, 206, 52, 22, Gold, TextAnchor.MiddleRight);
             MakeButton(surface, "field-close", "X", 790, 21, 47, 36, close, false);
 
@@ -100,7 +91,7 @@ namespace SacredDrum.Gameplay
                     () => { if (bag[n].item is FieldItem id) select(id); });
             }
             var detail = Box(pack, "field-details", 369, 8, 468, 434);
-            Fill(detail, Recess);
+            Art(detail, "LacTile", false).type = Image.Type.Sliced;
             detailsIcon = Fill(Box(detail, "detail-icon", 24, 20, 102, 102), Color.white);
             detailsIcon.preserveAspect = true;
             detailsName = Label(detail, "detail-name", "", 145, 19, 294, 73, 26, Paper, TextAnchor.MiddleLeft, true);
@@ -119,7 +110,7 @@ namespace SacredDrum.Gameplay
                 int i = products.Count % 4;
                 products.Add(id);
                 var row = Box(shop, "shop-row-" + id, 26, 10 + i * 98, 812, 86);
-                Fill(row, Recess);
+                Art(row, "LacTile", false).type = Image.Type.Sliced;
                 var iconSlot = MakeSlot(row, "shop-icon", 10, 11, 64, null);
                 Bind(iconSlot, id, true);
                 Label(row, "shop-name", item.Name, 92, 8, 470, 30, 22, Paper);
@@ -136,7 +127,7 @@ namespace SacredDrum.Gameplay
 
         private static void EnsureEventSystem(Transform parent)
         {
-            if (EventSystem.current) return;
+            if (EventSystem.current || UnityEngine.Object.FindAnyObjectByType<EventSystem>()) return;
             var host = new GameObject("Field UI Event System", typeof(EventSystem), typeof(InputSystemUIInputModule));
             host.transform.SetParent(parent, false);
         }
@@ -151,9 +142,6 @@ namespace SacredDrum.Gameplay
         public void Render(bool visible, bool showShop, FieldItem? selected)
         {
             overlay.gameObject.SetActive(visible);
-            belt.gameObject.SetActive(false);
-            shortcuts.text = $"{inventory.Gold} VÀNG   ·   B  SHOP   ·   I  TÚI ĐỒ";
-            for (int i = 0; i < quick.Length; i++) Bind(quick[i], (FieldItem)i);
             if (!visible) return;
             selection = selected;
             title.text = showShop ? "Cửa hàng" : "Túi đồ";
@@ -164,7 +152,7 @@ namespace SacredDrum.Gameplay
             {
                 int pages = (products.Count + 3) / 4;
                 shopPage = (shopPage + pages) % pages;
-                pageLabel.text = $"Trang {shopPage + 1}/{pages}   ·   Mở túi [I] để trang bị";
+                pageLabel.text = $"Trang {shopPage + 1}/{pages}";
                 for (int i = 0; i < prices.Count; i++)
                 {
                     var id = products[i];
@@ -180,7 +168,7 @@ namespace SacredDrum.Gameplay
                 return;
             }
 
-            summary.text = $"HP {Mathf.Max(1, Mathf.RoundToInt(inventory.PlayerHealthRemaining))}/{inventory.PlayerMaxHealth}  ·  ST {inventory.StaffDamage:0.#}  ·  Giảm ST {1 - inventory.DamageTakenMultiplier:0%}";
+            summary.text = $"HP {DisplayedHp}/{inventory.PlayerMaxHealth}  ·  ST {inventory.StaffDamage:0.#}  ·  Giảm ST {1 - inventory.DamageTakenMultiplier:0%}";
             Bind(worn[0], inventory.Weapon, selected: selected);
             Bind(worn[1], inventory.Armor, selected: selected);
             for (int i = 0; i < FieldItemCatalog.EquipmentSlots; i++)
@@ -209,19 +197,18 @@ namespace SacredDrum.Gameplay
             detailsName.color = hasSelection ? ItemColor(item) : Paper;
             detailsTag.text = hasSelection ? ItemTag(item) : "";
             detailsStats.text = hasSelection ? item.Stats : "";
-            detailsText.text = hasSelection ? item.Description : "Nhặt đồ từ chuột đồng hoặc mở Shop bằng phím B.";
+            detailsText.text = hasSelection ? item.Description : "Túi đồ trống.";
             action.gameObject.SetActive(hasSelection && item.Kind != FieldItemKind.Quest);
             if (!action.gameObject.activeSelf) return;
             actionText.text = item.Kind == FieldItemKind.Recovery ? "Dùng" : inventory.IsEquipped(item.Id) ? "Tháo" : "Trang bị";
             if (item.Kind == FieldItemKind.Equipment && !inventory.IsEquipped(item.Id) &&
                 inventory.Equipped.Count >= FieldItemCatalog.EquipmentSlots)
-                detailsText.text += "\n\nĐã đủ 4 ô trang bị. Hãy tháo một món trước.";
+                detailsText.text += "\n\nĐã đủ 4 ô trang bị.";
             RefreshAction(selected);
         }
 
         public void RefreshCooldowns(bool packVisible, FieldItem? selected)
         {
-            foreach (var slot in quick) UpdateCooldown(slot);
             if (!packVisible) return;
             foreach (var slot in bag) UpdateCooldown(slot);
             RefreshAction(selected);
@@ -243,7 +230,9 @@ namespace SacredDrum.Gameplay
         {
             var outer = Box(parent, name, x, y, size, size);
             var border = Fill(outer, Empty, click != null);
-            var inset = Fill(Box(outer, "slot-background", 2, 2, size - 4, size - 4), Recess);
+            var inset = Art(Box(outer, "slot-background", 2, 2, size - 4, size - 4), "LacTile", false);
+            inset.type = Image.Type.Sliced;
+            inset.pixelsPerUnitMultiplier = 1.65f;
             Button button = click == null ? null : Click(outer, inset, click, Recess);
             var art = Fill(Box(outer, "slot-icon", 6, 5, size - 12, size - 10), Color.white);
             art.preserveAspect = true;
@@ -257,7 +246,6 @@ namespace SacredDrum.Gameplay
             {
                 button = button, border = border, art = art, cooldown = cooldown,
                 equipped = Badge(outer, "equipped", 4, 3, 17, TextAnchor.MiddleLeft),
-                key = Badge(outer, "shortcut", 5, 3, 18, TextAnchor.MiddleLeft),
                 count = Badge(outer, "quantity", 20, size - 21, size - 23, TextAnchor.MiddleRight),
                 timer = Badge(outer, "remaining", 0, size / 2 - 10, size, TextAnchor.MiddleCenter),
             };
@@ -275,7 +263,7 @@ namespace SacredDrum.Gameplay
             slot.art.color = count == 0 && !shopDisplay ? new Color(1f, 1f, 1f, .43f) : Color.white;
             slot.count.text = item != null && !shopDisplay && (item.Kind == FieldItemKind.Recovery || item.MaxStacks > 1)
                 ? $"x{count}" : "";
-            slot.equipped.text = id.HasValue && inventory.IsEquipped(id.Value) ? "E" : "";
+            slot.equipped.text = id.HasValue && inventory.IsEquipped(id.Value) ? "◆" : "";
             if (slot.button) slot.button.interactable = id.HasValue && count > 0;
             UpdateCooldown(slot);
             if (shopDisplay)
@@ -323,16 +311,19 @@ namespace SacredDrum.Gameplay
             UnityAction click, bool buy = true)
         {
             var rect = Box(parent, name, x, y, w, h);
-            Color color = buy ? Gold : Frame;
-            var image = Fill(rect, Color.white, true);
+            var image = Art(rect, buy ? "LacPrimary" : "LacButton", false);
+            image.type = Image.Type.Sliced;
+            if (w < 90 || h < 40) image.pixelsPerUnitMultiplier = 1.8f;
+            image.raycastTarget = true;
             var button = Click(rect, image, click, Recess);
             var colors = button.colors;
-            colors.normalColor = color;
-            colors.highlightedColor = colors.selectedColor = Color.Lerp(color, Color.white, .26f);
-            colors.pressedColor = Color.Lerp(color, Color.black, .18f);
-            colors.disabledColor = new Color(.51f, .51f, .51f);
+            colors.colorMultiplier = 1.25f;
+            colors.normalColor = new Color(.8f, .8f, .8f);
+            colors.highlightedColor = colors.selectedColor = Color.white;
+            colors.pressedColor = new Color(.61f, .55f, .49f);
+            colors.disabledColor = new Color(.5f, .5f, .5f);
             button.colors = colors;
-            Label(rect, "label", text, 0, 0, w, h, 17, buy ? Panel : Paper, TextAnchor.MiddleCenter).fontStyle = FontStyle.Bold;
+            Label(rect, "label", text, 0, 0, w, h, h >= 50 ? 20 : 17, buy ? Panel : Paper, TextAnchor.MiddleCenter).fontStyle = FontStyle.Bold;
             return button;
         }
 

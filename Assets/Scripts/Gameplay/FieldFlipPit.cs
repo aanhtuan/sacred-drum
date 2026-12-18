@@ -27,12 +27,13 @@ namespace SacredDrum.Gameplay
             if (!player || !player.CanControl) return;
             HideRevealed();
             if (sprungCount == 2) return;
+            bool upper = sprungCount == 0 ? startOnUpperSide : !startOnUpperSide;
+            if (player.IsAirborne || player.IsDashing) return;
 
             Vector2 offset = feet.bounds.center - transform.position;
             if (Mathf.Abs(offset.x) > size.x * .5f || Mathf.Abs(offset.y) > size.y * .5f) return;
             float across = eastWestTravel ? offset.y : offset.x;
-            bool dangerousSide = sprungCount == 0 ? startOnUpperSide : !startOnUpperSide;
-            if ((across >= 0f) != dangerousSide || !PlayerTrapFall.TryKill(player)) return;
+            if ((across >= 0f) != upper || !PlayerTrapFall.TryHeavyHit(player)) return;
 
             revealed = sprungCount == 0 ? firstOpening : secondOpening;
             sprungCount++;

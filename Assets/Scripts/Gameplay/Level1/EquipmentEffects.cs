@@ -10,6 +10,10 @@ namespace SacredDrum.Gameplay
         private int attacks;
         private bool revived;
         public float Shield => shield + shell;
+        internal float PoisonRemaining => Mathf.Max(0, poisonUntil - Time.time);
+        internal float FuryRemaining => Mathf.Max(0, furyUntil - Time.time);
+        internal float WaterRemaining => Mathf.Max(0, waterUntil - Time.time);
+        internal float RegenRemaining => Mathf.Max(0, regenUntil - Time.time);
         public bool Revived => revived;
         private float SkillCooldown => IsEquipped(FieldItem.SilverBell) ? .9f : 1f;
         private float SkillPower => IsEquipped(FieldItem.WaterCore) ? 1.15f : 1f;
@@ -54,6 +58,8 @@ namespace SacredDrum.Gameplay
             return remaining;
         }
 
+        internal void ClearPoison() => poisonUntil = poisonTick = 0;
+
         internal void Poison()
         {
             poisonUntil = Time.time + 3;
@@ -62,7 +68,8 @@ namespace SacredDrum.Gameplay
 
         private void Update()
         {
-            if (GameplayFlow.IsFrozen || IsPlayerDead || !Level1Manager.CanPlay) return;
+            if (InFinale || GameplayFlow.IsFrozen || IsPlayerDead || !Level1Manager.CanPlay) return;
+            CampaignRun.Current.seconds += Time.deltaTime;
             if (healTick > 0 && healTick <= regenUntil && Time.time >= healTick)
             {
                 healTick += 1;
@@ -78,11 +85,15 @@ namespace SacredDrum.Gameplay
 
         internal void OnWeaponHit(EnemyHealth target, bool critical)
         {
-            if (critical && !target.IsDead && IsEquipped(FieldItem.RatFang) && Time.time >= fangReady)
-            {
-                fangReady = Time.time + 8 * SkillCooldown;
-                target.ApplyPoison(StaffDamage * .2f * SkillPower);
-            }
+            float amount = FangPoison(critical);
+            if (amount > 0) target.ApplyPoison(amount);
+        }
+
+        internal float FangPoison(bool critical)
+        {
+            if (!critical || !IsEquipped(FieldItem.RatFang) || Time.time < fangReady) return 0;
+            fangReady = Time.time + 8 * SkillCooldown;
+            return StaffDamage * .2f * SkillPower;
         }
 
         internal float FifthHitBonus()
@@ -102,20 +113,23 @@ namespace SacredDrum.Gameplay
         {
             if (damage <= 0) return;
             HitEffect.Create(center, Color.cyan, false);
+            if (courtyard) courtyard.TryWave(center, damage);
             foreach (var target in Nearby(center, 1.65f))
                 target.TakeStaffDamage(damage, Vector2.zero);
         }
 
         private bool ActivateCharm(FieldItem id)
         {
-            bool hit = false;
+            const float range = 2.6f;
+            float damage = 2 * StaffDamage * SkillPower;
+            bool hit = courtyard && courtyard.TryCharm(id, damage, range);
             Vector2 center = transform.position;
-            foreach (var target in Nearby(center, 2.6f))
+            foreach (var target in Nearby(center, range))
             {
                 if (id == FieldItem.BindingCharm)
                     hit |= target.TryStun(target.IsBoss ? .5f : 2f);
                 else
-                    hit |= target.TakeStaffDamage(2 * StaffDamage * SkillPower, Vector2.zero, fromCharm: true) > 0;
+                    hit |= target.TakeStaffDamage(damage, Vector2.zero, fromCharm: true) > 0;
             }
             if (hit) HitEffect.Create(center, id == FieldItem.FireCharm ? Color.red : Color.magenta, false);
             return hit;

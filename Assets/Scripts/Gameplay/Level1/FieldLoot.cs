@@ -8,6 +8,7 @@ namespace SacredDrum.Gameplay
         private SpriteRenderer marker;
         private FieldItem? item;
         private int gold;
+        private bool soul, whole;
         private Vector3 origin;
 
         private static Sprite fallbackOrb;
@@ -30,23 +31,51 @@ namespace SacredDrum.Gameplay
 
         public static void Drop(FieldInventory inventory, Vector3 point, int gold, FieldItem? item, Sprite sprite)
         {
+            var icon = item.HasValue ? FieldItemCatalog.Icon(item.Value) : Resources.Load<Sprite>("FieldArt/Coin");
+            var loot = Create(inventory, point, icon ? icon : sprite, item.HasValue ? .8f : .53f);
+            loot.gold = gold;
+            loot.item = item;
+            loot.label = item.HasValue ? FieldItemCatalog.Get(item.Value).Name : "";
+            if (gold > 0) loot.label += (item.HasValue ? " · " : "") + gold + " vàng";
+        }
+
+        internal static void RollShard(FieldInventory inventory, Vector3 point, float chance = .55f)
+        {
+            if (Random.value < chance) DropSoul(inventory, point);
+        }
+
+        internal static void DropSoul(FieldInventory inventory, Vector3 point, bool whole = false)
+        {
+            if (!inventory) return;
+            var icon = Resources.Load<Sprite>(whole ? "FieldArt/SoulHeart" : "FieldArt/SoulShard");
+            var loot = Create(inventory, point, icon, whole ? .85f : .66f);
+            loot.soul = true;
+            loot.whole = whole;
+            loot.marker.sortingOrder = 153;
+            loot.label = whole ? "+1 Mệnh Hồn" : "Mảnh Mệnh Hồn";
+        }
+
+        internal static void DropPair(FieldInventory inventory, Vector3 point)
+        {
+            DropSoul(inventory, point + Vector3.left * .45f);
+            DropSoul(inventory, point + Vector3.right * .45f);
+        }
+
+        private static FieldLoot Create(FieldInventory inventory, Vector3 point, Sprite sprite, float scale)
+        {
             var root = new GameObject("FieldLoot");
             root.transform.position = point;
             var loot = root.AddComponent<FieldLoot>();
             loot.inventory = inventory;
             loot.origin = point;
-            loot.gold = gold;
-            loot.item = item;
             var visual = new GameObject("Loot marker");
             visual.transform.SetParent(root.transform, false);
             loot.marker = visual.AddComponent<SpriteRenderer>();
-            var icon = item.HasValue ? FieldItemCatalog.Icon(item.Value) : Resources.Load<Sprite>("FieldArt/Coin");
-            loot.marker.sprite = icon ? icon : sprite ? sprite : FallbackSprite();
+            loot.marker.sprite = sprite ? sprite : FallbackSprite();
             var size = loot.marker.sprite.bounds.size;
-            visual.transform.localScale = Vector3.one * ((item.HasValue ? .8f : .53f) / Mathf.Max(size.x, size.y));
+            visual.transform.localScale = Vector3.one * (scale / Mathf.Max(size.x, size.y));
             loot.marker.sortingOrder = 151;
-            loot.label = item.HasValue ? FieldItemCatalog.Get(item.Value).Name : "";
-            if (gold > 0) loot.label += (item.HasValue ? " · " : "") + gold + " vàng";
+            return loot;
         }
 
         private void OnGUI()
@@ -56,21 +85,29 @@ namespace SacredDrum.Gameplay
             var cam = Camera.main;
             if (!cam) return;
             Vector3 screen = cam.WorldToScreenPoint(marker.transform.position + Vector3.up * .52f);
+            string caption = soul && SoulLives.Lives >= SoulLives.Maximum ? "Đã đầy Mệnh Hồn" : label;
             var style = GUI.skin.label;
-            float width = style.CalcSize(new GUIContent(label)).x + 16;
+            float width = style.CalcSize(new GUIContent(caption)).x + 16;
             var box = new Rect(screen.x - width / 2, Screen.height - screen.y - 24, width, 24);
             GUI.Box(box, GUIContent.none);
-            GUI.Label(new Rect(box.x + 8, box.y + 2, width, 22), label);
+            GUI.Label(new Rect(box.x + 8, box.y + 2, width, 22), caption);
         }
 
         private void Update()
         {
-            marker.transform.localPosition = Vector3.up * (.3f + Mathf.Sin(Time.time * 5f) * .08f);
-            if (!inventory || GameplayFlow.IsFrozen || !Level1Manager.CanPlay) return;
+            marker.transform.localPosition = Vector3.up * ((soul ? 1.05f : .3f) + Mathf.Sin(Time.time * 5f) * .08f);
+            if (!inventory || inventory.IsPlayerDead || GameplayFlow.IsFrozen || !Level1Manager.CanPlay) return;
             Vector2 player = inventory.transform.position;
             if ((player - (Vector2)origin).sqrMagnitude > .75f * .75f ||
                 !CombatSight.IsClear(origin, player, gameObject, inventory.gameObject)) return;
-            inventory.ReceiveLoot(gold, item);
+            if (soul)
+            {
+                int before = SoulLives.Lives;
+                if (!SoulLives.Collect(whole)) return;
+                inventory.Notify(SoulLives.Lives > before ? "+1 Mệnh Hồn" :
+                    $"Mảnh Mệnh Hồn · {SoulLives.Shards}/{SoulLives.ShardsPerLife}");
+            }
+            else inventory.ReceiveLoot(gold, item);
             HitEffect.Create(marker.transform.position, Color.yellow, false);
             Destroy(gameObject);
         }

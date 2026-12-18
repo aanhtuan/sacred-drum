@@ -10,12 +10,13 @@ namespace SacredDrum.Gameplay
         public const int FarmGold = 12;
         internal const string ShopBlockedMessage = "Không thể mở Cửa hàng khi đang giao tranh với Boss";
 
+        [Serializable]
         private sealed class CarryOverData
         {
             public int gold;
             public float hp;
             public FieldItem weapon;
-            public FieldItem? armor;
+            public int armorId;
             public float[] cooldowns;
             public float ward, tea, fury, water, poison, regen, poisonTick, healTick;
             public int attacks;
@@ -38,11 +39,21 @@ namespace SacredDrum.Gameplay
         private float wardUntil, teaUntil;
 
         public event Action Changed;
+        private string feedback;
+        private float feedbackUntil;
+        internal string Feedback => Time.unscaledTime < feedbackUntil ? feedback : null;
+        internal void Notify(string text)
+        {
+            feedback = text;
+            feedbackUntil = Time.unscaledTime + 2.6f;
+        }
         public int Gold { get; private set; }
         public IReadOnlyList<FieldItem> Equipped => equipped;
         public bool HasTempleKey => Count(FieldItem.TempleKey) > 0;
-        public bool IsShopBlocked => (boss && boss.IsInCombat) || (drumBoss && drumBoss.IsInCombat) || (courtyard && courtyard.IsBossActive);
+        internal bool InFinale => courtyard && courtyard.InFinale;
+        public bool IsShopBlocked => InFinale || (boss && boss.IsInCombat) || (drumBoss && drumBoss.IsInCombat) || (courtyard && courtyard.IsBossActive);
         public bool IsPlayerDead => health ? health.IsDead : wellHealth && wellHealth.currentHP <= 0;
+        internal int DisplayedHealth => health ? health.CurrentHealth : wellHealth ? wellHealth.currentHP : 0;
         public int PlayerMaxHealth => health ? health.MaxHealth : wellHealth ? wellHealth.EffectiveMaxHP : 100;
         public float PlayerHealthRemaining => health ? health.HealthRemaining : wellHealth ? wellHealth.PreciseHP : 0f;
         public float WardRemaining => Mathf.Max(0f, wardUntil - Time.time);
@@ -73,16 +84,21 @@ namespace SacredDrum.Gameplay
         public static void SaveCarryOver(FieldInventory source)
         {
             if (!source) return;
+            carryOver = Snapshot(source, false);
+        }
+
+        private static CarryOverData Snapshot(FieldInventory source, bool checkpoint)
+        {
             var savedCounts = new int[source.counts.Length];
             Array.Copy(source.counts, savedCounts, savedCounts.Length);
-            savedCounts[(int)FieldItem.TempleKey] = 0;
+            if (!checkpoint) savedCounts[(int)FieldItem.TempleKey] = 0;
             var savedEquipped = new List<FieldItem>();
             foreach (var id in source.equipped)
                 if (id != FieldItem.TempleKey) savedEquipped.Add(id);
-            carryOver = new CarryOverData
+            return new CarryOverData
             {
                 gold = source.Gold, counts = savedCounts, equipped = savedEquipped,
-                weapon = source.Weapon, armor = source.Armor, hp = source.PlayerHealthRemaining,
+                weapon = source.Weapon, armorId = source.Armor.HasValue ? (int)source.Armor.Value : -1, hp = source.PlayerHealthRemaining,
                 cooldowns = (float[])source.readyAt.Clone(), ward = source.wardUntil, tea = source.teaUntil,
                 fury = source.furyUntil, water = source.waterUntil, regen = source.regenUntil,
                 poison = source.poisonUntil, poisonTick = source.poisonTick, healTick = source.healTick,
@@ -93,14 +109,16 @@ namespace SacredDrum.Gameplay
 
         private void Awake()
         {
+            SoulLives.BeginScene();
             counts[(int)FieldItem.WoodStaff] = 1;
             health = GetComponent<PlayerHealth>();
             wellHealth = GetComponent<PlayerHealthAndScore>();
-            if (!health && carryOver != null)
+            if (carryOver != null && (!health || LoadedPoint != null))
             {
+                revived = LoadedPoint?.revived ?? false;
                 Gold = carryOver.gold;
                 Weapon = carryOver.weapon;
-                Armor = carryOver.armor;
+                Armor = carryOver.armorId < 0 ? null : (FieldItem)carryOver.armorId;
                 Array.Copy(carryOver.cooldowns, readyAt, readyAt.Length);
                 wardUntil = carryOver.ward; teaUntil = carryOver.tea;
                 furyUntil = carryOver.fury; waterUntil = carryOver.water;
@@ -121,6 +139,13 @@ namespace SacredDrum.Gameplay
             boss = FindAnyObjectByType<AshRatKeykeeper>();
             drumBoss = FindAnyObjectByType<DrumGuardianBoss>(FindObjectsInactive.Include);
             courtyard = FindAnyObjectByType<DinhLangEncounter>();
+            if (LoadedPoint != null)
+            {
+                if (health && carryOver != null) health.LoadHealth(carryOver.hp);
+                foreach (var group in FindObjectsByType<EncounterGroup>())
+                    if (System.Array.IndexOf(LoadedPoint.groups ?? Array.Empty<string>(), group.name) >= 0)
+                        group.RestoreCompleted();
+            }
             if (wellHealth && carryOver != null) wellHealth.RestoreCampaignHealth(carryOver.hp);
             if (GetComponent<MinhSpriteAnimation>()) gameObject.AddComponent<MinhEquipmentVisual>();
         }
@@ -151,6 +176,15 @@ namespace SacredDrum.Gameplay
         public bool CanBuy(FieldItem id) => Level1Manager.CanPlay && !IsPlayerDead && !IsShopBlocked &&
             Unlocked(id) && (FieldItemCatalog.Get(id).Kind == FieldItemKind.Recovery || Count(id) == 0) &&
             FieldItemCatalog.Get(id).Price > 0 && Gold >= FieldItemCatalog.Get(id).Price;
+
+        // The bag pauses the world, but consumables keep cooling down on the same save clock.
+        internal void TickBagCooldowns()
+        {
+            float paused = Time.unscaledDeltaTime - Time.deltaTime;
+            if (paused <= 0f) return;
+            for (int i = 0; i < readyAt.Length; i++)
+                if (readyAt[i] > Time.time) readyAt[i] = Mathf.Max(Time.time, readyAt[i] - paused);
+        }
 
         public float CooldownRemaining(FieldItem id) => (int)id < readyAt.Length
             ? Mathf.Max(0f, readyAt[(int)id] - Time.time) : 0f;
@@ -256,6 +290,7 @@ namespace SacredDrum.Gameplay
         {
             if (IsEquipped(FieldItem.AncientCoin)) gold = Mathf.RoundToInt(gold * 1.25f);
             Gold += Mathf.Max(0, gold);
+            CampaignRun.Current.goldCollected += Mathf.Max(0, gold);
             string notice = gold > 0 ? $"Nhặt +{gold} vàng" : "";
             if (item is FieldItem id)
             {
@@ -273,13 +308,17 @@ namespace SacredDrum.Gameplay
                                 ToggleEquipment(id);
                                 gearNotice = "Đã trang bị: " + data.Name;
                             }
-                            else gearNotice = $"Đã cất {data.Name} · Bấm I để đổi trang bị";
+                            else gearNotice = $"Đã cất {data.Name}";
                         }
                         notice = notice.Length == 0 ? gearNotice : notice + " · " + gearNotice;
                     }
                 }
             }
-            if (notice.Length > 0) Level1Manager.Instance?.ShowMessage(notice);
+            if (notice.Length > 0)
+            {
+                if (Level1Manager.Instance) Level1Manager.Instance.ShowMessage(notice);
+                else Notify(notice);
+            }
             Changed?.Invoke();
         }
 

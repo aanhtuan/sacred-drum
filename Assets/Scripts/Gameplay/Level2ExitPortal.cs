@@ -52,7 +52,7 @@ namespace SacredDrum.Gameplay
         {
             if (!CanEnterDinhLang)
             {
-                message = player.GetComponent<FieldInventory>()?.Count(FieldItem.WaterJade) == 0 ? "Hạ Cua Đá để lấy Ngọc Linh Thủy." : DrumFragments.HasBoth ? "Cần giải đủ ba bệ đá ở giếng." : "Cần mang đủ hai mảnh trống về đình.";
+                message = player.GetComponent<FieldInventory>()?.Count(FieldItem.WaterJade) == 0 ? "Chưa có Ngọc Linh Thủy." : DrumFragments.HasBoth ? "Cần giải đủ ba bệ đá ở giếng." : "Cần mang đủ hai mảnh trống về đình.";
                 messageUntil = Time.time + 3f;
                 return;
             }
@@ -64,30 +64,14 @@ namespace SacredDrum.Gameplay
             }
             loading = true;
             if (player && player.TryGetComponent<FieldInventory>(out var inventory))
-                FieldInventory.SaveCarryOver(inventory);
+            {
+                CampaignRun.Current.FinishStage(2, inventory);
+                FieldInventory.SaveMap(inventory, 2);
+            }
             GameplayFlow.Read(this, false);
             Time.timeScale = 1f;
             SceneManager.LoadSceneAsync(Level3Scene, LoadSceneMode.Single);
         }
-
-        private void OnGUI()
-        {
-            if (Event.current.type != EventType.Repaint || FieldInventoryView.IsOpen || loading) return;
-            string text = Time.time < messageUntil
-                ? message
-                : IsPlayerNear() ? "Nhấn E để sang Đình Làng (Màn 3)" : null;
-            if (string.IsNullOrEmpty(text)) return;
-
-            var style = new GUIStyle(GUI.skin.box)
-            {
-                alignment = TextAnchor.MiddleCenter,
-                fontSize = 16,
-                wordWrap = true
-            };
-            style.normal.textColor = new Color(.97f, .92f, .78f);
-            float w = 420f;
-            float h = 38f;
-            GUI.Box(new Rect((Screen.width - w) * 0.5f, Screen.height - 92f, w, h), text, style);
-        }
+        internal string Hint => loading || !player ? null : Time.time < messageUntil ? message : null;
     }
 }

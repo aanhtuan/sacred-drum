@@ -58,11 +58,12 @@ namespace SacredDrum.Gameplay
         private void OnTriggerStay2D(Collider2D other)
         {
             if (!IsFiring) return;
+
             var player = other.GetComponentInParent<PlayerHealth>();
             if (player == null) return;
             if (fatalInField)
             {
-                player.TriggerFatalTrap();
+                player.HeavyTrap();
                 return;
             }
             Vector2 side = new Vector2(-direction.y, direction.x);

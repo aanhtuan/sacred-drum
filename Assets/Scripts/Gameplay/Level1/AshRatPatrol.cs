@@ -64,7 +64,7 @@ namespace SacredDrum.Gameplay
             foreach (var enemy in FindObjectsByType<EnemyHealth>())
                 if (enemy != health && enemy.TryGetComponent<Collider2D>(out var other))
                     Physics2D.IgnoreCollision(shell, other);
-            Level1Manager.Instance?.ShowMessage("Chuột Tro đã rời hang! Núp trong bụi hoặc chạy về đèn để cắt đuôi.");
+            Level1Manager.Instance?.ShowMessage("Chuột Tro đã rời hang!");
         }
 
         private void TrackPlayer(Vector2 target, Vector2 delta)
@@ -76,7 +76,7 @@ namespace SacredDrum.Gameplay
             if (seen)
             {
                 if (OnPatrol && !Pursuing)
-                    Level1Manager.Instance?.ShowMessage("Chuột Tro đã phát hiện bạn! Cắt tầm nhìn để thoát.", 2f);
+                    Level1Manager.Instance?.ShowMessage("Chuột Tro đã phát hiện bạn!", 2f);
                 lastSeen = target;
                 searchUntil = Time.time + 3f;
             }

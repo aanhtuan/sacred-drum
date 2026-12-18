@@ -121,6 +121,7 @@ namespace SacredDrum.Gameplay
         {
             if (!inventory) inventory = FindAnyObjectByType<FieldInventory>();
             if (!inventory) return;
+            FieldLoot.RollShard(inventory, body.position);
             FieldLoot.Drop(inventory, body.position, FieldRewardGold, inventory.RollGearDrop(FieldGearDropChance), FieldForager.DefaultLootSprite);
         }
         private void FixedUpdate()
@@ -164,9 +165,14 @@ namespace SacredDrum.Gameplay
                 return;
             }
             if (Time.time < recoveryUntil) { body.linearVelocity = Vector2.zero; Play("Idle"); return; }
-            if (health.IsHurt) { lastAction = null; return; }
+            if (health.IsHurt)
+            {
+                lastAction = null;
+                if (!health.ApplyRecoil()) body.linearVelocity = Vector2.zero;
+                return;
+            }
             // Patrol origins move with the map; they must not make nearby players invisible.
-            bool chasing = courtyard ? !playerSafe : Time.time < chaseUntil;
+            bool chasing = courtyard ? !playerSafe && (!courtyard.IsVillageJourney || visible) : Time.time < chaseUntil;
             bool ranged = archer && delta.magnitude > 1.65f && Time.time >= nextShot;
             if (!escaping && chasing && visible && (delta.magnitude <= attackRange || ranged) && Time.time >= nextAttack)
             {
@@ -180,6 +186,13 @@ namespace SacredDrum.Gameplay
                 impactAt = Time.time + (shooting ? .55f : .35f);
                 nextAttack = Time.time + 1.15f;
                 body.linearVelocity = Vector2.zero;
+                return;
+            }
+            if (chasing && visible && delta.magnitude <= attackRange * .92f)
+            {
+                body.linearVelocity = Vector2.zero;
+                Face(delta);
+                Play("Idle");
                 return;
             }
             Vector2[] route = worldRoute;

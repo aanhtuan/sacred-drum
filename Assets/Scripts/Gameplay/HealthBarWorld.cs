@@ -17,14 +17,14 @@ namespace SacredDrum.Gameplay
             enemy = GetComponent<EnemyHealth>();
             player = GetComponent<PlayerHealth>();
             wellPlayer = GetComponent<PlayerHealthAndScore>();
-            encounter = enemy ? null : GetComponentInParent<DinhLangEncounter>();
+            encounter = enemy || player || wellPlayer ? null : GetComponentInParent<DinhLangEncounter>();
             visual = GetComponentInChildren<SpriteRenderer>();
             fitSprite = wellPlayer || encounter || GetComponent<WaterSpiritGuard>();
         }
         private void OnGUI()
         {
             if (Event.current.type != EventType.Repaint || FieldInventoryView.IsOpen || Camera.main == null) return;
-            float current = enemy != null ? enemy.HealthRemaining : player != null ? player.HealthRemaining : 0;
+            float current = enemy != null ? enemy.HealthRemaining : player != null ? player.CurrentHealth : 0;
             int max = enemy != null ? enemy.MaxHealth : player != null ? player.MaxHealth : 1;
             if (wellPlayer)
             {

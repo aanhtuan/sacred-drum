@@ -79,13 +79,14 @@ namespace SacredDrum.Gameplay
 
         private void OnTriggerStay2D(Collider2D other)
         {
-            if (!isActive || Time.time < nextHitTime) return;
+            if (!isActive) return;
+            if (Time.time < nextHitTime) return;
             PlayerHealth health = other.GetComponent<PlayerHealth>();
-            if (health == null) return;
+            if (health == null || (trapType == TrapType.Spikes && health.GetComponent<PlayerController>().IsAirborne)) return;
             nextHitTime = Time.time + hitCooldown;
             if (fatalInField)
             {
-                health.TriggerFatalTrap();
+                health.HeavyTrap();
                 return;
             }
             Vector2 direction = other.transform.position - transform.position;

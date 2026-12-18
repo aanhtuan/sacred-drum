@@ -33,6 +33,15 @@ namespace SacredDrum.Gameplay
 
         private void Start()
         {
+            if (courtyard)
+            {
+                // The lotus patrol and the two altar sentries open with different casts.
+                pattern = name.Contains("Tây") || name.EndsWith("10")
+                    ? new[] { Skill.Spray, Skill.Shot, Skill.Ice }
+                    : new[] { Skill.Ice, Skill.Shot, Skill.Spray };
+                health.SetSpiritHealth(ScarecrowPatrol.FieldMaxHealth);
+                return;
+            }
             if (!Village) return;
             // Mix specialists with stronger mixed casts around the outer pedestals.
             const Skill shot = Skill.Shot, fanShot = Skill.Spray, ice = Skill.Ice;
@@ -210,7 +219,7 @@ namespace SacredDrum.Gameplay
             {
                 CancelWindup();
                 castingUntil = 0f;
-                body.linearVelocity = Vector2.MoveTowards(body.linearVelocity, Vector2.zero, 22f * Time.fixedDeltaTime);
+                if (!health.ApplyRecoil()) body.linearVelocity = Vector2.zero;
                 sprite.sprite = hurtSprite ? hurtSprite : idleSprite;
                 return;
             }
@@ -222,7 +231,7 @@ namespace SacredDrum.Gameplay
             if (Time.time < castingUntil) return;
             if (!player) return;
             Vector2 target = player.transform.position;
-            bool seesPlayer = (courtyard || Vector2.Distance(origin, target) <= patrolRadius + 2.5f) &&
+            bool seesPlayer = ((courtyard && !courtyard.IsVillageJourney) || Vector2.Distance(origin, target) <= patrolRadius + 2.5f) &&
                 CombatSight.IsClear(body.position, target, gameObject, player.gameObject);
             Vector2 delta = target - body.position;
             if (Village && !engaged && delta.sqrMagnitude > 4.7f * 4.7f && Time.timeSinceLevelLoad < 3f)
@@ -236,7 +245,7 @@ namespace SacredDrum.Gameplay
             }
             Vector2 destination;
             if (courtyard)
-                destination = seesPlayer ? target : courtyard.RouteViaBridge(body.position, target);
+                destination = seesPlayer ? target : courtyard.IsVillageJourney ? origin : courtyard.RouteViaBridge(body.position, target);
             else if (seesPlayer)
                 destination = origin + Vector2.ClampMagnitude(target - origin, patrolRadius + 1.5f);
             else
@@ -346,7 +355,7 @@ namespace SacredDrum.Gameplay
             Face(target - body.position);
             skill = pattern != null ? pattern[sequence % pattern.Length] : Skill.Shot;
             strikeAt = Time.time + (Village ? skill == Skill.Ice ? .62f : .36f : WindupSeconds);
-            if (Village)
+            if (Village || courtyard)
                 attackWarning.color = skill == Skill.Ice ? new Color(.72f,.9f,1f) :
                     skill == Skill.Spray ? Color.cyan : new Color(1f,.64f,.25f);
             CombatFeedback.Warning();
@@ -407,7 +416,7 @@ namespace SacredDrum.Gameplay
             if (blockage.GetComponentInParent<PlayerController>() != player) return;
             int before = playerStats.currentHP;
             playerStats.TakeDamage(power, direction, 2.5f, water: true);
-            if (!Village || playerStats.currentHP >= before || playerStats.currentHP <= 0) return;
+            if (playerStats.currentHP >= before || playerStats.currentHP <= 0) return;
             HitEffect.Create(player.transform.position, Color.cyan, false);
             if (skill == Skill.Ice) player.FreezeByWater();
             if (skill == Skill.Spray) ClearShots();
@@ -447,9 +456,9 @@ namespace SacredDrum.Gameplay
             defeatedAt = Time.time;
             respawnAt = defeatedAt + respawnDelay;
             if (defeatedSprite) sprite.sprite = defeatedSprite;
-            if (!health.Group && playerStats) playerStats.AddScore(10);
             if (TryGetComponent<SealGuardian>(out var sealGuardian)) sealGuardian.DropSeal();
             var inventory = playerStats ? playerStats.GetComponent<FieldInventory>() : FindAnyObjectByType<FieldInventory>();
+            FieldLoot.RollShard(inventory, body.position);
             if (inventory) FieldLoot.Drop(inventory, body.position, ScarecrowPatrol.FieldRewardGold, inventory.RollGearDrop(Village ? ScarecrowPatrol.FieldGearDropChance : .55f), FieldForager.DefaultLootSprite);
         }
     }

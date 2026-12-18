@@ -6,7 +6,7 @@ namespace SacredDrum.Gameplay
     {
         private float age;
         private LineRenderer[] lines;
-        public static void Create(Vector3 origin, Vector2 direction, bool claw)
+        public static void Create(Vector3 origin, Vector2 direction, bool claw, float reach = .65f, float halfAngle = 57f)
         {
             var go = new GameObject(claw ? "ClawSlash" : "StaffSwing");
             go.transform.position = origin;
@@ -26,8 +26,8 @@ namespace SacredDrum.Gameplay
                 line.positionCount = 12;
                 for (int i = 0; i < 12; i++)
                 {
-                    float a = angle + Mathf.Lerp(-1, 1, i / 11f);
-                    float radius = .65f + n * .13f;
+                    float a = angle + Mathf.Lerp(-halfAngle, halfAngle, i / 11f) * Mathf.Deg2Rad;
+                    float radius = halfAngle == 0 ? reach * i / 11f : reach + n * .13f;
                     line.SetPosition(i, new Vector3(Mathf.Cos(a), Mathf.Sin(a), 0) * radius);
                 }
                 arc.lines[n] = line;

@@ -6,11 +6,12 @@ namespace SacredDrum.Gameplay
     {
         [SerializeField] private DinhLangEncounter encounter;
         public bool Exposed => encounter && encounter.IsWeakPointExposed;
+        internal void React(float stagger, float poison) => encounter.ReactToWeapon(stagger, poison);
+
         public float Strike(float damage)
         {
             if (!encounter) return 0;
-            float dealt = Mathf.Min(damage, encounter.SegmentRemaining);
-            return encounter.ReceiveStaffHit(dealt) ? dealt : 0;
+            return encounter.ReceiveStaffHit(damage);
         }
     }
 }

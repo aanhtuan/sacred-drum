@@ -22,7 +22,7 @@ namespace SacredDrum.Gameplay
 
         public LevelState State { get; private set; } = LevelState.Playing;
         public int RetryCount { get; private set; }
-        public int LivesLeft => int.MaxValue; // Compatibility for older editor diagnostics; retries are unlimited.
+        public int LivesLeft => SoulLives.Lives;
         public int LitLamps { get; private set; }
         public int LampCount => lampCount;
         public bool HasKey { get; private set; }
@@ -37,7 +37,9 @@ namespace SacredDrum.Gameplay
         {
             if (Instance != null && Instance != this) { Destroy(gameObject); return; }
             Instance = this;
+            if (FieldInventory.LoadedPoint != null) return;
             DrumFragments.Reset();
+            SoulLives.Reset();
             FieldInventory.ResetCarryOver();
         }
 
@@ -45,6 +47,55 @@ namespace SacredDrum.Gameplay
         {
             player = FindAnyObjectByType<PlayerHealth>();
             if (player != null) player.Died += OnPlayerDied;
+            if (FieldInventory.LoadedPoint is { } saved) RestoreLamp(saved);
+            StartCoroutine(PlayFieldAmbience());
+        }
+
+        private void RestoreLamp(FieldInventory.CheckpointData saved)
+        {
+            foreach (var lamp in FindObjectsByType<Lamp>())
+            {
+                if (Array.IndexOf(saved.lamps ?? Array.Empty<string>(), lamp.name) >= 0) { lamp.Light(); LitLamps++; }
+                if (lamp.name != saved.point) continue;
+                activeLamp = lamp;
+                lamp.Rest.Restore(saved.rest);
+                CheckpointName = lamp.name.Replace("Lamp_", "Đèn ");
+                player.SetCheckpoint(lamp.transform.position);
+                player.transform.position = lamp.transform.position;
+                player.GetComponent<Rigidbody2D>().position = lamp.transform.position;
+            }
+            HasKey = player.GetComponent<FieldInventory>().HasTempleKey;
+            if (saved.ratDead)
+            {
+                var rat = FindAnyObjectByType<AshRatKeykeeper>();
+                if (rat) rat.gameObject.SetActive(false);
+                var key = FindAnyObjectByType<LevelKey>();
+                if (key && HasKey) key.gameObject.SetActive(false);
+                else if (key) { key.transform.position = saved.keyPosition; key.Drop(); }
+            }
+            if (saved.gate) OpenGate();
+            Physics2D.SyncTransforms();
+        }
+
+        private IEnumerator PlayFieldAmbience()
+        {
+            // The lobby shares the field scene. Only start the loop after entering the map.
+            yield return new WaitUntil(() => !GameplayFlow.IsReading && !restarting);
+            var clip = Resources.Load<AudioClip>("FieldArt/FieldDusk");
+            if (!clip) yield break;
+            var ambience = gameObject.AddComponent<AudioSource>();
+            ambience.playOnAwake = false;
+            ambience.spatialBlend = 0f;
+            ambience.loop = true;
+            ambience.clip = clip;
+            ambience.volume = 0f;
+            ambience.Play();
+            while (ambience)
+            {
+                float target = State == LevelState.Playing && !GameplayFlow.IsReading ? .32f : .10f;
+                ambience.volume = Mathf.MoveTowards(ambience.volume, target, Time.unscaledDeltaTime * .22f);
+                yield return null;
+            }
         }
 
         private void OnDestroy()
@@ -61,7 +112,8 @@ namespace SacredDrum.Gameplay
             activeLamp = lamp;
             CheckpointName = lamp.name.Replace("Lamp_", "Đèn ");
             player.SetCheckpoint(lamp.transform.position);
-            ShowMessage("Đã lưu điểm hồi sinh. Bạn có thể thử lại không giới hạn.");
+            ShowMessage("Đã lưu tại " + CheckpointName + ". " + lamp.Rest.Heal(player.GetComponent<PlayerController>()));
+            player.GetComponent<FieldInventory>().SaveCheckpoint(lamp.name, lamp.Rest);
         }
 
         public bool CollectKey()
@@ -70,7 +122,7 @@ namespace SacredDrum.Gameplay
             HasKey = true;
             if (player && player.TryGetComponent<FieldInventory>(out var inventory))
                 inventory.ReceiveLoot(0, FieldItem.TempleKey);
-            ShowMessage("Đã lấy chìa khóa. Tìm cổng vào phòng tím!");
+            ShowMessage("Đã lấy chìa khóa.");
             return true;
         }
 
@@ -81,7 +133,7 @@ namespace SacredDrum.Gameplay
             { ShowMessage("Cần chìa khóa để mở cổng."); return false; }
             GateOpen = true;
             FindAnyObjectByType<LockedGate>()?.Open();
-            ShowMessage("Cổng đã mở. Vào phòng tím lấy mảnh trống.");
+            ShowMessage("Cổng đã mở.");
             return true;
         }
 
@@ -89,9 +141,11 @@ namespace SacredDrum.Gameplay
         {
             if (!CanPlay || !HasKey || !GateOpen || FragmentCollected) return;
             FragmentCollected = true;
+            CampaignRun.Current.Add(50);
             DrumFragments.Record(DrumFragmentId.CanhDong);
             FindAnyObjectByType<DrumFragment>()?.Hide();
             Finish(LevelState.Won);
+            if (player) CampaignRun.Current.FinishStage(1, player.GetComponent<FieldInventory>());
         }
 
         public void ShowMessage(string text, float seconds = 4f)
@@ -104,6 +158,7 @@ namespace SacredDrum.Gameplay
         {
             if (State != LevelState.Playing) return;
             State = LevelState.Respawning;
+            SoulLives.LoseLife();
             RetryCount++;
             DeathHints.Record(position);
             StartCoroutine(HandleDeath());
@@ -111,7 +166,12 @@ namespace SacredDrum.Gameplay
 
         private IEnumerator HandleDeath()
         {
-            yield return new WaitForSeconds(.65f);
+            yield return new WaitForSeconds(MinhSpriteAnimation.DefeatDuration);
+            if (!SoulLives.CanRespawn(this))
+            {
+                State = LevelState.GameOver;
+                yield break;
+            }
             // A layout commits its colliders before the player is placed back on the map.
             MapCycle cycle = FindAnyObjectByType<MapCycle>();
             while (cycle != null && cycle.IsChanging) yield return null;
@@ -134,6 +194,7 @@ namespace SacredDrum.Gameplay
         public void RestartLevel()
         {
             if (restarting || (State != LevelState.Won && State != LevelState.GameOver)) return;
+            CampaignRun.Retry();
             LoadScene(gameObject.scene.path);
         }
 
@@ -146,7 +207,7 @@ namespace SacredDrum.Gameplay
                 return;
             }
             if (player && player.TryGetComponent<FieldInventory>(out var inventory))
-                FieldInventory.SaveCarryOver(inventory);
+                FieldInventory.SaveMap(inventory, 1);
             LoadScene(NextScene);
         }
 

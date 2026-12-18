@@ -58,10 +58,5 @@ namespace SacredDrum.Gameplay
             foreach (var lamp in lamps) if (lamp) lamp.color = Color.white;
         }
         private void OnDisable() => StopReplay();
-        private void OnGUI()
-        {
-            if (!player || quiz.IsOpen || !player.CanControl || Vector2.Distance(player.transform.position, transform.position) > interactRadius) return;
-            GUI.Box(new Rect(Screen.width / 2f - 160, Screen.height - 120, 320, 32), "E · Đọc bia / quan sát ba đèn");
-        }
     }
 }

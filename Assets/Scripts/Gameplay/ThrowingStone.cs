@@ -7,13 +7,12 @@ namespace SacredDrum.Gameplay
     public sealed class ThrowingStone : MonoBehaviour
     {
         public static event Action<Vector3> NoiseCreated;
-        [SerializeField, Min(0)] private int stones = 3;
         [SerializeField, Min(.5f)] private float throwDistance = 4f;
         [SerializeField] private GiengLangAdventure well;
         [SerializeField] private WaterTrapPlate[] targets;
         [SerializeField] private SpriteRenderer flyingStone;
 
-        public int StonesLeft => stones;
+        public float CooldownRemaining => Mathf.Max(0, readyAt - Time.time);
         private const float FlightTime = .24f;
         private float launchedAt;
         private float readyAt;
@@ -29,23 +28,22 @@ namespace SacredDrum.Gameplay
 
         public bool TryThrow()
         {
-            if ((!well && stones <= 0) || !Level1Manager.CanPlay) return false;
+            if (CooldownRemaining > 0 || !Level1Manager.CanPlay) return false;
             PlayerController player = GetComponent<PlayerController>();
             if (player == null || !player.CanControl || player.IsStunned) return false;
             Vector3 target = transform.position + (Vector3)player.LastFacingDirection * throwDistance;
+            if (well && !well.IsExploring) return false;
+            readyAt = Time.time + .8f;
             if (well)
             {
-                if (!well.IsExploring || Time.time < readyAt) return false;
                 plate = FindPlate(player.LastFacingDirection);
                 origin = transform.position + Vector3.up * .45f;
                 destination = plate ? plate.transform.position : target;
                 launchedAt = Time.time;
-                readyAt = launchedAt + .8f;
                 flyingStone.transform.position = origin;
                 flyingStone.enabled = true;
                 return true;
             }
-            stones--;
             NoiseCreated?.Invoke(target);
             return true;
         }
