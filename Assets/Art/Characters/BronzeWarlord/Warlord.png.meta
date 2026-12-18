@@ -1,0 +1,8086 @@
+fileFormatVersion: 2
+guid: 313391ebd359b729d96d262e7822b001
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4048054628952694921
+    second: Warlord_0
+  - first:
+      213: -9022983804115992011
+    second: Warlord_1
+  - first:
+      213: -8161019967525382296
+    second: Warlord_2
+  - first:
+      213: 2645913895651609283
+    second: Warlord_3
+  - first:
+      213: 7929139512834451844
+    second: Warlord_4
+  - first:
+      213: -8743341807152454188
+    second: Warlord_5
+  - first:
+      213: -1139514583665361370
+    second: Warlord_6
+  - first:
+      213: -8856963004071122893
+    second: Warlord_7
+  - first:
+      213: 9052861984230409206
+    second: Warlord_8
+  - first:
+      213: -5512141285777645459
+    second: Warlord_9
+  - first:
+      213: 7537929911257096536
+    second: Warlord_10
+  - first:
+      213: 1374825621236943833
+    second: Warlord_11
+  - first:
+      213: -5382705046250984241
+    second: Warlord_12
+  - first:
+      213: -4278764576720448985
+    second: Warlord_13
+  - first:
+      213: 7811222566134137585
+    second: Warlord_14
+  - first:
+      213: 8966927150536230653
+    second: Warlord_15
+  - first:
+      213: 4211302028986847157
+    second: Warlord_16
+  - first:
+      213: -1036058641846199892
+    second: Warlord_17
+  - first:
+      213: 5795287476894353851
+    second: Warlord_18
+  - first:
+      213: -6676389123150718296
+    second: Warlord_19
+  - first:
+      213: 5031812320641043320
+    second: Warlord_20
+  - first:
+      213: 9185852377168253226
+    second: Warlord_21
+  - first:
+      213: -902973683467730572
+    second: Warlord_22
+  - first:
+      213: -5995829063396838068
+    second: Warlord_23
+  - first:
+      213: -2797096274750935924
+    second: Warlord_24
+  - first:
+      213: 441516088091239793
+    second: Warlord_25
+  - first:
+      213: 3793334255045936711
+    second: Warlord_26
+  - first:
+      213: -2574394258230875406
+    second: Warlord_27
+  - first:
+      213: -4192519028975574531
+    second: Warlord_28
+  - first:
+      213: 5244532884679695446
+    second: Warlord_29
+  - first:
+      213: 5201002402329443607
+    second: Warlord_30
+  - first:
+      213: -7621678782279676953
+    second: Warlord_31
+  - first:
+      213: -3019959381075637328
+    second: Warlord_32
+  - first:
+      213: 2364628981222111594
+    second: Warlord_33
+  - first:
+      213: -3912993963932290014
+    second: Warlord_34
+  - first:
+      213: -2510584546283420451
+    second: Warlord_35
+  - first:
+      213: 763241482380722526
+    second: Warlord_36
+  - first:
+      213: -4511979491726266294
+    second: Warlord_37
+  - first:
+      213: -1071828841722017334
+    second: Warlord_38
+  - first:
+      213: -648517903709141265
+    second: Warlord_39
+  - first:
+      213: -2806050375052071072
+    second: Warlord_40
+  - first:
+      213: -1551664391344746055
+    second: Warlord_41
+  - first:
+      213: 2167729738040944250
+    second: Warlord_42
+  - first:
+      213: 812321733244719565
+    second: Warlord_43
+  - first:
+      213: 2418107746526987716
+    second: Warlord_44
+  - first:
+      213: 8366190605605861235
+    second: Warlord_45
+  - first:
+      213: 7911454358237490548
+    second: Warlord_46
+  - first:
+      213: 4356154793144181436
+    second: Warlord_47
+  - first:
+      213: 5003864991448774377
+    second: Warlord_48
+  - first:
+      213: -3723852184380181010
+    second: Warlord_49
+  - first:
+      213: -6490195072656701947
+    second: Warlord_50
+  - first:
+      213: 4511598033845583420
+    second: Warlord_51
+  - first:
+      213: -3895495500543787208
+    second: Warlord_52
+  - first:
+      213: -1754743099167160589
+    second: Warlord_53
+  - first:
+      213: -1329002768761003454
+    second: Warlord_54
+  - first:
+      213: -5221220272406278717
+    second: Warlord_55
+  - first:
+      213: 1607171874927476735
+    second: Warlord_56
+  - first:
+      213: -4113949692605807944
+    second: Warlord_57
+  - first:
+      213: 1109303968088975445
+    second: Warlord_58
+  - first:
+      213: -1816998992841794072
+    second: Warlord_59
+  - first:
+      213: 5155328580012446447
+    second: Warlord_60
+  - first:
+      213: -3752970836476554473
+    second: Warlord_61
+  - first:
+      213: 8115406114156428881
+    second: Warlord_62
+  - first:
+      213: -702550011321960334
+    second: Warlord_63
+  - first:
+      213: 240335639131901969
+    second: Warlord_64
+  - first:
+      213: -3704391955401384911
+    second: Warlord_65
+  - first:
+      213: 8330166217899285134
+    second: Warlord_66
+  - first:
+      213: -3114746124451423343
+    second: Warlord_67
+  - first:
+      213: -8019398631821002510
+    second: Warlord_68
+  - first:
+      213: 1446345073047808592
+    second: Warlord_69
+  - first:
+      213: -3420390307930820325
+    second: Warlord_70
+  - first:
+      213: -5313048207669731993
+    second: Warlord_71
+  - first:
+      213: 2581620129482701306
+    second: Warlord_72
+  - first:
+      213: 4764831756220613052
+    second: Warlord_73
+  - first:
+      213: -6216777715452341797
+    second: Warlord_74
+  - first:
+      213: 1962660233096702898
+    second: Warlord_75
+  - first:
+      213: 838436770550062102
+    second: Warlord_76
+  - first:
+      213: -1059321890974207472
+    second: Warlord_77
+  - first:
+      213: 8823321880887962475
+    second: Warlord_78
+  - first:
+      213: 7129781421750352334
+    second: Warlord_79
+  - first:
+      213: -7987945245166958198
+    second: Warlord_80
+  - first:
+      213: -677878598117240305
+    second: Warlord_81
+  - first:
+      213: 2813321653600631287
+    second: Warlord_82
+  - first:
+      213: 8564030860187286088
+    second: Warlord_83
+  - first:
+      213: -151739703657966302
+    second: Warlord_84
+  - first:
+      213: -785276265307895223
+    second: Warlord_85
+  - first:
+      213: 7004944398422981867
+    second: Warlord_86
+  - first:
+      213: 1976241711865708008
+    second: Warlord_87
+  - first:
+      213: 5799177952931686483
+    second: Warlord_88
+  - first:
+      213: 4090050174969671534
+    second: Warlord_89
+  - first:
+      213: 4839540169430509954
+    second: Warlord_90
+  - first:
+      213: 1151481260494579440
+    second: Warlord_91
+  - first:
+      213: 5377708928414916945
+    second: Warlord_92
+  - first:
+      213: 4274747440354533336
+    second: Warlord_93
+  - first:
+      213: 9037239236721137788
+    second: Warlord_94
+  - first:
+      213: 6520207841646562838
+    second: Warlord_95
+  - first:
+      213: -5324271269090132848
+    second: Warlord_96
+  - first:
+      213: 631287355660329408
+    second: Warlord_97
+  - first:
+      213: -4175493608310490543
+    second: Warlord_98
+  - first:
+      213: 9118473988830881372
+    second: Warlord_99
+  - first:
+      213: -6325266010939782899
+    second: Warlord_100
+  - first:
+      213: 149763041539617350
+    second: Warlord_101
+  - first:
+      213: 6246377887697951544
+    second: Warlord_102
+  - first:
+      213: 2704110789680163403
+    second: Warlord_103
+  - first:
+      213: -6472933775302489281
+    second: Warlord_104
+  - first:
+      213: 524625094693165167
+    second: Warlord_105
+  - first:
+      213: 6275989522463384102
+    second: Warlord_106
+  - first:
+      213: -2814358335771672495
+    second: Warlord_107
+  - first:
+      213: -5654973461173158491
+    second: Warlord_108
+  - first:
+      213: -8015818986342581889
+    second: Warlord_109
+  - first:
+      213: 1757201854059306962
+    second: Warlord_110
+  - first:
+      213: 3004159005200337442
+    second: Warlord_111
+  - first:
+      213: 5236456268060871024
+    second: Warlord_112
+  - first:
+      213: 7861005538266902323
+    second: Warlord_113
+  - first:
+      213: -5049578599350518860
+    second: Warlord_114
+  - first:
+      213: 3389530162115765838
+    second: Warlord_115
+  - first:
+      213: 797708199729547270
+    second: Warlord_116
+  - first:
+      213: 5282508598410837147
+    second: Warlord_117
+  - first:
+      213: -385499087580671843
+    second: Warlord_118
+  - first:
+      213: 3292521440528090469
+    second: Warlord_119
+  - first:
+      213: -6921622044105048756
+    second: Warlord_120
+  - first:
+      213: -4748943085645253372
+    second: Warlord_121
+  - first:
+      213: 5289119106527598546
+    second: Warlord_122
+  - first:
+      213: 1624637186450077306
+    second: Warlord_123
+  - first:
+      213: 3425424349205170101
+    second: Warlord_124
+  - first:
+      213: -6243589522276988818
+    second: Warlord_125
+  - first:
+      213: 4859755503645450020
+    second: Warlord_126
+  - first:
+      213: 9166114590446406416
+    second: Warlord_127
+  - first:
+      213: -472781566045793571
+    second: Warlord_128
+  - first:
+      213: 3969851117001474198
+    second: Warlord_129
+  - first:
+      213: 5135657723186433720
+    second: Warlord_130
+  - first:
+      213: 1254739361868587366
+    second: Warlord_131
+  - first:
+      213: -859651220369520340
+    second: Warlord_132
+  - first:
+      213: 6929309447615508756
+    second: Warlord_133
+  - first:
+      213: -9177490963384159288
+    second: Warlord_134
+  - first:
+      213: 1391860731019547497
+    second: Warlord_135
+  - first:
+      213: -407860604572833662
+    second: Warlord_136
+  - first:
+      213: 4219249312801753675
+    second: Warlord_137
+  - first:
+      213: 5633308046592654386
+    second: Warlord_138
+  - first:
+      213: 1024351516103288466
+    second: Warlord_139
+  - first:
+      213: 2071618841534502170
+    second: Warlord_140
+  - first:
+      213: 6060973435768160801
+    second: Warlord_141
+  - first:
+      213: -6244848036347542443
+    second: Warlord_142
+  - first:
+      213: 8287632240893747589
+    second: Warlord_143
+  - first:
+      213: -2689596209154523479
+    second: Warlord_144
+  - first:
+      213: 895057622737033512
+    second: Warlord_145
+  - first:
+      213: 7109864974589030075
+    second: Warlord_146
+  - first:
+      213: 7066460280798276973
+    second: Warlord_147
+  - first:
+      213: -5844211709629215267
+    second: Warlord_148
+  - first:
+      213: -4773669963993013237
+    second: Warlord_149
+  - first:
+      213: -4487270654666100182
+    second: Warlord_150
+  - first:
+      213: -5176777526924629028
+    second: Warlord_151
+  - first:
+      213: 2178362854635563350
+    second: Warlord_152
+  - first:
+      213: -3041097556162244930
+    second: Warlord_153
+  - first:
+      213: -1479180735873835310
+    second: Warlord_154
+  - first:
+      213: -6069431447861834647
+    second: Warlord_155
+  - first:
+      213: -3121227447308823170
+    second: Warlord_156
+  - first:
+      213: -6319672328276881100
+    second: Warlord_157
+  - first:
+      213: -3963060523274092441
+    second: Warlord_158
+  - first:
+      213: -1031132101852187208
+    second: Warlord_159
+  - first:
+      213: -6887337908974906301
+    second: Warlord_160
+  - first:
+      213: 2642964096570921447
+    second: Warlord_161
+  - first:
+      213: -6810579759463444720
+    second: Warlord_162
+  - first:
+      213: -5111549225627444621
+    second: Warlord_163
+  - first:
+      213: 8949025089214991922
+    second: Warlord_164
+  - first:
+      213: 1779954896771055927
+    second: Warlord_165
+  - first:
+      213: -1522368679936608327
+    second: Warlord_166
+  - first:
+      213: -3735524402973633355
+    second: Warlord_167
+  - first:
+      213: -645880823225763006
+    second: Warlord_168
+  - first:
+      213: 920713837328243951
+    second: Warlord_169
+  - first:
+      213: -2472840793614653016
+    second: Warlord_170
+  - first:
+      213: -4535222673628446819
+    second: Warlord_171
+  - first:
+      213: -9190029763349866689
+    second: Warlord_172
+  - first:
+      213: 8457222716145391448
+    second: Warlord_173
+  - first:
+      213: 3771743484374154229
+    second: Warlord_174
+  - first:
+      213: 4545489610005494184
+    second: Warlord_175
+  - first:
+      213: -2277984158259745226
+    second: Warlord_176
+  - first:
+      213: 6475085606416427197
+    second: Warlord_177
+  - first:
+      213: 8305088314034667239
+    second: Warlord_178
+  - first:
+      213: 859020137452656306
+    second: Warlord_179
+  - first:
+      213: -3579900642747851621
+    second: Warlord_180
+  - first:
+      213: -3732919400132725677
+    second: Warlord_181
+  - first:
+      213: -5617885959330149831
+    second: Warlord_182
+  - first:
+      213: 1617428138443593419
+    second: Warlord_183
+  - first:
+      213: 6298027052943549639
+    second: Warlord_184
+  - first:
+      213: 7034312114506921134
+    second: Warlord_185
+  - first:
+      213: -3773095509786100061
+    second: Warlord_186
+  - first:
+      213: -4426477678792854853
+    second: Warlord_187
+  - first:
+      213: 5909788437924996087
+    second: Warlord_188
+  - first:
+      213: 1981398493342425041
+    second: Warlord_189
+  - first:
+      213: 7295378102492333187
+    second: Warlord_190
+  - first:
+      213: 5707082526040709573
+    second: Warlord_191
+  - first:
+      213: 6930684080716341474
+    second: Warlord_192
+  - first:
+      213: -9097134246305727904
+    second: Warlord_193
+  - first:
+      213: 2157062607156112250
+    second: Warlord_194
+  - first:
+      213: 8768488364453954343
+    second: Warlord_195
+  - first:
+      213: 7235787877684692227
+    second: Warlord_196
+  - first:
+      213: 321268587516266707
+    second: Warlord_197
+  - first:
+      213: 3991783605746001788
+    second: Warlord_198
+  - first:
+      213: 4381379441337095460
+    second: Warlord_199
+  - first:
+      213: -146548454642305567
+    second: Warlord_200
+  - first:
+      213: -1143639040135201282
+    second: Warlord_201
+  - first:
+      213: -6209715759521536860
+    second: Warlord_202
+  - first:
+      213: 5654361721980250836
+    second: Warlord_203
+  - first:
+      213: 5363107248684465378
+    second: Warlord_204
+  - first:
+      213: 8520628016979986253
+    second: Warlord_205
+  - first:
+      213: 4985966754421197593
+    second: Warlord_206
+  - first:
+      213: 6685724051361976747
+    second: Warlord_207
+  - first:
+      213: -5818961126369185235
+    second: Warlord_208
+  - first:
+      213: -7618123742613909895
+    second: Warlord_209
+  - first:
+      213: 5353487731315139978
+    second: Warlord_210
+  - first:
+      213: -532468098582447320
+    second: Warlord_211
+  - first:
+      213: -4001606453032257218
+    second: Warlord_212
+  - first:
+      213: 6531211436704397923
+    second: Warlord_213
+  - first:
+      213: 7058771369135246847
+    second: Warlord_214
+  - first:
+      213: 3405618127151126763
+    second: Warlord_215
+  - first:
+      213: -6335252346554356353
+    second: Warlord_216
+  - first:
+      213: -6872789005429438471
+    second: Warlord_217
+  - first:
+      213: -1637912084704731593
+    second: Warlord_218
+  - first:
+      213: -6365630207526939647
+    second: Warlord_219
+  - first:
+      213: 5026910049137124406
+    second: Warlord_220
+  - first:
+      213: 6911240290533973325
+    second: Warlord_221
+  - first:
+      213: -8913199646714916179
+    second: Warlord_222
+  - first:
+      213: 670746891972446947
+    second: Warlord_223
+  - first:
+      213: 1549822695235352197
+    second: Warlord_224
+  - first:
+      213: -4858645136195602281
+    second: Warlord_225
+  - first:
+      213: -2329960258071454228
+    second: Warlord_226
+  - first:
+      213: -8002054390651910896
+    second: Warlord_227
+  - first:
+      213: -1976244654858712313
+    second: Warlord_228
+  - first:
+      213: -3026738642119812705
+    second: Warlord_229
+  - first:
+      213: -587078854674866129
+    second: Warlord_230
+  - first:
+      213: -432054572291087547
+    second: Warlord_231
+  - first:
+      213: 1089191389398222820
+    second: Warlord_232
+  - first:
+      213: 2240268335504371677
+    second: Warlord_233
+  - first:
+      213: -1096231367905148941
+    second: Warlord_234
+  - first:
+      213: 1909275405554284733
+    second: Warlord_235
+  - first:
+      213: -3859303576233865670
+    second: Warlord_236
+  - first:
+      213: -736537229284520188
+    second: Warlord_237
+  - first:
+      213: -8405834320779032788
+    second: Warlord_238
+  - first:
+      213: 1268159090369617468
+    second: Warlord_239
+  - first:
+      213: -2201801157021625224
+    second: Warlord_240
+  - first:
+      213: -6251701556851863666
+    second: Warlord_241
+  - first:
+      213: 3112458994003900268
+    second: Warlord_242
+  - first:
+      213: 2275961126898163303
+    second: Warlord_243
+  - first:
+      213: 8009185043109403412
+    second: Warlord_244
+  - first:
+      213: 8398585007426452691
+    second: Warlord_245
+  - first:
+      213: -5370184932687769727
+    second: Warlord_246
+  - first:
+      213: 4784247326067547047
+    second: Warlord_247
+  - first:
+      213: 8463288871771365877
+    second: Warlord_248
+  - first:
+      213: 4641882832695866666
+    second: Warlord_249
+  - first:
+      213: 9182169514980501771
+    second: Warlord_250
+  - first:
+      213: 7923509333978689220
+    second: Warlord_251
+  - first:
+      213: -117919243113783064
+    second: Warlord_252
+  - first:
+      213: -5889966156397638750
+    second: Warlord_253
+  - first:
+      213: -2907234257424484151
+    second: Warlord_254
+  - first:
+      213: -3011928699197741205
+    second: Warlord_255
+  - first:
+      213: -1610021442320122118
+    second: Warlord_256
+  - first:
+      213: 2075353049434786125
+    second: Warlord_257
+  - first:
+      213: -1798197504395182155
+    second: Warlord_258
+  - first:
+      213: -8615482423887608029
+    second: Warlord_259
+  - first:
+      213: 6179285512890076277
+    second: Warlord_260
+  - first:
+      213: 1320611023696090006
+    second: Warlord_261
+  - first:
+      213: -406378932425135630
+    second: Warlord_262
+  - first:
+      213: -1659806506537410496
+    second: Warlord_263
+  - first:
+      213: -6524090080526791452
+    second: Warlord_264
+  - first:
+      213: 6034175197509434566
+    second: Warlord_265
+  - first:
+      213: 1907441853553237088
+    second: Warlord_266
+  - first:
+      213: -4589999183089575414
+    second: Warlord_267
+  - first:
+      213: -3859263043536933107
+    second: Warlord_268
+  - first:
+      213: -5930875087042681798
+    second: Warlord_269
+  - first:
+      213: -469459355085588662
+    second: Warlord_270
+  - first:
+      213: 6015081476121921144
+    second: Warlord_271
+  - first:
+      213: 1028701449169328503
+    second: Warlord_272
+  - first:
+      213: 3595319589096516963
+    second: Warlord_273
+  - first:
+      213: 9101051912865024303
+    second: Warlord_274
+  - first:
+      213: -4406820901461734981
+    second: Warlord_275
+  - first:
+      213: -3381931674708457559
+    second: Warlord_276
+  - first:
+      213: 8650662024772955859
+    second: Warlord_277
+  - first:
+      213: 872570536297590763
+    second: Warlord_278
+  - first:
+      213: 5235975858995711464
+    second: Warlord_279
+  - first:
+      213: 1091967545162018826
+    second: Warlord_280
+  - first:
+      213: 5124316674938724216
+    second: Warlord_281
+  - first:
+      213: 1992783865499669413
+    second: Warlord_282
+  - first:
+      213: -3463370009061742325
+    second: Warlord_283
+  - first:
+      213: -6062072947756786838
+    second: Warlord_284
+  - first:
+      213: -2988553575474735615
+    second: Warlord_285
+  - first:
+      213: -5935326600730491532
+    second: Warlord_286
+  - first:
+      213: -5245489919469496301
+    second: Warlord_287
+  - first:
+      213: 3716264353198157028
+    second: Warlord_288
+  - first:
+      213: -247645684413214304
+    second: Warlord_289
+  - first:
+      213: -6530970458099652023
+    second: Warlord_290
+  - first:
+      213: -5066448756371287286
+    second: Warlord_291
+  - first:
+      213: -2539511200976648018
+    second: Warlord_292
+  - first:
+      213: -565587183555211285
+    second: Warlord_293
+  - first:
+      213: 6554841399170534591
+    second: Warlord_294
+  - first:
+      213: -4293856353974612348
+    second: Warlord_295
+  - first:
+      213: 1724905459227809958
+    second: Warlord_296
+  - first:
+      213: 7650777556254291950
+    second: Warlord_297
+  - first:
+      213: -5762210993639649863
+    second: Warlord_298
+  - first:
+      213: -3111383971745161190
+    second: Warlord_299
+  - first:
+      213: -4963490767701718740
+    second: Warlord_300
+  - first:
+      213: 2673103561257277169
+    second: Warlord_301
+  - first:
+      213: 2353113834377292289
+    second: Warlord_302
+  - first:
+      213: 6566484986009378715
+    second: Warlord_303
+  - first:
+      213: -1177582965773581710
+    second: Warlord_304
+  - first:
+      213: 2592143766661932221
+    second: Warlord_305
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Warlord_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 3124
+        width: 146
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f16e133cb62d7c0800000000000000
+      internalID: -4048054628952694921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_1
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 3123
+        width: 145
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5324095390ce7c280800000000000000
+      internalID: -9022983804115992011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_2
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 3121
+        width: 145
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86797c6149b3ebe80800000000000000
+      internalID: -8161019967525382296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_3
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 3121
+        width: 147
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca85906bac28b420800000000000000
+      internalID: 2645913895651609283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_4
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 3121
+        width: 147
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489e2056066f90e60800000000000000
+      internalID: 7929139512834451844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_5
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 3120
+        width: 148
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d52bda53f869a680800000000000000
+      internalID: -8743341807152454188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_6
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 3126
+        width: 148
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ebf380681af20f0800000000000000
+      internalID: -1139514583665361370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_7
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 3126
+        width: 149
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3386091f21fb51580800000000000000
+      internalID: -8856963004071122893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_8
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 3126
+        width: 147
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f301b2b20a32ad70800000000000000
+      internalID: 9052861984230409206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_9
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 3124
+        width: 147
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60657584b0f083b0800000000000000
+      internalID: -5512141285777645459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_10
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 3123
+        width: 146
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851654e015b1c9860800000000000000
+      internalID: 7537929911257096536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_11
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 3122
+        width: 145
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db0fed4e9c541310800000000000000
+      internalID: 1374825621236943833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_12
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 3121
+        width: 145
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcce18b774acc45b0800000000000000
+      internalID: -5382705046250984241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_13
+      rect:
+        serializedVersion: 2
+        x: 2516
+        y: 3122
+        width: 148
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7229d0f8946ce94c0800000000000000
+      internalID: -4278764576720448985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_14
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 3120
+        width: 150
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2c0fbc989076c60800000000000000
+      internalID: 7811222566134137585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_15
+      rect:
+        serializedVersion: 2
+        x: 2899
+        y: 3121
+        width: 153
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6848e0cbce07c70800000000000000
+      internalID: 8966927150536230653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2929
+        width: 152
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf84a702ec817a30800000000000000
+      internalID: 4211302028986847157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_17
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2930
+        width: 151
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9984e872e2f91f0800000000000000
+      internalID: -1036058641846199892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_18
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2929
+        width: 151
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9ce87614ffc6050800000000000000
+      internalID: 5795287476894353851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_19
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 2928
+        width: 148
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aad15c2773b853a0800000000000000
+      internalID: -6676389123150718296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_20
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 2928
+        width: 146
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b4e3c55a694d540800000000000000
+      internalID: 5031812320641043320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_21
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 2929
+        width: 146
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a219a4c7114ba7f70800000000000000
+      internalID: 9185852377168253226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_22
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 2928
+        width: 148
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4714163183ef773f0800000000000000
+      internalID: -902973683467730572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_23
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 2928
+        width: 146
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45b44eeb398acca0800000000000000
+      internalID: -5995829063396838068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_24
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 2916
+        width: 159
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ce6ecf1c7be29d0800000000000000
+      internalID: -2797096274750935924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_25
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 2916
+        width: 156
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1756c49fa84902600800000000000000
+      internalID: 441516088091239793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_26
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 2918
+        width: 156
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74685523861a4a430800000000000000
+      internalID: 3793334255045936711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_27
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 2918
+        width: 156
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fae756df0ae54cd0800000000000000
+      internalID: -2574394258230875406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_28
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 2917
+        width: 158
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df168d3f72e21d5c0800000000000000
+      internalID: -4192519028975574531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_29
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 2917
+        width: 159
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c10343fd258c840800000000000000
+      internalID: 5244532884679695446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_30
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 2916
+        width: 157
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71dbccaf02cad2840800000000000000
+      internalID: 5201002402329443607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_31
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 2916
+        width: 158
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb8616678b5a3690800000000000000
+      internalID: -7621678782279676953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 2724
+        width: 160
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbc0ee71f2f616d0800000000000000
+      internalID: -3019959381075637328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_33
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2724
+        width: 156
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a697653b789d0d020800000000000000
+      internalID: 2364628981222111594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_34
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2724
+        width: 156
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2247193c8b042b9c0800000000000000
+      internalID: -3912993963932290014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_35
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 2724
+        width: 158
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4013428ac982dd0800000000000000
+      internalID: -2510584546283420451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_36
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 2716
+        width: 177
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51452b9514979a00800000000000000
+      internalID: 763241482380722526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_37
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 2717
+        width: 177
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40fec9ce8a3261c0800000000000000
+      internalID: -4511979491726266294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_38
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 2718
+        width: 176
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac90425e8591021f0800000000000000
+      internalID: -1071828841722017334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_39
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 2719
+        width: 175
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe68fee07600007f0800000000000000
+      internalID: -648517903709141265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_40
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 2717
+        width: 178
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f6b2d0d08ee09d0800000000000000
+      internalID: -2806050375052071072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_41
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 2716
+        width: 177
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b116470571677ae0800000000000000
+      internalID: -1551664391344746055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_42
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 2717
+        width: 177
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a762bfc26b2551e10800000000000000
+      internalID: 2167729738040944250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_43
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 2717
+        width: 177
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc191610052f54b00800000000000000
+      internalID: 812321733244719565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_44
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 2717
+        width: 177
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c58c5c0f28de8120800000000000000
+      internalID: 2418107746526987716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_45
+      rect:
+        serializedVersion: 2
+        x: 2527
+        y: 2737
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377f852a70eaa1470800000000000000
+      internalID: 8366190605605861235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_46
+      rect:
+        serializedVersion: 2
+        x: 2722
+        y: 2738
+        width: 133
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d267772d12bcd60800000000000000
+      internalID: 7911454358237490548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_47
+      rect:
+        serializedVersion: 2
+        x: 2908
+        y: 2735
+        width: 137
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb269f754bb247c30800000000000000
+      internalID: 4356154793144181436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_48
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 2546
+        width: 138
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e63157b2bc417540800000000000000
+      internalID: 5003864991448774377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_49
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2546
+        width: 139
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5f4f90b28325cc0800000000000000
+      internalID: -3723852184380181010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_50
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2544
+        width: 138
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5068e4bc7f13ee5a0800000000000000
+      internalID: -6490195072656701947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_51
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 2545
+        width: 137
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e77b0228a6c9e30800000000000000
+      internalID: 4511598033845583420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_52
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 2548
+        width: 134
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f74f14b7b60f9c0800000000000000
+      internalID: -3895495500543787208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_53
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 2546
+        width: 137
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6c216c276e5a7e0800000000000000
+      internalID: -1754743099167160589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_54
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 2546
+        width: 141
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2426d7ee50f6e8de0800000000000000
+      internalID: -1329002768761003454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_55
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 2546
+        width: 137
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdc72153df7a87b0800000000000000
+      internalID: -5221220272406278717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_56
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 2545
+        width: 138
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffffc0a1e42dd4610800000000000000
+      internalID: 1607171874927476735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_57
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 2515
+        width: 170
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2476c1d8058e6c0800000000000000
+      internalID: -4113949692605807944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_58
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 2531
+        width: 170
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558efd5e41a056f00800000000000000
+      internalID: 1109303968088975445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_59
+      rect:
+        serializedVersion: 2
+        x: 2121
+        y: 2546
+        width: 174
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed1c6afa09b8c6e0800000000000000
+      internalID: -1816998992841794072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_60
+      rect:
+        serializedVersion: 2
+        x: 2316
+        y: 2546
+        width: 170
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe29f0887086b8740800000000000000
+      internalID: 5155328580012446447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_61
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 2546
+        width: 169
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7131a6788e4caebc0800000000000000
+      internalID: -3752970836476554473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_62
+      rect:
+        serializedVersion: 2
+        x: 2701
+        y: 2546
+        width: 167
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15eb3521dd6bf9070800000000000000
+      internalID: 8115406114156428881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_63
+      rect:
+        serializedVersion: 2
+        x: 2893
+        y: 2506
+        width: 164
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278353aac7a0046f0800000000000000
+      internalID: -702550011321960334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_64
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2314
+        width: 172
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110d25d8df7d55300800000000000000
+      internalID: 240335639131901969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_65
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 2314
+        width: 168
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c5c7da42b579cc0800000000000000
+      internalID: -3704391955401384911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_66
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 2318
+        width: 169
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a98d14a02ba9370800000000000000
+      internalID: 8330166217899285134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_67
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 2325
+        width: 168
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b5c8607e236c4d0800000000000000
+      internalID: -3114746124451423343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_68
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 2324
+        width: 171
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f83e06de6f55b090800000000000000
+      internalID: -8019398631821002510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_69
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 2328
+        width: 159
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05aa6ad4e23721410800000000000000
+      internalID: 1446345073047808592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_70
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 2336
+        width: 158
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11389e03255880d0800000000000000
+      internalID: -3420390307930820325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_71
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 2349
+        width: 160
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dd15b0ec24446b0800000000000000
+      internalID: -5313048207669731993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_72
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 2352
+        width: 165
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af970da64d1c3d320800000000000000
+      internalID: 2581620129482701306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_73
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 2353
+        width: 158
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1c704bc35102240800000000000000
+      internalID: 4764831756220613052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_74
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 2339
+        width: 162
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd116ee0b9199b9a0800000000000000
+      internalID: -6216777715452341797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_75
+      rect:
+        serializedVersion: 2
+        x: 2123
+        y: 2329
+        width: 169
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bba3885515cc3b10800000000000000
+      internalID: 1962660233096702898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_76
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 2336
+        width: 164
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c1343fcc9b2ab00800000000000000
+      internalID: 838436770550062102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_77
+      rect:
+        serializedVersion: 2
+        x: 2512
+        y: 2332
+        width: 162
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012ffa94a588c41f0800000000000000
+      internalID: -1059321890974207472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_78
+      rect:
+        serializedVersion: 2
+        x: 2701
+        y: 2337
+        width: 158
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b2241b08cb27a70800000000000000
+      internalID: 8823321880887962475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_79
+      rect:
+        serializedVersion: 2
+        x: 2845
+        y: 2377
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9fb998d6212f260800000000000000
+      internalID: 7129781421750352334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_80
+      rect:
+        serializedVersion: 2
+        x: 2892
+        y: 2328
+        width: 166
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a898d881f1e152190800000000000000
+      internalID: -7987945245166958198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_81
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2327
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02d16ea101b796f0800000000000000
+      internalID: -677878598117240305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_82
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 2333
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9b7c9632dea0720800000000000000
+      internalID: 2813321653600631287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_83
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 2331
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a32f271bc89d670800000000000000
+      internalID: 8564030860187286088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_84
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 2138
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225d4212b89e4edf0800000000000000
+      internalID: -151739703657966302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_85
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 2129
+        width: 171
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a07c3b5632a15f0800000000000000
+      internalID: -785276265307895223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_86
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 2144
+        width: 166
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec3d5b01df863160800000000000000
+      internalID: 7004944398422981867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_87
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 2136
+        width: 165
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edb01acd550d6b10800000000000000
+      internalID: 1976241711865708008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_88
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 2133
+        width: 174
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35825c17f91da7050800000000000000
+      internalID: 5799177952931686483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_89
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 2134
+        width: 161
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f6790d6f6c2c830800000000000000
+      internalID: 4090050174969671534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_90
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 2194
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289a323a420892340800000000000000
+      internalID: 4839540169430509954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_91
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 2139
+        width: 160
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f66c490b12eaff00800000000000000
+      internalID: 1151481260494579440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_92
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 2138
+        width: 169
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1512e9f27c571aa40800000000000000
+      internalID: 5377708928414916945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_93
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 2136
+        width: 179
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df97def524f25b30800000000000000
+      internalID: 4274747440354533336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_94
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 2135
+        width: 174
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c785cf65439ba6d70800000000000000
+      internalID: 9037239236721137788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_95
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 2139
+        width: 161
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e4f078c7e6c7a50800000000000000
+      internalID: 6520207841646562838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_96
+      rect:
+        serializedVersion: 2
+        x: 2125
+        y: 2160
+        width: 164
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c701e6d736c16b0800000000000000
+      internalID: -5324271269090132848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_97
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 2160
+        width: 167
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c164595188c2c800800000000000000
+      internalID: 631287355660329408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_98
+      rect:
+        serializedVersion: 2
+        x: 2504
+        y: 2128
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a3dba9faaad06c0800000000000000
+      internalID: -4175493608310490543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_99
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 2128
+        width: 173
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5667e5f7c35b8e70800000000000000
+      internalID: 9118473988830881372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_100
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 2128
+        width: 177
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09051463142838a0800000000000000
+      internalID: -6325266010939782899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_101
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 2184
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642737b51b0141200800000000000000
+      internalID: 149763041539617350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_102
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 2158
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b571918979fa650800000000000000
+      internalID: 6246377887697951544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_103
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 2145
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4aef2caf6ee68520800000000000000
+      internalID: 2704110789680163403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_104
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 2133
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b8774c6058b26a0800000000000000
+      internalID: -6472933775302489281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_105
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 2132
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6811797eb7d74700800000000000000
+      internalID: 524625094693165167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_106
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 2136
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622e084183bc81750800000000000000
+      internalID: 6275989522463384102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_107
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1937
+        width: 175
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1508ba5310461f8d0800000000000000
+      internalID: -2814358335771672495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_108
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1967
+        width: 153
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad3380399f7581b0800000000000000
+      internalID: -5654973461173158491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_109
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1967
+        width: 153
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79f73ff91712c090800000000000000
+      internalID: -8015818986342581889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_110
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1968
+        width: 152
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfdcd5b6c5d26810800000000000000
+      internalID: 1757201854059306962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_111
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1972
+        width: 152
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ac1c1d2bae0b920800000000000000
+      internalID: 3004159005200337442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_112
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1971
+        width: 154
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079c2ab5b31aba840800000000000000
+      internalID: 5236456268060871024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_113
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1970
+        width: 154
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fe6cd33e6e71d60800000000000000
+      internalID: 7861005538266902323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_114
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 1970
+        width: 153
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb3c48840b4ce9b0800000000000000
+      internalID: -5049578599350518860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_115
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 1970
+        width: 154
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46e16459b70a0f20800000000000000
+      internalID: 3389530162115765838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_116
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 1970
+        width: 155
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608cb479167021b00800000000000000
+      internalID: 797708199729547270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_117
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 1968
+        width: 153
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c7933159d3f4940800000000000000
+      internalID: 5282508598410837147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_118
+      rect:
+        serializedVersion: 2
+        x: 2133
+        y: 1967
+        width: 153
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90548f4f9e66aaf0800000000000000
+      internalID: -385499087580671843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_119
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 1967
+        width: 152
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565c80e3ec261bd20800000000000000
+      internalID: 3292521440528090469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_120
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 1946
+        width: 167
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4dfa975c6571ff90800000000000000
+      internalID: -6921622044105048756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_121
+      rect:
+        serializedVersion: 2
+        x: 2703
+        y: 1951
+        width: 166
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4053191bc6d581eb0800000000000000
+      internalID: -4748943085645253372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_122
+      rect:
+        serializedVersion: 2
+        x: 2895
+        y: 1962
+        width: 166
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d71f4fedc9b66940800000000000000
+      internalID: 5289119106527598546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_123
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1777
+        width: 164
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a763f33d9eedb8610800000000000000
+      internalID: 1624637186450077306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_124
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1762
+        width: 165
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b709530c4d898f20800000000000000
+      internalID: 3425424349205170101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_125
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1755
+        width: 167
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e684451d8605a59a0800000000000000
+      internalID: -6243589522276988818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_126
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1747
+        width: 167
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f590ae1e1517340800000000000000
+      internalID: 4859755503645450020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_127
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1777
+        width: 167
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b4516e7a4943f70800000000000000
+      internalID: 9166114590446406416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_128
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1776
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2dc7baba75079f0800000000000000
+      internalID: -472781566045793571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_129
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1777
+        width: 168
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6908f08ce8eb71730800000000000000
+      internalID: 3969851117001474198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_130
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1777
+        width: 169
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bec4864d75854740800000000000000
+      internalID: 5135657723186433720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_131
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1762
+        width: 168
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661a0ed3dcab96110800000000000000
+      internalID: 1254739361868587366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_132
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 1761
+        width: 167
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29c42b05c7e114f0800000000000000
+      internalID: -859651220369520340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_133
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 1779
+        width: 144
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41171e3ca3ad92060800000000000000
+      internalID: 6929309447615508756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_134
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1778
+        width: 146
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3312ed79003a080800000000000000
+      internalID: -9177490963384159288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_135
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1778
+        width: 145
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9635c31e5f1e05310800000000000000
+      internalID: 1391860731019547497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_136
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 1784
+        width: 142
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2886f8ae0fcf65af0800000000000000
+      internalID: -407860604572833662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_137
+      rect:
+        serializedVersion: 2
+        x: 2523
+        y: 1789
+        width: 144
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a0c5c35e8cd8a30800000000000000
+      internalID: 4219249312801753675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_138
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 1782
+        width: 144
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c318362d78d2e40800000000000000
+      internalID: 5633308046592654386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_139
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 1785
+        width: 146
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2962872d64a373e00800000000000000
+      internalID: 1024351516103288466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_140
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1751
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a159ba74c5edfbc10800000000000000
+      internalID: 2071618841534502170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_141
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1763
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1224a083a37ec1450800000000000000
+      internalID: 6060973435768160801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_142
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1749
+        width: 66
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554853d2cc7d559a0800000000000000
+      internalID: -6244848036347542443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_143
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1763
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581eb830d95930370800000000000000
+      internalID: 8287632240893747589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_144
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 1755
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae7b147f72acaad0800000000000000
+      internalID: -2689596209154523479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_145
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1754
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8291fb86a22eb6c00800000000000000
+      internalID: 895057622737033512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_146
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1588
+        width: 148
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbeee5356805ba260800000000000000
+      internalID: 7109864974589030075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_147
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1585
+        width: 147
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d63688f2c111260800000000000000
+      internalID: 7066460280798276973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_148
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1585
+        width: 144
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd4f5ff96035eea0800000000000000
+      internalID: -5844211709629215267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_149
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1584
+        width: 144
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04ae31b57480cdb0800000000000000
+      internalID: -4773669963993013237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_150
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1584
+        width: 145
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22b7993d130ab1c0800000000000000
+      internalID: -4487270654666100182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_151
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1562
+        width: 173
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbae6a54446828b0800000000000000
+      internalID: -5176777526924629028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_152
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1570
+        width: 174
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659657e89791b3e10800000000000000
+      internalID: 2178362854635563350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_153
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 1574
+        width: 178
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe04a592e9dbc5d0800000000000000
+      internalID: -3041097556162244930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_154
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 1584
+        width: 173
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de93af25f4e87be0800000000000000
+      internalID: -1479180735873835310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_155
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 1579
+        width: 175
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c4c91614c05cba0800000000000000
+      internalID: -6069431447861834647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_156
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 1578
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7555f37c2c2fa4d0800000000000000
+      internalID: -3121227447308823170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_157
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 1560
+        width: 174
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431d03020830c48a0800000000000000
+      internalID: -6319672328276881100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_158
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 1556
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760cfd683716009c0800000000000000
+      internalID: -3963060523274092441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_159
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 1551
+        width: 176
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5399801dea0b1f0800000000000000
+      internalID: -1031132101852187208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_160
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 1592
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344187799a24b60a0800000000000000
+      internalID: -6887337908974906301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_161
+      rect:
+        serializedVersion: 2
+        x: 2503
+        y: 1554
+        width: 177
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e19832c7d1bda420800000000000000
+      internalID: 2642964096570921447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_162
+      rect:
+        serializedVersion: 2
+        x: 2614
+        y: 1549
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f47b2fac5fb71a0800000000000000
+      internalID: -6810579759463444720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_163
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 1585
+        width: 170
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a9d8abf012019b0800000000000000
+      internalID: -5111549225627444621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_164
+      rect:
+        serializedVersion: 2
+        x: 2718
+        y: 1558
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ec7b897e2513c70800000000000000
+      internalID: 8949025089214991922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_165
+      rect:
+        serializedVersion: 2
+        x: 2802
+        y: 1554
+        width: 58
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731814a4c8ba3b810800000000000000
+      internalID: 1779954896771055927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_166
+      rect:
+        serializedVersion: 2
+        x: 2889
+        y: 1586
+        width: 173
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7b23f50c57fdae0800000000000000
+      internalID: -1522368679936608327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_167
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 1584
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b414fed850c82cc0800000000000000
+      internalID: -3735524402973633355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_168
+      rect:
+        serializedVersion: 2
+        x: 2712
+        y: 1570
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b346430de5907f0800000000000000
+      internalID: -645880823225763006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_169
+      rect:
+        serializedVersion: 2
+        x: 2769
+        y: 1565
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec9cbd5b5807cc00800000000000000
+      internalID: 920713837328243951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_170
+      rect:
+        serializedVersion: 2
+        x: 2793
+        y: 1568
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9e08e5664beadd0800000000000000
+      internalID: -2472840793614653016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_171
+      rect:
+        serializedVersion: 2
+        x: 2910
+        y: 1574
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f3419c107af01c0800000000000000
+      internalID: -4535222673628446819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_172
+      rect:
+        serializedVersion: 2
+        x: 2939
+        y: 1569
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3793400f94767080800000000000000
+      internalID: -9190029763349866689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_173
+      rect:
+        serializedVersion: 2
+        x: 3010
+        y: 1568
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857d53680471e5570800000000000000
+      internalID: 8457222716145391448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_174
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 1553
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbf30a27bce75430800000000000000
+      internalID: 3771743484374154229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_175
+      rect:
+        serializedVersion: 2
+        x: 2942
+        y: 1561
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a93b9e97b2d41f30800000000000000
+      internalID: 4545489610005494184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_176
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1370
+        width: 173
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ee5f23a79f260e0800000000000000
+      internalID: -2277984158259745226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_177
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1371
+        width: 170
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db822b47d002cd950800000000000000
+      internalID: 6475085606416427197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_178
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1384
+        width: 167
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eeb842c1d9914370800000000000000
+      internalID: 8305088314034667239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_179
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1401
+        width: 168
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6d5c3834adbeb00800000000000000
+      internalID: 859020137452656306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_180
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1400
+        width: 167
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c52d12553a15ec0800000000000000
+      internalID: -3579900642747851621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_181
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1400
+        width: 167
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354bceb5591023cc0800000000000000
+      internalID: -3732919400132725677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_182
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1374
+        width: 166
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ac87d1c724902b0800000000000000
+      internalID: -5617885959330149831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_183
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1362
+        width: 163
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6d6a98252427610800000000000000
+      internalID: 1617428138443593419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_184
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 1361
+        width: 164
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4208c7c36176750800000000000000
+      internalID: 6298027052943549639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_185
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1362
+        width: 168
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea479684995ee9160800000000000000
+      internalID: 7034312114506921134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_186
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 1373
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aef393ef9543abc0800000000000000
+      internalID: -3773095509786100061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_187
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 1388
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb23b5de00ef192c0800000000000000
+      internalID: -4426477678792854853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_188
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 1372
+        width: 161
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3ea3cd549c30250800000000000000
+      internalID: 5909788437924996087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_189
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 1396
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df5b2a8e675f7b10800000000000000
+      internalID: 1981398493342425041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_190
+      rect:
+        serializedVersion: 2
+        x: 2125
+        y: 1374
+        width: 168
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384083d4bb36e3560800000000000000
+      internalID: 7295378102492333187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_191
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 1371
+        width: 168
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9de7ce151a33f40800000000000000
+      internalID: 5707082526040709573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_192
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 1363
+        width: 180
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e06d89737cbe2060800000000000000
+      internalID: 6930684080716341474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_193
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 1359
+        width: 180
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06af7e60a9c70c180800000000000000
+      internalID: -9097134246305727904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_194
+      rect:
+        serializedVersion: 2
+        x: 2886
+        y: 1359
+        width: 180
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b61d9330d6fed10800000000000000
+      internalID: 2157062607156112250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_195
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 1368
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7238c64c5bdefa970800000000000000
+      internalID: 8768488364453954343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_196
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 1371
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3054977ecbeaa6460800000000000000
+      internalID: 7235787877684692227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_197
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 1371
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d806640410657400800000000000000
+      internalID: 321268587516266707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_198
+      rect:
+        serializedVersion: 2
+        x: 2783
+        y: 1354
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77e7b04a0aa56730800000000000000
+      internalID: 3991783605746001788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_199
+      rect:
+        serializedVersion: 2
+        x: 2954
+        y: 1357
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425d81b6369cdcc30800000000000000
+      internalID: 4381379441337095460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_200
+      rect:
+        serializedVersion: 2
+        x: 2970
+        y: 1350
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5b9aaf4fa57fdf0800000000000000
+      internalID: -146548454642305567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_201
+      rect:
+        serializedVersion: 2
+        x: 2990
+        y: 1356
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdf87d2a5af020f0800000000000000
+      internalID: -1143639040135201282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_202
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1167
+        width: 180
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4e29dca68a2d9a0800000000000000
+      internalID: -6209715759521536860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_203
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1156
+        width: 180
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dae23e2704587e40800000000000000
+      internalID: 5654361721980250836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_204
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 1156
+        width: 182
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecf822b0a59d6a40800000000000000
+      internalID: 5363107248684465378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_205
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 1156
+        width: 181
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d474557890a5f3670800000000000000
+      internalID: 8520628016979986253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_206
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1156
+        width: 182
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bce2ba856b13540800000000000000
+      internalID: 4985966754421197593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_207
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 1156
+        width: 182
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba157bb2a9678cc50800000000000000
+      internalID: 6685724051361976747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_208
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1157
+        width: 180
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2235fc8fa5ee3fa0800000000000000
+      internalID: -5818961126369185235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_209
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1166
+        width: 180
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e478291dcf64690800000000000000
+      internalID: -7618123742613909895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_210
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1158
+        width: 180
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8563764ab86b4a40800000000000000
+      internalID: 5353487731315139978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_211
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 1185
+        width: 164
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bf3c1e51b4c98f0800000000000000
+      internalID: -532468098582447320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_212
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 1190
+        width: 164
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39f914e1207778c0800000000000000
+      internalID: -4001606453032257218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_213
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 1185
+        width: 162
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36afbb5a23683aa50800000000000000
+      internalID: 6531211436704397923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_214
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 1184
+        width: 163
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd0108492bc5f160800000000000000
+      internalID: 7058771369135246847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_215
+      rect:
+        serializedVersion: 2
+        x: 2512
+        y: 1191
+        width: 162
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8597594af234f20800000000000000
+      internalID: 3405618127151126763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_216
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 1191
+        width: 159
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dea217e89a418a0800000000000000
+      internalID: -6335252346554356353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_217
+      rect:
+        serializedVersion: 2
+        x: 2896
+        y: 1191
+        width: 162
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f70b2b20d2fe90a0800000000000000
+      internalID: -6872789005429438471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_218
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1156
+        width: 51
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73edad113a7f449e0800000000000000
+      internalID: -1637912084704731593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_219
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1157
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1045cd48d0db8a7a0800000000000000
+      internalID: -6365630207526939647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_220
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 992
+        width: 162
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634e8a45e0c23c540800000000000000
+      internalID: 5026910049137124406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_221
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 990
+        width: 164
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d15aa4d68a9ef50800000000000000
+      internalID: 6911240290533973325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_222
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 993
+        width: 164
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da29b6d3524fd4480800000000000000
+      internalID: -8913199646714916179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_223
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 993
+        width: 164
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea07369eb8fe4900800000000000000
+      internalID: 670746891972446947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_224
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 993
+        width: 164
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586775ea783128510800000000000000
+      internalID: 1549822695235352197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_225
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 985
+        width: 171
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798b167adff929cb0800000000000000
+      internalID: -4858645136195602281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_226
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 985
+        width: 169
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced9fdc6d715aafd0800000000000000
+      internalID: -2329960258071454228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_227
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 985
+        width: 169
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01586dbadedf2f090800000000000000
+      internalID: -8002054390651910896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_228
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 985
+        width: 163
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bc1edf4f7f294e0800000000000000
+      internalID: -1976244654858712313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_229
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 985
+        width: 162
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f991088cd3ddef5d0800000000000000
+      internalID: -3026738642119812705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_230
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 985
+        width: 163
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2026f364e64ad7f0800000000000000
+      internalID: -587078854674866129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_231
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 985
+        width: 164
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543a107d7a8010af0800000000000000
+      internalID: -432054572291087547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_232
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 977
+        width: 163
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7ce714cc59d1f00800000000000000
+      internalID: 1089191389398222820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_233
+      rect:
+        serializedVersion: 2
+        x: 2509
+        y: 974
+        width: 163
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf2b438e28071f10800000000000000
+      internalID: 2240268335504371677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_234
+      rect:
+        serializedVersion: 2
+        x: 2699
+        y: 974
+        width: 166
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff7f54016769c0f0800000000000000
+      internalID: -1096231367905148941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_235
+      rect:
+        serializedVersion: 2
+        x: 2890
+        y: 985
+        width: 166
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8f3769ddb1f7a10800000000000000
+      internalID: 1909275405554284733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_236
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 793
+        width: 167
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e8f2a48dff07ac0800000000000000
+      internalID: -3859303576233865670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_237
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 788
+        width: 181
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f45a4da4b47c5f0800000000000000
+      internalID: -736537229284520188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_238
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 788
+        width: 180
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27cd25a83a785b80800000000000000
+      internalID: -8405834320779032788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_239
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 788
+        width: 180
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ed92449f7699110800000000000000
+      internalID: 1268159090369617468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_240
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 787
+        width: 178
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8749ea96381a171e0800000000000000
+      internalID: -2201801157021625224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_241
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 788
+        width: 179
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f86169e8e7d39a0800000000000000
+      internalID: -6251701556851863666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_242
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 788
+        width: 180
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67729be6fca13b20800000000000000
+      internalID: 3112458994003900268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_243
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 780
+        width: 180
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76edc5b1696d59f10800000000000000
+      internalID: 2275961126898163303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_244
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 792
+        width: 180
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b58eabc57562f60800000000000000
+      internalID: 8009185043109403412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_245
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 777
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc339f0194cd8470800000000000000
+      internalID: 8398585007426452691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_246
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 786
+        width: 181
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f8df491454975b0800000000000000
+      internalID: -5370184932687769727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_247
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 777
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab5ed3589f056240800000000000000
+      internalID: 4784247326067547047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_248
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 789
+        width: 180
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1e2717364a37570800000000000000
+      internalID: 8463288871771365877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_249
+      rect:
+        serializedVersion: 2
+        x: 2119
+        y: 787
+        width: 179
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2532d3b7d74b6040800000000000000
+      internalID: 4641882832695866666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_250
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 788
+        width: 181
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0965df468e9d6f70800000000000000
+      internalID: 9182169514980501771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_251
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 795
+        width: 167
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ceaa4a32c5f5fd60800000000000000
+      internalID: 7923509333978689220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_252
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 799
+        width: 164
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0250ab2111d5ef0800000000000000
+      internalID: -117919243113783064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_253
+      rect:
+        serializedVersion: 2
+        x: 2895
+        y: 802
+        width: 162
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab88d4bcf2a24ea0800000000000000
+      internalID: -5889966156397638750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_254
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 609
+        width: 165
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8fd5798dd67a7d0800000000000000
+      internalID: -2907234257424484151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_255
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 620
+        width: 165
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67a3835eca7336d0800000000000000
+      internalID: -3011928699197741205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_256
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 614
+        width: 164
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe3fb9470e08a9e0800000000000000
+      internalID: -1610021442320122118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_257
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 606
+        width: 162
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49851f4a922dcc10800000000000000
+      internalID: 2075353049434786125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_258
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 603
+        width: 163
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bff782a5e48b07e0800000000000000
+      internalID: -1798197504395182155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_259
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 601
+        width: 164
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327ce8bd168af6880800000000000000
+      internalID: -8615482423887608029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_260
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 609
+        width: 156
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cc7894f6b31c550800000000000000
+      internalID: 6179285512890076277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_261
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 610
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693ded9aab0c35210800000000000000
+      internalID: 1320611023696090006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_262
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 609
+        width: 156
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9e89893804c5af0800000000000000
+      internalID: -406378932425135630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_263
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 607
+        width: 154
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040a4fdb6ce27f8e0800000000000000
+      internalID: -1659806506537410496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_264
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 608
+        width: 159
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec0d8b43a6c575a0800000000000000
+      internalID: -6524090080526791452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_265
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 611
+        width: 158
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccb5082f52bdb350800000000000000
+      internalID: 6034175197509434566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_266
+      rect:
+        serializedVersion: 2
+        x: 2321
+        y: 614
+        width: 158
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cd0ce7248987a10800000000000000
+      internalID: 1907441853553237088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_267
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 615
+        width: 159
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0adc94df0c0d40c0800000000000000
+      internalID: -4589999183089575414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_268
+      rect:
+        serializedVersion: 2
+        x: 2705
+        y: 615
+        width: 158
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f203b85b4217ac0800000000000000
+      internalID: -3859263043536933107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_269
+      rect:
+        serializedVersion: 2
+        x: 2897
+        y: 612
+        width: 158
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a346b9d088c41bda0800000000000000
+      internalID: -5930875087042681798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_270
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 418
+        width: 157
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47b3af24352c79f0800000000000000
+      internalID: -469459355085588662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_271
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 417
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8768747bbbcd97350800000000000000
+      internalID: 6015081476121921144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_272
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 407
+        width: 176
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779daa9848ea64e00800000000000000
+      internalID: 1028701449169328503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_273
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 407
+        width: 172
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36de9121e1425e130800000000000000
+      internalID: 3595319589096516963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_274
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 407
+        width: 173
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2985bcce7e6d4e70800000000000000
+      internalID: 9101051912865024303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_275
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 407
+        width: 177
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb94b9b0db3d7d2c0800000000000000
+      internalID: -4406820901461734981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_276
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 400
+        width: 174
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a74c526f07f011d0800000000000000
+      internalID: -3381931674708457559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_277
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 397
+        width: 174
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dead8247435d0870800000000000000
+      internalID: 8650662024772955859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_278
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 397
+        width: 174
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef6d79974efb1c00800000000000000
+      internalID: 872570536297590763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_279
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 395
+        width: 177
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edc5f76d4ce9a840800000000000000
+      internalID: 5235975858995711464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_280
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 393
+        width: 180
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0033a362b2772f00800000000000000
+      internalID: 1091967545162018826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_281
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 394
+        width: 179
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f5556bdda3d1740800000000000000
+      internalID: 5124316674938724216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_282
+      rect:
+        serializedVersion: 2
+        x: 2308
+        y: 393
+        width: 183
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3dc311e5ac7ab10800000000000000
+      internalID: 1992783865499669413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_283
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 393
+        width: 183
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0922249353afefc0800000000000000
+      internalID: -3463370009061742325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_284
+      rect:
+        serializedVersion: 2
+        x: 2695
+        y: 396
+        width: 176
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b9372b5c03fdba0800000000000000
+      internalID: -6062072947756786838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_285
+      rect:
+        serializedVersion: 2
+        x: 2888
+        y: 452
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106da9d6b568686d0800000000000000
+      internalID: -2988553575474735615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_286
+      rect:
+        serializedVersion: 2
+        x: 2890
+        y: 401
+        width: 172
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475488147eb71ada0800000000000000
+      internalID: -5935326600730491532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_287
+      rect:
+        serializedVersion: 2
+        x: 3051
+        y: 464
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318d025c5b64437b0800000000000000
+      internalID: -5245489919469496301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_288
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 221
+        width: 173
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eca2d75db2d29330800000000000000
+      internalID: 3716264353198157028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_289
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 218
+        width: 173
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a15466ef8f209cf0800000000000000
+      internalID: -247645684413214304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_290
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 206
+        width: 178
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a666e88f45d55a0800000000000000
+      internalID: -6530970458099652023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_291
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 203
+        width: 175
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0315c303bb50b9b0800000000000000
+      internalID: -5066448756371287286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_292
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 203
+        width: 174
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea849a28408d1ccd0800000000000000
+      internalID: -2539511200976648018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_293
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 202
+        width: 174
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef8da20471a628f0800000000000000
+      internalID: -565587183555211285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_294
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 202
+        width: 174
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc8594068977fa50800000000000000
+      internalID: 6554841399170534591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_295
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 202
+        width: 180
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e0ac855682964c0800000000000000
+      internalID: -4293856353974612348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_296
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 202
+        width: 179
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8d760506810f710800000000000000
+      internalID: 1724905459227809958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_297
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 202
+        width: 181
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee77110e6a50d2a60800000000000000
+      internalID: 7650777556254291950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_298
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 202
+        width: 182
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd024b71a38800b0800000000000000
+      internalID: -5762210993639649863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_299
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 202
+        width: 182
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10294433c422d4d0800000000000000
+      internalID: -3111383971745161190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_300
+      rect:
+        serializedVersion: 2
+        x: 2309
+        y: 202
+        width: 181
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c294539c1732e1bb0800000000000000
+      internalID: -4963490767701718740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_301
+      rect:
+        serializedVersion: 2
+        x: 2501
+        y: 202
+        width: 182
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f65298b685c81520800000000000000
+      internalID: 2673103561257277169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_302
+      rect:
+        serializedVersion: 2
+        x: 2693
+        y: 202
+        width: 182
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aad16a090f7a020800000000000000
+      internalID: 2353113834377292289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_303
+      rect:
+        serializedVersion: 2
+        x: 2885
+        y: 202
+        width: 182
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f5606dd47d02b50800000000000000
+      internalID: 6566484986009378715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_304
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 10
+        width: 182
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272c38f188268afe0800000000000000
+      internalID: -1177582965773581710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warlord_305
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 10
+        width: 182
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4a0a2a50529f320800000000000000
+      internalID: 2592143766661932221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Warlord_0: -4048054628952694921
+      Warlord_1: -9022983804115992011
+      Warlord_10: 7537929911257096536
+      Warlord_100: -6325266010939782899
+      Warlord_101: 149763041539617350
+      Warlord_102: 6246377887697951544
+      Warlord_103: 2704110789680163403
+      Warlord_104: -6472933775302489281
+      Warlord_105: 524625094693165167
+      Warlord_106: 6275989522463384102
+      Warlord_107: -2814358335771672495
+      Warlord_108: -5654973461173158491
+      Warlord_109: -8015818986342581889
+      Warlord_11: 1374825621236943833
+      Warlord_110: 1757201854059306962
+      Warlord_111: 3004159005200337442
+      Warlord_112: 5236456268060871024
+      Warlord_113: 7861005538266902323
+      Warlord_114: -5049578599350518860
+      Warlord_115: 3389530162115765838
+      Warlord_116: 797708199729547270
+      Warlord_117: 5282508598410837147
+      Warlord_118: -385499087580671843
+      Warlord_119: 3292521440528090469
+      Warlord_12: -5382705046250984241
+      Warlord_120: -6921622044105048756
+      Warlord_121: -4748943085645253372
+      Warlord_122: 5289119106527598546
+      Warlord_123: 1624637186450077306
+      Warlord_124: 3425424349205170101
+      Warlord_125: -6243589522276988818
+      Warlord_126: 4859755503645450020
+      Warlord_127: 9166114590446406416
+      Warlord_128: -472781566045793571
+      Warlord_129: 3969851117001474198
+      Warlord_13: -4278764576720448985
+      Warlord_130: 5135657723186433720
+      Warlord_131: 1254739361868587366
+      Warlord_132: -859651220369520340
+      Warlord_133: 6929309447615508756
+      Warlord_134: -9177490963384159288
+      Warlord_135: 1391860731019547497
+      Warlord_136: -407860604572833662
+      Warlord_137: 4219249312801753675
+      Warlord_138: 5633308046592654386
+      Warlord_139: 1024351516103288466
+      Warlord_14: 7811222566134137585
+      Warlord_140: 2071618841534502170
+      Warlord_141: 6060973435768160801
+      Warlord_142: -6244848036347542443
+      Warlord_143: 8287632240893747589
+      Warlord_144: -2689596209154523479
+      Warlord_145: 895057622737033512
+      Warlord_146: 7109864974589030075
+      Warlord_147: 7066460280798276973
+      Warlord_148: -5844211709629215267
+      Warlord_149: -4773669963993013237
+      Warlord_15: 8966927150536230653
+      Warlord_150: -4487270654666100182
+      Warlord_151: -5176777526924629028
+      Warlord_152: 2178362854635563350
+      Warlord_153: -3041097556162244930
+      Warlord_154: -1479180735873835310
+      Warlord_155: -6069431447861834647
+      Warlord_156: -3121227447308823170
+      Warlord_157: -6319672328276881100
+      Warlord_158: -3963060523274092441
+      Warlord_159: -1031132101852187208
+      Warlord_16: 4211302028986847157
+      Warlord_160: -6887337908974906301
+      Warlord_161: 2642964096570921447
+      Warlord_162: -6810579759463444720
+      Warlord_163: -5111549225627444621
+      Warlord_164: 8949025089214991922
+      Warlord_165: 1779954896771055927
+      Warlord_166: -1522368679936608327
+      Warlord_167: -3735524402973633355
+      Warlord_168: -645880823225763006
+      Warlord_169: 920713837328243951
+      Warlord_17: -1036058641846199892
+      Warlord_170: -2472840793614653016
+      Warlord_171: -4535222673628446819
+      Warlord_172: -9190029763349866689
+      Warlord_173: 8457222716145391448
+      Warlord_174: 3771743484374154229
+      Warlord_175: 4545489610005494184
+      Warlord_176: -2277984158259745226
+      Warlord_177: 6475085606416427197
+      Warlord_178: 8305088314034667239
+      Warlord_179: 859020137452656306
+      Warlord_18: 5795287476894353851
+      Warlord_180: -3579900642747851621
+      Warlord_181: -3732919400132725677
+      Warlord_182: -5617885959330149831
+      Warlord_183: 1617428138443593419
+      Warlord_184: 6298027052943549639
+      Warlord_185: 7034312114506921134
+      Warlord_186: -3773095509786100061
+      Warlord_187: -4426477678792854853
+      Warlord_188: 5909788437924996087
+      Warlord_189: 1981398493342425041
+      Warlord_19: -6676389123150718296
+      Warlord_190: 7295378102492333187
+      Warlord_191: 5707082526040709573
+      Warlord_192: 6930684080716341474
+      Warlord_193: -9097134246305727904
+      Warlord_194: 2157062607156112250
+      Warlord_195: 8768488364453954343
+      Warlord_196: 7235787877684692227
+      Warlord_197: 321268587516266707
+      Warlord_198: 3991783605746001788
+      Warlord_199: 4381379441337095460
+      Warlord_2: -8161019967525382296
+      Warlord_20: 5031812320641043320
+      Warlord_200: -146548454642305567
+      Warlord_201: -1143639040135201282
+      Warlord_202: -6209715759521536860
+      Warlord_203: 5654361721980250836
+      Warlord_204: 5363107248684465378
+      Warlord_205: 8520628016979986253
+      Warlord_206: 4985966754421197593
+      Warlord_207: 6685724051361976747
+      Warlord_208: -5818961126369185235
+      Warlord_209: -7618123742613909895
+      Warlord_21: 9185852377168253226
+      Warlord_210: 5353487731315139978
+      Warlord_211: -532468098582447320
+      Warlord_212: -4001606453032257218
+      Warlord_213: 6531211436704397923
+      Warlord_214: 7058771369135246847
+      Warlord_215: 3405618127151126763
+      Warlord_216: -6335252346554356353
+      Warlord_217: -6872789005429438471
+      Warlord_218: -1637912084704731593
+      Warlord_219: -6365630207526939647
+      Warlord_22: -902973683467730572
+      Warlord_220: 5026910049137124406
+      Warlord_221: 6911240290533973325
+      Warlord_222: -8913199646714916179
+      Warlord_223: 670746891972446947
+      Warlord_224: 1549822695235352197
+      Warlord_225: -4858645136195602281
+      Warlord_226: -2329960258071454228
+      Warlord_227: -8002054390651910896
+      Warlord_228: -1976244654858712313
+      Warlord_229: -3026738642119812705
+      Warlord_23: -5995829063396838068
+      Warlord_230: -587078854674866129
+      Warlord_231: -432054572291087547
+      Warlord_232: 1089191389398222820
+      Warlord_233: 2240268335504371677
+      Warlord_234: -1096231367905148941
+      Warlord_235: 1909275405554284733
+      Warlord_236: -3859303576233865670
+      Warlord_237: -736537229284520188
+      Warlord_238: -8405834320779032788
+      Warlord_239: 1268159090369617468
+      Warlord_24: -2797096274750935924
+      Warlord_240: -2201801157021625224
+      Warlord_241: -6251701556851863666
+      Warlord_242: 3112458994003900268
+      Warlord_243: 2275961126898163303
+      Warlord_244: 8009185043109403412
+      Warlord_245: 8398585007426452691
+      Warlord_246: -5370184932687769727
+      Warlord_247: 4784247326067547047
+      Warlord_248: 8463288871771365877
+      Warlord_249: 4641882832695866666
+      Warlord_25: 441516088091239793
+      Warlord_250: 9182169514980501771
+      Warlord_251: 7923509333978689220
+      Warlord_252: -117919243113783064
+      Warlord_253: -5889966156397638750
+      Warlord_254: -2907234257424484151
+      Warlord_255: -3011928699197741205
+      Warlord_256: -1610021442320122118
+      Warlord_257: 2075353049434786125
+      Warlord_258: -1798197504395182155
+      Warlord_259: -8615482423887608029
+      Warlord_26: 3793334255045936711
+      Warlord_260: 6179285512890076277
+      Warlord_261: 1320611023696090006
+      Warlord_262: -406378932425135630
+      Warlord_263: -1659806506537410496
+      Warlord_264: -6524090080526791452
+      Warlord_265: 6034175197509434566
+      Warlord_266: 1907441853553237088
+      Warlord_267: -4589999183089575414
+      Warlord_268: -3859263043536933107
+      Warlord_269: -5930875087042681798
+      Warlord_27: -2574394258230875406
+      Warlord_270: -469459355085588662
+      Warlord_271: 6015081476121921144
+      Warlord_272: 1028701449169328503
+      Warlord_273: 3595319589096516963
+      Warlord_274: 9101051912865024303
+      Warlord_275: -4406820901461734981
+      Warlord_276: -3381931674708457559
+      Warlord_277: 8650662024772955859
+      Warlord_278: 872570536297590763
+      Warlord_279: 5235975858995711464
+      Warlord_28: -4192519028975574531
+      Warlord_280: 1091967545162018826
+      Warlord_281: 5124316674938724216
+      Warlord_282: 1992783865499669413
+      Warlord_283: -3463370009061742325
+      Warlord_284: -6062072947756786838
+      Warlord_285: -2988553575474735615
+      Warlord_286: -5935326600730491532
+      Warlord_287: -5245489919469496301
+      Warlord_288: 3716264353198157028
+      Warlord_289: -247645684413214304
+      Warlord_29: 5244532884679695446
+      Warlord_290: -6530970458099652023
+      Warlord_291: -5066448756371287286
+      Warlord_292: -2539511200976648018
+      Warlord_293: -565587183555211285
+      Warlord_294: 6554841399170534591
+      Warlord_295: -4293856353974612348
+      Warlord_296: 1724905459227809958
+      Warlord_297: 7650777556254291950
+      Warlord_298: -5762210993639649863
+      Warlord_299: -3111383971745161190
+      Warlord_3: 2645913895651609283
+      Warlord_30: 5201002402329443607
+      Warlord_300: -4963490767701718740
+      Warlord_301: 2673103561257277169
+      Warlord_302: 2353113834377292289
+      Warlord_303: 6566484986009378715
+      Warlord_304: -1177582965773581710
+      Warlord_305: 2592143766661932221
+      Warlord_31: -7621678782279676953
+      Warlord_32: -3019959381075637328
+      Warlord_33: 2364628981222111594
+      Warlord_34: -3912993963932290014
+      Warlord_35: -2510584546283420451
+      Warlord_36: 763241482380722526
+      Warlord_37: -4511979491726266294
+      Warlord_38: -1071828841722017334
+      Warlord_39: -648517903709141265
+      Warlord_4: 7929139512834451844
+      Warlord_40: -2806050375052071072
+      Warlord_41: -1551664391344746055
+      Warlord_42: 2167729738040944250
+      Warlord_43: 812321733244719565
+      Warlord_44: 2418107746526987716
+      Warlord_45: 8366190605605861235
+      Warlord_46: 7911454358237490548
+      Warlord_47: 4356154793144181436
+      Warlord_48: 5003864991448774377
+      Warlord_49: -3723852184380181010
+      Warlord_5: -8743341807152454188
+      Warlord_50: -6490195072656701947
+      Warlord_51: 4511598033845583420
+      Warlord_52: -3895495500543787208
+      Warlord_53: -1754743099167160589
+      Warlord_54: -1329002768761003454
+      Warlord_55: -5221220272406278717
+      Warlord_56: 1607171874927476735
+      Warlord_57: -4113949692605807944
+      Warlord_58: 1109303968088975445
+      Warlord_59: -1816998992841794072
+      Warlord_6: -1139514583665361370
+      Warlord_60: 5155328580012446447
+      Warlord_61: -3752970836476554473
+      Warlord_62: 8115406114156428881
+      Warlord_63: -702550011321960334
+      Warlord_64: 240335639131901969
+      Warlord_65: -3704391955401384911
+      Warlord_66: 8330166217899285134
+      Warlord_67: -3114746124451423343
+      Warlord_68: -8019398631821002510
+      Warlord_69: 1446345073047808592
+      Warlord_7: -8856963004071122893
+      Warlord_70: -3420390307930820325
+      Warlord_71: -5313048207669731993
+      Warlord_72: 2581620129482701306
+      Warlord_73: 4764831756220613052
+      Warlord_74: -6216777715452341797
+      Warlord_75: 1962660233096702898
+      Warlord_76: 838436770550062102
+      Warlord_77: -1059321890974207472
+      Warlord_78: 8823321880887962475
+      Warlord_79: 7129781421750352334
+      Warlord_8: 9052861984230409206
+      Warlord_80: -7987945245166958198
+      Warlord_81: -677878598117240305
+      Warlord_82: 2813321653600631287
+      Warlord_83: 8564030860187286088
+      Warlord_84: -151739703657966302
+      Warlord_85: -785276265307895223
+      Warlord_86: 7004944398422981867
+      Warlord_87: 1976241711865708008
+      Warlord_88: 5799177952931686483
+      Warlord_89: 4090050174969671534
+      Warlord_9: -5512141285777645459
+      Warlord_90: 4839540169430509954
+      Warlord_91: 1151481260494579440
+      Warlord_92: 5377708928414916945
+      Warlord_93: 4274747440354533336
+      Warlord_94: 9037239236721137788
+      Warlord_95: 6520207841646562838
+      Warlord_96: -5324271269090132848
+      Warlord_97: 631287355660329408
+      Warlord_98: -4175493608310490543
+      Warlord_99: 9118473988830881372
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

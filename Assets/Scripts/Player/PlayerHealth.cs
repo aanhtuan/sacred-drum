@@ -3,12 +3,30 @@ using UnityEngine;
 
 namespace SacredDrum.Gameplay
 {
+    internal static class PlayerDamage
+    {
+        internal const float Immunity = .8f;
+
+        internal static bool CanHit(PlayerController player, int damage, float protectedUntil) =>
+            damage > 0 && Time.time >= protectedUntil && !GameplayFlow.IsFrozen && Level1Manager.CanPlay &&
+            (!player || !player.IsDashing && !SafeZone.Contains(player.transform.position));
+
+        internal static void React(PlayerController player, DamageFlash flash, Vector2 direction, bool absorbed)
+        {
+            if (!player) return;
+            HitEffect.Create(player.transform.position + Vector3.up * .4f,
+                absorbed ? Color.cyan : new Color(.85f, .12f, .15f), false);
+            if (absorbed) return;
+            if (direction.sqrMagnitude > .001f) player.KnockBack(direction);
+            if (flash) flash.Flash(Immunity);
+        }
+    }
+
     [DisallowMultipleComponent]
     [RequireComponent(typeof(Rigidbody2D), typeof(DamageFlash))]
     public sealed class PlayerHealth : MonoBehaviour
     {
         [SerializeField, Min(1)] private int maxHealth = 100;
-        [SerializeField, Min(0f)] private float damageCooldown = .8f;
         private Rigidbody2D body;
         private DamageFlash flash;
         private PlayerController movement;
@@ -39,8 +57,7 @@ namespace SacredDrum.Gameplay
 
         public void TakeDamage(int amount, Vector2 direction)
         {
-            if (GameplayFlow.IsFrozen || IsDead || !Level1Manager.CanPlay || amount <= 0 || Time.time < canTakeDamageAt) return;
-            if (SafeZone.Contains(transform.position)) return;
+            if (IsDead || !PlayerDamage.CanHit(movement, amount, canTakeDamageAt)) return;
             float finalDamage = inventory ? inventory.ResolveDamage(amount, false) : amount;
             ApplyDamage(finalDamage, direction);
         }
@@ -60,21 +77,26 @@ namespace SacredDrum.Gameplay
             HealthChanged?.Invoke(HealthRemaining, MaxHealth);
         }
 
-        internal bool TriggerFatalTrap()
+        internal bool HeavyTrap()
         {
-            if (GameplayFlow.IsFrozen || IsDead || !Level1Manager.CanPlay) return false;
-            ApplyDamage(HealthRemaining, Vector2.zero);
+            int damage = Mathf.CeilToInt(MaxHealth * .5f);
+            if (IsDead || !PlayerDamage.CanHit(movement, damage, canTakeDamageAt)) return false;
+            TakeDamage(damage);
             return true;
+        }
+
+        internal void LoadHealth(float hp)
+        {
+            HealthRemaining = Mathf.Clamp(hp, .001f, MaxHealth);
+            HealthChanged?.Invoke(HealthRemaining, MaxHealth);
         }
 
         private void ApplyDamage(float amount, Vector2 direction)
         {
-            canTakeDamageAt = Time.time + damageCooldown;
+            canTakeDamageAt = Time.time + PlayerDamage.Immunity;
             HealthRemaining = inventory ? inventory.AfterDamage(HealthRemaining - amount) : Mathf.Max(0, HealthRemaining - amount);
-            movement?.KnockBack(direction);
-            HitEffect.Create(transform.position + Vector3.up * .4f, new Color(.85f, .12f, .15f), false);
             HealthChanged?.Invoke(HealthRemaining, MaxHealth);
-            if (!IsDead) { flash.Flash(damageCooldown); return; }
+            if (!IsDead) { PlayerDamage.React(movement, flash, direction, amount <= 0); return; }
             movement?.ClearMotion();
             if (TryGetComponent<MinhSpriteAnimation>(out var animation)) animation.PlayDefeat();
             else flash.FadeOut(.6f);
@@ -93,8 +115,8 @@ namespace SacredDrum.Gameplay
             GetComponent<PlayerStealth>()?.SetHidden(false);
             GetComponent<MinhSpriteAnimation>()?.ResetDefeat();
             HealthRemaining = MaxHealth;
-            canTakeDamageAt = Time.time + damageCooldown;
-            flash.Flash(damageCooldown);
+            canTakeDamageAt = Time.time + CheckpointRest.RespawnProtection;
+            flash.Flash(CheckpointRest.RespawnProtection);
             Physics2D.SyncTransforms();
             HealthChanged?.Invoke(HealthRemaining, MaxHealth);
             Respawned?.Invoke();

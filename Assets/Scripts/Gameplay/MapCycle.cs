@@ -42,7 +42,7 @@ namespace SacredDrum.Gameplay
             player = FindAnyObjectByType<PlayerController>();
             navigation = GetComponent<MapNavigation>();
             view = GetComponent<MapShiftView>();
-            keeper = FindAnyObjectByType<AshRatKeykeeper>();
+            keeper = FindAnyObjectByType<AshRatKeykeeper>(FindObjectsInactive.Include);
             if (keeper) FieldPopulation.Populate(this);
             Apply(0);
             RestartTimer();

@@ -16,11 +16,14 @@ namespace SacredDrum.Gameplay
         private Transform player;
         private FieldInventory inventory;
         private bool opened;
+        internal bool Opened => opened;
 
         private void Awake()
         {
             sr = GetComponent<SpriteRenderer>();
-            if (closedSprite) sr.sprite = closedSprite;
+            var saved = FieldInventory.LoadedPoint;
+            opened = saved?.chests != null && System.Array.IndexOf(saved.chests, name) >= 0;
+            sr.sprite = opened ? openSprite : closedSprite;
         }
 
         private void Start()
@@ -50,6 +53,7 @@ namespace SacredDrum.Gameplay
             if (!inventory) inventory = FindAnyObjectByType<FieldInventory>();
             if (inventory)
             {
+                if (Random.value < .80f) FieldLoot.DropSoul(inventory, Vector3.MoveTowards(transform.position, player.position, .55f), true);
                 FieldItem? gear = inventory.RollGearDrop(.55f);
                 FieldItem rewardItem = gear ?? bonusRecovery;
                 inventory.ReceiveLoot(goldReward, rewardItem);
@@ -57,17 +61,6 @@ namespace SacredDrum.Gameplay
                 FindAnyObjectByType<GiengLangAdventure>()?.ShowExternalNotice(
                     $"Mở rương cổ: +{goldReward} vàng · Nhận {data.Name}!", 4f);
             }
-        }
-
-        private void OnGUI()
-        {
-            if (opened || Event.current.type != EventType.Repaint || !player || FieldInventoryView.IsOpen || GameplayFlow.IsFrozen) return;
-            if (Vector2.Distance(player.position, transform.position) > interactRadius) return;
-            Vector3 screen = Camera.main ? Camera.main.WorldToScreenPoint(transform.position + Vector3.up * .95f) : Vector3.zero;
-            if (screen.z <= 0f) return;
-            var style = new GUIStyle(GUI.skin.box) { alignment = TextAnchor.MiddleCenter, fontSize = 13 };
-            style.normal.textColor = new Color(1f, .92f, .62f);
-            GUI.Box(new Rect(screen.x - 58f, Screen.height - screen.y - 22f, 116f, 24f), "E · Mở rương", style);
         }
     }
 }

@@ -147,9 +147,9 @@ namespace SacredDrum.Gameplay
             new Entry(FieldItem.WaterCore, "Lõi Hắc Thủy", "+15% ST kỹ năng • Sóng nước 80% ST thường",
                 "Mỗi đòn thứ 5 kích hoạt sóng nước diện rộng nếu nội tại sẵn sàng; CD 10s.", FieldItemKind.Equipment, rarity: FieldItemRarity.Legendary),
             new Entry(FieldItem.FireCharm, "Bùa Hỏa Linh", "200% sát thương đánh thường • CD 12s",
-                "Gây sát thương diện rộng tại nơi sử dụng; tiêu hao 1.", FieldItemKind.Recovery, price: 60, cooldown: 12),
+                "Đánh quanh người trong 2,6 ô. Quỷ Trống Đồng chỉ nhận sát thương khi lộ điểm yếu.", FieldItemKind.Recovery, price: 60, cooldown: 12),
             new Entry(FieldItem.BindingCharm, "Bùa Trấn Yểm", "Choáng quái 2s • boss 0,5s • CD 20s",
-                "Khống chế mục tiêu; tiêu hao 1 khi dùng thành công.", FieldItemKind.Recovery, price: 50, cooldown: 20),
+                "Khống chế trong 2,6 ô. Với Quỷ Trống Đồng, kéo dài thời gian lộ điểm yếu thêm 0,5 giây.", FieldItemKind.Recovery, price: 50, cooldown: 20),
             new Entry(FieldItem.WaterJade, "Ngọc Linh Thủy", "Mở lối về Đình Làng",
                 "Nhận khi hạ Cua Đá. Mang cùng hai mảnh trống để mở lối về đình.", FieldItemKind.Quest),
         });

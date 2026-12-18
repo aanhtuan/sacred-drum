@@ -40,7 +40,7 @@ namespace SacredDrum.Gameplay
             float across = eastWestTravel ? relative.y : relative.x;
             bool inLane = Mathf.Abs(across) <= HalfWidth + .10f;
             bool occupied = inLane && Mathf.Abs(along) <= HalfDepth + .13f;
-            bool alive = player.CanControl;
+            bool alive = player.CanControl && !player.IsAirborne;
 
             if (phase == Phase.Ready && alive)
             {
@@ -60,7 +60,7 @@ namespace SacredDrum.Gameplay
 
             if (phase == Phase.Active && occupied && alive)
             {
-                if (kind == PrankKind.CrumblingFloor) PlayerTrapFall.TryKill(player);
+                if (kind == PrankKind.CrumblingFloor) PlayerTrapFall.TryHeavyHit(player);
                 else PlayerTrapFall.HitFieldHazard(player, 15, eastWestTravel ? Vector2.right : Vector2.up);
             }
         }

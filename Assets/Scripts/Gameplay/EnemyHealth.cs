@@ -16,6 +16,16 @@ namespace SacredDrum.Gameplay
         private Rigidbody2D body;
         private float hurtUntil, staggerUntil;
         private Coroutine removal, poison;
+        private Vector2 recoil;
+        private float recoilUntil;
+
+        internal bool ApplyRecoil()
+        {
+            if (Time.time >= recoilUntil) return false;
+            body.linearVelocity = recoil * Mathf.Clamp01((recoilUntil - Time.time) / .14f);
+            return true;
+        }
+
         public bool IsBoss => GetComponent<AshRatKeykeeper>() || GetComponent<DrumGuardianBoss>();
         public bool TryStun(float seconds)
         {
@@ -51,8 +61,11 @@ namespace SacredDrum.Gameplay
             body = GetComponent<Rigidbody2D>();
             HealthRemaining = maxHealth;
         }
-        internal void SetSpiritHealth(int value)
+        internal void SetSpiritHealth(int value) => ConfigureHealth(value, armor);
+
+        internal void ConfigureHealth(int value, int defense)
         {
+            armor = defense;
             maxHealth = value;
             HealthRemaining = maxHealth;
         }
@@ -63,7 +76,7 @@ namespace SacredDrum.Gameplay
             if (removal != null) StopCoroutine(removal);
             removal = null;
             HealthRemaining = maxHealth;
-            hurtUntil = staggerUntil = 0;
+            recoilUntil = hurtUntil = staggerUntil = 0;
             transform.position = position;
             body.position = position;
             body.linearVelocity = Vector2.zero;
@@ -95,6 +108,12 @@ namespace SacredDrum.Gameplay
             GetComponent<DamageFlash>().Flash();
             var patrol = GetComponent<ScarecrowPatrol>();
             bool committed = armor > 0 || (patrol && patrol.IsCommitted);
+            if (!IsDead && direction.sqrMagnitude > .001f && (IsBoss || !committed))
+            {
+                recoil = direction.normalized * Mathf.Clamp(push * .8f, 1.6f, 3.5f);
+                recoilUntil = Time.time + .14f;
+                if (IsBoss) GameplayFlow.HitStop(.032f);
+            }
             body.linearVelocity = committed ? Vector2.zero : direction.normalized * push;
             CombatFeedback.Impact(IsDead);
             HitEffect.Create(transform.position + Vector3.up * .4f, new Color(.9f, .72f, .32f), strawEffects);
@@ -113,6 +132,8 @@ namespace SacredDrum.Gameplay
                     disabledOnDeath.Add(collider);
                 }
             patrol?.CancelAttack();
+            CampaignRun.Current.Defeat(this);
+            if (Group) Group.OnMemberDied(transform.position);
             Died?.Invoke();
             removal = StartCoroutine(RemoveAfterDeath(visual ? visual.CurrentClipDuration : deathDuration));
             return damage;

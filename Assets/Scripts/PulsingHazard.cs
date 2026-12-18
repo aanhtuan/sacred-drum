@@ -123,14 +123,15 @@ namespace SacredDrum.Gameplay
 
         private void OnTriggerStay2D(Collider2D other)
         {
-            if (currentPhase != HazardPhase.Active || (strikeVisual && struckPlayer)) return;
+            if (currentPhase != HazardPhase.Active) return;
+            if (strikeVisual && struckPlayer) return;
 
             var playerStats = other.GetComponentInParent<PlayerHealthAndScore>();
             if (playerStats != null)
             {
                 struckPlayer = true;
                 Vector2 pushDir = other.transform.position - transform.position;
-                playerStats.TakeDamage(damage, pushDir, knockbackForce);
+                playerStats.TakeDamage(damage, pushDir, knockbackForce, water: true);
             }
         }
     }

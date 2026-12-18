@@ -9,6 +9,7 @@ namespace SacredDrum.Gameplay
         [SerializeField] private SpriteRenderer lantern;
         [SerializeField] private Sprite litSprite;
 
+        internal readonly CheckpointRest Rest = new();
         public string CheckpointName => checkpointName;
 
         internal void Save()

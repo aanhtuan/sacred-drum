@@ -95,6 +95,7 @@ namespace SacredDrum.Gameplay
             Vector2 delta = target - body.position;
             TrackPlayer(target, delta);
 
+            if (!activeAttack && health.ApplyRecoil()) return;
             if (health.IsStaggered)
             {
                 activeAttack = false;
@@ -240,9 +241,10 @@ namespace SacredDrum.Gameplay
             {
                 Vector2 step = strikeCenter - body.position;
                 // Stop short of the locked target; the strike area still uses the telegraphed center.
-                if (step.sqrMagnitude > .7f * .7f)
+                const float clearance = 1.24f;
+                if (step.sqrMagnitude > clearance * clearance)
                 {
-                    float distance = step.magnitude - .7f;
+                    float distance = step.magnitude - clearance;
                     var filter = new ContactFilter2D().NoFilter();
                     filter.useTriggers = false;
                     var hits = new RaycastHit2D[8];
@@ -258,9 +260,15 @@ namespace SacredDrum.Gameplay
                 CombatSight.IsClear(body.position, target, gameObject, player.gameObject))
             {
                 float before = player.HealthRemaining;
-                player.TakeDamage(move is Move.Claws or Move.Spit ? QuickDamage : HeavyDamage, (target - body.position).normalized);
-                if (move == Move.Spit && !player.IsDead && player.HealthRemaining < before)
-                    player.GetComponent<FieldInventory>()?.Poison();
+                bool heavy = move is not (Move.Claws or Move.Spit);
+                player.TakeDamage(heavy ? HeavyDamage : QuickDamage);
+                if (!player.IsDead && player.HealthRemaining < before)
+                {
+                    Vector2 direction = target - body.position;
+                    player.GetComponent<PlayerController>().ReactToBoss(direction.sqrMagnitude > .01f ? direction : aim,
+                        heavy ? .52f : .22f, heavy);
+                    if (move == Move.Spit) player.GetComponent<FieldInventory>()?.Poison();
+                }
             }
             HitEffect.Create(strikeCenter, move == Move.Spit ? new Color(.63f, .88f, .27f) : new Color(1f, .56f, .24f), false);
         }
@@ -287,8 +295,9 @@ namespace SacredDrum.Gameplay
             key.transform.position = OnPatrol ? cycle.KeyDropPoint(body.position) : home;
             OnPatrol = false;
             key.Drop();
+            FieldLoot.DropPair(player.GetComponent<FieldInventory>(), key.transform.position);
             player.GetComponent<FieldInventory>()?.ReceiveLoot(0, FieldItem.RatFang);
-            Level1Manager.Instance?.ShowMessage("Chuột Tro đã gục. Nhặt chìa khóa rồi tìm cổng.");
+            Level1Manager.Instance?.ShowMessage("Chuột Tro đã gục.");
         }
 
         private void ResetAfterPlayerDefeat(Vector3 _)

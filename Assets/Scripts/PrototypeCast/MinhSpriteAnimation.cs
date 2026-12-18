@@ -25,19 +25,20 @@ namespace SacredDrum.Gameplay
         private SpriteRenderer airborne;
         private readonly SpriteRenderer[] daze = new SpriteRenderer[3];
         private float impactTime, impactDuration, lean;
-        private bool launched, spinning;
+        private bool launched, spinning, landed;
         private Color beforeImpact;
 
-        internal void PlayCrabHit(float stun, bool launch, bool spin, float horizontal)
+        internal void PlayBossHit(float stun, bool launch, bool spin, float horizontal)
         {
             if (defeated) return;
             EndImpact();
             impactTime = Time.time;
             impactDuration = launch ? stun : .28f;
             launched = launch;
+            landed = false;
             spinning = spin;
             lean = horizontal < 0 ? 1f : -1f;
-            beforeImpact = spriteRenderer.color;
+            beforeImpact = TryGetComponent<DamageFlash>(out var flash) ? flash.NormalColor : spriteRenderer.color;
             if (launch)
             {
                 if (!airborne)
@@ -71,21 +72,30 @@ namespace SacredDrum.Gameplay
         private void DrawImpact(float elapsed)
         {
             var tint = elapsed < .26f && Mathf.FloorToInt(elapsed / .065f) % 2 == 0
-                ? new Color(1f, .25f, .22f, .85f) : beforeImpact;
+                ? new Color(1f, .55f, .44f, 1f) : beforeImpact;
             if (!launched) { spriteRenderer.color = tint; return; }
 
             // Only lift the art. Ground collisions still constrain the horizontal push.
-            float t = Mathf.Clamp01(elapsed / .46f);
-            float arc = 4f * t * (1f - t);
+            float t = Mathf.Clamp01(elapsed / Mathf.Min(.46f, impactDuration));
+            float flight = 1f - Mathf.Pow(1f - t, 1.28f);
+            float arc = 4f * flight * (1f - flight);
             float scale = Mathf.Abs(transform.lossyScale.y);
-            float lift = arc * (spinning ? .83f : 1.05f);
+            float settle = Mathf.Clamp01((elapsed - .46f) / Mathf.Max(.06f, impactDuration - .46f));
+            float landing = Mathf.Sin(settle * Mathf.PI);
+            float lift = arc * (spinning ? .72f : .47f);
+            if (!landed && t >= 1f)
+            {
+                landed = true;
+                HitEffect.Create(transform.position, new Color(.87f, .69f, .46f), false);
+            }
             airborne.enabled = spriteRenderer.enabled;
             airborne.color = tint;
             airborne.sprite = spriteRenderer.sprite;
             airborne.flipX = spriteRenderer.flipX;
-            airborne.sortingOrder = Mathf.Max(100, spriteRenderer.sortingOrder + 1);
+            airborne.sortingOrder = Mathf.Max(151, spriteRenderer.sortingOrder + 1);
+            airborne.transform.localScale = new Vector3(1f + .10f * landing, 1f - .13f * landing, 1);
             airborne.transform.localPosition = Vector3.up * (lift / scale);
-            airborne.transform.localRotation = Quaternion.Euler(0, 0, lean * (spinning ? 360f * t : 24f * arc));
+            airborne.transform.localRotation = Quaternion.Euler(0, 0, lean * (spinning ? 360f * Mathf.SmoothStep(0, 1, t) : 19f * arc - 5f * landing));
             for (int i = 0; i < daze.Length; i++)
             {
                 float angle = elapsed * 10f + i * Mathf.PI * 2f / daze.Length;
@@ -141,12 +151,19 @@ namespace SacredDrum.Gameplay
                 if (elapsed >= impactDuration) EndImpact();
                 else
                 {
-                    if (launched && elapsed >= .46f) Play("Idle");
+                    if (launched && elapsed >= Mathf.Min(.46f, impactDuration)) Play("Idle");
                     DrawImpact(elapsed);
                     if (launched) return;
                 }
             }
             if (!movement.CanControl) return;
+            if (movement.JumpPressed)
+            {
+                PlayAction("Jump");
+                animator.speed = (actionUntil - Time.time) / PlayerController.JumpDuration;
+                actionUntil = Time.time + PlayerController.JumpDuration;
+                return;
+            }
             if (Time.time < actionUntil) return;
             if (currentState == "CrouchDown") Play("CrouchHold");
             var keyboard = Keyboard.current;
@@ -160,19 +177,14 @@ namespace SacredDrum.Gameplay
             var direction = movement.LastFacingDirection;
             string facing = Mathf.Abs(direction.x) > .01f ? "Side" : direction.y > 0 ? "Up" : "";
             spriteRenderer.flipX = facing == "Side" && direction.x < 0;
-            if (keyboard != null && keyboard.spaceKey.wasPressedThisFrame)
-            {
-                // A visual hop only; the original top-down controller and collisions stay on the ground.
-                PlayAction("Jump");
-                return;
-            }
             Play((movement.MoveInput.sqrMagnitude > .001f ? "Run" : "Idle") + facing);
         }
 
-        public float Attack(Vector2 direction, float rate = 1f)
+        public float Attack(Vector2 direction, float rate = 1f, Vector2? contact = null)
         {
-            if (direction.x != 0f) spriteRenderer.flipX = direction.x < 0f;
+            spriteRenderer.flipX = Mathf.Abs(direction.x) > Mathf.Abs(direction.y) && direction.x < 0f;
             PlayAction("StaffAttack", rate);
+            GetComponent<MinhEquipmentVisual>()?.BeginSwing(direction, actionUntil - Time.time, contact);
             return Mathf.Max(0f, actionUntil - Time.time);
         }
 

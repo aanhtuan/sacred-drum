@@ -17,6 +17,7 @@ namespace SacredDrum.Gameplay
         private void Awake()
         {
             inventory = GetComponent<FieldInventory>();
+            animationView = GetComponent<MinhSpriteAnimation>();
             body = GetComponent<SpriteRenderer>();
             weapon = new GameObject("Minh weapon").AddComponent<SpriteRenderer>();
             weapon.transform.SetParent(transform, false);
@@ -28,11 +29,102 @@ namespace SacredDrum.Gameplay
             coat.enabled = false;
         }
 
+        private Sprite upPose, downPose;
+        private MinhSpriteAnimation animationView;
+        private Texture2D staffTexture;
+        private readonly Dictionary<FieldItem, Sprite> grips = new();
+
+        private Sprite upStep, upReach, downReach, sidePose, sideReach;
+        private Vector2? swingContact;
+
+        private SpriteRenderer forearm, fist;
+
+        private SpriteRenderer ArmLayer(string label, Texture2D atlas, Rect rect, float ppu)
+        {
+            var part = new GameObject(label).AddComponent<SpriteRenderer>();
+            part.transform.SetParent(transform, false);
+            part.sharedMaterial = body.sharedMaterial;
+            part.sprite = Sprite.Create(atlas, rect, Vector2.one * .5f, ppu, 0, SpriteMeshType.FullRect);
+            part.enabled = false;
+            return part;
+        }
+
+        private Vector2 Sleeve()
+        {
+            // Cuff centres in the original pose's top-left pixel coordinates.
+            Vector2 pixel = original == upPose ? new(113, 178) :
+                original == upStep ? new(108, 172) : original == upReach ? new(118, 164) :
+                original == sidePose || original == sideReach ? new(108, 167) : new(162, 239);
+            pixel.y = original.rect.height - pixel.y;
+            Vector2 local = (pixel - original.pivot) / original.pixelsPerUnit;
+            if (body.flipX) local.x = -local.x;
+            return local;
+        }
+
+        private void Hold(Vector2 sleeve, Vector2 hand)
+        {
+            Vector2 delta = hand - sleeve;
+            forearm.transform.localPosition = (sleeve + hand) * .5f;
+            forearm.transform.localRotation = Quaternion.Euler(0, 0, Mathf.Atan2(delta.y, delta.x) * Mathf.Rad2Deg);
+            forearm.transform.localScale = new Vector3((delta.magnitude + .062f) / forearm.sprite.bounds.size.x, 1, 1);
+            fist.transform.localPosition = hand;
+            fist.flipX = body.flipX;
+            fist.transform.localRotation = Quaternion.Euler(0, 0, Mathf.Clamp(delta.y * 120, -32, 32) * (body.flipX ? -1 : 1));
+            forearm.enabled = fist.enabled = weapon.enabled;
+            forearm.color = fist.color = body.color;
+            forearm.sortingLayerID = fist.sortingLayerID = body.sortingLayerID;
+            bool north = original == upPose || original == upStep || original == upReach;
+            bool side = original == sidePose || original == sideReach;
+            forearm.sortingOrder = body.sortingOrder + (north ? -3 : side ? -1 : 2);
+            weapon.sortingOrder = body.sortingOrder + (north ? -2 : 3);
+            fist.sortingOrder = body.sortingOrder + (north ? -1 : 4);
+            weapon.transform.localPosition = hand;
+        }
+
+        private void Start()
+        {
+            // Same cells, foot pivots and pixels/unit as the imported Up and Idle poses.
+            var atlas = Resources.Load<Texture2D>("FieldItems/MinhUnarmed");
+            if (!atlas) return;
+            sheets[FieldItem.WoodStaff] = atlas;
+            atlas = Resources.Load<Texture2D>("FieldItems/MinhGrip");
+            if (!atlas) return;
+            forearm = ArmLayer("Minh forearm", atlas, new Rect(768, 920, 128, 40), 410);
+            fist = ArmLayer("Minh fist", atlas, new Rect(768, 984, 44, 40), 306);
+            Sprite Pose(string label, int index, int width, int height, float x, float y, float ppu)
+            {
+                var rect = new Rect(index % 3 * 256, atlas.height - index / 3 * 448 - height, width, height);
+                var pose = Sprite.Create(atlas, rect, new Vector2(x / width, y / height), ppu, 0, SpriteMeshType.FullRect);
+                pose.name = label;
+                return pose;
+            }
+            sidePose = Pose("Side_8", 0, 158, 313, 79, 13, 198.62f);
+            sideReach = Pose("Side_8", 0, 158, 313, 64, 13, 198.62f);
+            upPose = Pose("Up_8", 1, 147, 313, 61, 15, 197.93f);
+            upStep = Pose("Up_9", 2, 142, 313, 55.5f, 15, 197.93f);
+            upReach = Pose("Up_10", 3, 153, 313, 69.5f, 15, 197.93f);
+            downPose = Pose("Idle_0", 4, 202, 443, 107, 23, 282.76f);
+            downReach = Pose("Idle_1", 5, 201, 443, 106.5f, 23, 282.76f);
+        }
+
         private void LateUpdate()
         {
+            if (fist) fist.enabled = forearm.enabled = false;
             if (body.sprite != dressed) original = body.sprite;
             if (!original) { coat.enabled = weapon.enabled = false; return; }
-            dressed = inventory.Weapon == FieldItem.WoodStaff ? original : Frame(FieldItem.WoodStaff, original);
+            bool side = Mathf.Abs(swingDirection.x) > Mathf.Abs(swingDirection.y);
+            bool aimed = swingDuration > 0 && Time.time < swingStart + swingDuration &&
+                (!side || swingContact.HasValue || IsStaff) &&
+                animationView.CurrentState == "StaffAttack" && !body.forceRenderingOff && upPose && downPose;
+            if (aimed)
+            {
+                float t = (Time.time - swingStart) / swingDuration;
+                bool extended = t >= .34f && t < .65f;
+                original = side ? (extended ? sideReach : sidePose) : swingDirection.y > 0
+                    ? extended ? upReach : t < .18f || t > .8f ? upPose : upStep
+                    : extended ? downReach : downPose;
+            }
+            dressed = aimed || inventory.Weapon == FieldItem.WoodStaff ? original : Frame(FieldItem.WoodStaff, original);
             body.sprite = dressed ? dressed : original;
             if (body.forceRenderingOff && !airborne)
                 airborne = transform.Find("Minh airborne")?.GetComponent<SpriteRenderer>();
@@ -42,13 +134,157 @@ namespace SacredDrum.Gameplay
             coat.enabled = show && inventory.Armor.HasValue;
             weapon.enabled = show && inventory.Weapon != FieldItem.WoodStaff && dressed;
             if (coat.enabled) Draw(visible, coat, inventory.Armor.Value, 1);
-            if (weapon.enabled) Draw(visible, weapon, inventory.Weapon, 2);
+            if (aimed && show && dressed)
+            {
+                DrawThrust(side);
+                return;
+            }
+            if (weapon.enabled)
+            {
+                Draw(visible, weapon, inventory.Weapon, 2);
+                if (visible == body) AnimateWeapon();
+            }
+        }
+
+        private enum Strike { Chop, Sweep, Thrust }
+        private Strike strikeStyle;
+        private float nextChainUntil;
+        private bool IsStaff => inventory.Weapon is FieldItem.WoodStaff or FieldItem.BronzeStaff;
+
+        private void DrawThrust(bool side)
+        {
+            float t = Mathf.Clamp01((Time.time - swingStart) / swingDuration);
+            float strike = Mathf.SmoothStep(0f, 1f, t / .439f);
+            float release = Mathf.SmoothStep(0f, 1f, (t - .439f) / .561f);
+            float reach = strike * (1f - release);
+            bool up = swingDirection.y > 0;
+            Vector2 sleeve = Sleeve();
+            float windup = Mathf.Sin(strike * Mathf.PI);
+            float sign = side ? Mathf.Sign(swingDirection.x) : up ? -1f : 1f;
+            float lift = strikeStyle switch
+            {
+                Strike.Chop => .18f * (1 - strike) - .09f * Mathf.Sin(release * Mathf.PI),
+                Strike.Sweep => -.105f * (1 - strike) + .145f * Mathf.Sin(release * Mathf.PI),
+                _ => .035f * (1 - reach)
+            };
+            float extension = strikeStyle == Strike.Thrust ? .19f : .115f;
+            Vector2 hand = sleeve + Vector2.right * (body.flipX ? -.078f : .078f)
+                + swingDirection * (.045f + extension * reach - .04f * windup)
+                + new Vector2(-swingDirection.y, swingDirection.x) * (lift * sign);
+            if (!side && up) hand.x = Mathf.Max(hand.x, sleeve.x + .1f);
+            Vector2 contact = swingContact ?? (swingDirection * 1.5f + Vector2.up * .3f);
+            Vector2 aim = (contact - hand).normalized;
+            if (Vector2.Dot(aim, swingDirection) < .35f) aim = swingDirection;
+            // All paths cross the same aim line on the StaffImpact event (0.36 / 0.82).
+            float arc = strikeStyle switch
+            {
+                Strike.Chop => 78f * (1 - strike) + 15f * windup - 22f * Mathf.Sin(release * Mathf.PI),
+                Strike.Sweep => -66f * (1 - strike) + 67f * Mathf.Sin(release * Mathf.PI),
+                _ => 15f * (1 - reach)
+            };
+            float angle = Mathf.Atan2(aim.y, aim.x) * Mathf.Rad2Deg + sign * arc;
+            weapon.transform.localScale = Vector3.one;
+            weapon.sprite = Grip(inventory.Weapon);
+            weapon.enabled = weapon.sprite;
+            weapon.flipX = false;
+            weapon.color = body.color;
+            weapon.sortingLayerID = body.sortingLayerID;
+            Hold(sleeve, hand);
+            weapon.transform.localRotation = Quaternion.Euler(0, 0, angle);
+        }
+
+        private Sprite Grip(FieldItem item)
+        {
+            if (grips.TryGetValue(item, out var cached)) return cached;
+            if (item == FieldItem.WoodStaff)
+            {
+                // A single uninterrupted shaft, pivoted at Minh's grip.
+                staffTexture = new Texture2D(96, 10, TextureFormat.RGBA32, false);
+                for (int x = 0; x < 96; x++)
+                for (int y = 0; y < 10; y++)
+                {
+                    int edge = Mathf.Min(y, 9-y);
+                    int inset = x > 85 || x < 5 ? 0 : 2;
+                    Color32 color = edge < inset ? new Color32(0,0,0,0) :
+                        edge == inset || x == 0 || x == 95 ? new Color32(61,32,18,255) :
+                        y > 4 ? new Color32(225,163,90,255) : new Color32(151,84,42,255);
+                    staffTexture.SetPixel(x,y,color);
+                }
+                staffTexture.Apply(false, true);
+                var staff = Sprite.Create(staffTexture, new Rect(0,0,96,10), new Vector2(.18f,.5f), 101);
+                return grips[item] = staff;
+            }
+            // Cell 68 is the fully extended grip shared by the equipment atlases.
+            if (!sheets.TryGetValue(item, out var sheet))
+                sheets[item] = sheet = Resources.Load<Texture2D>("FieldItems/Minh" + item);
+            if (!sheet) return null;
+            return grips[item] = Sprite.Create(sheet, new Rect(5 * Cell, sheet.height - 8 * Cell, Cell, Cell),
+                new Vector2(140, 105) / Cell, 58, 0, SpriteMeshType.FullRect);
+        }
+
+        private Vector2 swingDirection;
+        private float swingStart, swingDuration;
+
+        internal void BeginSwing(Vector2 direction, float duration, Vector2? contact)
+        {
+            if (IsStaff)
+            {
+                strikeStyle = Time.time < nextChainUntil ? (Strike)(((int)strikeStyle + 1) % 3) : Strike.Chop;
+                nextChainUntil = Time.time + duration + .85f;
+            }
+            else strikeStyle = inventory.Weapon switch
+            {
+                FieldItem.SealHammer => Strike.Chop,
+                FieldItem.BronzeSpear => Strike.Thrust,
+                _ => Strike.Sweep
+            };
+            swingContact = contact;
+            swingDirection = direction;
+            swingStart = Time.time;
+            swingDuration = duration;
+        }
+
+        // Offset the gear around the grip, keeping the clip's single StaffImpact event.
+        private void AnimateWeapon()
+        {
+            if (swingDuration <= 0 || Time.time >= swingStart + swingDuration ||
+                !original.name.StartsWith("StaffAttack_")) return;
+            float t = (Time.time - swingStart) / swingDuration;
+            float strike = Mathf.Clamp01(t / .434f);
+            float recover = Mathf.Clamp01((t - .434f) / .566f);
+            float reach = Mathf.Sin(strike * 1.57f) * (1 - recover);
+            float angle = 0;
+            Vector3 offset = Vector3.zero;
+            switch (inventory.Weapon)
+            {
+                case FieldItem.BronzeSpear:
+                    offset = swingDirection * (.34f * reach - .15f * Mathf.Sin(strike * Mathf.PI));
+                    break;
+                case FieldItem.SealHammer:
+                    angle = (32 * Mathf.Sin(strike * Mathf.PI) - 18 * strike) * (1 - recover);
+                    offset = Vector3.up * (.16f * Mathf.Sin(strike * Mathf.PI) - .10f * reach);
+                    break;
+                case FieldItem.TwinBlades:
+                    angle = 28 * Mathf.Sin(4 * Mathf.PI * t);
+                    break;
+                case FieldItem.IronSword:
+                case FieldItem.WaterSword:
+                case FieldItem.SpiritSword:
+                    angle = 34 * Mathf.Sin(2 * Mathf.PI * t);
+                    offset = swingDirection * (.12f * reach);
+                    break;
+                default: return;
+            }
+            var pivot = body.bounds.center + Vector3.right * (body.flipX ? -.14f : .14f);
+            weapon.transform.RotateAround(pivot, Vector3.forward, body.flipX ? -angle : angle);
+            weapon.transform.position += offset;
         }
 
         private void Draw(SpriteRenderer visible, SpriteRenderer layer, FieldItem item, int order)
         {
             layer.sprite = Frame(item, original);
             layer.transform.SetPositionAndRotation(visible.transform.position, visible.transform.rotation);
+            layer.transform.localScale = visible == body ? Vector3.one : visible.transform.localScale;
             layer.flipX = visible.flipX;
             layer.color = visible.color;
             layer.sortingLayerID = visible.sortingLayerID;
@@ -88,6 +324,17 @@ namespace SacredDrum.Gameplay
         private void OnDestroy()
         {
             foreach (var frame in frames.Values) Destroy(frame);
+            foreach (var grip in grips.Values) Destroy(grip);
+            if (fist) Destroy(fist.sprite);
+            if (forearm) Destroy(forearm.sprite);
+            Destroy(sidePose);
+            Destroy(sideReach);
+            Destroy(upPose);
+            Destroy(upStep);
+            Destroy(upReach);
+            Destroy(downPose);
+            Destroy(downReach);
+            if (staffTexture) Destroy(staffTexture);
         }
     }
 }

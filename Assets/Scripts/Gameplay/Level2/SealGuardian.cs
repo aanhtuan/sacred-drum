@@ -13,12 +13,7 @@ namespace SacredDrum.Gameplay
         internal void Configure(WellSealId id)
         {
             sealId = id;
-            unlockNotice = $"Đã thu {VillageSealRegistry.SealDisplayName(id)}! Nhấn E tại " + (id switch
-            {
-                WellSealId.XoayThuy => "Bệ Xoáy Thủy tại đền Rừng Tre phía tây.",
-                WellSealId.LienHoa => "Bệ Liên Hoa tại đền Vườn Sen phía nam.",
-                _ => "Bệ Nhật Cổ trước đình phía bắc."
-            });
+            unlockNotice = $"Đã thu {VillageSealRegistry.SealDisplayName(id)}!";
         }
 
         internal void DropSeal()

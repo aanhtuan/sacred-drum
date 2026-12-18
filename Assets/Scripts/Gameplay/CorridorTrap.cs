@@ -59,7 +59,7 @@ namespace SacredDrum.Gameplay
         {
             if (!player) return;
             Vector2 position = feet.bounds.center;
-            bool playerReady = player.CanControl && (fatal || !player.IsStunned);
+            bool playerReady = player.CanControl && !player.IsDashing && (!player.IsAirborne || kind == TrapKind.Sluice) && (fatal || !player.IsStunned);
             if (kind == TrapKind.FalseFloor) UpdateFalseFloor(position, playerReady);
             else UpdateCycle(position, playerReady);
             previousFeet = position;
@@ -76,7 +76,12 @@ namespace SacredDrum.Gameplay
                 active = time >= 1.72f && time < 1.95f || time >= 2.37f && time < 3.05f;
             }
             SetVisuals(warning, active);
-            if (barrier) barrier.enabled = active;
+            if (barrier)
+            {
+                barrier.enabled = active;
+                if (active && kind != TrapKind.Sluice && feet.enabled)
+                    Physics2D.IgnoreCollision(feet, barrier, player.IsAirborne || player.IsDashing);
+            }
             if (!active) { struck = playedImpact = false; return; }
             PlayImpact();
             if (!struck && playerReady && Contains(position))
@@ -87,7 +92,7 @@ namespace SacredDrum.Gameplay
         {
             float across = Vector2.Dot(position - (Vector2)transform.position, Across);
             bool inTrap = Contains(position);
-            if (playerReady && inTrap && across <= 0f)
+            if (playerReady && inTrap && across <= 0f && !sprung)
             {
                 Vector2 back = EscapeDirection();
                 Vector2 landing = (Vector2)transform.position - Across * Width * .25f;
@@ -122,7 +127,7 @@ namespace SacredDrum.Gameplay
 
         private bool Hit(int wellDamage)
         {
-            if (fatal) return PlayerTrapFall.TryKill(player);
+            if (fatal) return PlayerTrapFall.TryHeavyHit(player);
             return PlayerTrapFall.Damage(player, EscapeDirection(), wellDamage);
         }
 

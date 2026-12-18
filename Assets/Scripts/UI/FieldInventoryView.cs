@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.UIElements;
 
 namespace SacredDrum.Gameplay
 {
@@ -11,15 +10,14 @@ namespace SacredDrum.Gameplay
         private static FieldInventoryView modalOwner;
         public static bool IsOpen => modalOwner;
         private FieldInventory inventory;
-        private PlayerHealth health;
+        private GiengLangAdventure well;
+        private DinhLangEncounter courtyard;
         private AshRatKeykeeper boss;
         private EnemyHealth bossHealth;
         private FieldInventoryCanvas canvas;
-        private VisualElement bossStatus;
-        private Label notice, bossText;
-        private Label wardTime, teaTime;
-        private VisualElement wardBuff, teaBuff;
-        private ProgressBar playerBar, bossBar;
+        private DrumGuardianBoss crab;
+        private EnemyHealth crabHealth;
+        private Level2ExitPortal portal;
         private Panel panel;
         private FieldItem? selected;
 
@@ -29,40 +27,32 @@ namespace SacredDrum.Gameplay
             if (!inventory) { enabled = false; return; }
             boss = FindAnyObjectByType<AshRatKeykeeper>();
             if (boss) bossHealth = boss.GetComponent<EnemyHealth>();
-            health = inventory.GetComponent<PlayerHealth>();
-            var doc = GetComponent<UIDocument>();
-            var root = doc ? doc.rootVisualElement : null;
-            if (root != null)
-            {
-                bossStatus = root.Q("keykeeper-status");
-                bossText = root.Q<Label>("keykeeper-move");
-                bossBar = root.Q<ProgressBar>("keykeeper-hp");
-                playerBar = root.Q<ProgressBar>("field-hp");
-                notice = root.Q<Label>("field-notice");
-                wardBuff = root.Q("ward-buff");
-                teaBuff = root.Q("tea-buff");
-                if (wardBuff != null) wardTime = ConfigureBuff(wardBuff, FieldItem.Ward);
-                if (teaBuff != null) teaTime = ConfigureBuff(teaBuff, FieldItem.HerbalTea);
-            }
-            canvas = new FieldInventoryCanvas(transform, inventory, Close, Select, UseQuick, UseSelected);
+            well = FindAnyObjectByType<GiengLangAdventure>();
+            courtyard = FindAnyObjectByType<DinhLangEncounter>();
+            canvas = new FieldInventoryCanvas(transform, inventory, Close, Select, UseSelected);
             inventory.Changed += Render;
-            if (health && playerBar != null)
+            if (well)
             {
-                health.HealthChanged += RenderHealth;
-                RenderHealth(health.HealthRemaining, health.MaxHealth);
+                crab = FindAnyObjectByType<DrumGuardianBoss>(FindObjectsInactive.Include);
+                if (crab) crabHealth = crab.GetComponent<EnemyHealth>();
+                portal = FindAnyObjectByType<Level2ExitPortal>(FindObjectsInactive.Include);
             }
+            if (FieldInventory.NeedsTitle) canvas.ShowTitle(this);
             Render();
         }
 
         private void Update()
         {
             if (canvas == null || !inventory) return;
-            UpdateSceneHud();
+            if (inventory.IsShopBlocked && panel != Panel.Closed) Close();
+            if (inventory.InFinale) return;
+            canvas.RefreshSouls();
             if (!Level1Manager.CanPlay || inventory.IsPlayerDead)
             {
                 if (panel != Panel.Closed) Close();
                 return;
             }
+            if (panel == Panel.Inventory) inventory.TickBagCooldowns();
             canvas.RefreshCooldowns(panel == Panel.Inventory, selected);
             var keyboard = Keyboard.current;
             if (keyboard == null) return;
@@ -75,41 +65,36 @@ namespace SacredDrum.Gameplay
                 else if (keyboard.digit2Key.wasPressedThisFrame || keyboard.numpad2Key.wasPressedThisFrame) UseQuick(FieldItem.LargeElixir);
                 else if (keyboard.digit3Key.wasPressedThisFrame || keyboard.numpad3Key.wasPressedThisFrame) UseQuick(FieldItem.Ward);
                 else if (keyboard.digit4Key.wasPressedThisFrame || keyboard.numpad4Key.wasPressedThisFrame) UseQuick(FieldItem.HerbalTea);
+                else if (keyboard.digit5Key.wasPressedThisFrame || keyboard.numpad5Key.wasPressedThisFrame) UseQuick(FieldItem.FireCharm);
+                else if (keyboard.digit6Key.wasPressedThisFrame || keyboard.numpad6Key.wasPressedThisFrame) UseQuick(FieldItem.BindingCharm);
             }
+        }
+
+        // Damage, healing and equipment changes run in Update, after this view handles input.
+        private void LateUpdate()
+        {
+            if (canvas != null && inventory) UpdateSceneHud();
         }
 
         private void UpdateSceneHud()
         {
             var manager = Level1Manager.Instance;
-            if (notice != null) notice.text = manager ? manager.VisibleMessage : "";
-            if (wardBuff != null && wardTime != null) UpdateBuff(wardBuff, wardTime, inventory.WardRemaining);
-            if (teaBuff != null && teaTime != null) UpdateBuff(teaBuff, teaTime, inventory.TeaRemaining);
-            if (bossStatus == null) return;
-            bool showBoss = boss && boss.IsInCombat;
-            bossStatus.style.display = showBoss ? DisplayStyle.Flex : DisplayStyle.None;
-            if (!showBoss) return;
-            bossBar.highValue = bossHealth.MaxHealth;
-            bossBar.value = bossHealth.HealthRemaining;
-            bossBar.title = $"{bossHealth.CurrentHealth} / {bossHealth.MaxHealth}";
-            bossText.text = boss.MoveLabel;
-        }
-
-        private static Label ConfigureBuff(VisualElement row, FieldItem item)
-        {
-            row.tooltip = FieldItemCatalog.Get(item).Name;
-            row.Q(className: "field-buff-icon").style.backgroundImage = new StyleBackground(FieldItemCatalog.Icon(item));
-            return row.Q<Label>();
-        }
-
-        private static void UpdateBuff(VisualElement row, Label label, float remaining)
-        {
-            row.style.display = remaining > 0f ? DisplayStyle.Flex : DisplayStyle.None;
-            int seconds = Mathf.CeilToInt(remaining);
-            if (seconds > 0 && (label.userData is not int last || last != seconds))
-            {
-                label.text = $"{seconds}s";
-                label.userData = seconds;
-            }
+            string message = inventory.Feedback;
+            if (inventory.InFinale) message = courtyard.Prompt;
+            else if (courtyard && courtyard.IsBossActive) message = courtyard.Prompt ?? message;
+            else if (message == null)
+                message = manager ? manager.VisibleMessage : well ? well.Notice : courtyard ? courtyard.Prompt : null;
+            if (well && well.IsExploring && string.IsNullOrEmpty(message) && portal && portal.isActiveAndEnabled)
+                message = portal.Hint;
+            canvas.RefreshCampaignHud(message);
+            if (boss && boss.IsInCombat)
+                canvas.Boss("Chuột Tro", boss.MoveLabel, bossHealth.CurrentHealth, bossHealth.MaxHealth);
+            else if (crab && crab.IsInCombat)
+                canvas.Boss("Cua Đá Hắc Thủy", crab.MoveLabel, crabHealth.CurrentHealth, crabHealth.MaxHealth);
+            else if (courtyard && courtyard.IsBossActive)
+                canvas.Boss("Quỷ Trống Đồng", courtyard.BossAction,
+                    courtyard.BossHealthRemaining, DinhLangEncounter.BossHealthMax);
+            else canvas.Boss(null, null, 0, 0);
         }
 
         private void UseQuick(FieldItem id)
@@ -131,10 +116,10 @@ namespace SacredDrum.Gameplay
         private void Toggle(Panel requested)
         {
             if (panel == requested) { Close(); return; }
-            if (requested == Panel.Shop && inventory.IsShopBlocked)
+            if (inventory.IsShopBlocked)
             {
-                if (Level1Manager.Instance) Level1Manager.Instance.ShowMessage(FieldInventory.ShopBlockedMessage, 2.5f);
-                else FindAnyObjectByType<GiengLangAdventure>()?.ShowExternalNotice(FieldInventory.ShopBlockedMessage, 2.5f);
+                inventory.Notify(requested == Panel.Shop ? FieldInventory.ShopBlockedMessage :
+                    "Túi đồ bị khóa trong trận boss.");
                 return;
             }
             if (panel == Panel.Closed && GameplayFlow.IsReading) return;
@@ -151,14 +136,6 @@ namespace SacredDrum.Gameplay
             if (modalOwner == this) modalOwner = null;
             GameplayFlow.Read(this, false);
             if (canvas != null) Render();
-        }
-
-        private void RenderHealth(float current, int max)
-        {
-            if (playerBar == null || !health) return;
-            playerBar.highValue = max;
-            playerBar.value = current;
-            playerBar.title = $"HP  {health.CurrentHealth} / {max}";
         }
 
         private void Render()
@@ -181,7 +158,6 @@ namespace SacredDrum.Gameplay
         private void OnDestroy()
         {
             if (inventory) inventory.Changed -= Render;
-            if (health) health.HealthChanged -= RenderHealth;
         }
     }
 }

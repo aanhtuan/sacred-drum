@@ -7,7 +7,10 @@ namespace SacredDrum.Gameplay
     {
         public const int FarmHealth = 45;
         public const int SummonedHealth = 15;
-        private const int BiteDamage = 8;
+        private bool crab;
+        private Vector2 snapDirection;
+        private float Windup => crab ? .46f : FarmBiteWindup;
+        private float Reach => crab ? 1.05f : FarmBiteRange;
         [SerializeField] private Vector2 patrolOffset = Vector2.right * 1.5f;
         [SerializeField] private Vector2[] patrolRoute;
         [SerializeField] private Sprite lootSprite;
@@ -23,6 +26,7 @@ namespace SacredDrum.Gameplay
         private PlayerHealth player;
         private PlayerHealthAndScore wellPlayer;
         private GiengLangAdventure wellAdventure;
+        private DinhLangEncounter village;
         private Vector2 home, previousPosition;
         private float deathAt, nextBite, biteStartedAt, biteImpactAt, strideDistance, speed, blockedFor;
         private float respawnAt, hitFreezeUntil;
@@ -43,7 +47,8 @@ namespace SacredDrum.Gameplay
 
         private Transform PlayerTransform => player ? player.transform : wellPlayer ? wellPlayer.transform : null;
         private bool PlayerAlive => player ? !player.IsDead : wellPlayer && wellPlayer.currentHP > 0;
-        private bool CanAct => Level1Manager.CanPlay && (!wellAdventure || (wellAdventure.IsExploring && !wellAdventure.QuizOpen));
+        private bool CanAct => Level1Manager.CanPlay && (!village || village.GuardsCanAttack) &&
+             (!wellAdventure || (wellAdventure.IsExploring && !wellAdventure.QuizOpen));
 
         internal static Sprite DefaultLootSprite { get; private set; }
         internal bool CanRespawn => !summoned;
@@ -59,6 +64,7 @@ namespace SacredDrum.Gameplay
 
         private void Awake()
         {
+            crab = name.StartsWith("Cua ", System.StringComparison.OrdinalIgnoreCase);
             body = GetComponent<Rigidbody2D>();
             health = GetComponent<EnemyHealth>();
             sprite = GetComponent<SpriteRenderer>();
@@ -72,6 +78,7 @@ namespace SacredDrum.Gameplay
         {
             inventory = FindAnyObjectByType<FieldInventory>();
             wellAdventure = FindAnyObjectByType<GiengLangAdventure>();
+            village = GetComponentInParent<DinhLangEncounter>();
             if (inventory)
             {
                 player = inventory.GetComponent<PlayerHealth>();
@@ -94,8 +101,9 @@ namespace SacredDrum.Gameplay
 
         private void DamagePlayer(Vector2 toward)
         {
-            if (player) player.TakeDamage(BiteDamage, toward);
-            else if (wellPlayer) wellPlayer.TakeDamage(BiteDamage, toward, 2f);
+            int biteDamage = crab ? 10 : 8;
+            if (player) player.TakeDamage(biteDamage, toward);
+            else if (wellPlayer) wellPlayer.TakeDamage(biteDamage, toward, 2f);
         }
 
         private void OnDamaged()
@@ -150,7 +158,7 @@ namespace SacredDrum.Gameplay
             if (Time.time < hitFreezeUntil || health.IsHurt || health.IsStaggered)
             {
                 bitePhase = BitePhase.None;
-                body.linearVelocity = Vector2.MoveTowards(body.linearVelocity, Vector2.zero, 28f * Time.fixedDeltaTime);
+                if (!health.ApplyRecoil()) body.linearVelocity = Vector2.zero;
                 return;
             }
             strideDistance += distance;
@@ -164,7 +172,8 @@ namespace SacredDrum.Gameplay
                     nextBite = Time.time + 1.4f;
                     DamagePlayer(toward);
                 }
-                Move(toward, 1.65f);
+                if (toward.sqrMagnitude < .61f * .61f) body.linearVelocity = Vector2.zero;
+                else Move(toward, 1.65f);
                 return;
             }
 
@@ -211,30 +220,34 @@ namespace SacredDrum.Gameplay
                 if (Time.time < nextBite || !CanBite(toward)) return false;
                 bitePhase = BitePhase.Windup;
                 biteStartedAt = Time.time;
-                nextBite = biteStartedAt + FarmBiteWindup + FarmBiteCooldown;
+                snapDirection = toward.normalized;
+                nextBite = biteStartedAt + Windup + FarmBiteCooldown;
             }
 
             // The pose animates in place; patrol motion stays off through the snap and recovery.
             body.linearVelocity = Vector2.zero;
-            if (Mathf.Abs(toward.x) > .01f) sprite.flipX = toward.x > 0f;
-            if (Time.time >= biteStartedAt + FarmBiteWindup)
+            Vector2 facing = crab ? snapDirection : toward;
+            if (Mathf.Abs(facing.x) > .01f) sprite.flipX = facing.x > 0f;
+            if (Time.time >= biteStartedAt + Windup)
             {
                 bitePhase = BitePhase.Recovery;
                 biteImpactAt = Time.time;
-                if (CanBite(toward)) DamagePlayer(toward);
+                if (crab) AttackArc.Create(body.position, snapDirection, true, Reach, 48f);
+                if (CanBite(toward) && (!crab || Vector2.Dot(toward.normalized, snapDirection) >= .67f))
+                    DamagePlayer(toward);
             }
             return true;
         }
 
         private bool CanBite(Vector2 toward) =>
-            PlayerTransform && PlayerAlive && toward.sqrMagnitude <= FarmBiteRange * FarmBiteRange &&
+            PlayerTransform && PlayerAlive && toward.sqrMagnitude <= Reach * Reach &&
             CombatSight.IsClear(body.position, PlayerTransform.position, gameObject, PlayerTransform.gameObject);
 
         private Sprite BitePose()
         {
             if (biteFrames == null || biteFrames.Length != 4) return idleFrame;
             if (bitePhase == BitePhase.Windup)
-                return biteFrames[Time.time - biteStartedAt < FarmBiteWindup / 2f ? 0 : 1];
+                return biteFrames[Time.time - biteStartedAt < Windup / 2f ? 0 : 1];
             return biteFrames[Time.time - biteImpactAt < FarmBiteSnap ? 2 : 3];
         }
 
@@ -290,6 +303,7 @@ namespace SacredDrum.Gameplay
             deathAt = Time.time;
             respawnAt = deathAt + RespawnDelay;
             if (summoned || !inventory) return;
+            FieldLoot.RollShard(inventory, body.position, .30f);
             FieldLoot.Drop(inventory, body.position, FieldInventory.FarmGold, inventory.RollGearDrop(.45f), lootSprite);
         }
     }

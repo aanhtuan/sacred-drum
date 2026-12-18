@@ -6,6 +6,7 @@ namespace SacredDrum.Gameplay
     public sealed class Lamp : MonoBehaviour
     {
         [SerializeField] private Sprite litSprite;
+        internal readonly CheckpointRest Rest = new();
         private PlayerController nearbyPlayer;
         private SpriteRenderer sprite;
         private Collider2D checkpointZone;
@@ -29,8 +30,10 @@ namespace SacredDrum.Gameplay
         {
             if (nearbyPlayer && nearbyPlayer.CanControl && nearbyPlayer.InteractPressed) Activate();
             if (sprite == null) return;
-            sprite.color = IsActive ? new Color(1f, .9f, .55f) : IsLit ? new Color(.75f, .85f, .65f) : new Color(.6f, .6f, .65f);
+            sprite.color = Tint(IsActive, IsLit);
         }
+
+        internal static Color Tint(bool active, bool lit) => active ? new Color(1f, .9f, .55f) : lit ? new Color(.75f, .85f, .65f) : new Color(.6f, .6f, .65f);
 
         public void Activate()
         {
@@ -57,7 +60,6 @@ namespace SacredDrum.Gameplay
             PlayerController player = other.GetComponent<PlayerController>();
             if (player == null) return;
             nearbyPlayer = player;
-            if (Level1Manager.CanPlay) Level1Manager.Instance?.ShowMessage("E — Lưu điểm hồi sinh tại đèn", 3f);
         }
         private void OnTriggerExit2D(Collider2D other)
         {

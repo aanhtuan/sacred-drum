@@ -199,13 +199,13 @@ namespace SacredDrum.EditorTools
                 await Wait(Mathf.Max(.2f, deathClipDuration) + .15f);
                 Check("dead enemy removed after animation", enemy == null);
                 player.Respawn();
-                await Wait(0.9f);
+                await Wait(2.1f);
                 Place(body, origin);
                 player.TakeDamage(player.MaxHealth, Vector2.right);
                 await Wait(0.85f);
                 Check("player death respawns with full health", player.CurrentHealth == 100);
 
-                // The concealed pit bypasses the still-active respawn immunity.
+                // The pit must respect respawn protection before dealing a single half-health hit.
                 var pit = UnityEngine.Object.FindObjectsByType<FieldFlipPit>().First();
                 var pitData = new SerializedObject(pit);
                 Vector2 across = pitData.FindProperty("eastWestTravel").boolValue ? Vector2.up : Vector2.right;
@@ -213,7 +213,9 @@ namespace SacredDrum.EditorTools
                 Vector2 feetOffset = (Vector2)player.GetComponent<Collider2D>().bounds.center - body.position;
                 Place(body, (Vector2)pit.transform.position + across * (.15f * side) - feetOffset);
                 await Wait(.07f);
-                Check("fatal pit defeats Minh immediately despite respawn immunity", player.IsDead);
+                Check("pit respects spawn protection", player.CurrentHealth == player.MaxHealth);
+                await Wait(2.1f);
+                Check("pit costs half health without armor", player.CurrentHealth == player.MaxHealth / 2);
             }
             catch (Exception error) { results.Add("FAIL exception " + error); }
             finally

@@ -62,7 +62,7 @@ namespace SacredDrum.Gameplay
             titleText.text = pedestal.pedestalTitle;
             questionText.text = pedestal.questionText;
             textA.text = pedestal.optionA; textB.text = pedestal.optionB; textC.text = pedestal.optionC;
-            feedbackText.text = "Manh mối ở bia và ba đèn bên giếng. Esc để quay lại quan sát.";
+            feedbackText.text = "Manh mối ở bia và ba đèn bên giếng.";
             Show();
         }
         public void OpenClues(WellClues source)

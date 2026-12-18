@@ -36,7 +36,9 @@ namespace SacredDrum.Gameplay
             }
         }
 
-        private void HandleSolved(StonePedestal _)
+        private void HandleSolved(StonePedestal _) => UpdateProgress(false);
+
+        internal void UpdateProgress(bool restoring)
         {
             if (completed || pedestals.Count == 0) return;
 
@@ -51,6 +53,7 @@ namespace SacredDrum.Gameplay
             if (objectToEnableOnComplete != null) objectToEnableOnComplete.SetActive(true);
             if (objectToDisableOnComplete != null) objectToDisableOnComplete.SetActive(false);
 
+            if (restoring) return;
             if (sfxSource != null && completeClip != null)
             {
                 sfxSource.PlayOneShot(completeClip);

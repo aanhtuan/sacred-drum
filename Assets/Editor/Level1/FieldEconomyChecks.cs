@@ -9,7 +9,6 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.SceneManagement;
-using UnityEngine.UIElements;
 using Key = UnityEngine.InputSystem.Key;
 using Object = UnityEngine.Object;
 using CanvasButton = UnityEngine.UI.Button;
@@ -62,17 +61,18 @@ namespace SacredDrum.EditorTools
             var bossHealth = boss.GetComponent<EnemyHealth>();
             var key = Object.FindAnyObjectByType<LevelKey>();
             var view = Object.FindAnyObjectByType<FieldInventoryView>();
-            var hud = view.GetComponent<UIDocument>().rootVisualElement;
             var canvas = view.transform.Find("Field UI Canvas");
+            var bossPanel = canvas.Find("Boss");
+            var bossLabel = bossPanel.Find("Name").GetComponent<CanvasText>();
             Check(FieldItemCatalog.Items.Select(item => FieldItemCatalog.Icon(item.Id)).Distinct().Count() == FieldItemCatalog.Items.Count &&
                 FieldItemCatalog.Items.All(item => FieldItemCatalog.Icon(item.Id)), "all inventory icons are distinct and imported");
-            Check(canvas && canvas.GetComponent<Canvas>() && canvas.Find("field-belt").childCount == 5,
-                "Canvas HUD has four quick slots and its gold shortcut strip");
+            Check(canvas && canvas.GetComponent<Canvas>() && !canvas.Find("field-belt"),
+                "HUD has no inventory belt");
             var manager = Level1Manager.Instance;
-            var wardBuff = hud.Q("ward-buff");
-            var teaBuff = hud.Q("tea-buff");
-            Check(wardBuff.resolvedStyle.display == DisplayStyle.None &&
-                teaBuff.resolvedStyle.display == DisplayStyle.None, "inactive buff badges start hidden");
+            var wardBuff = canvas.Find("CampaignVitals/ward-buff");
+            var teaBuff = canvas.Find("CampaignVitals/tea-buff");
+            Check(!wardBuff.gameObject.activeSelf &&
+                !teaBuff.gameObject.activeSelf, "inactive buff badges start hidden");
             cycle.period = 600f;
             cycle.RestartTimer();
             var scouts = cycle.enemyRoutes.Select(route => route.enemy).ToArray();
@@ -117,26 +117,26 @@ namespace SacredDrum.EditorTools
 
             Vector2 arena = boss.transform.position;
             Check(player.MaxHealth == 100 && player.CurrentHealth == 100 &&
-                hud.Q<ProgressBar>("field-hp").title == "HP  100 / 100", "player starts with 100 HP on the HUD");
+                canvas.Find("CampaignVitals/Health/HP").GetComponent<CanvasText>().text == "HP  100 / 100", "player starts with 100 HP on the HUD");
             Check(bossHealth.MaxHealth == 500, "boss starts with 500 HP");
-            Check(hud.Q("keykeeper-status").resolvedStyle.display == DisplayStyle.None, "boss HUD is hidden out of combat");
+            Check(!bossPanel.gameObject.activeSelf, "boss HUD is hidden out of combat");
 
             int retries = manager.RetryCount;
             Place(player, arena + Vector2.right * 1.18f);
             await Until(() => boss.Engaged && !GameplayFlow.IsFrozen, 1f);
             // Isolate armor and the HUD here. The farm and final boss fights use real attack input.
             float starterDamage = bossHealth.TakeStaffDamage(inventory.StaffStrike(1f, out _), Vector2.zero);
-            await Until(() => hud.Q<ProgressBar>("keykeeper-hp").title == "491 / 500", .5f);
+            await Until(() => bossLabel.text.Contains("491 / 500"), .5f);
             Check(Near(starterDamage, 9f) && Near(bossHealth.HealthRemaining, 491f),
                 "starter staff deals 9 damage through boss armor");
-            Check(boss.Engaged && hud.Q("keykeeper-status").resolvedStyle.display == DisplayStyle.Flex &&
-                hud.Q<ProgressBar>("keykeeper-hp").title == "491 / 500", "engaging the boss reveals its name and current HP");
+            Check(boss.Engaged && bossPanel.gameObject.activeSelf &&
+                bossLabel.text.Contains("491 / 500"), "engaging the boss reveals its name and current HP");
             await Until(() => player.CurrentHealth < 100, 2f);
             Check(player.CurrentHealth == 62, "the real tail attack deals 38 damage");
             Place(player, new Vector2(17.5f, -4.5f));
             await Until(() => !boss.Engaged, .6f);
             await Wait(.05f);
-            Check(hud.Q("keykeeper-status").resolvedStyle.display == DisplayStyle.None, "retreat hides the boss HUD");
+            Check(!bossPanel.gameObject.activeSelf, "retreat hides the boss HUD");
 
             // Isolate the retry from subsequent boss move choice and phase timing.
             Place(player, new Vector2(4.5f, -30.5f));
@@ -228,7 +228,7 @@ namespace SacredDrum.EditorTools
             await CollectDrop(player, inventory, second, FieldInventory.FarmGold * 2);
             Check(inventory.Gold == FieldInventory.FarmGold * 2, $"second pickup adds its gold once (wallet: {inventory.Gold})");
 
-            await ExerciseInventory(canvas, hud, player, inventory, rats);
+            await ExerciseInventory(canvas, player, inventory, rats);
 
             Vector2 retreat = new(17.5f, -4.5f);
             // Fixtures deliberately move enemies away from their authored spawn points.
@@ -275,7 +275,7 @@ namespace SacredDrum.EditorTools
             await Until(() => boss.Engaged, 1f);
             await Tap(Key.B);
             Check(boss.Engaged && !FieldInventoryView.IsOpen && Time.timeScale > 0 &&
-                hud.Q<Label>("field-notice").text == "Không thể mở Cửa hàng khi đang giao tranh với Boss",
+                canvas.Find("CampaignNotice/Notice").GetComponent<CanvasText>().text == "Không thể mở Cửa hàng khi đang giao tranh với Boss",
                 "B is blocked without freezing time and shows the warning in boss combat");
             Check(!inventory.Buy(FieldItem.SmallElixir) && inventory.Gold == shopGold &&
                 inventory.Count(FieldItem.SmallElixir) == elixirs, "direct purchase with enough gold is also blocked in boss combat");
@@ -329,7 +329,8 @@ namespace SacredDrum.EditorTools
             Place(player, fragment.transform.position);
             await Until(() => manager.State == LevelState.Won, 1f);
             Check(manager.State == LevelState.Won && manager.FragmentCollected, "fragment trigger wins Level 1");
-            Submit(hud.Q<Button>("restart"));
+            await Until(() => canvas.Find("Story").gameObject.activeSelf, 1f);
+            Click(Child<CanvasButton>(canvas, "Next"));
             await Until(() => SceneManager.GetActiveScene().name == "Level2_GiengLang", 8f);
             Check(SceneManager.GetActiveScene().name == "Level2_GiengLang", "continue button loads the real Level 2 scene");
         }
@@ -344,7 +345,7 @@ namespace SacredDrum.EditorTools
             await Until(() => inventory.Gold >= expectedGold, 1.2f);
         }
 
-        private static async Task ExerciseInventory(Transform canvas, VisualElement hud, PlayerHealth player, FieldInventory inventory,
+        private static async Task ExerciseInventory(Transform canvas, PlayerHealth player, FieldInventory inventory,
             FieldForager[] rats)
         {
             await Tap(Key.B);
@@ -396,8 +397,8 @@ namespace SacredDrum.EditorTools
             await Tap(Key.Digit1);
             Check(inventory.Count(FieldItem.SmallElixir) == 1 && Near(player.HealthRemaining, healed),
                 "cooldown blocks repeat consumption");
-            Check(canvas.Find("field-belt/quick-1/slot-cooldown").GetComponent<CanvasImage>().enabled,
-                "quick slot shows a radial cooldown overlay");
+            Check(!FieldInventoryView.IsOpen && inventory.CooldownRemaining(FieldItem.SmallElixir) > 0,
+                "keyboard use keeps the inventory closed");
 
             foreach (var rat in rats.Where(rat => rat && !rat.GetComponent<EnemyHealth>().IsDead))
             {
@@ -425,10 +426,11 @@ namespace SacredDrum.EditorTools
             player.TryHeal(player.MaxHealth);
             Check(inventory.Use(FieldItem.VitalStone) && player.MaxHealth == 100 && player.CurrentHealth == 100,
                 "removing the ring preserves full HP at 100");
-            Check(inventory.Use(FieldItem.VitalStone) && player.MaxHealth == 130 && player.CurrentHealth == 130 &&
-                Object.FindAnyObjectByType<FieldInventoryView>().GetComponent<UIDocument>().rootVisualElement
-                    .Q<ProgressBar>("field-hp").title == "HP  130 / 130",
-                "equipping the ring preserves full HP at 130 and immediately updates the HUD");
+            bool restored = inventory.Use(FieldItem.VitalStone);
+            await Until(() => canvas.Find("CampaignVitals/Health/HP").GetComponent<CanvasText>().text == "HP  130 / 130", .5f);
+            Check(restored && player.MaxHealth == 130 && player.CurrentHealth == 130 &&
+                canvas.Find("CampaignVitals/Health/HP").GetComponent<CanvasText>().text == "HP  130 / 130",
+                "equipping the ring preserves full HP at 130 and updates the HUD");
 
             // Controlled equipment fixtures cover every effect independently of random drops.
             for (int i = 0; i < 6; i++) inventory.ReceiveLoot(0, FieldItem.BronzeShard);
@@ -462,8 +464,8 @@ namespace SacredDrum.EditorTools
             Check(Near(inventory.MoveMultiplier, 1.35f) && inventory.Count(FieldItem.HerbalTea) == 0 &&
                 teaCooldown > 0f && teaCooldown <= 10f && teaCooldown + activatedTeaAt - teaPressedAt >= 9.98f,
                 "4 adds 20 percent movement and starts 10 second cooldown");
-            var wardBuff = hud.Q("ward-buff");
-            var teaBuff = hud.Q("tea-buff");
+            var wardBuff = canvas.Find("CampaignVitals/ward-buff");
+            var teaBuff = canvas.Find("CampaignVitals/tea-buff");
             Check(BuffVisible(wardBuff, inventory.WardRemaining) && BuffVisible(teaBuff, inventory.TeaRemaining),
                 "both live buff badges show icons and remaining duration");
             await WaitGame(.85f);
@@ -511,10 +513,10 @@ namespace SacredDrum.EditorTools
             Place(player, new Vector2(40.5f, -7.5f));
             await Until(() => Time.time > activatedTeaAt + 8f, 10f);
             Check(Near(inventory.MoveMultiplier, 1.15f) && inventory.TeaRemaining == 0f &&
-                teaBuff.resolvedStyle.display == DisplayStyle.None, "tea effect and badge expire after 8 seconds");
+                !teaBuff.gameObject.activeSelf, "tea effect and badge expire after 8 seconds");
             await Until(() => Time.time > activatedWardAt + 10f, 4f);
             Check(Near(inventory.DamageTakenMultiplier, .9f) && inventory.WardRemaining == 0f &&
-                wardBuff.resolvedStyle.display == DisplayStyle.None, "ward effect and badge expire after 10 seconds");
+                !wardBuff.gameObject.activeSelf, "ward effect and badge expire after 10 seconds");
             player.TryHeal(player.MaxHealth);
             player.TakeDamage(143); // With the ring, 143 raw damage rounds to 129.
             bool nearDeathRatioPreserved = Near(player.HealthRemaining, 1f) &&
@@ -526,10 +528,10 @@ namespace SacredDrum.EditorTools
 
         private static bool Near(float a, float b) => Mathf.Abs(a - b) < .015f;
 
-        private static bool BuffVisible(VisualElement row, float remaining) =>
-            row.resolvedStyle.display == DisplayStyle.Flex && remaining > 0f &&
-            row.Q(className: "field-buff-icon").resolvedStyle.backgroundImage.sprite &&
-            int.TryParse(row.Q<Label>().text.TrimEnd('s'), out int seconds) &&
+        private static bool BuffVisible(Transform row, float remaining) =>
+            row.gameObject.activeInHierarchy && remaining > 0f &&
+            row.Find("Icon").GetComponent<CanvasImage>().sprite &&
+            int.TryParse(row.Find("Seconds").GetComponent<CanvasText>().text.TrimEnd('s'), out int seconds) &&
             Mathf.Abs(seconds - Mathf.CeilToInt(remaining)) <= 1;
 
         private static T Child<T>(Transform parent, string name) where T : Component =>
@@ -556,13 +558,6 @@ namespace SacredDrum.EditorTools
             frame = Time.frameCount;
             Send();
             await Until(() => Time.frameCount >= frame + 2, 1.5f);
-        }
-
-        private static void Submit(Button button)
-        {
-            using var evt = NavigationSubmitEvent.GetPooled();
-            evt.target = button;
-            button.SendEvent(evt);
         }
 
         private static void Send(params Key[] keys)

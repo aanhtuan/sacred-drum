@@ -14,17 +14,28 @@ namespace SacredDrum.Gameplay
 
         private Rigidbody2D body;
         private float stunnedUntil;
-        private float crabPushStart, crabPushDuration;
-        private Vector2 crabPush;
+        private float dashUntil, dashReadyAt, jumpUntil, jumpReadyAt;
+        private Vector2 dashDirection;
+        internal const float JumpDuration = .52f;
+        public bool IsAirborne => Time.time < jumpUntil && !IsStunned;
+        public bool IsDashing => Time.time < dashUntil && !IsStunned;
+        public float DashCooldown => Mathf.Max(0, dashReadyAt - Time.time);
+        private float impactPushStart, impactPushDuration;
+        private Vector2 impactPush;
 
-        internal void ReactToCrab(Vector2 direction, float stun, bool launch, bool spin)
+        internal void ReactToBoss(Vector2 direction, float stun, bool launch, bool spin = false)
         {
+            if (direction.sqrMagnitude < .001f) direction = -LastFacingDirection;
+            direction.Normalize();
+            dashUntil = jumpUntil = 0;
             stunnedUntil = Time.time + stun;
-            crabPushStart = Time.time;
-            crabPushDuration = launch ? .32f : .12f;
-            crabPush = direction * (launch ? 7f : 4f);
+            impactPushStart = Time.time;
+            impactPushDuration = launch ? .42f : .19f;
+            impactPush = direction * (launch ? 8.6f : 5.2f);
             body.linearVelocity = Vector2.zero;
-            GetComponent<MinhSpriteAnimation>()?.PlayCrabHit(stun, launch, spin, direction.x);
+            GetComponent<MinhSpriteAnimation>()?.PlayBossHit(stun, launch, spin, direction.x);
+            CombatFeedback.Impact(false);
+            GameplayFlow.HitStop(launch ? .065f : .035f);
         }
         private float speedMultiplier = 1f;
         private bool inputBlocked;
@@ -36,10 +47,20 @@ namespace SacredDrum.Gameplay
         private PlayerHealth health;
         private PlayerHealthAndScore stats;
         private FieldInventory inventory;
+        private Transform opponent;
+        private float spacingUntil, spacing;
+
+        internal void KeepDistance(Transform target, float radius, float seconds)
+        {
+            opponent = target;
+            spacing = radius;
+            spacingUntil = Time.time + seconds;
+        }
 
         public void ClearMotion()
         {
-            stunnedUntil = crabPushDuration = 0;
+            opponent = null;
+            dashUntil = jumpUntil = stunnedUntil = impactPushDuration = 0;
             MoveInput = Vector2.zero;
             IsSprinting = IsCrouching = AttackPressed = InteractPressed = JumpPressed = false;
             StopMoving();
@@ -50,7 +71,7 @@ namespace SacredDrum.Gameplay
         {
             if (Time.time < iceReadyAt) return;
             iceReadyAt = Time.time + 4f;
-            crabPushDuration = 0;
+            impactPushDuration = 0;
             StopFor(.65f);
             StartCoroutine(Thaw());
         }
@@ -86,7 +107,10 @@ namespace SacredDrum.Gameplay
         public void KnockBack(Vector2 direction)
         {
             stunnedUntil = Time.time + .22f;
-            body.linearVelocity = direction.normalized * 3.5f;
+            impactPushStart = Time.time;
+            impactPushDuration = .21f;
+            impactPush = direction.normalized * 6f;
+            body.linearVelocity = impactPush;
         }
         private InputAction moveAction;
         private InputAction attackAction;
@@ -96,6 +120,12 @@ namespace SacredDrum.Gameplay
         private InputAction jumpAction;
 
         public Vector2 MoveInput { get; private set; }
+        internal void FaceAttack(Vector2 aim)
+        {
+            LastFacingDirection = Mathf.Abs(aim.x) > Mathf.Abs(aim.y)
+                ? Vector2.right * Mathf.Sign(aim.x) : Vector2.up * Mathf.Sign(aim.y);
+        }
+
         public Vector2 LastFacingDirection { get; private set; } = Vector2.down;
         public bool IsSprinting { get; private set; }
         public bool IsCrouching { get; private set; }
@@ -160,7 +190,7 @@ namespace SacredDrum.Gameplay
 
         private void Update()
         {
-            if (GameplayFlow.IsFrozen && IsStunned)
+            if (GameplayFlow.IsFrozen)
             {
                 AttackPressed = InteractPressed = JumpPressed = false;
                 return;
@@ -173,33 +203,58 @@ namespace SacredDrum.Gameplay
             IsCrouching = crouchAction != null && crouchAction.IsPressed();
             AttackPressed = attackAction != null && attackAction.WasPressedThisFrame();
             InteractPressed = interactAction != null && interactAction.WasPressedThisFrame();
-            JumpPressed = jumpAction != null && jumpAction.WasPressedThisFrame();
             UpdateFacingDirection();
+            JumpPressed = false;
+            if (IsStunned || IsCrouching || IsDashing || IsAirborne || impactPushDuration > 0) return;
+            if (Keyboard.current != null && Keyboard.current.kKey.wasPressedThisFrame && Time.time >= dashReadyAt)
+            {
+                dashDirection = MoveInput.sqrMagnitude > .01f ? MoveInput.normalized : LastFacingDirection;
+                dashUntil = Time.time + .16f;
+                dashReadyAt = Time.time + 1.6f;
+            }
+            else if (jumpAction != null && jumpAction.WasPressedThisFrame() && Time.time >= jumpReadyAt)
+            {
+                JumpPressed = true;
+                jumpUntil = Time.time + JumpDuration;
+                jumpReadyAt = Time.time + .85f;
+            }
         }
 
         private void FixedUpdate()
         {
             if (!CanControl) { StopMoving(); return; }
-            if (crabPushDuration > 0f)
+            if (impactPushDuration > 0f)
             {
-                float progress = (Time.time - crabPushStart) / crabPushDuration;
-                body.linearVelocity = crabPush * Mathf.Clamp01(1f - progress);
-                if (progress >= 1f) crabPushDuration = 0f;
+                float progress = (Time.time - impactPushStart) / impactPushDuration;
+                body.linearVelocity = impactPush * Mathf.Pow(Mathf.Clamp01(1f - progress), 1.5f);
+                if (progress >= 1f) impactPushDuration = 0f;
             }
             if (IsStunned) return;
+            if (IsDashing)
+            {
+                body.linearVelocity = dashDirection * 12f;
+                return;
+            }
             float speed = moveSpeed * WaterSpeed * speedMultiplier * PuddleSpeed;
             if (inventory) speed *= inventory.MoveMultiplier;
             if (IsSprinting) speed *= sprintMultiplier;
             if (IsCrouching) speed *= crouchMultiplier;
-            body.linearVelocity = MoveInput * speed + CurrentVelocity;
+            Vector2 step = MoveInput * speed;
+            if (opponent && opponent.gameObject.activeInHierarchy && Time.time < spacingUntil)
+            {
+                // Only trim the inward step. Sidestepping, retreat, dash and knockback stay free.
+                Vector2 delta = (Vector2)opponent.position - body.position;
+                float allowed = Mathf.Max(0, delta.magnitude - spacing) / Time.fixedDeltaTime;
+                Vector2 toward = delta.normalized;
+                step -= toward * Mathf.Max(0, Vector2.Dot(step, toward) - allowed);
+            }
+            body.linearVelocity = step + CurrentVelocity;
         }
 
         private void UpdateFacingDirection()
         {
             if (MoveInput.sqrMagnitude < 0.001f) return;
-            LastFacingDirection = Mathf.Abs(MoveInput.x) > Mathf.Abs(MoveInput.y)
-                ? new Vector2(Mathf.Sign(MoveInput.x), 0f)
-                : new Vector2(0f, Mathf.Sign(MoveInput.y));
+            FaceAttack(MoveInput);
         }
 
         private void EnableActions(bool enabled)

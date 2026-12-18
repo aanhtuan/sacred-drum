@@ -17,10 +17,10 @@ namespace SacredDrum.Gameplay
             PreciseHP = Mathf.Clamp(hp, 0, EffectiveMaxHP);
             currentHP = PreciseHP <= 0 ? 0 : Mathf.Max(1, Mathf.RoundToInt(PreciseHP));
         }
-        [Min(0f)] public float invincibleDuration = 1.0f;
+
 
         [Header("Điểm số (Score)")]
-        public int currentScore = 0;
+        public int currentScore => CampaignRun.Current.score;
 
         [Header("Giao diện HUD (kéo TextMeshProUGUI vào)")]
         public TextMeshProUGUI hpText;
@@ -36,14 +36,16 @@ namespace SacredDrum.Gameplay
         public UnityEvent onPlayerDied;
 
         private float invincibleTimer;
-        private Rigidbody2D rb;
+        private PlayerController movement;
+        private DamageFlash flash;
         private FieldInventory inventory;
         public int EffectiveMaxHP => maxHP + (inventory ? inventory.BonusHealth : 0);
         public event Action Died;
 
         private void Awake()
         {
-            rb = GetComponent<Rigidbody2D>();
+            movement = GetComponent<PlayerController>();
+            if (!TryGetComponent(out flash)) flash = gameObject.AddComponent<DamageFlash>();
             inventory = GetComponent<FieldInventory>();
             if (!inventory) inventory = gameObject.AddComponent<FieldInventory>();
             SetHP(Mathf.Max(1, currentHP));
@@ -65,37 +67,26 @@ namespace SacredDrum.Gameplay
             RefreshHUD();
         }
 
-        private void Update()
-        {
-            if (invincibleTimer > 0f)
-            {
-                invincibleTimer -= Time.deltaTime;
-            }
-        }
-
         public void TakeDamage(int damage, Vector2 knockbackDir = default, float knockbackForce = 0f, bool water = false)
         {
-            if (GameplayFlow.IsFrozen || damage <= 0 || invincibleTimer > 0f || currentHP <= 0) return;
-            float finalDamage = inventory ? inventory.ResolveDamage(damage, water) : damage;
-            ApplyDamage(finalDamage, knockbackDir, knockbackForce);
+            if (currentHP <= 0 || !PlayerDamage.CanHit(movement, damage, invincibleTimer)) return;
+            ApplyDamage(inventory.ResolveDamage(damage, water), knockbackDir, knockbackForce);
         }
 
-        internal bool TriggerFatalTrap()
+        internal bool HeavyTrap()
         {
-            if (GameplayFlow.IsFrozen || currentHP <= 0) return false;
-            ApplyDamage(PreciseHP, Vector2.zero, 0f);
+            int damage = Mathf.CeilToInt(EffectiveMaxHP * .5f);
+            if (currentHP <= 0 || !PlayerDamage.CanHit(movement, damage, invincibleTimer)) return false;
+            TakeDamage(damage);
             return true;
         }
 
         private void ApplyDamage(float damage, Vector2 knockbackDir, float knockbackForce)
         {
             SetHP(inventory ? inventory.AfterDamage(PreciseHP - damage) : PreciseHP - damage);
-            invincibleTimer = invincibleDuration;
-
-            if (rb != null && knockbackForce > 0f && knockbackDir.sqrMagnitude > 0.001f)
-            {
-                rb.AddForce(knockbackDir.normalized * knockbackForce, ForceMode2D.Impulse);
-            }
+            invincibleTimer = Time.time + PlayerDamage.Immunity;
+            if (currentHP > 0)
+                PlayerDamage.React(movement, flash, knockbackForce > 0 ? knockbackDir : Vector2.zero, damage <= 0);
 
             if (sfxSource != null && hurtClip != null)
             {
@@ -120,7 +111,8 @@ namespace SacredDrum.Gameplay
         {
             GetComponent<MinhSpriteAnimation>()?.ResetDefeat();
             SetHP(EffectiveMaxHP);
-            invincibleTimer = protection;
+            invincibleTimer = Time.time + protection;
+            if (protection > 0) flash.Flash(protection);
             RefreshHUD();
         }
 
@@ -148,7 +140,7 @@ namespace SacredDrum.Gameplay
         public void AddScore(int points)
         {
             if (points == 0) return;
-            currentScore = Mathf.Max(0, currentScore + points);
+            CampaignRun.Current.Add(points);
 
             if (points > 0 && sfxSource != null && scoreClip != null)
             {

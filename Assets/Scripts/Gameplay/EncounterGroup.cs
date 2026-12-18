@@ -25,10 +25,8 @@ namespace SacredDrum.Gameplay
                 if (!member) continue;
                 homes[i] = member.transform.position;
                 member.Group = this;
-                member.Died += OnMemberDied;
             }
         }
-        private void OnDestroy() { foreach (var member in members) if (member) member.Died -= OnMemberDied; }
         private void Update()
         {
             if (State != EncounterState.NotStarted || !player || !player.CanControl) return;
@@ -41,9 +39,9 @@ namespace SacredDrum.Gameplay
         {
             if (State != EncounterState.NotStarted) return;
             State = EncounterState.Active;
-            Level1Manager.Instance?.ShowMessage(encounterTitle + " · Quan sát dấu báo đòn trước khi áp sát.");
+            Level1Manager.Instance?.ShowMessage(encounterTitle);
         }
-        private void OnMemberDied()
+        internal void OnMemberDied(Vector3 position)
         {
             if (State == EncounterState.Completed) return;
             foreach (var member in members) if (member && !member.IsDead) return;
@@ -52,9 +50,17 @@ namespace SacredDrum.Gameplay
                 Level1Manager.Instance.ShowMessage(encounterTitle + " đã yên. Tiến độ đã được lưu.");
             else
                 FindAnyObjectByType<GiengLangAdventure>()?.NotifyEncounterCleared();
-            // Reward once per clear, never per enemy restored during an unsuccessful attempt.
-            if (player && player.TryGetComponent<PlayerHealthAndScore>(out var stats)) stats.AddScore(members.Length * 10);
+            // A guarded crossing rewards exploration once, even if guards later revive.
+            if (members.Length > 1 && player && player.TryGetComponent<FieldInventory>(out var inventory))
+                FieldLoot.DropSoul(inventory, position, true);
         }
+        internal void RestoreCompleted()
+        {
+            State = EncounterState.Completed;
+            foreach (var member in members)
+                if (member && !member.GetComponent<WaterSpiritGuard>()) member.gameObject.SetActive(false);
+        }
+
         public void ResetAttempt()
         {
             if (State != EncounterState.Active) return;

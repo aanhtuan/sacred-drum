@@ -12,7 +12,12 @@ namespace SacredDrum.Gameplay
         private DinhLangEncounter encounter;
         private GUIStyle label;
 
-        private void Awake() => encounter = GetComponent<DinhLangEncounter>();
+        private void Start()
+        {
+            encounter = GetComponent<DinhLangEncounter>();
+            // Keep the legacy prompt only for scenes without the campaign HUD.
+            if (FindAnyObjectByType<FieldInventory>()) enabled = false;
+        }
 
         private void OnGUI()
         {
