@@ -20,11 +20,19 @@ namespace SacredDrum.Gameplay
             _ => "An Mộc lại bình yên. Ngoài đồng, mùa gặt vừa sang."
         };
 
+        private float nextSaveAttempt;
+
         private void RestoreDrum()
         {
             if (phase != Phase.Defeated || !DrumFragments.HasBoth) return;
+            if (Time.unscaledTime < nextSaveAttempt) return;
+            if (!CampaignRun.Current.TryFinish(player.GetComponent<FieldInventory>()))
+            {
+                Notify("Chưa lưu được kết quả. Hãy kiểm tra bộ nhớ. Đang thử lại…");
+                nextSaveAttempt = Time.unscaledTime + 2.5f;
+                return;
+            }
             SetPhase(Phase.Ending, FinaleDuration);
-            CampaignRun.Current.FinishStage(3, player.GetComponent<FieldInventory>());
             messageTime = 0;
             fragments.SetActive(false);
             player.GetComponent<PlayerCombat>()?.ResetAttack();

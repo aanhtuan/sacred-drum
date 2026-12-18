@@ -1,0 +1,2418 @@
+fileFormatVersion: 2
+guid: 79a2404100a66bf25a28f313eccc4eb4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6262866430914883034
+    second: MinhCombatSpear2_0
+  - first:
+      213: 5286779068106310611
+    second: MinhCombatSpear2_1
+  - first:
+      213: -3700558448254143604
+    second: MinhCombatSpear2_2
+  - first:
+      213: -900038751380858535
+    second: MinhCombatSpear2_3
+  - first:
+      213: -6548121905322256378
+    second: MinhCombatSpear2_4
+  - first:
+      213: 4360206529535941903
+    second: MinhCombatSpear2_5
+  - first:
+      213: 1684074389017026893
+    second: MinhCombatSpear2_6
+  - first:
+      213: 3830512897473303058
+    second: MinhCombatSpear2_7
+  - first:
+      213: -5207418124920720893
+    second: MinhCombatSpear2_8
+  - first:
+      213: 702813524086962577
+    second: MinhCombatSpear2_9
+  - first:
+      213: 7528324131768262050
+    second: MinhCombatSpear2_10
+  - first:
+      213: -2485231095084405767
+    second: MinhCombatSpear2_11
+  - first:
+      213: 4897198415873441489
+    second: MinhCombatSpear2_12
+  - first:
+      213: -7855249704924583457
+    second: MinhCombatSpear2_13
+  - first:
+      213: 1791484363401284003
+    second: MinhCombatSpear2_14
+  - first:
+      213: -7285142152881301598
+    second: MinhCombatSpear2_15
+  - first:
+      213: 5001260187433477600
+    second: MinhCombatSpear2_16
+  - first:
+      213: 7729938334173388852
+    second: MinhCombatSpear2_17
+  - first:
+      213: -4767643429694856228
+    second: MinhCombatSpear2_18
+  - first:
+      213: -7164061924249699290
+    second: MinhCombatSpear2_19
+  - first:
+      213: -5914674712274703110
+    second: MinhCombatSpear2_20
+  - first:
+      213: 2292006931244053193
+    second: MinhCombatSpear2_21
+  - first:
+      213: -8596051689810505677
+    second: MinhCombatSpear2_22
+  - first:
+      213: 3482747744580620310
+    second: MinhCombatSpear2_23
+  - first:
+      213: 4685755541469075142
+    second: MinhCombatSpear2_24
+  - first:
+      213: -758133875726968183
+    second: MinhCombatSpear2_25
+  - first:
+      213: 9117693932519026744
+    second: MinhCombatSpear2_26
+  - first:
+      213: -3866117195060278955
+    second: MinhCombatSpear2_27
+  - first:
+      213: 5579900806417735042
+    second: MinhCombatSpear2_28
+  - first:
+      213: 477095832673618233
+    second: MinhCombatSpear2_29
+  - first:
+      213: -5569657100083227183
+    second: MinhCombatSpear2_30
+  - first:
+      213: 8128192114710616080
+    second: MinhCombatSpear2_31
+  - first:
+      213: -740182092616581286
+    second: MinhCombatSpear2_32
+  - first:
+      213: 2022097687914648301
+    second: MinhCombatSpear2_33
+  - first:
+      213: 8007197110815812167
+    second: MinhCombatSpear2_34
+  - first:
+      213: 9150847243423718024
+    second: MinhCombatSpear2_35
+  - first:
+      213: 8247340795103497285
+    second: MinhCombatSpear2_36
+  - first:
+      213: 8566502482745371602
+    second: MinhCombatSpear2_37
+  - first:
+      213: -217907638122930758
+    second: MinhCombatSpear2_38
+  - first:
+      213: 8557098305153031092
+    second: MinhCombatSpear2_39
+  - first:
+      213: -8583362271747787281
+    second: MinhCombatSpear2_40
+  - first:
+      213: 4013602925036973892
+    second: MinhCombatSpear2_41
+  - first:
+      213: -8944936111718932052
+    second: MinhCombatSpear2_42
+  - first:
+      213: -3479492147765085887
+    second: MinhCombatSpear2_43
+  - first:
+      213: -4189672637587800332
+    second: MinhCombatSpear2_44
+  - first:
+      213: -5620425822745139602
+    second: MinhCombatSpear2_45
+  - first:
+      213: -6582607374201888619
+    second: MinhCombatSpear2_46
+  - first:
+      213: 8240982120105332496
+    second: MinhCombatSpear2_47
+  - first:
+      213: -7497934485851668202
+    second: MinhCombatSpear2_48
+  - first:
+      213: -5613787180415087567
+    second: MinhCombatSpear2_49
+  - first:
+      213: 6373892335859398594
+    second: MinhCombatSpear2_50
+  - first:
+      213: 5693003531492740240
+    second: MinhCombatSpear2_51
+  - first:
+      213: 6114917209156677402
+    second: MinhCombatSpear2_52
+  - first:
+      213: -532088193445175138
+    second: MinhCombatSpear2_53
+  - first:
+      213: 3022951852695595596
+    second: MinhCombatSpear2_54
+  - first:
+      213: 1871597790963425349
+    second: MinhCombatSpear2_55
+  - first:
+      213: -2623293837484818523
+    second: MinhCombatSpear2_56
+  - first:
+      213: -3513912101262155759
+    second: MinhCombatSpear2_57
+  - first:
+      213: 6415685507072982562
+    second: MinhCombatSpear2_58
+  - first:
+      213: -2143410548016426607
+    second: MinhCombatSpear2_59
+  - first:
+      213: 3897280085508623868
+    second: MinhCombatSpear2_60
+  - first:
+      213: -4208726184920697613
+    second: MinhCombatSpear2_61
+  - first:
+      213: -12532900943087226
+    second: MinhCombatSpear2_62
+  - first:
+      213: 3159953265195970453
+    second: MinhCombatSpear2_63
+  - first:
+      213: 5242839577245735314
+    second: MinhCombatSpear2_64
+  - first:
+      213: 2020555862950223899
+    second: MinhCombatSpear2_65
+  - first:
+      213: 7292658271009894846
+    second: MinhCombatSpear2_66
+  - first:
+      213: -7774122477467296935
+    second: MinhCombatSpear2_67
+  - first:
+      213: -9075870481440699588
+    second: MinhCombatSpear2_68
+  - first:
+      213: -1382171569688991108
+    second: MinhCombatSpear2_69
+  - first:
+      213: -5669235384014233701
+    second: MinhCombatSpear2_70
+  - first:
+      213: 4728414646044916851
+    second: MinhCombatSpear2_71
+  - first:
+      213: -688414420770652995
+    second: MinhCombatSpear2_72
+  - first:
+      213: 2637934281985111343
+    second: MinhCombatSpear2_73
+  - first:
+      213: -4113238608081041652
+    second: MinhCombatSpear2_74
+  - first:
+      213: 8505132645188575978
+    second: MinhCombatSpear2_75
+  - first:
+      213: 483363239275634886
+    second: MinhCombatSpear2_76
+  - first:
+      213: -7460982269255449448
+    second: MinhCombatSpear2_77
+  - first:
+      213: 8975447124182352047
+    second: MinhCombatSpear2_78
+  - first:
+      213: -2794500836260849454
+    second: MinhCombatSpear2_79
+  - first:
+      213: -7110635845636567960
+    second: MinhCombatSpear2_80
+  - first:
+      213: -7805394930081871592
+    second: MinhCombatSpear2_81
+  - first:
+      213: 2715607408176028918
+    second: MinhCombatSpear2_82
+  - first:
+      213: 5029692170864045510
+    second: MinhCombatSpear2_83
+  - first:
+      213: -1078257872478536111
+    second: MinhCombatSpear2_84
+  - first:
+      213: 7341367280113311035
+    second: MinhCombatSpear2_85
+  - first:
+      213: 6439855106859640851
+    second: MinhCombatSpear2_86
+  - first:
+      213: 1733366444232988332
+    second: MinhCombatSpear2_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhCombatSpear2_0
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1893
+        width: 131
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add666a36db2ae650800000000000000
+      internalID: 6262866430914883034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_1
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1895
+        width: 137
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d382784d896e5940800000000000000
+      internalID: 5286779068106310611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_2
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1897
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83bd3d92b9f4acc0800000000000000
+      internalID: -3700558448254143604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_3
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1904
+        width: 126
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9599bd3368b6283f0800000000000000
+      internalID: -900038751380858535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_4
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 1902
+        width: 132
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608105f02d56025a0800000000000000
+      internalID: -6548121905322256378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_5
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 1909
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d145cbcb0928c30800000000000000
+      internalID: 4360206529535941903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_6
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 1910
+        width: 36
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4161b4fbb80f5710800000000000000
+      internalID: 1684074389017026893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_7
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 1902
+        width: 108
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212d2717f27b82530800000000000000
+      internalID: 3830512897473303058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_8
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 1907
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3027b233ec88bb7b0800000000000000
+      internalID: -5207418124920720893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_9
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1900
+        width: 136
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1993b8e2d25e0c900800000000000000
+      internalID: 702813524086962577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_10
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 1902
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad5c0c39eaf97860800000000000000
+      internalID: 7528324131768262050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_11
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1902
+        width: 118
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb2db08c7fa28dd0800000000000000
+      internalID: -2485231095084405767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_12
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1643
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1defdb4430856f340800000000000000
+      internalID: 4897198415873441489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_13
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1643
+        width: 119
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd96af3230c8cf290800000000000000
+      internalID: -7855249704924583457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_14
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1641
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9433d6981acd810800000000000000
+      internalID: 1791484363401284003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_15
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 1643
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7194f6fc9f5ea90800000000000000
+      internalID: -7285142152881301598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_16
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1641
+        width: 100
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5a64584ab086540800000000000000
+      internalID: 5001260187433477600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_17
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1633
+        width: 134
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4306410c5f1464b60800000000000000
+      internalID: 7729938334173388852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_18
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1643
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3205d8f8de5ddb0800000000000000
+      internalID: -4767643429694856228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_19
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1633
+        width: 101
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cf13003a3249c90800000000000000
+      internalID: -7164061924249699290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_20
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1609
+        width: 135
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc61ecbfaadaeda0800000000000000
+      internalID: -5914674712274703110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_21
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1629
+        width: 104
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2f88f0928decf10800000000000000
+      internalID: 2292006931244053193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_22
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1640
+        width: 101
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330d2fd2880b4b880800000000000000
+      internalID: -8596051689810505677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_23
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 1642
+        width: 88
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610550e0f94355030800000000000000
+      internalID: 3482747744580620310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_24
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1608
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c61599b6d5270140800000000000000
+      internalID: 4685755541469075142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_25
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1609
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a9a1db1419a75f0800000000000000
+      internalID: -758133875726968183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_26
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 1609
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830f782f25e888e70800000000000000
+      internalID: 9117693932519026744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_27
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1384
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559076805eac85ac0800000000000000
+      internalID: -3866117195060278955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_28
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1410
+        width: 69
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28dd178483acf6d40800000000000000
+      internalID: 5579900806417735042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_29
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1387
+        width: 127
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939845ec12cfe9600800000000000000
+      internalID: 477095832673618233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_30
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1389
+        width: 126
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d59ec4706a94b2b0800000000000000
+      internalID: -5569657100083227183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_31
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1390
+        width: 132
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018157fc9a32dc070800000000000000
+      internalID: 8128192114710616080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_32
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1388
+        width: 120
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fbb74fe485ab5f0800000000000000
+      internalID: -740182092616581286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_33
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1384
+        width: 101
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de29a45322fef0c10800000000000000
+      internalID: 2022097687914648301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_34
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1392
+        width: 89
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ae5bc29574f1f60800000000000000
+      internalID: 8007197110815812167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_35
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 1372
+        width: 110
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a122aa5175efe70800000000000000
+      internalID: 9150847243423718024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_36
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1354
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c4bb1c1c0747270800000000000000
+      internalID: 8247340795103497285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_37
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 1362
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db2a8bee9452e670800000000000000
+      internalID: 8566502482745371602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_38
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1352
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd96db5826d9fcf0800000000000000
+      internalID: -217907638122930758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_39
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1352
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb5eb2329be0c670800000000000000
+      internalID: 8557098305153031092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_40
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1373
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5bbfd8d75c1e880800000000000000
+      internalID: -8583362271747787281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_41
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1354
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f2c48689e23b730800000000000000
+      internalID: 4013602925036973892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_42
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1177
+        width: 31
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1ed6aaff33dd380800000000000000
+      internalID: -8944936111718932052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_43
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1155
+        width: 34
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14973b5a35c56bfc0800000000000000
+      internalID: -3479492147765085887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_44
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1133
+        width: 83
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4feb7671fea4bd5c0800000000000000
+      internalID: -4189672637587800332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_45
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1152
+        width: 84
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66e7d41e7c3002b0800000000000000
+      internalID: -5620425822745139602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_46
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1160
+        width: 43
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59064d42871e5a4a0800000000000000
+      internalID: -6582607374201888619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_47
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1160
+        width: 33
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f493d5399dd5270800000000000000
+      internalID: 8240982120105332496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_48
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1156
+        width: 32
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61109a59f4cf1f790800000000000000
+      internalID: -7497934485851668202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_49
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 1160
+        width: 31
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c87b27d42d712b0800000000000000
+      internalID: -5613787180415087567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_50
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 892
+        width: 32
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7fb732f4d947850800000000000000
+      internalID: 6373892335859398594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_51
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 895
+        width: 33
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c4baf8c8c910f40800000000000000
+      internalID: 5693003531492740240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_52
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 898
+        width: 30
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fe4b2bdcc8cd450800000000000000
+      internalID: 6114917209156677402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_53
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 898
+        width: 31
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9065807b94ad98f0800000000000000
+      internalID: -532088193445175138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_54
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 865
+        width: 114
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4aa70991bea3f920800000000000000
+      internalID: 3022951852695595596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_55
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 875
+        width: 141
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540e7c4564049f910800000000000000
+      internalID: 1871597790963425349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_56
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 829
+        width: 143
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5affe335720389bd0800000000000000
+      internalID: -2623293837484818523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_57
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 869
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110a258bf831c3fc0800000000000000
+      internalID: -3513912101262155759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_58
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 839
+        width: 121
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ef4b71af7190950800000000000000
+      internalID: 6415685507072982562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_59
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 871
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191d7ad76731142e0800000000000000
+      internalID: -2143410548016426607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_60
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 624
+        width: 144
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd02fec69be51630800000000000000
+      internalID: 3897280085508623868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_61
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 631
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4bae665d99795c0800000000000000
+      internalID: -4208726184920697613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_62
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 608
+        width: 134
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689384b946973dff0800000000000000
+      internalID: -12532900943087226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_63
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 630
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f67d6a0c86adb20800000000000000
+      internalID: 3159953265195970453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_64
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 625
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299571851de42c840800000000000000
+      internalID: 5242839577245735314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_65
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 604
+        width: 111
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b102bfb1ad47a0c10800000000000000
+      internalID: 2020555862950223899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_66
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 623
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1fbdf2f0ab43560800000000000000
+      internalID: 7292658271009894846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_67
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 595
+        width: 135
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b9e2abbc4cc1490800000000000000
+      internalID: -7774122477467296935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_68
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 586
+        width: 140
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b064612e70c0280800000000000000
+      internalID: -9075870481440699588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_69
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 583
+        width: 140
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a2b0ac74a81dce0800000000000000
+      internalID: -1382171569688991108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_70
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 583
+        width: 144
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f91c38474d251b0800000000000000
+      internalID: -5669235384014233701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_71
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 579
+        width: 144
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cf2408114be9140800000000000000
+      internalID: 4728414646044916851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_72
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 260
+        width: 32
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc75bf4bb24276f0800000000000000
+      internalID: -688414420770652995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_73
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 260
+        width: 32
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f253c8ac043db9420800000000000000
+      internalID: 2637934281985111343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_74
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 260
+        width: 32
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0748e06747dae6c0800000000000000
+      internalID: -4113238608081041652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_75
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 367
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae22b04241d480670800000000000000
+      internalID: 8505132645188575978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_76
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 255
+        width: 31
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0a18e1e4045b600800000000000000
+      internalID: 483363239275634886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_77
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 255
+        width: 31
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8948a85f724457890800000000000000
+      internalID: -7460982269255449448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_78
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 359
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0c0310b913f8c70800000000000000
+      internalID: 8975447124182352047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_79
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 255
+        width: 32
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8d32a9b40f739d0800000000000000
+      internalID: -2794500836260849454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_80
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 255
+        width: 31
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c4ca54f52f15d90800000000000000
+      internalID: -7110635845636567960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_81
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 255
+        width: 30
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819c5d47aaaada390800000000000000
+      internalID: -7805394930081871592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_82
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 31
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc50c1cc86cfa520800000000000000
+      internalID: 2715607408176028918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_83
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 115
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd2ae5816e0dc540800000000000000
+      internalID: 5029692170864045510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_84
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 113
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ef5a68d224901f0800000000000000
+      internalID: -1078257872478536111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_85
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 3
+        width: 32
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d54d025a6c1e560800000000000000
+      internalID: 7341367280113311035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_86
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 3
+        width: 32
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318aa519916fe5950800000000000000
+      internalID: 6439855106859640851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSpear2_87
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 2
+        width: 31
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6d616e8972e0810800000000000000
+      internalID: 1733366444232988332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhCombatSpear2_0: 6262866430914883034
+      MinhCombatSpear2_1: 5286779068106310611
+      MinhCombatSpear2_10: 7528324131768262050
+      MinhCombatSpear2_11: -2485231095084405767
+      MinhCombatSpear2_12: 4897198415873441489
+      MinhCombatSpear2_13: -7855249704924583457
+      MinhCombatSpear2_14: 1791484363401284003
+      MinhCombatSpear2_15: -7285142152881301598
+      MinhCombatSpear2_16: 5001260187433477600
+      MinhCombatSpear2_17: 7729938334173388852
+      MinhCombatSpear2_18: -4767643429694856228
+      MinhCombatSpear2_19: -7164061924249699290
+      MinhCombatSpear2_2: -3700558448254143604
+      MinhCombatSpear2_20: -5914674712274703110
+      MinhCombatSpear2_21: 2292006931244053193
+      MinhCombatSpear2_22: -8596051689810505677
+      MinhCombatSpear2_23: 3482747744580620310
+      MinhCombatSpear2_24: 4685755541469075142
+      MinhCombatSpear2_25: -758133875726968183
+      MinhCombatSpear2_26: 9117693932519026744
+      MinhCombatSpear2_27: -3866117195060278955
+      MinhCombatSpear2_28: 5579900806417735042
+      MinhCombatSpear2_29: 477095832673618233
+      MinhCombatSpear2_3: -900038751380858535
+      MinhCombatSpear2_30: -5569657100083227183
+      MinhCombatSpear2_31: 8128192114710616080
+      MinhCombatSpear2_32: -740182092616581286
+      MinhCombatSpear2_33: 2022097687914648301
+      MinhCombatSpear2_34: 8007197110815812167
+      MinhCombatSpear2_35: 9150847243423718024
+      MinhCombatSpear2_36: 8247340795103497285
+      MinhCombatSpear2_37: 8566502482745371602
+      MinhCombatSpear2_38: -217907638122930758
+      MinhCombatSpear2_39: 8557098305153031092
+      MinhCombatSpear2_4: -6548121905322256378
+      MinhCombatSpear2_40: -8583362271747787281
+      MinhCombatSpear2_41: 4013602925036973892
+      MinhCombatSpear2_42: -8944936111718932052
+      MinhCombatSpear2_43: -3479492147765085887
+      MinhCombatSpear2_44: -4189672637587800332
+      MinhCombatSpear2_45: -5620425822745139602
+      MinhCombatSpear2_46: -6582607374201888619
+      MinhCombatSpear2_47: 8240982120105332496
+      MinhCombatSpear2_48: -7497934485851668202
+      MinhCombatSpear2_49: -5613787180415087567
+      MinhCombatSpear2_5: 4360206529535941903
+      MinhCombatSpear2_50: 6373892335859398594
+      MinhCombatSpear2_51: 5693003531492740240
+      MinhCombatSpear2_52: 6114917209156677402
+      MinhCombatSpear2_53: -532088193445175138
+      MinhCombatSpear2_54: 3022951852695595596
+      MinhCombatSpear2_55: 1871597790963425349
+      MinhCombatSpear2_56: -2623293837484818523
+      MinhCombatSpear2_57: -3513912101262155759
+      MinhCombatSpear2_58: 6415685507072982562
+      MinhCombatSpear2_59: -2143410548016426607
+      MinhCombatSpear2_6: 1684074389017026893
+      MinhCombatSpear2_60: 3897280085508623868
+      MinhCombatSpear2_61: -4208726184920697613
+      MinhCombatSpear2_62: -12532900943087226
+      MinhCombatSpear2_63: 3159953265195970453
+      MinhCombatSpear2_64: 5242839577245735314
+      MinhCombatSpear2_65: 2020555862950223899
+      MinhCombatSpear2_66: 7292658271009894846
+      MinhCombatSpear2_67: -7774122477467296935
+      MinhCombatSpear2_68: -9075870481440699588
+      MinhCombatSpear2_69: -1382171569688991108
+      MinhCombatSpear2_7: 3830512897473303058
+      MinhCombatSpear2_70: -5669235384014233701
+      MinhCombatSpear2_71: 4728414646044916851
+      MinhCombatSpear2_72: -688414420770652995
+      MinhCombatSpear2_73: 2637934281985111343
+      MinhCombatSpear2_74: -4113238608081041652
+      MinhCombatSpear2_75: 8505132645188575978
+      MinhCombatSpear2_76: 483363239275634886
+      MinhCombatSpear2_77: -7460982269255449448
+      MinhCombatSpear2_78: 8975447124182352047
+      MinhCombatSpear2_79: -2794500836260849454
+      MinhCombatSpear2_8: -5207418124920720893
+      MinhCombatSpear2_80: -7110635845636567960
+      MinhCombatSpear2_81: -7805394930081871592
+      MinhCombatSpear2_82: 2715607408176028918
+      MinhCombatSpear2_83: 5029692170864045510
+      MinhCombatSpear2_84: -1078257872478536111
+      MinhCombatSpear2_85: 7341367280113311035
+      MinhCombatSpear2_86: 6439855106859640851
+      MinhCombatSpear2_87: 1733366444232988332
+      MinhCombatSpear2_9: 702813524086962577
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

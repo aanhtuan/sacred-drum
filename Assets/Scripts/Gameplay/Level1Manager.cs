@@ -112,8 +112,9 @@ namespace SacredDrum.Gameplay
             activeLamp = lamp;
             CheckpointName = lamp.name.Replace("Lamp_", "Đèn ");
             player.SetCheckpoint(lamp.transform.position);
-            ShowMessage("Đã lưu tại " + CheckpointName + ". " + lamp.Rest.Heal(player.GetComponent<PlayerController>()));
-            player.GetComponent<FieldInventory>().SaveCheckpoint(lamp.name, lamp.Rest);
+            string heal = lamp.Rest.Heal(player.GetComponent<PlayerController>());
+            bool saved = player.GetComponent<FieldInventory>().SaveCheckpoint(lamp.name, lamp.Rest);
+            ShowMessage(saved ? $"Đã lưu tại {CheckpointName}. {heal}" : "Không ghi được bản lưu. Điểm hồi sinh chỉ có hiệu lực trong phiên này. " + heal);
         }
 
         public bool CollectKey()

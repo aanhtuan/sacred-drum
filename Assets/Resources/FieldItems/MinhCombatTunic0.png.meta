@@ -1,0 +1,6656 @@
+fileFormatVersion: 2
+guid: d5243b6b10db9cfe689de9c275b2c807
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6243889122254065965
+    second: MinhCombatTunic0_0
+  - first:
+      213: 6591473058817109701
+    second: MinhCombatTunic0_1
+  - first:
+      213: -4331383562408334347
+    second: MinhCombatTunic0_2
+  - first:
+      213: -6019860524655404939
+    second: MinhCombatTunic0_3
+  - first:
+      213: -539413168436798122
+    second: MinhCombatTunic0_4
+  - first:
+      213: -930164248090299208
+    second: MinhCombatTunic0_5
+  - first:
+      213: 3740809536684499664
+    second: MinhCombatTunic0_6
+  - first:
+      213: 2553290440285046291
+    second: MinhCombatTunic0_7
+  - first:
+      213: -33777727028240584
+    second: MinhCombatTunic0_8
+  - first:
+      213: -6280024047897315033
+    second: MinhCombatTunic0_9
+  - first:
+      213: 2899900228723065757
+    second: MinhCombatTunic0_10
+  - first:
+      213: 8924138102292840665
+    second: MinhCombatTunic0_11
+  - first:
+      213: -2084253387065768403
+    second: MinhCombatTunic0_12
+  - first:
+      213: 2619386471577184914
+    second: MinhCombatTunic0_13
+  - first:
+      213: 4847428906263519311
+    second: MinhCombatTunic0_14
+  - first:
+      213: -7582855860774166222
+    second: MinhCombatTunic0_15
+  - first:
+      213: 6628062845046492052
+    second: MinhCombatTunic0_16
+  - first:
+      213: 9023528335155875486
+    second: MinhCombatTunic0_17
+  - first:
+      213: -2020533294644865593
+    second: MinhCombatTunic0_18
+  - first:
+      213: -9075699964413838546
+    second: MinhCombatTunic0_19
+  - first:
+      213: -371522926208000309
+    second: MinhCombatTunic0_20
+  - first:
+      213: 5351582590088634696
+    second: MinhCombatTunic0_21
+  - first:
+      213: 8222913282835305660
+    second: MinhCombatTunic0_22
+  - first:
+      213: 2692196281091102807
+    second: MinhCombatTunic0_23
+  - first:
+      213: 1535429926106473516
+    second: MinhCombatTunic0_24
+  - first:
+      213: -2283590002682427619
+    second: MinhCombatTunic0_25
+  - first:
+      213: -3518452712603526070
+    second: MinhCombatTunic0_26
+  - first:
+      213: -1058796424835850768
+    second: MinhCombatTunic0_27
+  - first:
+      213: 2913160244941244527
+    second: MinhCombatTunic0_28
+  - first:
+      213: 4586532445753517785
+    second: MinhCombatTunic0_29
+  - first:
+      213: -1038892168334080916
+    second: MinhCombatTunic0_30
+  - first:
+      213: -3631595592154124845
+    second: MinhCombatTunic0_31
+  - first:
+      213: 3839332532013701604
+    second: MinhCombatTunic0_32
+  - first:
+      213: -2704251514294768461
+    second: MinhCombatTunic0_33
+  - first:
+      213: 223499288142915654
+    second: MinhCombatTunic0_34
+  - first:
+      213: -8370976804164605232
+    second: MinhCombatTunic0_35
+  - first:
+      213: -1000988598901907501
+    second: MinhCombatTunic0_36
+  - first:
+      213: 6596157914522548298
+    second: MinhCombatTunic0_37
+  - first:
+      213: -4398727826824293929
+    second: MinhCombatTunic0_38
+  - first:
+      213: 5847875084786720383
+    second: MinhCombatTunic0_39
+  - first:
+      213: 8148546954820462006
+    second: MinhCombatTunic0_40
+  - first:
+      213: 6070700172896201321
+    second: MinhCombatTunic0_41
+  - first:
+      213: 2062026794534986997
+    second: MinhCombatTunic0_42
+  - first:
+      213: 6528068778456500727
+    second: MinhCombatTunic0_43
+  - first:
+      213: -6690103986637823239
+    second: MinhCombatTunic0_44
+  - first:
+      213: 8854365410166610326
+    second: MinhCombatTunic0_45
+  - first:
+      213: -3016204621499122582
+    second: MinhCombatTunic0_46
+  - first:
+      213: -5571989424376257712
+    second: MinhCombatTunic0_47
+  - first:
+      213: -8192906643800843941
+    second: MinhCombatTunic0_48
+  - first:
+      213: -7724142141819262659
+    second: MinhCombatTunic0_49
+  - first:
+      213: -4962390313431810062
+    second: MinhCombatTunic0_50
+  - first:
+      213: -2625701212916690119
+    second: MinhCombatTunic0_51
+  - first:
+      213: -5498393989872890006
+    second: MinhCombatTunic0_52
+  - first:
+      213: -9138337624161529
+    second: MinhCombatTunic0_53
+  - first:
+      213: 4962081804871563843
+    second: MinhCombatTunic0_54
+  - first:
+      213: 1206125233906538713
+    second: MinhCombatTunic0_55
+  - first:
+      213: -7327729682778770876
+    second: MinhCombatTunic0_56
+  - first:
+      213: -2531293049915695986
+    second: MinhCombatTunic0_57
+  - first:
+      213: 5054071758790580001
+    second: MinhCombatTunic0_58
+  - first:
+      213: 1943677932260731801
+    second: MinhCombatTunic0_59
+  - first:
+      213: -5437699340614409142
+    second: MinhCombatTunic0_60
+  - first:
+      213: -609957266470785754
+    second: MinhCombatTunic0_61
+  - first:
+      213: -4772998273777669356
+    second: MinhCombatTunic0_62
+  - first:
+      213: -3038399960386836140
+    second: MinhCombatTunic0_63
+  - first:
+      213: 5803806444728948150
+    second: MinhCombatTunic0_64
+  - first:
+      213: -7402267791477734665
+    second: MinhCombatTunic0_65
+  - first:
+      213: -5608948424261541064
+    second: MinhCombatTunic0_66
+  - first:
+      213: -3136088736558494512
+    second: MinhCombatTunic0_67
+  - first:
+      213: 3546168073981870326
+    second: MinhCombatTunic0_68
+  - first:
+      213: -4277996241215968172
+    second: MinhCombatTunic0_69
+  - first:
+      213: -3827171762772456012
+    second: MinhCombatTunic0_70
+  - first:
+      213: -3932953395653524597
+    second: MinhCombatTunic0_71
+  - first:
+      213: 2870032120306249537
+    second: MinhCombatTunic0_72
+  - first:
+      213: -7875207334903210092
+    second: MinhCombatTunic0_73
+  - first:
+      213: -6296676835280921443
+    second: MinhCombatTunic0_74
+  - first:
+      213: 5355688992110251206
+    second: MinhCombatTunic0_75
+  - first:
+      213: -6265226325456003267
+    second: MinhCombatTunic0_76
+  - first:
+      213: -1462798737875178468
+    second: MinhCombatTunic0_77
+  - first:
+      213: 7480517737472644595
+    second: MinhCombatTunic0_78
+  - first:
+      213: 8578796957828285640
+    second: MinhCombatTunic0_79
+  - first:
+      213: -3340612172781153661
+    second: MinhCombatTunic0_80
+  - first:
+      213: 8412100784474966202
+    second: MinhCombatTunic0_81
+  - first:
+      213: -6536007613001696252
+    second: MinhCombatTunic0_82
+  - first:
+      213: 7155068587452014847
+    second: MinhCombatTunic0_83
+  - first:
+      213: 8657279782554320969
+    second: MinhCombatTunic0_84
+  - first:
+      213: 1951723810060018023
+    second: MinhCombatTunic0_85
+  - first:
+      213: -7866874356360276586
+    second: MinhCombatTunic0_86
+  - first:
+      213: 2075753998582673226
+    second: MinhCombatTunic0_87
+  - first:
+      213: -3361636404073819235
+    second: MinhCombatTunic0_88
+  - first:
+      213: 8546295575614924155
+    second: MinhCombatTunic0_89
+  - first:
+      213: -2969661050152530532
+    second: MinhCombatTunic0_90
+  - first:
+      213: -8231442278937208653
+    second: MinhCombatTunic0_91
+  - first:
+      213: 7859385443114152476
+    second: MinhCombatTunic0_92
+  - first:
+      213: -8851483397780773182
+    second: MinhCombatTunic0_93
+  - first:
+      213: -1274859187249394170
+    second: MinhCombatTunic0_94
+  - first:
+      213: -6543936486348201781
+    second: MinhCombatTunic0_95
+  - first:
+      213: -1332903360968420487
+    second: MinhCombatTunic0_96
+  - first:
+      213: -6306019827529648723
+    second: MinhCombatTunic0_97
+  - first:
+      213: 7145207812187805605
+    second: MinhCombatTunic0_98
+  - first:
+      213: 6183852386616481353
+    second: MinhCombatTunic0_99
+  - first:
+      213: 4320932720405820596
+    second: MinhCombatTunic0_100
+  - first:
+      213: 6254959560169123666
+    second: MinhCombatTunic0_101
+  - first:
+      213: 6304741705586391248
+    second: MinhCombatTunic0_102
+  - first:
+      213: 2287741060685990381
+    second: MinhCombatTunic0_103
+  - first:
+      213: 55883566749412882
+    second: MinhCombatTunic0_104
+  - first:
+      213: 1903376192637211776
+    second: MinhCombatTunic0_105
+  - first:
+      213: 7689005947463654494
+    second: MinhCombatTunic0_106
+  - first:
+      213: -3020058859687996780
+    second: MinhCombatTunic0_107
+  - first:
+      213: 7962011504432179351
+    second: MinhCombatTunic0_108
+  - first:
+      213: 4932747974114278506
+    second: MinhCombatTunic0_109
+  - first:
+      213: -8200897735472833321
+    second: MinhCombatTunic0_110
+  - first:
+      213: 5218027188365541281
+    second: MinhCombatTunic0_111
+  - first:
+      213: 746681620634230459
+    second: MinhCombatTunic0_112
+  - first:
+      213: -8166305836394924225
+    second: MinhCombatTunic0_113
+  - first:
+      213: 8945968624068108383
+    second: MinhCombatTunic0_114
+  - first:
+      213: -4821749238307256511
+    second: MinhCombatTunic0_115
+  - first:
+      213: 6167847165697442516
+    second: MinhCombatTunic0_116
+  - first:
+      213: -5051850709278073701
+    second: MinhCombatTunic0_117
+  - first:
+      213: -8043245085302938946
+    second: MinhCombatTunic0_118
+  - first:
+      213: -9213559451068027467
+    second: MinhCombatTunic0_119
+  - first:
+      213: -4089309358985854386
+    second: MinhCombatTunic0_120
+  - first:
+      213: 2834184094055955455
+    second: MinhCombatTunic0_121
+  - first:
+      213: 7315081502042414317
+    second: MinhCombatTunic0_122
+  - first:
+      213: -3556638012090735712
+    second: MinhCombatTunic0_123
+  - first:
+      213: 4678868623183269765
+    second: MinhCombatTunic0_124
+  - first:
+      213: 4599731416770457428
+    second: MinhCombatTunic0_125
+  - first:
+      213: -2040218687557781175
+    second: MinhCombatTunic0_126
+  - first:
+      213: 4826828952862361246
+    second: MinhCombatTunic0_127
+  - first:
+      213: 6611940323086134970
+    second: MinhCombatTunic0_128
+  - first:
+      213: 3066662231683342890
+    second: MinhCombatTunic0_129
+  - first:
+      213: 6434342588250316104
+    second: MinhCombatTunic0_130
+  - first:
+      213: 611028868189932526
+    second: MinhCombatTunic0_131
+  - first:
+      213: 9018254588166109695
+    second: MinhCombatTunic0_132
+  - first:
+      213: 6536791677102258118
+    second: MinhCombatTunic0_133
+  - first:
+      213: 384339271690753535
+    second: MinhCombatTunic0_134
+  - first:
+      213: 2291141556177574577
+    second: MinhCombatTunic0_135
+  - first:
+      213: 7323464051025225583
+    second: MinhCombatTunic0_136
+  - first:
+      213: 1824319280339056000
+    second: MinhCombatTunic0_137
+  - first:
+      213: -5204673159494230819
+    second: MinhCombatTunic0_138
+  - first:
+      213: 7874862797580077056
+    second: MinhCombatTunic0_139
+  - first:
+      213: -2849858866362851473
+    second: MinhCombatTunic0_140
+  - first:
+      213: -5070697716278178012
+    second: MinhCombatTunic0_141
+  - first:
+      213: -7411590139767211901
+    second: MinhCombatTunic0_142
+  - first:
+      213: 1641765361977496838
+    second: MinhCombatTunic0_143
+  - first:
+      213: -1603533776809733004
+    second: MinhCombatTunic0_144
+  - first:
+      213: -4189790897983651100
+    second: MinhCombatTunic0_145
+  - first:
+      213: -5660376671157028473
+    second: MinhCombatTunic0_146
+  - first:
+      213: -8485332753145907489
+    second: MinhCombatTunic0_147
+  - first:
+      213: -5493437679310206973
+    second: MinhCombatTunic0_148
+  - first:
+      213: -4477355986170386197
+    second: MinhCombatTunic0_149
+  - first:
+      213: 8208049261379032836
+    second: MinhCombatTunic0_150
+  - first:
+      213: -3224836470369603347
+    second: MinhCombatTunic0_151
+  - first:
+      213: 3118180904028008249
+    second: MinhCombatTunic0_152
+  - first:
+      213: 2121561351645866439
+    second: MinhCombatTunic0_153
+  - first:
+      213: 2335978707338937533
+    second: MinhCombatTunic0_154
+  - first:
+      213: -217180224651393468
+    second: MinhCombatTunic0_155
+  - first:
+      213: -4237677346761875200
+    second: MinhCombatTunic0_156
+  - first:
+      213: 7058216013273257794
+    second: MinhCombatTunic0_157
+  - first:
+      213: 5485935029140518292
+    second: MinhCombatTunic0_158
+  - first:
+      213: -2481818486848004742
+    second: MinhCombatTunic0_159
+  - first:
+      213: 9141570639003649053
+    second: MinhCombatTunic0_160
+  - first:
+      213: 3717434713616448124
+    second: MinhCombatTunic0_161
+  - first:
+      213: -4291063396141230199
+    second: MinhCombatTunic0_162
+  - first:
+      213: -5775507422787955163
+    second: MinhCombatTunic0_163
+  - first:
+      213: 5036071108289484770
+    second: MinhCombatTunic0_164
+  - first:
+      213: -6991494747639013327
+    second: MinhCombatTunic0_165
+  - first:
+      213: -4259988162270962253
+    second: MinhCombatTunic0_166
+  - first:
+      213: -3885992008790199159
+    second: MinhCombatTunic0_167
+  - first:
+      213: 2552334037548068361
+    second: MinhCombatTunic0_168
+  - first:
+      213: -1645199700555291103
+    second: MinhCombatTunic0_169
+  - first:
+      213: 4560214636417785342
+    second: MinhCombatTunic0_170
+  - first:
+      213: 1641385114010463036
+    second: MinhCombatTunic0_171
+  - first:
+      213: -2292095213881687867
+    second: MinhCombatTunic0_172
+  - first:
+      213: 3741194602754628654
+    second: MinhCombatTunic0_173
+  - first:
+      213: -1612849617435324277
+    second: MinhCombatTunic0_174
+  - first:
+      213: -4318714737883984342
+    second: MinhCombatTunic0_175
+  - first:
+      213: 8068205635347336535
+    second: MinhCombatTunic0_176
+  - first:
+      213: -1344470460074614397
+    second: MinhCombatTunic0_177
+  - first:
+      213: 629983637677499122
+    second: MinhCombatTunic0_178
+  - first:
+      213: -4081973641933524257
+    second: MinhCombatTunic0_179
+  - first:
+      213: -7746660404424015183
+    second: MinhCombatTunic0_180
+  - first:
+      213: -904045753745182786
+    second: MinhCombatTunic0_181
+  - first:
+      213: 3201837438921381673
+    second: MinhCombatTunic0_182
+  - first:
+      213: 1593031710782828252
+    second: MinhCombatTunic0_183
+  - first:
+      213: 6164629132075425246
+    second: MinhCombatTunic0_184
+  - first:
+      213: -7190212981541221415
+    second: MinhCombatTunic0_185
+  - first:
+      213: 3740457108394756065
+    second: MinhCombatTunic0_186
+  - first:
+      213: 4287506025698255163
+    second: MinhCombatTunic0_187
+  - first:
+      213: -3416621413285673925
+    second: MinhCombatTunic0_188
+  - first:
+      213: -6574465107056256444
+    second: MinhCombatTunic0_189
+  - first:
+      213: -682615509463920633
+    second: MinhCombatTunic0_190
+  - first:
+      213: 8194257553076038991
+    second: MinhCombatTunic0_191
+  - first:
+      213: 3462584160624979459
+    second: MinhCombatTunic0_192
+  - first:
+      213: -5446764510036311551
+    second: MinhCombatTunic0_193
+  - first:
+      213: -3926252585792346912
+    second: MinhCombatTunic0_194
+  - first:
+      213: -8016243497280939575
+    second: MinhCombatTunic0_195
+  - first:
+      213: -2481536379954866878
+    second: MinhCombatTunic0_196
+  - first:
+      213: -4975720734984227446
+    second: MinhCombatTunic0_197
+  - first:
+      213: 719784550960955616
+    second: MinhCombatTunic0_198
+  - first:
+      213: -7966613909859707701
+    second: MinhCombatTunic0_199
+  - first:
+      213: -4394142185542994224
+    second: MinhCombatTunic0_200
+  - first:
+      213: 5802782202780926697
+    second: MinhCombatTunic0_201
+  - first:
+      213: -3590722110154854499
+    second: MinhCombatTunic0_202
+  - first:
+      213: -270168807603086167
+    second: MinhCombatTunic0_203
+  - first:
+      213: 7786543737122091702
+    second: MinhCombatTunic0_204
+  - first:
+      213: 1251401526974566238
+    second: MinhCombatTunic0_205
+  - first:
+      213: -1294677793994703057
+    second: MinhCombatTunic0_206
+  - first:
+      213: -5405078234801841132
+    second: MinhCombatTunic0_207
+  - first:
+      213: 7344669365634896361
+    second: MinhCombatTunic0_208
+  - first:
+      213: 3228367892301850906
+    second: MinhCombatTunic0_209
+  - first:
+      213: -5232844584606521980
+    second: MinhCombatTunic0_210
+  - first:
+      213: 2948045270471715291
+    second: MinhCombatTunic0_211
+  - first:
+      213: -5389165471709633283
+    second: MinhCombatTunic0_212
+  - first:
+      213: -3429050782708073491
+    second: MinhCombatTunic0_213
+  - first:
+      213: 2355946903241075526
+    second: MinhCombatTunic0_214
+  - first:
+      213: -6020261691915104841
+    second: MinhCombatTunic0_215
+  - first:
+      213: 8663234094945776288
+    second: MinhCombatTunic0_216
+  - first:
+      213: 5947403082939030363
+    second: MinhCombatTunic0_217
+  - first:
+      213: -694243492928146500
+    second: MinhCombatTunic0_218
+  - first:
+      213: 6051070047581752434
+    second: MinhCombatTunic0_219
+  - first:
+      213: 6322680896370983061
+    second: MinhCombatTunic0_220
+  - first:
+      213: 726200579811409920
+    second: MinhCombatTunic0_221
+  - first:
+      213: 293313600845843707
+    second: MinhCombatTunic0_222
+  - first:
+      213: 7090822469597086839
+    second: MinhCombatTunic0_223
+  - first:
+      213: -6442390118629487193
+    second: MinhCombatTunic0_224
+  - first:
+      213: 8778436516256275415
+    second: MinhCombatTunic0_225
+  - first:
+      213: -7857038589979258343
+    second: MinhCombatTunic0_226
+  - first:
+      213: -5527010436635982574
+    second: MinhCombatTunic0_227
+  - first:
+      213: 5103162596980595103
+    second: MinhCombatTunic0_228
+  - first:
+      213: 5483357892161870180
+    second: MinhCombatTunic0_229
+  - first:
+      213: -3880466883956015319
+    second: MinhCombatTunic0_230
+  - first:
+      213: 759267257633134138
+    second: MinhCombatTunic0_231
+  - first:
+      213: -6384245571285676832
+    second: MinhCombatTunic0_232
+  - first:
+      213: -8754434949164605739
+    second: MinhCombatTunic0_233
+  - first:
+      213: 33128761575202721
+    second: MinhCombatTunic0_234
+  - first:
+      213: 4207558526136398254
+    second: MinhCombatTunic0_235
+  - first:
+      213: -5741701651215310811
+    second: MinhCombatTunic0_236
+  - first:
+      213: 2825922397807934155
+    second: MinhCombatTunic0_237
+  - first:
+      213: 5297038469134727037
+    second: MinhCombatTunic0_238
+  - first:
+      213: -6205741757121053054
+    second: MinhCombatTunic0_239
+  - first:
+      213: 1914886144110946603
+    second: MinhCombatTunic0_240
+  - first:
+      213: -8277821229167525554
+    second: MinhCombatTunic0_241
+  - first:
+      213: -2856570036893751524
+    second: MinhCombatTunic0_242
+  - first:
+      213: -8566735355587076588
+    second: MinhCombatTunic0_243
+  - first:
+      213: -7526755655718047486
+    second: MinhCombatTunic0_244
+  - first:
+      213: 7247559102921822577
+    second: MinhCombatTunic0_245
+  - first:
+      213: -7800986604594862483
+    second: MinhCombatTunic0_246
+  - first:
+      213: -1318082176219052119
+    second: MinhCombatTunic0_247
+  - first:
+      213: -5363071800313444233
+    second: MinhCombatTunic0_248
+  - first:
+      213: -3557978389276810538
+    second: MinhCombatTunic0_249
+  - first:
+      213: -8876346664708879365
+    second: MinhCombatTunic0_250
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhCombatTunic0_0
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1909
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2111ec3310c6a650800000000000000
+      internalID: 6243889122254065965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_1
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1908
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cee959e2dd997b50800000000000000
+      internalID: 6591473058817109701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_2
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1913
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb6fa04995d3e3c0800000000000000
+      internalID: -4331383562408334347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_3
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1920
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57894865fb8257ca0800000000000000
+      internalID: -6019860524655404939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1930
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d182cc49e9388f0800000000000000
+      internalID: -539413168436798122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_5
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1911
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b43fc96b846713f0800000000000000
+      internalID: -930164248090299208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_6
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 1935
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2297634760ae330800000000000000
+      internalID: 3740809536684499664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_7
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1898
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3164795a02c1f6320800000000000000
+      internalID: 2553290440285046291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_8
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1871
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f5923165ff78ff0800000000000000
+      internalID: -33777727028240584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_9
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1871
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7297b24c66fd8d8a0800000000000000
+      internalID: -6280024047897315033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_10
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1908
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93cc19c4e38e3820800000000000000
+      internalID: 2899900228723065757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_11
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1891
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d081b96258e8db70800000000000000
+      internalID: 8924138102292840665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_12
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 1873
+        width: 67
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d264a0a569e3313e0800000000000000
+      internalID: -2084253387065768403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_13
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1900
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a62d72e1ee95420800000000000000
+      internalID: 2619386471577184914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_14
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1900
+        width: 45
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f402ccf48e6854340800000000000000
+      internalID: 4847428906263519311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_15
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 1901
+        width: 45
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231219335c844c690800000000000000
+      internalID: -7582855860774166222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1871
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b06f36a0c9bfb50800000000000000
+      internalID: 6628062845046492052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_17
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1874
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e43ad46330a3d70800000000000000
+      internalID: 9023528335155875486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1870
+        width: 42
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5d7db7caf95f3e0800000000000000
+      internalID: -2020533294644865593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_19
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 1871
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b761da7f2ac0280800000000000000
+      internalID: -9075699964413838546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_20
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1874
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce5575fdd518daf0800000000000000
+      internalID: -371522926208000309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_21
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1876
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841e5640304a44a40800000000000000
+      internalID: 5351582590088634696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_22
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 1866
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb45d3a5018ad1270800000000000000
+      internalID: 8222913282835305660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_23
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1878
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7581018f04a9c5520800000000000000
+      internalID: 2692196281091102807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_24
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1871
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24a41bf161fe4510800000000000000
+      internalID: 1535429926106473516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_25
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 1866
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d170b75ddfe0f40e0800000000000000
+      internalID: -2283590002682427619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_26
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 1866
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cd14246e1fb2fc0800000000000000
+      internalID: -3518452712603526070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_27
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1643
+        width: 43
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd9438e2466e41f0800000000000000
+      internalID: -1058796424835850768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_28
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 1633
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f684385eecf9d6820800000000000000
+      internalID: 2913160244941244527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_29
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1643
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d621fb75f2a6af30800000000000000
+      internalID: 4586532445753517785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_30
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1643
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c640382c31d1591f0800000000000000
+      internalID: -1038892168334080916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_31
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 1646
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd67c9cc0bf99dc0800000000000000
+      internalID: -3631595592154124845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_32
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1658
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e91741a89c084530800000000000000
+      internalID: 3839332532013701604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_33
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1656
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bce5235391987ad0800000000000000
+      internalID: -2704251514294768461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_34
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 1617
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648af4d1b670a1300800000000000000
+      internalID: 223499288142915654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_35
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 1661
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0daebbca2f054db80800000000000000
+      internalID: -8370976804164605232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_36
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 1655
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df5c3a3c26cb12f0800000000000000
+      internalID: -1000988598901907501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_37
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1607
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a487f71eca24a8b50800000000000000
+      internalID: 6596157914522548298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_38
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1619
+        width: 55
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d11382d85494f2c0800000000000000
+      internalID: -4398727826824293929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_39
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1646
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ed19ff763d72150800000000000000
+      internalID: 5847875084786720383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_40
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1608
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b52aa55844751170800000000000000
+      internalID: 8148546954820462006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_41
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1623
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a616fa4a57f3450800000000000000
+      internalID: 6070700172896201321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_42
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1612
+        width: 55
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4689dc17acd9c10800000000000000
+      internalID: 2062026794534986997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_43
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 1620
+        width: 42
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9c73187fb589a50800000000000000
+      internalID: 6528068778456500727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_44
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 1634
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2270eaed9f723a0800000000000000
+      internalID: -6690103986637823239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_45
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1609
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6999c789d6601ea70800000000000000
+      internalID: 8854365410166610326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_46
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1606
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c37a590e94426d0800000000000000
+      internalID: -3016204621499122582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_47
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1621
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053e1d3e3215ca2b0800000000000000
+      internalID: -5571989424376257712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_48
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1608
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59105ab0d2fc4e80800000000000000
+      internalID: -8192906643800843941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_49
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 1607
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39ec3275a55ec490800000000000000
+      internalID: -7724142141819262659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_50
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1606
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffbe034d4c022bb0800000000000000
+      internalID: -4962390313431810062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_51
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1608
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933d9cd88a2af8bd0800000000000000
+      internalID: -2625701212916690119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_52
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1611
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fcb764cc7c1b3b0800000000000000
+      internalID: -5498393989872890006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_53
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1615
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7030318fab88fdff0800000000000000
+      internalID: -9138337624161529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_54
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1613
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a7ccd7c1bdcd440800000000000000
+      internalID: 4962081804871563843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_55
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 1614
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d852a982840db010800000000000000
+      internalID: 1206125233906538713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_56
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1393
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442b2ef6dacae4a90800000000000000
+      internalID: -7327729682778770876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_57
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1382
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c1c59e16a0fdcd0800000000000000
+      internalID: -2531293049915695986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_58
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1384
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127db0cac7ba32640800000000000000
+      internalID: 5054071758790580001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_59
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1388
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99baa2608c459fa10800000000000000
+      internalID: 1943677932260731801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_60
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 1392
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a446d4782496984b0800000000000000
+      internalID: -5437699340614409142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_61
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1398
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d27db091ff887f0800000000000000
+      internalID: -609957266470785754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_62
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 1412
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bede1cb57e2cdb0800000000000000
+      internalID: -4772998273777669356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_63
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 1394
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459e49b855f65d5d0800000000000000
+      internalID: -3038399960386836140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_64
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1369
+        width: 46
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5113b26334b8050800000000000000
+      internalID: 5803806444728948150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_65
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1371
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f287ac99acd54990800000000000000
+      internalID: -7402267791477734665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_66
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1355
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833676820230922b0800000000000000
+      internalID: -5608948424261541064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_67
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1355
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcc359e8ef5a74d0800000000000000
+      internalID: -3136088736558494512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_68
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1359
+        width: 63
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0458b2315863130800000000000000
+      internalID: 3546168073981870326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_69
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1385
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45caddb951181a4c0800000000000000
+      internalID: -4277996241215968172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_70
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1358
+        width: 69
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdca891f8723eac0800000000000000
+      internalID: -3827171762772456012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_71
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1362
+        width: 50
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83c7ed69b75b69c0800000000000000
+      internalID: -3932953395653524597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_72
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 1357
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fa0d0e10764d720800000000000000
+      internalID: 2870032120306249537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_73
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 1363
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f1b8e47a4a5b290800000000000000
+      internalID: -7875207334903210092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_74
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1353
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c56af87c5bd98a0800000000000000
+      internalID: -6296676835280921443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_75
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1358
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc833e33ca335a40800000000000000
+      internalID: 5355688992110251206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_76
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 1153
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fd4c10ad17d09a0800000000000000
+      internalID: -6265226325456003267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_77
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1173
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c6f035c4813bbe0800000000000000
+      internalID: -1462798737875178468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_78
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 1167
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5d01eaf3320d760800000000000000
+      internalID: 7480517737472644595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_79
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1146
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c48e8771620e0770800000000000000
+      internalID: 8578796957828285640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_80
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1145
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382980d9de2c3a1d0800000000000000
+      internalID: -3340612172781153661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_81
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1146
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab84a612819cdb470800000000000000
+      internalID: 8412100784474966202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_82
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1144
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cf8c984bf6b45a0800000000000000
+      internalID: -6536007613001696252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_83
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1153
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff022aa98f8eb4360800000000000000
+      internalID: 7155068587452014847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_84
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1152
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94042501816d42870800000000000000
+      internalID: 8657279782554320969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_85
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1156
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761ac4ee67ae51b10800000000000000
+      internalID: 1951723810060018023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_86
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1118
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6951480147f33d290800000000000000
+      internalID: -7866874356360276586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_87
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1119
+        width: 45
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fed9e834f8ecc10800000000000000
+      internalID: 2075753998582673226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_88
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 1104
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93982f40811951d0800000000000000
+      internalID: -3361636404073819235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_89
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1097
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75250abb8a8a9670800000000000000
+      internalID: 8546295575614924155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_90
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 1134
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d48524205a9c6d0800000000000000
+      internalID: -2969661050152530532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_91
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1127
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8d0defbda04cd80800000000000000
+      internalID: -8231442278937208653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_92
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 1131
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12f1b17b65221d60800000000000000
+      internalID: 7859385443114152476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_93
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1113
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c662043fb6392580800000000000000
+      internalID: -8851483397780773182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_94
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1098
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e4b5dd25ace4ee0800000000000000
+      internalID: -1274859187249394170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_95
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1098
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc06f7adf644f25a0800000000000000
+      internalID: -6543936486348201781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_96
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 1113
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9739d898473908de0800000000000000
+      internalID: -1332903360968420487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_97
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1098
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da57689a0648c78a0800000000000000
+      internalID: -6306019827529648723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_98
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1096
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7dcc3f5a0e82360800000000000000
+      internalID: 7145207812187805605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_99
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1102
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9461abf6bf471d550800000000000000
+      internalID: 6183852386616481353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_100
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1100
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4b62a7a6907fb30800000000000000
+      internalID: 4320932720405820596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_101
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1102
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f605c64941ec650800000000000000
+      internalID: 6254959560169123666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_102
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 1111
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d831126d21fe7750800000000000000
+      internalID: 6304741705586391248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_103
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 1101
+        width: 46
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9834caf50bfbf10800000000000000
+      internalID: 2287741060685990381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_104
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 1107
+        width: 46
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e61e0dec986c000800000000000000
+      internalID: 55883566749412882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_105
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1101
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084931c00962a6a10800000000000000
+      internalID: 1903376192637211776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_106
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 1098
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cdf6ecb26d4ba60800000000000000
+      internalID: 7689005947463654494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_107
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 1099
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4929683d7789616d0800000000000000
+      internalID: -3020058859687996780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_108
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 1093
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798e04b574fbe7e60800000000000000
+      internalID: 7962011504432179351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_109
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1096
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cfb9bc524a47440800000000000000
+      internalID: 4932747974114278506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_110
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 1103
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc16d5b5fe803e80800000000000000
+      internalID: -8200897735472833321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_111
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 883
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afbbded4182a6840800000000000000
+      internalID: 5218027188365541281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_112
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 888
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe57365afebc5a00800000000000000
+      internalID: 746681620634230459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_113
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 889
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f373b76db147bae80800000000000000
+      internalID: -8166305836394924225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_114
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 888
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50ae59d017762c70800000000000000
+      internalID: 8945968624068108383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_115
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 878
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1478fae4d94b51db0800000000000000
+      internalID: -4821749238307256511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_116
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 888
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2cb4c8158989550800000000000000
+      internalID: 6167847165697442516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_117
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 879
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cdc27bb8834e9b0800000000000000
+      internalID: -5051850709278073701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_118
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 889
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2ac19b537a06090800000000000000
+      internalID: -8043245085302938946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_119
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 890
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bda52aae7cd22080800000000000000
+      internalID: -9213559451068027467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_120
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 901
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42c7f8ddcadf37c0800000000000000
+      internalID: -4089309358985854386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_121
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 904
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb744ada6b055720800000000000000
+      internalID: 2834184094055955455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_122
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 899
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decd4408ed3648560800000000000000
+      internalID: 7315081502042414317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_123
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 890
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a32ea6629844aec0800000000000000
+      internalID: -3556638012090735712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_124
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 890
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f4f8b193eaee040800000000000000
+      internalID: 4678868623183269765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_125
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 889
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45faec66a5785df30800000000000000
+      internalID: 4599731416770457428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_126
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 886
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9493108c9efafa3e0800000000000000
+      internalID: -2040218687557781175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_127
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 843
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e968ee6eb575cf240800000000000000
+      internalID: 4826828952862361246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_128
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 879
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe61a931b452cb50800000000000000
+      internalID: 6611940323086134970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_129
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 861
+        width: 44
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22a7954d09fe8a20800000000000000
+      internalID: 3066662231683342890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_130
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 866
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dd3df4e706b4950800000000000000
+      internalID: 6434342588250316104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_131
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 842
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb48fba48fca7800800000000000000
+      internalID: 611028868189932526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_132
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 848
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff97da564c6472d70800000000000000
+      internalID: 9018254588166109695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_133
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 846
+        width: 49
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7f86c956957ba50800000000000000
+      internalID: 6536791677102258118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_134
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 841
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff51c520882755500800000000000000
+      internalID: 384339271690753535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_135
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 842
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba991a3b15cbcf10800000000000000
+      internalID: 2291141556177574577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_136
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 858
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67a3b6c0cb22a560800000000000000
+      internalID: 7323464051025225583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_137
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 841
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085718548b8415910800000000000000
+      internalID: 1824319280339056000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_138
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 862
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc1654465945c7b0800000000000000
+      internalID: -5204673159494230819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_139
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 851
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00803b8ddf1294d60800000000000000
+      internalID: 7874862797580077056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_140
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 862
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fd172d5744378d0800000000000000
+      internalID: -2849858866362851473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_141
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 862
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fcad1fa4341a9b0800000000000000
+      internalID: -5070697716278178012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_142
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 853
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3883362490eb42990800000000000000
+      internalID: -7411590139767211901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_143
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 864
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6059535f5e8b8c610800000000000000
+      internalID: 1641765361977496838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_144
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 858
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4745aef968a1fb9e0800000000000000
+      internalID: -1603533776809733004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_145
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 856
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e20582706fdad5c0800000000000000
+      internalID: -4189790897983651100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_146
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 842
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789f6c4586d4271b0800000000000000
+      internalID: -5660376671157028473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_147
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 842
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd630c771da0e3a80800000000000000
+      internalID: -8485332753145907489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_148
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 633
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30808f0498363c3b0800000000000000
+      internalID: -5493437679310206973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_149
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 657
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8685fd37c3dd1c0800000000000000
+      internalID: -4477355986170386197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_150
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 621
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407976ba059d8e170800000000000000
+      internalID: 8208049261379032836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_151
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 621
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de035ece0541f33d0800000000000000
+      internalID: -3224836470369603347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_152
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 622
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93feef9e201064b20800000000000000
+      internalID: 3118180904028008249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_153
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 627
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9ac0e0fcc417d10800000000000000
+      internalID: 2121561351645866439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_154
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 621
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db440ddf1401b6020800000000000000
+      internalID: 2335978707338937533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_155
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 631
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4460a618cbb6cfcf0800000000000000
+      internalID: -217180224651393468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_156
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 628
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001e981c7eeb035c0800000000000000
+      internalID: -4237677346761875200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_157
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 625
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247502b6112d3f160800000000000000
+      internalID: 7058216013273257794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_158
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 631
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495fac0e7d4f12c40800000000000000
+      internalID: 5485935029140518292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_159
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 623
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d5d664c3fce8dd0800000000000000
+      internalID: -2481818486848004742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_160
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 637
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1404f2ef026dde70800000000000000
+      internalID: 9141570639003649053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_161
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 622
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a70dc1d2bf69330800000000000000
+      internalID: 3717434713616448124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_162
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 633
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987125483941374c0800000000000000
+      internalID: -4291063396141230199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_163
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 608
+        width: 53
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5269713599649dfa0800000000000000
+      internalID: -5775507422787955163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_164
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 605
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7d331adf7b3e540800000000000000
+      internalID: 5036071108289484770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_165
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 614
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130a7fdc19839fe90800000000000000
+      internalID: -6991494747639013327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_166
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 618
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd5878365b71e4c0800000000000000
+      internalID: -4259988162270962253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_167
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 623
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984bd0c5bde221ac0800000000000000
+      internalID: -3885992008790199159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_168
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 601
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ee038c846bb6320800000000000000
+      internalID: 2552334037548068361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_169
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 600
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126a2d7c6931b29e0800000000000000
+      internalID: -1645199700555291103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_170
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 594
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd183ffc03294f30800000000000000
+      internalID: 4560214636417785342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_171
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 608
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b2534901f57c610800000000000000
+      internalID: 1641385114010463036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_172
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 599
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c085390c87d030e0800000000000000
+      internalID: -2292095213881687867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_173
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 606
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c5cc46ba46be330800000000000000
+      internalID: 3741194602754628654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_174
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 594
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8094a471d10e99e0800000000000000
+      internalID: -1612849617435324277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_175
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 607
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e4e22d3d7d014c0800000000000000
+      internalID: -4318714737883984342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_176
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 590
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dcea5374608ff60800000000000000
+      internalID: 8068205635347336535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_177
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 605
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3812f386d3b775de0800000000000000
+      internalID: -1344470460074614397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_178
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 597
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2631ad7c62eb800800000000000000
+      internalID: 629983637677499122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_179
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 589
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd27b02999ae957c0800000000000000
+      internalID: -4081973641933524257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_180
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 594
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b209bed7655e7490800000000000000
+      internalID: -7746660404424015183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_181
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 590
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf61534d2f2473f0800000000000000
+      internalID: -904045753745182786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_182
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 595
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9279477cf263f6c20800000000000000
+      internalID: 3201837438921381673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_183
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 589
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdea42596e59b1610800000000000000
+      internalID: 1593031710782828252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_184
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 583
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd5165b8892d8550800000000000000
+      internalID: 6164629132075425246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_185
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 580
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db45df736b373c90800000000000000
+      internalID: -7190212981541221415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_186
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 369
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7447b1ce5c8e330800000000000000
+      internalID: 3740457108394756065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_187
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 387
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b316712a308408b30800000000000000
+      internalID: 4287506025698255163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_188
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 398
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b344d193de8b590d0800000000000000
+      internalID: -3416621413285673925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_189
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 371
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a16b171dec2c4a0800000000000000
+      internalID: -6574465107056256444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_190
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 397
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7001b309fccd686f0800000000000000
+      internalID: -682615509463920633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_191
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 390
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4da82954d9d7b170800000000000000
+      internalID: 8194257553076038991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_192
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 389
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e22f2d2f19d0030800000000000000
+      internalID: 3462584160624979459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_193
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 372
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102c41c49843964b0800000000000000
+      internalID: -5446764510036311551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_194
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 390
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4636d43162389c0800000000000000
+      internalID: -3926252585792346912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_195
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 367
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9d887d20590c090800000000000000
+      internalID: -8016243497280939575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_196
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 376
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245d4976fcfcf8dd0800000000000000
+      internalID: -2481536379954866878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_197
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 365
+        width: 55
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8538b1aa50b2fab0800000000000000
+      internalID: -4975720734984227446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_198
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 370
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e087da4c303df900800000000000000
+      internalID: 719784550960955616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_199
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 369
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc45020abd6e07190800000000000000
+      internalID: -7966613909859707701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_200
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 362
+        width: 53
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6b622a6fed403c0800000000000000
+      internalID: -4394142185542994224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_201
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 347
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e247b14baf978050800000000000000
+      internalID: 5802782202780926697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_202
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 352
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f2419e3413b2ec0800000000000000
+      internalID: -3590722110154854499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_203
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 347
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac5d61a6ea204cf0800000000000000
+      internalID: -270168807603086167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_204
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 347
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b27437264c5f0c60800000000000000
+      internalID: 7786543737122091702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_205
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 341
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f43befe0fdd5110800000000000000
+      internalID: 1251401526974566238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_206
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 349
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ffb56e761680ee0800000000000000
+      internalID: -1294677793994703057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_207
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 347
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cd0779bfd4df4b0800000000000000
+      internalID: -5405078234801841132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_208
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 351
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e19c53dfd18de560800000000000000
+      internalID: 7344669365634896361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_209
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 351
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19ade05e777dcc20800000000000000
+      internalID: 3228367892301850906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_210
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 335
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485a3b933933167b0800000000000000
+      internalID: -5232844584606521980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_211
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 352
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9ac38dd8f89e820800000000000000
+      internalID: 2948045270471715291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_212
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 332
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df462f67e86d535b0800000000000000
+      internalID: -5389165471709633283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_213
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 352
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debf8e32b709960d0800000000000000
+      internalID: -3429050782708073491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_214
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 351
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bad55e93102b020800000000000000
+      internalID: 2355946903241075526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_215
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 334
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd028e43ebb37ca0800000000000000
+      internalID: -6020261691915104841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_216
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 330
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2bb43728df93870800000000000000
+      internalID: 8663234094945776288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_217
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 332
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bd4aed79b698250800000000000000
+      internalID: 5947403082939030363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_218
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 329
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb33460b83d8d56f0800000000000000
+      internalID: -694243492928146500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_219
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 341
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ccd19f528b9f350800000000000000
+      internalID: 6051070047581752434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_220
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 332
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5904758b6ccaeb750800000000000000
+      internalID: 6322680896370983061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_221
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 331
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000875b649bf31a00800000000000000
+      internalID: 726200579811409920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_222
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 335
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc053a7a2f021400800000000000000
+      internalID: 293313600845843707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_223
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 330
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77441b1a779a76260800000000000000
+      internalID: 7090822469597086839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_224
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 329
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad4a9202580896a0800000000000000
+      internalID: -6442390118629487193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_225
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 331
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbd5ca508543d970800000000000000
+      internalID: 8778436516256275415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_226
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 335
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91210c1e70136f290800000000000000
+      internalID: -7857038589979258343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_227
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 332
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2158f6e8a4d1c43b0800000000000000
+      internalID: -5527010436635982574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_228
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 340
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f999610285312d640800000000000000
+      internalID: 5103162596980595103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_229
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 336
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46994aa63fcc81c40800000000000000
+      internalID: 5483357892161870180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_230
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 332
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f722bbdefc52ac0800000000000000
+      internalID: -3880466883956015319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_231
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 341
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36decc4c85798a00800000000000000
+      internalID: 759267257633134138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_232
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 339
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec08a46a7a9667a0800000000000000
+      internalID: -6384245571285676832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_233
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 329
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de57c5fbcff18680800000000000000
+      internalID: -8754434949164605739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_234
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 104
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afd981ee62b57000800000000000000
+      internalID: 33128761575202721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_235
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 118
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1b60adf20446a30800000000000000
+      internalID: 4207558526136398254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_236
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 125
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520a901e4c06150b0800000000000000
+      internalID: -5741701651215310811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_237
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 109
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca792cc271b73720800000000000000
+      internalID: 2825922397807934155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_238
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 124
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77ba5a3c6cd28940800000000000000
+      internalID: 5297038469134727037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_239
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 97
+        width: 55
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ebdf650c6c0e9a0800000000000000
+      internalID: -6205741757121053054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_240
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 110
+        width: 55
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29ec057dca039a10800000000000000
+      internalID: 1914886144110946603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_241
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 87
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41484923754f1d80800000000000000
+      internalID: -8277821229167525554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_242
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 81
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c176ceaafac6b58d0800000000000000
+      internalID: -2856570036893751524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_243
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 95
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ed3752597dc1980800000000000000
+      internalID: -8566735355587076588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_244
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 91
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20173cd0c979b8790800000000000000
+      internalID: -7526755655718047486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_245
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 92
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171dd4ada90849460800000000000000
+      internalID: 7247559102921822577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_246
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 78
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66ea87b3045db390800000000000000
+      internalID: -7800986604594862483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_247
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 74
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a780b58e3b35bde0800000000000000
+      internalID: -1318082176219052119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_248
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 86
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7780765cc9a8295b0800000000000000
+      internalID: -5363071800313444233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_249
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 73
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2a3a481858f9ec0800000000000000
+      internalID: -3557978389276810538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatTunic0_250
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 74
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbcdc2ccb1e0d480800000000000000
+      internalID: -8876346664708879365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhCombatTunic0_0: 6243889122254065965
+      MinhCombatTunic0_1: 6591473058817109701
+      MinhCombatTunic0_10: 2899900228723065757
+      MinhCombatTunic0_100: 4320932720405820596
+      MinhCombatTunic0_101: 6254959560169123666
+      MinhCombatTunic0_102: 6304741705586391248
+      MinhCombatTunic0_103: 2287741060685990381
+      MinhCombatTunic0_104: 55883566749412882
+      MinhCombatTunic0_105: 1903376192637211776
+      MinhCombatTunic0_106: 7689005947463654494
+      MinhCombatTunic0_107: -3020058859687996780
+      MinhCombatTunic0_108: 7962011504432179351
+      MinhCombatTunic0_109: 4932747974114278506
+      MinhCombatTunic0_11: 8924138102292840665
+      MinhCombatTunic0_110: -8200897735472833321
+      MinhCombatTunic0_111: 5218027188365541281
+      MinhCombatTunic0_112: 746681620634230459
+      MinhCombatTunic0_113: -8166305836394924225
+      MinhCombatTunic0_114: 8945968624068108383
+      MinhCombatTunic0_115: -4821749238307256511
+      MinhCombatTunic0_116: 6167847165697442516
+      MinhCombatTunic0_117: -5051850709278073701
+      MinhCombatTunic0_118: -8043245085302938946
+      MinhCombatTunic0_119: -9213559451068027467
+      MinhCombatTunic0_12: -2084253387065768403
+      MinhCombatTunic0_120: -4089309358985854386
+      MinhCombatTunic0_121: 2834184094055955455
+      MinhCombatTunic0_122: 7315081502042414317
+      MinhCombatTunic0_123: -3556638012090735712
+      MinhCombatTunic0_124: 4678868623183269765
+      MinhCombatTunic0_125: 4599731416770457428
+      MinhCombatTunic0_126: -2040218687557781175
+      MinhCombatTunic0_127: 4826828952862361246
+      MinhCombatTunic0_128: 6611940323086134970
+      MinhCombatTunic0_129: 3066662231683342890
+      MinhCombatTunic0_13: 2619386471577184914
+      MinhCombatTunic0_130: 6434342588250316104
+      MinhCombatTunic0_131: 611028868189932526
+      MinhCombatTunic0_132: 9018254588166109695
+      MinhCombatTunic0_133: 6536791677102258118
+      MinhCombatTunic0_134: 384339271690753535
+      MinhCombatTunic0_135: 2291141556177574577
+      MinhCombatTunic0_136: 7323464051025225583
+      MinhCombatTunic0_137: 1824319280339056000
+      MinhCombatTunic0_138: -5204673159494230819
+      MinhCombatTunic0_139: 7874862797580077056
+      MinhCombatTunic0_14: 4847428906263519311
+      MinhCombatTunic0_140: -2849858866362851473
+      MinhCombatTunic0_141: -5070697716278178012
+      MinhCombatTunic0_142: -7411590139767211901
+      MinhCombatTunic0_143: 1641765361977496838
+      MinhCombatTunic0_144: -1603533776809733004
+      MinhCombatTunic0_145: -4189790897983651100
+      MinhCombatTunic0_146: -5660376671157028473
+      MinhCombatTunic0_147: -8485332753145907489
+      MinhCombatTunic0_148: -5493437679310206973
+      MinhCombatTunic0_149: -4477355986170386197
+      MinhCombatTunic0_15: -7582855860774166222
+      MinhCombatTunic0_150: 8208049261379032836
+      MinhCombatTunic0_151: -3224836470369603347
+      MinhCombatTunic0_152: 3118180904028008249
+      MinhCombatTunic0_153: 2121561351645866439
+      MinhCombatTunic0_154: 2335978707338937533
+      MinhCombatTunic0_155: -217180224651393468
+      MinhCombatTunic0_156: -4237677346761875200
+      MinhCombatTunic0_157: 7058216013273257794
+      MinhCombatTunic0_158: 5485935029140518292
+      MinhCombatTunic0_159: -2481818486848004742
+      MinhCombatTunic0_16: 6628062845046492052
+      MinhCombatTunic0_160: 9141570639003649053
+      MinhCombatTunic0_161: 3717434713616448124
+      MinhCombatTunic0_162: -4291063396141230199
+      MinhCombatTunic0_163: -5775507422787955163
+      MinhCombatTunic0_164: 5036071108289484770
+      MinhCombatTunic0_165: -6991494747639013327
+      MinhCombatTunic0_166: -4259988162270962253
+      MinhCombatTunic0_167: -3885992008790199159
+      MinhCombatTunic0_168: 2552334037548068361
+      MinhCombatTunic0_169: -1645199700555291103
+      MinhCombatTunic0_17: 9023528335155875486
+      MinhCombatTunic0_170: 4560214636417785342
+      MinhCombatTunic0_171: 1641385114010463036
+      MinhCombatTunic0_172: -2292095213881687867
+      MinhCombatTunic0_173: 3741194602754628654
+      MinhCombatTunic0_174: -1612849617435324277
+      MinhCombatTunic0_175: -4318714737883984342
+      MinhCombatTunic0_176: 8068205635347336535
+      MinhCombatTunic0_177: -1344470460074614397
+      MinhCombatTunic0_178: 629983637677499122
+      MinhCombatTunic0_179: -4081973641933524257
+      MinhCombatTunic0_18: -2020533294644865593
+      MinhCombatTunic0_180: -7746660404424015183
+      MinhCombatTunic0_181: -904045753745182786
+      MinhCombatTunic0_182: 3201837438921381673
+      MinhCombatTunic0_183: 1593031710782828252
+      MinhCombatTunic0_184: 6164629132075425246
+      MinhCombatTunic0_185: -7190212981541221415
+      MinhCombatTunic0_186: 3740457108394756065
+      MinhCombatTunic0_187: 4287506025698255163
+      MinhCombatTunic0_188: -3416621413285673925
+      MinhCombatTunic0_189: -6574465107056256444
+      MinhCombatTunic0_19: -9075699964413838546
+      MinhCombatTunic0_190: -682615509463920633
+      MinhCombatTunic0_191: 8194257553076038991
+      MinhCombatTunic0_192: 3462584160624979459
+      MinhCombatTunic0_193: -5446764510036311551
+      MinhCombatTunic0_194: -3926252585792346912
+      MinhCombatTunic0_195: -8016243497280939575
+      MinhCombatTunic0_196: -2481536379954866878
+      MinhCombatTunic0_197: -4975720734984227446
+      MinhCombatTunic0_198: 719784550960955616
+      MinhCombatTunic0_199: -7966613909859707701
+      MinhCombatTunic0_2: -4331383562408334347
+      MinhCombatTunic0_20: -371522926208000309
+      MinhCombatTunic0_200: -4394142185542994224
+      MinhCombatTunic0_201: 5802782202780926697
+      MinhCombatTunic0_202: -3590722110154854499
+      MinhCombatTunic0_203: -270168807603086167
+      MinhCombatTunic0_204: 7786543737122091702
+      MinhCombatTunic0_205: 1251401526974566238
+      MinhCombatTunic0_206: -1294677793994703057
+      MinhCombatTunic0_207: -5405078234801841132
+      MinhCombatTunic0_208: 7344669365634896361
+      MinhCombatTunic0_209: 3228367892301850906
+      MinhCombatTunic0_21: 5351582590088634696
+      MinhCombatTunic0_210: -5232844584606521980
+      MinhCombatTunic0_211: 2948045270471715291
+      MinhCombatTunic0_212: -5389165471709633283
+      MinhCombatTunic0_213: -3429050782708073491
+      MinhCombatTunic0_214: 2355946903241075526
+      MinhCombatTunic0_215: -6020261691915104841
+      MinhCombatTunic0_216: 8663234094945776288
+      MinhCombatTunic0_217: 5947403082939030363
+      MinhCombatTunic0_218: -694243492928146500
+      MinhCombatTunic0_219: 6051070047581752434
+      MinhCombatTunic0_22: 8222913282835305660
+      MinhCombatTunic0_220: 6322680896370983061
+      MinhCombatTunic0_221: 726200579811409920
+      MinhCombatTunic0_222: 293313600845843707
+      MinhCombatTunic0_223: 7090822469597086839
+      MinhCombatTunic0_224: -6442390118629487193
+      MinhCombatTunic0_225: 8778436516256275415
+      MinhCombatTunic0_226: -7857038589979258343
+      MinhCombatTunic0_227: -5527010436635982574
+      MinhCombatTunic0_228: 5103162596980595103
+      MinhCombatTunic0_229: 5483357892161870180
+      MinhCombatTunic0_23: 2692196281091102807
+      MinhCombatTunic0_230: -3880466883956015319
+      MinhCombatTunic0_231: 759267257633134138
+      MinhCombatTunic0_232: -6384245571285676832
+      MinhCombatTunic0_233: -8754434949164605739
+      MinhCombatTunic0_234: 33128761575202721
+      MinhCombatTunic0_235: 4207558526136398254
+      MinhCombatTunic0_236: -5741701651215310811
+      MinhCombatTunic0_237: 2825922397807934155
+      MinhCombatTunic0_238: 5297038469134727037
+      MinhCombatTunic0_239: -6205741757121053054
+      MinhCombatTunic0_24: 1535429926106473516
+      MinhCombatTunic0_240: 1914886144110946603
+      MinhCombatTunic0_241: -8277821229167525554
+      MinhCombatTunic0_242: -2856570036893751524
+      MinhCombatTunic0_243: -8566735355587076588
+      MinhCombatTunic0_244: -7526755655718047486
+      MinhCombatTunic0_245: 7247559102921822577
+      MinhCombatTunic0_246: -7800986604594862483
+      MinhCombatTunic0_247: -1318082176219052119
+      MinhCombatTunic0_248: -5363071800313444233
+      MinhCombatTunic0_249: -3557978389276810538
+      MinhCombatTunic0_25: -2283590002682427619
+      MinhCombatTunic0_250: -8876346664708879365
+      MinhCombatTunic0_26: -3518452712603526070
+      MinhCombatTunic0_27: -1058796424835850768
+      MinhCombatTunic0_28: 2913160244941244527
+      MinhCombatTunic0_29: 4586532445753517785
+      MinhCombatTunic0_3: -6019860524655404939
+      MinhCombatTunic0_30: -1038892168334080916
+      MinhCombatTunic0_31: -3631595592154124845
+      MinhCombatTunic0_32: 3839332532013701604
+      MinhCombatTunic0_33: -2704251514294768461
+      MinhCombatTunic0_34: 223499288142915654
+      MinhCombatTunic0_35: -8370976804164605232
+      MinhCombatTunic0_36: -1000988598901907501
+      MinhCombatTunic0_37: 6596157914522548298
+      MinhCombatTunic0_38: -4398727826824293929
+      MinhCombatTunic0_39: 5847875084786720383
+      MinhCombatTunic0_4: -539413168436798122
+      MinhCombatTunic0_40: 8148546954820462006
+      MinhCombatTunic0_41: 6070700172896201321
+      MinhCombatTunic0_42: 2062026794534986997
+      MinhCombatTunic0_43: 6528068778456500727
+      MinhCombatTunic0_44: -6690103986637823239
+      MinhCombatTunic0_45: 8854365410166610326
+      MinhCombatTunic0_46: -3016204621499122582
+      MinhCombatTunic0_47: -5571989424376257712
+      MinhCombatTunic0_48: -8192906643800843941
+      MinhCombatTunic0_49: -7724142141819262659
+      MinhCombatTunic0_5: -930164248090299208
+      MinhCombatTunic0_50: -4962390313431810062
+      MinhCombatTunic0_51: -2625701212916690119
+      MinhCombatTunic0_52: -5498393989872890006
+      MinhCombatTunic0_53: -9138337624161529
+      MinhCombatTunic0_54: 4962081804871563843
+      MinhCombatTunic0_55: 1206125233906538713
+      MinhCombatTunic0_56: -7327729682778770876
+      MinhCombatTunic0_57: -2531293049915695986
+      MinhCombatTunic0_58: 5054071758790580001
+      MinhCombatTunic0_59: 1943677932260731801
+      MinhCombatTunic0_6: 3740809536684499664
+      MinhCombatTunic0_60: -5437699340614409142
+      MinhCombatTunic0_61: -609957266470785754
+      MinhCombatTunic0_62: -4772998273777669356
+      MinhCombatTunic0_63: -3038399960386836140
+      MinhCombatTunic0_64: 5803806444728948150
+      MinhCombatTunic0_65: -7402267791477734665
+      MinhCombatTunic0_66: -5608948424261541064
+      MinhCombatTunic0_67: -3136088736558494512
+      MinhCombatTunic0_68: 3546168073981870326
+      MinhCombatTunic0_69: -4277996241215968172
+      MinhCombatTunic0_7: 2553290440285046291
+      MinhCombatTunic0_70: -3827171762772456012
+      MinhCombatTunic0_71: -3932953395653524597
+      MinhCombatTunic0_72: 2870032120306249537
+      MinhCombatTunic0_73: -7875207334903210092
+      MinhCombatTunic0_74: -6296676835280921443
+      MinhCombatTunic0_75: 5355688992110251206
+      MinhCombatTunic0_76: -6265226325456003267
+      MinhCombatTunic0_77: -1462798737875178468
+      MinhCombatTunic0_78: 7480517737472644595
+      MinhCombatTunic0_79: 8578796957828285640
+      MinhCombatTunic0_8: -33777727028240584
+      MinhCombatTunic0_80: -3340612172781153661
+      MinhCombatTunic0_81: 8412100784474966202
+      MinhCombatTunic0_82: -6536007613001696252
+      MinhCombatTunic0_83: 7155068587452014847
+      MinhCombatTunic0_84: 8657279782554320969
+      MinhCombatTunic0_85: 1951723810060018023
+      MinhCombatTunic0_86: -7866874356360276586
+      MinhCombatTunic0_87: 2075753998582673226
+      MinhCombatTunic0_88: -3361636404073819235
+      MinhCombatTunic0_89: 8546295575614924155
+      MinhCombatTunic0_9: -6280024047897315033
+      MinhCombatTunic0_90: -2969661050152530532
+      MinhCombatTunic0_91: -8231442278937208653
+      MinhCombatTunic0_92: 7859385443114152476
+      MinhCombatTunic0_93: -8851483397780773182
+      MinhCombatTunic0_94: -1274859187249394170
+      MinhCombatTunic0_95: -6543936486348201781
+      MinhCombatTunic0_96: -1332903360968420487
+      MinhCombatTunic0_97: -6306019827529648723
+      MinhCombatTunic0_98: 7145207812187805605
+      MinhCombatTunic0_99: 6183852386616481353
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
