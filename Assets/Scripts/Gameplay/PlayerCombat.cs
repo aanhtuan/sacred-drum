@@ -17,7 +17,7 @@ namespace SacredDrum.Gameplay
 
         private float nextAttackTime;
         private Vector2 attackDirection;
-        private bool pendingImpact;
+        private bool pendingImpact, spin;
         private void Awake()
         {
             controller = GetComponent<PlayerController>();
@@ -42,6 +42,7 @@ namespace SacredDrum.Gameplay
             pendingImpact = true;
             float rate = inventory ? inventory.AttackRate : 1f;
             float duration = visual && visual.isActiveAndEnabled ? visual.Attack(attackDirection, rate, contact) : 0f;
+            spin = duration > 0 && TryGetComponent<MinhEquipmentVisual>(out var equipment) && equipment.IsSpin;
             nextAttackTime = Time.time + Mathf.Max(attackCooldown / rate, duration);
             if (duration <= 0f) StartCoroutine(FallbackImpact(rate));
             return true;
@@ -112,7 +113,7 @@ namespace SacredDrum.Gameplay
                 FieldItem.TwinBlades => .5f,
                 _ => .65f
             });
-            float halfAngle = weapon switch
+            float halfAngle = spin ? 180f : weapon switch
             {
                 FieldItem.WoodStaff or FieldItem.BronzeStaff => 48f,
                 FieldItem.TwinBlades => 80f,
@@ -155,8 +156,12 @@ namespace SacredDrum.Gameplay
                 if (!core && weapon == FieldItem.SealHammer && !target.IsBoss) stagger = .5f;
                 float dealt;
                 if (core) dealt = core.Strike(damage);
-                else dealt = target.TakeStaffDamage(damage, direction, stagger, inventory ? inventory.Pierce : 0,
-                    push: weapon == FieldItem.BronzeStaff ? 5f : 3f);
+                else
+                {
+                    Vector2 pushDirection = spin ? ((Vector2)collider.bounds.center - origin).normalized : direction;
+                    dealt = target.TakeStaffDamage(damage, pushDirection, stagger, inventory ? inventory.Pierce : 0,
+                        push: weapon == FieldItem.BronzeStaff ? 5f : 3f);
+                }
                 if (dealt <= 0) continue;
                 if (inventory)
                 {

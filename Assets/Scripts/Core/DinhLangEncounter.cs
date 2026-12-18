@@ -179,8 +179,8 @@ namespace SacredDrum.Gameplay
             if (first) HitEffect.Create(lamp.transform.position + Vector3.up * .4f, GoldLight, false);
             var timer = RestFor(point);
             string heal = timer.Heal(player);
-            player.GetComponent<FieldInventory>().SaveCheckpoint(point == checkpoint ? "Bridge" : point == encounterEntrance ? "Altar" : "Gate", timer);
-            Notify($"Đã lưu tại {RestName}. {heal}");
+            bool saved = player.GetComponent<FieldInventory>().SaveCheckpoint(point == checkpoint ? "Bridge" : point == encounterEntrance ? "Altar" : "Gate", timer);
+            Notify(saved ? $"Đã lưu tại {RestName}. {heal}" : "Không ghi được bản lưu. Điểm hồi sinh chỉ có hiệu lực trong phiên này. " + heal);
         }
 
         private static readonly Color GoldLight = new(1f, .85f, .4f);

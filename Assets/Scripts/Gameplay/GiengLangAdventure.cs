@@ -180,9 +180,9 @@ namespace SacredDrum.Gameplay
             respawnPosition = checkpoint.transform.position;
             checkpoint.Save();
             string rest = checkpoint.Rest.Heal(player);
-            player.GetComponent<FieldInventory>().SaveCheckpoint(checkpoint.CheckpointName, checkpoint.Rest);
-            if (checkpointSound) audioSource.PlayOneShot(checkpointSound);
-            ShowNotice($"Đã lưu tại {checkpoint.CheckpointName}. {rest}");
+            bool saved = player.GetComponent<FieldInventory>().SaveCheckpoint(checkpoint.CheckpointName, checkpoint.Rest);
+            if (saved && checkpointSound) audioSource.PlayOneShot(checkpointSound);
+            ShowNotice(saved ? $"Đã lưu tại {checkpoint.CheckpointName}. {rest}" : "Không ghi được bản lưu. Điểm hồi sinh chỉ có hiệu lực trong phiên này. " + rest);
         }
 
         private void OnPlayerDied()

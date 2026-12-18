@@ -1,0 +1,2184 @@
+fileFormatVersion: 2
+guid: a6391083b4095fd00901f0af013bf144
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4610954212581082884
+    second: MinhCombatSword1_0
+  - first:
+      213: -7791389490078701021
+    second: MinhCombatSword1_1
+  - first:
+      213: -1914775831521603987
+    second: MinhCombatSword1_2
+  - first:
+      213: -1676806620714402559
+    second: MinhCombatSword1_3
+  - first:
+      213: -617019191606828943
+    second: MinhCombatSword1_4
+  - first:
+      213: -8082166807539641558
+    second: MinhCombatSword1_5
+  - first:
+      213: 2908922857385146215
+    second: MinhCombatSword1_6
+  - first:
+      213: -8985811883848997867
+    second: MinhCombatSword1_7
+  - first:
+      213: -1218752734257621979
+    second: MinhCombatSword1_8
+  - first:
+      213: -2734018209287974221
+    second: MinhCombatSword1_9
+  - first:
+      213: 4601360613454565409
+    second: MinhCombatSword1_10
+  - first:
+      213: 5201709027416835891
+    second: MinhCombatSword1_11
+  - first:
+      213: -3735710075027238890
+    second: MinhCombatSword1_12
+  - first:
+      213: -8429055882665844337
+    second: MinhCombatSword1_13
+  - first:
+      213: -7369039359384964138
+    second: MinhCombatSword1_14
+  - first:
+      213: 4035397307086770765
+    second: MinhCombatSword1_15
+  - first:
+      213: -4633290996755294580
+    second: MinhCombatSword1_16
+  - first:
+      213: 3336279050661283594
+    second: MinhCombatSword1_17
+  - first:
+      213: -5495911667856776939
+    second: MinhCombatSword1_18
+  - first:
+      213: -4702004465404477257
+    second: MinhCombatSword1_19
+  - first:
+      213: 6171561321451355909
+    second: MinhCombatSword1_20
+  - first:
+      213: 1397863311846993353
+    second: MinhCombatSword1_21
+  - first:
+      213: -4190732884645567906
+    second: MinhCombatSword1_22
+  - first:
+      213: -9126749613521020795
+    second: MinhCombatSword1_23
+  - first:
+      213: 5715235112625912523
+    second: MinhCombatSword1_24
+  - first:
+      213: -3117817416511985154
+    second: MinhCombatSword1_25
+  - first:
+      213: 2601488895457569858
+    second: MinhCombatSword1_26
+  - first:
+      213: 8926400772287482508
+    second: MinhCombatSword1_27
+  - first:
+      213: -367542213859679377
+    second: MinhCombatSword1_28
+  - first:
+      213: -7089258874262272130
+    second: MinhCombatSword1_29
+  - first:
+      213: -31991322702806964
+    second: MinhCombatSword1_30
+  - first:
+      213: 5799522716507344119
+    second: MinhCombatSword1_31
+  - first:
+      213: 8581896929132179871
+    second: MinhCombatSword1_32
+  - first:
+      213: 2015572454695907476
+    second: MinhCombatSword1_33
+  - first:
+      213: 5745216881780801890
+    second: MinhCombatSword1_34
+  - first:
+      213: -7783654135895784294
+    second: MinhCombatSword1_35
+  - first:
+      213: 7722951182057660710
+    second: MinhCombatSword1_36
+  - first:
+      213: -4267547206253815335
+    second: MinhCombatSword1_37
+  - first:
+      213: -2956660579952619350
+    second: MinhCombatSword1_38
+  - first:
+      213: 8718317592302358106
+    second: MinhCombatSword1_39
+  - first:
+      213: -7188018120234756416
+    second: MinhCombatSword1_40
+  - first:
+      213: -5268218536559972491
+    second: MinhCombatSword1_41
+  - first:
+      213: -1825168692930727153
+    second: MinhCombatSword1_42
+  - first:
+      213: 8849864799999122912
+    second: MinhCombatSword1_43
+  - first:
+      213: 8019515908360656620
+    second: MinhCombatSword1_44
+  - first:
+      213: -5738923668259415909
+    second: MinhCombatSword1_45
+  - first:
+      213: 4139434298771495665
+    second: MinhCombatSword1_46
+  - first:
+      213: -6213668361023605171
+    second: MinhCombatSword1_47
+  - first:
+      213: -907521874050714251
+    second: MinhCombatSword1_48
+  - first:
+      213: -3232013212290134394
+    second: MinhCombatSword1_49
+  - first:
+      213: -9052604552308648581
+    second: MinhCombatSword1_50
+  - first:
+      213: -5816876753153578939
+    second: MinhCombatSword1_51
+  - first:
+      213: -6515986407618716402
+    second: MinhCombatSword1_52
+  - first:
+      213: 4290073147494404187
+    second: MinhCombatSword1_53
+  - first:
+      213: -4014840167909536265
+    second: MinhCombatSword1_54
+  - first:
+      213: 996374488660801093
+    second: MinhCombatSword1_55
+  - first:
+      213: -5949868589270588371
+    second: MinhCombatSword1_56
+  - first:
+      213: -7996572564803011663
+    second: MinhCombatSword1_57
+  - first:
+      213: 7712903408387311530
+    second: MinhCombatSword1_58
+  - first:
+      213: -5928150729720312730
+    second: MinhCombatSword1_59
+  - first:
+      213: 5598289353122831087
+    second: MinhCombatSword1_60
+  - first:
+      213: -6456322215616075953
+    second: MinhCombatSword1_61
+  - first:
+      213: 6168253561836401010
+    second: MinhCombatSword1_62
+  - first:
+      213: -7472165017409826501
+    second: MinhCombatSword1_63
+  - first:
+      213: 6034064736978372974
+    second: MinhCombatSword1_64
+  - first:
+      213: -2573704991529642675
+    second: MinhCombatSword1_65
+  - first:
+      213: 6084358977112405366
+    second: MinhCombatSword1_66
+  - first:
+      213: -3596849829401384363
+    second: MinhCombatSword1_67
+  - first:
+      213: -6292278749176965815
+    second: MinhCombatSword1_68
+  - first:
+      213: 6045911220557592224
+    second: MinhCombatSword1_69
+  - first:
+      213: 5110918718370601592
+    second: MinhCombatSword1_70
+  - first:
+      213: -3566042204446017961
+    second: MinhCombatSword1_71
+  - first:
+      213: -6479320648728481643
+    second: MinhCombatSword1_72
+  - first:
+      213: -5833274576607423377
+    second: MinhCombatSword1_73
+  - first:
+      213: 2572043125182992029
+    second: MinhCombatSword1_74
+  - first:
+      213: 2283677633779039887
+    second: MinhCombatSword1_75
+  - first:
+      213: -2221364274389471615
+    second: MinhCombatSword1_76
+  - first:
+      213: 8106450334762798141
+    second: MinhCombatSword1_77
+  - first:
+      213: -7276142023917926494
+    second: MinhCombatSword1_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhCombatSword1_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1877
+        width: 145
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf87383d2999200c0800000000000000
+      internalID: -4610954212581082884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_1
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1878
+        width: 142
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32aa5211a8c6fd390800000000000000
+      internalID: -7791389490078701021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_2
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1883
+        width: 79
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ec6a1b6895d65e0800000000000000
+      internalID: -1914775831521603987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1887
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d7b473349cab8e0800000000000000
+      internalID: -1676806620714402559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_4
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1886
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1702da87058ef67f0800000000000000
+      internalID: -617019191606828943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_5
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1883
+        width: 132
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2395251c1066df80800000000000000
+      internalID: -8082166807539641558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1878
+        width: 129
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767b4793de19e5820800000000000000
+      internalID: 2908922857385146215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_7
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 1889
+        width: 161
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51462b453bbfb4380800000000000000
+      internalID: -8985811883848997867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_8
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 1900
+        width: 85
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524d98d68de161fe0800000000000000
+      internalID: -1218752734257621979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_9
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 1895
+        width: 83
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2d0f19ce0de0ad0800000000000000
+      internalID: -2734018209287974221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_10
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1896
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120de6059115bdf30800000000000000
+      internalID: 4601360613454565409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_11
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 1890
+        width: 140
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3378f14fcce203840800000000000000
+      internalID: 5201709027416835891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_12
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1628
+        width: 144
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610572aba77182cc0800000000000000
+      internalID: -3735710075027238890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_13
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1625
+        width: 140
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8129c1755af50b80800000000000000
+      internalID: -8429055882665844337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_14
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1622
+        width: 143
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3bcf7deb9ebb990800000000000000
+      internalID: -7369039359384964138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_15
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1620
+        width: 125
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d429978687c900830800000000000000
+      internalID: 4035397307086770765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_16
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1634
+        width: 172
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86926df26e33bfb0800000000000000
+      internalID: -4633290996755294580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_17
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 1635
+        width: 55
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a074e36ce18dc4e20800000000000000
+      internalID: 3336279050661283594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_18
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1633
+        width: 92
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511e878e4799ab3b0800000000000000
+      internalID: -5495911667856776939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_19
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1648
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0044bd9df1fbeb0800000000000000
+      internalID: -4702004465404477257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_20
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1634
+        width: 65
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ff5a2d25ac5a550800000000000000
+      internalID: 6171561321451355909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_21
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1629
+        width: 122
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cde033a645366310800000000000000
+      internalID: 1397863311846993353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_22
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1628
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52272615a687d5c0800000000000000
+      internalID: -4190732884645567906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1378
+        width: 116
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58855240595475180800000000000000
+      internalID: -9126749613521020795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_24
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1389
+        width: 127
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca38e7ed08905f40800000000000000
+      internalID: 5715235112625912523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_25
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1396
+        width: 52
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9e64e14994bb4d0800000000000000
+      internalID: -3117817416511985154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_26
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1401
+        width: 99
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c2fdcfd585a1420800000000000000
+      internalID: 2601488895457569858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_27
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1401
+        width: 153
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ac7f25532f0eb70800000000000000
+      internalID: 8926400772287482508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_28
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 1399
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63eee6cd4a36eaf0800000000000000
+      internalID: -367542213859679377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_29
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1413
+        width: 102
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77cfc64d94ed9d90800000000000000
+      internalID: -7089258874262272130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_30
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 1381
+        width: 154
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40876ebf085e8ff0800000000000000
+      internalID: -31991322702806964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_31
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1380
+        width: 128
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc8a38fe2b0c7050800000000000000
+      internalID: 5799522716507344119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_32
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1392
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9170f7c9c5091770800000000000000
+      internalID: 8581896929132179871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_33
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1392
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4903635f770c8fb10800000000000000
+      internalID: 2015572454695907476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_34
+      rect:
+        serializedVersion: 2
+        x: 1885
+        y: 1380
+        width: 55
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2614f14805c1bbf40800000000000000
+      internalID: 5745216881780801890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_35
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 1378
+        width: 95
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a948e6f8dc7eaf390800000000000000
+      internalID: -7783654135895784294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_36
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1116
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621ea30ae2f6d2b60800000000000000
+      internalID: 7722951182057660710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_37
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1107
+        width: 141
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9d7052d60a6c4c0800000000000000
+      internalID: -4267547206253815335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_38
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1107
+        width: 160
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0168a1ed4d7f6d0800000000000000
+      internalID: -2956660579952619350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_39
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1107
+        width: 160
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e883898afadf870800000000000000
+      internalID: 8718317592302358106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_40
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1104
+        width: 143
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c616587a970f3c90800000000000000
+      internalID: -7188018120234756416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_41
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 1108
+        width: 143
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fe639372783e6b0800000000000000
+      internalID: -5268218536559972491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_42
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1120
+        width: 149
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0333b27eb2bba6e0800000000000000
+      internalID: -1825168692930727153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_43
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1130
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed5e22a52901da70800000000000000
+      internalID: 8849864799999122912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_44
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 1125
+        width: 111
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce65e6cba3b0b4f60800000000000000
+      internalID: 8019515908360656620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_45
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 1125
+        width: 83
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98d050745f3b50b0800000000000000
+      internalID: -5738923668259415909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_46
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 852
+        width: 107
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fad7552099327930800000000000000
+      internalID: 4139434298771495665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_47
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 861
+        width: 162
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46ba1d0c8d94c9a0800000000000000
+      internalID: -6213668361023605171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_48
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 856
+        width: 161
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5757f4fe9a5d763f0800000000000000
+      internalID: -907521874050714251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_49
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 861
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ec31c7b159523d0800000000000000
+      internalID: -3232013212290134394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_50
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 852
+        width: 141
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b751f875f10be5280800000000000000
+      internalID: -9052604552308648581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_51
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 852
+        width: 175
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548ad02896d464fa0800000000000000
+      internalID: -5816876753153578939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_52
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 849
+        width: 170
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ddc9ca2e09295a0800000000000000
+      internalID: -6515986407618716402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_53
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 857
+        width: 132
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5098d04cc6698b30800000000000000
+      internalID: 4290073147494404187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_54
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 878
+        width: 93
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd48c9832c6848c0800000000000000
+      internalID: -4014840167909536265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_55
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 861
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54673e38155d3dd00800000000000000
+      internalID: 996374488660801093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_56
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 648
+        width: 73
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24a544ba02dd6da0800000000000000
+      internalID: -5949868589270588371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_57
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 617
+        width: 55
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb3846be97760190800000000000000
+      internalID: -7996572564803011663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_58
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 605
+        width: 138
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa743d309ccb90b60800000000000000
+      internalID: 7712903408387311530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_59
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 601
+        width: 154
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c4c0ce15afabda0800000000000000
+      internalID: -5928150729720312730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_60
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 599
+        width: 162
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feadcb2718e11bd40800000000000000
+      internalID: 5598289353122831087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_61
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 593
+        width: 169
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47adb6e6298666a0800000000000000
+      internalID: -6456322215616075953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_62
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 590
+        width: 152
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271fbc50fe90a9550800000000000000
+      internalID: 6168253561836401010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_63
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 594
+        width: 162
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31df2281898d4890800000000000000
+      internalID: -7472165017409826501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_64
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 592
+        width: 172
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e698e4f88ed4db350800000000000000
+      internalID: 6034064736978372974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_65
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 336
+        width: 144
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45d93f32fc584cd0800000000000000
+      internalID: -2573704991529642675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_66
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 337
+        width: 145
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6757ebcd04cff6450800000000000000
+      internalID: 6084358977112405366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_67
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 349
+        width: 129
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a2b18132c651ec0800000000000000
+      internalID: -3596849829401384363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_68
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 350
+        width: 115
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9455197c0d55da8a0800000000000000
+      internalID: -6292278749176965815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_69
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 351
+        width: 119
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a632e4f83467e350800000000000000
+      internalID: 6045911220557592224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_70
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 351
+        width: 160
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87adf5cde71ade640800000000000000
+      internalID: 5110918718370601592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_71
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 355
+        width: 110
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756b1fd328fd28ec0800000000000000
+      internalID: -3566042204446017961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_72
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 359
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5907faae234d416a0800000000000000
+      internalID: -6479320648728481643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_73
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 355
+        width: 150
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f645ff7bdab0c0fa0800000000000000
+      internalID: -5833274576607423377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_74
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 149
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e8487589bb1b320800000000000000
+      internalID: 2572043125182992029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_75
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 92
+        width: 128
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e77ee55b041bf10800000000000000
+      internalID: 2283677633779039887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_76
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 98
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ea54436f02c21e0800000000000000
+      internalID: -2221364274389471615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_77
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 81
+        width: 146
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c02e031a5ef7070800000000000000
+      internalID: 8106450334762798141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatSword1_78
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 80
+        width: 145
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a784114163f50b90800000000000000
+      internalID: -7276142023917926494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhCombatSword1_0: -4610954212581082884
+      MinhCombatSword1_1: -7791389490078701021
+      MinhCombatSword1_10: 4601360613454565409
+      MinhCombatSword1_11: 5201709027416835891
+      MinhCombatSword1_12: -3735710075027238890
+      MinhCombatSword1_13: -8429055882665844337
+      MinhCombatSword1_14: -7369039359384964138
+      MinhCombatSword1_15: 4035397307086770765
+      MinhCombatSword1_16: -4633290996755294580
+      MinhCombatSword1_17: 3336279050661283594
+      MinhCombatSword1_18: -5495911667856776939
+      MinhCombatSword1_19: -4702004465404477257
+      MinhCombatSword1_2: -1914775831521603987
+      MinhCombatSword1_20: 6171561321451355909
+      MinhCombatSword1_21: 1397863311846993353
+      MinhCombatSword1_22: -4190732884645567906
+      MinhCombatSword1_23: -9126749613521020795
+      MinhCombatSword1_24: 5715235112625912523
+      MinhCombatSword1_25: -3117817416511985154
+      MinhCombatSword1_26: 2601488895457569858
+      MinhCombatSword1_27: 8926400772287482508
+      MinhCombatSword1_28: -367542213859679377
+      MinhCombatSword1_29: -7089258874262272130
+      MinhCombatSword1_3: -1676806620714402559
+      MinhCombatSword1_30: -31991322702806964
+      MinhCombatSword1_31: 5799522716507344119
+      MinhCombatSword1_32: 8581896929132179871
+      MinhCombatSword1_33: 2015572454695907476
+      MinhCombatSword1_34: 5745216881780801890
+      MinhCombatSword1_35: -7783654135895784294
+      MinhCombatSword1_36: 7722951182057660710
+      MinhCombatSword1_37: -4267547206253815335
+      MinhCombatSword1_38: -2956660579952619350
+      MinhCombatSword1_39: 8718317592302358106
+      MinhCombatSword1_4: -617019191606828943
+      MinhCombatSword1_40: -7188018120234756416
+      MinhCombatSword1_41: -5268218536559972491
+      MinhCombatSword1_42: -1825168692930727153
+      MinhCombatSword1_43: 8849864799999122912
+      MinhCombatSword1_44: 8019515908360656620
+      MinhCombatSword1_45: -5738923668259415909
+      MinhCombatSword1_46: 4139434298771495665
+      MinhCombatSword1_47: -6213668361023605171
+      MinhCombatSword1_48: -907521874050714251
+      MinhCombatSword1_49: -3232013212290134394
+      MinhCombatSword1_5: -8082166807539641558
+      MinhCombatSword1_50: -9052604552308648581
+      MinhCombatSword1_51: -5816876753153578939
+      MinhCombatSword1_52: -6515986407618716402
+      MinhCombatSword1_53: 4290073147494404187
+      MinhCombatSword1_54: -4014840167909536265
+      MinhCombatSword1_55: 996374488660801093
+      MinhCombatSword1_56: -5949868589270588371
+      MinhCombatSword1_57: -7996572564803011663
+      MinhCombatSword1_58: 7712903408387311530
+      MinhCombatSword1_59: -5928150729720312730
+      MinhCombatSword1_6: 2908922857385146215
+      MinhCombatSword1_60: 5598289353122831087
+      MinhCombatSword1_61: -6456322215616075953
+      MinhCombatSword1_62: 6168253561836401010
+      MinhCombatSword1_63: -7472165017409826501
+      MinhCombatSword1_64: 6034064736978372974
+      MinhCombatSword1_65: -2573704991529642675
+      MinhCombatSword1_66: 6084358977112405366
+      MinhCombatSword1_67: -3596849829401384363
+      MinhCombatSword1_68: -6292278749176965815
+      MinhCombatSword1_69: 6045911220557592224
+      MinhCombatSword1_7: -8985811883848997867
+      MinhCombatSword1_70: 5110918718370601592
+      MinhCombatSword1_71: -3566042204446017961
+      MinhCombatSword1_72: -6479320648728481643
+      MinhCombatSword1_73: -5833274576607423377
+      MinhCombatSword1_74: 2572043125182992029
+      MinhCombatSword1_75: 2283677633779039887
+      MinhCombatSword1_76: -2221364274389471615
+      MinhCombatSword1_77: 8106450334762798141
+      MinhCombatSword1_78: -7276142023917926494
+      MinhCombatSword1_8: -1218752734257621979
+      MinhCombatSword1_9: -2734018209287974221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -53,12 +53,46 @@ namespace SacredDrum.Gameplay
             }
         }
 
+        private void ShowSync(Transform root, MonoBehaviour owner, string journey = null)
+        {
+            var status = Badge(root, "CloudStatus", 18, 14, 470, TextAnchor.MiddleLeft);
+            float confirmUntil = 0;
+            var reconnect = MakeButton(root, "Reconnect", "Kết nối lại", 18, 38, 320, 38, () =>
+            {
+                if (confirmUntil > Time.realtimeSinceStartup)
+                {
+                    confirmUntil = 0;
+                    CloudScores.Reconnect();
+                }
+                else confirmUntil = Time.realtimeSinceStartup + 10;
+            }, false);
+            var retry = MakeButton(root, "RetryCloud", "Thử lại", 18, 38, 126, 38, CloudScores.RetryNow, false);
+            var caption = reconnect.GetComponentInChildren<Text>();
+            System.Collections.IEnumerator Refresh()
+            {
+                var delay = new WaitForSecondsRealtime(.4f);
+                while (status)
+                {
+                    bool available = CloudScores.CanReconnect;
+                    bool confirm = available && confirmUntil > Time.realtimeSinceStartup;
+                    status.text = confirm ? "Điểm chờ sẽ gửi sang ID mới. Lịch sử cũ không chuyển." :
+                        string.IsNullOrEmpty(journey) ? CloudScores.Status : CloudScores.JourneyStatus(journey);
+                    retry.gameObject.SetActive(CloudScores.CanRetry && (string.IsNullOrEmpty(journey) || CloudScores.WaitingFor(journey)));
+                    reconnect.gameObject.SetActive(available);
+                    caption.text = confirm ? "Xác nhận tạo ID ẩn danh mới" : "Kết nối lại";
+                    yield return delay;
+                }
+            }
+            owner.StartCoroutine(Refresh());
+        }
+
         internal void ShowTitle(FieldInventoryView owner)
         {
             int map = FieldInventory.ResumeMap();
             GameplayFlow.Read(owner, true);
             var veil = Stretch(overlay.parent, "TitleScreen");
             LakeBackground(veil);
+            ShowSync(veil, owner);
             var music = veil.gameObject.AddComponent<AudioSource>();
             music.playOnAwake = false;
             music.clip = Resources.Load<AudioClip>("FieldArt/TiengTrongAnMoc");
@@ -252,9 +286,9 @@ namespace SacredDrum.Gameplay
             LakeBackground(root);
             Fill(Stretch(root, "Shade"), new Color(.015f,.055f,.07f,.72f));
             Art(Center(root, "Wordmark", 172, 78, 0, 282), "HonTrong");
+            ShowSync(root, host.GetComponent<DinhLangEnding>(), CampaignRun.Current.journeyId);
             var run = CampaignRun.Current;
             var board = CampaignBoard.Read();
-            bool saved = board.Record(run);
             var card = Center(root, "Results", 492, 466, -260, 0);
             Decorate(card);
             Heading(card, "Người Giữ Hồn Trống", 16, 492, 29);
@@ -273,7 +307,7 @@ namespace SacredDrum.Gameplay
                 12, 386, 468, 58, 15, Muted, TextAnchor.MiddleCenter, true);
             var ranks = Center(root, "Board", 492, 466, 260, 0);
             DrawBoard(ranks, board);
-            Label(ranks, "Rules", saved ? "Bằng điểm ưu tiên ít lần chết hơn, sau đó xét thời gian. Vàng là số còn lại khi vượt màn." : "Không thể lưu kỷ lục trên máy.",
+            Label(ranks, "Rules", "Bằng điểm ưu tiên ít lần chết hơn, sau đó xét thời gian. Vàng là số còn lại khi vượt màn.",
                 28, 368, 436, 72, 16, Muted, TextAnchor.MiddleCenter, true);
             MakeButton(Center(root, "Actions", 320, 50, 0, -275), "Replay", "R   ·   Về màn hình bắt đầu", 0, 0, 320, 50, replay);
         }

@@ -114,8 +114,9 @@ namespace SacredDrum.Gameplay
             if (!original) { coat.enabled = weapon.enabled = false; return; }
             bool side = Mathf.Abs(swingDirection.x) > Mathf.Abs(swingDirection.y);
             bool aimed = swingDuration > 0 && Time.time < swingStart + swingDuration &&
-                (!side || swingContact.HasValue || IsStaff) &&
+                (!side || swingContact.HasValue || UsesCombatSheet) &&
                 animationView.CurrentState == "StaffAttack" && !body.forceRenderingOff && upPose && downPose;
+            if (aimed && UsesCombatSheet && DrawCombat()) return;
             if (aimed)
             {
                 float t = (Time.time - swingStart) / swingDuration;
@@ -146,10 +147,88 @@ namespace SacredDrum.Gameplay
             }
         }
 
-        private enum Strike { Chop, Sweep, Thrust }
+        private enum Strike { Chop, Sweep, Thrust, Rising, Spin }
         private Strike strikeStyle;
         private float nextChainUntil;
         private bool IsStaff => inventory.Weapon is FieldItem.WoodStaff or FieldItem.BronzeStaff;
+
+        private readonly Dictionary<(string, int), Sprite> combatCells = new();
+        private readonly Dictionary<(string, int), Texture2D> combatPages = new();
+        private bool IsSword => inventory.Weapon is FieldItem.IronSword or FieldItem.WaterSword or FieldItem.SpiritSword;
+        private bool UsesCombatSheet => IsStaff || IsSword || inventory.Weapon is FieldItem.BronzeSpear or FieldItem.SealHammer;
+        internal bool IsSpin => strikeStyle == Strike.Spin && (IsStaff || IsSword);
+
+        private Sprite CombatCell(string layer, int cell, Strike action)
+        {
+            int page = (int)action;
+            int index = page * 60 + cell;
+            if (combatCells.TryGetValue((layer, index), out var cached)) return cached;
+            if (!combatPages.TryGetValue((layer, page), out var sheet))
+                combatPages[(layer, page)] = sheet = Resources.Load<Texture2D>("FieldItems/MinhCombat" + layer + page);
+            if (!sheet) return null;
+            var rect = new Rect(cell % 8 * 256, sheet.height - (cell / 8 + 1) * 256, 256, 256);
+            // Pole weapons include 128px of padding on each side of the 512px source.
+            bool padded = layer is "Spear" or "Hammer";
+            var pivot = new Vector2(.5f, padded ? (128 + 512 * .22f) / 768 : .22f);
+            var sprite = Sprite.Create(sheet, rect, pivot, padded ? 101f * 2 / 3 : 101, 0, SpriteMeshType.FullRect);
+            sprite.name = layer + "_" + index;
+            return combatCells[(layer, index)] = sprite;
+        }
+
+        private void Overlay(SpriteRenderer part, Sprite sprite, Color tint, int order)
+        {
+            part.enabled = sprite && body.enabled;
+            part.sprite = sprite;
+            part.transform.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
+            part.transform.localScale = Vector3.one;
+            part.flipX = body.flipX;
+            part.color = body.color * tint;
+            part.sortingLayerID = body.sortingLayerID;
+            part.sortingOrder = body.sortingOrder + order;
+        }
+
+        private bool DrawCombat()
+        {
+            // Each page stores E, NE, N, SE, S. The clockwise turn is never mirrored.
+            float degrees = Mathf.Atan2(swingDirection.y, Mathf.Abs(swingDirection.x)) * Mathf.Rad2Deg;
+            int sector = Mathf.RoundToInt(degrees / 45);
+            int row = sector >= 0 ? sector : 2 - sector;
+            float t = Mathf.Clamp01((Time.time - swingStart) / swingDuration);
+            int cell = IsSpin ? Mathf.Min(23, (int)(24 * t)) : row * 12 + Mathf.Min(11, (int)(12 * t));
+            string layer = inventory.Weapon switch
+            {
+                FieldItem.BronzeSpear => "Spear",
+                FieldItem.SealHammer => "Hammer",
+                _ => IsSword ? "Sword" : "Staff"
+            };
+            // The original north chop swings sideways at impact. Match the forward grip instead.
+            var poseAction = layer == "Hammer" && sector > 0 && cell % 12 is >= 5 and <= 8
+                ? Strike.Thrust : strikeStyle;
+            var pose = CombatCell("Body", cell, poseAction);
+            var gear = CombatCell(layer, cell, strikeStyle);
+            if (!pose || !gear) return false;
+            body.flipX = !IsSpin && swingDirection.x < 0 && Mathf.Abs(sector) != 2;
+            body.sprite = dressed = pose;
+            var metal = inventory.Weapon switch
+            {
+                FieldItem.BronzeStaff => new Color(1.45f, 1.38f, .84f),
+                FieldItem.WaterSword => new Color(.4f, .92f, 1.2f),
+                FieldItem.SpiritSword => new Color(1.12f, .63f, 1.3f),
+                _ => Color.white
+            };
+            Overlay(weapon, gear, metal, 2);
+            var fabric = inventory.Armor switch
+            {
+                FieldItem.Leather => new Color(.68f, .37f, .19f),
+                FieldItem.Bamboo => new Color(.55f, .68f, .32f),
+                FieldItem.BronzeArmor => new Color(.96f, .61f, .24f),
+                FieldItem.WaterArmor => new Color(.15f, .72f, .92f),
+                FieldItem.SpiritArmor => new Color(.74f, .48f, 1f),
+                _ => new Color(.78f, .72f, .64f)
+            };
+            Overlay(coat, inventory.Armor.HasValue ? CombatCell("Tunic", cell, poseAction) : null, fabric, 1);
+            return true;
+        }
 
         private void DrawThrust(bool side)
         {
@@ -227,9 +306,9 @@ namespace SacredDrum.Gameplay
 
         internal void BeginSwing(Vector2 direction, float duration, Vector2? contact)
         {
-            if (IsStaff)
+            if (IsStaff || IsSword)
             {
-                strikeStyle = Time.time < nextChainUntil ? (Strike)(((int)strikeStyle + 1) % 3) : Strike.Chop;
+                strikeStyle = Time.time < nextChainUntil ? (Strike)(((int)strikeStyle + 1) % 5) : Strike.Chop;
                 nextChainUntil = Time.time + duration + .85f;
             }
             else strikeStyle = inventory.Weapon switch
@@ -323,6 +402,7 @@ namespace SacredDrum.Gameplay
 
         private void OnDestroy()
         {
+            foreach (var cell in combatCells.Values) Destroy(cell);
             foreach (var frame in frames.Values) Destroy(frame);
             foreach (var grip in grips.Values) Destroy(grip);
             if (fist) Destroy(fist.sprite);

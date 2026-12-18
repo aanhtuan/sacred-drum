@@ -1,0 +1,2652 @@
+fileFormatVersion: 2
+guid: 6a4cbed40c648becb84c08ab81939dc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3780402654588765020
+    second: MinhCombatStaff2_0
+  - first:
+      213: -158737661841078338
+    second: MinhCombatStaff2_1
+  - first:
+      213: -4303735756960779236
+    second: MinhCombatStaff2_2
+  - first:
+      213: 9151626218122813830
+    second: MinhCombatStaff2_3
+  - first:
+      213: -9067543030545743541
+    second: MinhCombatStaff2_4
+  - first:
+      213: -3176522977025996346
+    second: MinhCombatStaff2_5
+  - first:
+      213: 7637003739560614166
+    second: MinhCombatStaff2_6
+  - first:
+      213: 2449609963949134799
+    second: MinhCombatStaff2_7
+  - first:
+      213: -7057835170187045191
+    second: MinhCombatStaff2_8
+  - first:
+      213: -8700834008432648967
+    second: MinhCombatStaff2_9
+  - first:
+      213: 3628662864254310044
+    second: MinhCombatStaff2_10
+  - first:
+      213: -7053972284781770393
+    second: MinhCombatStaff2_11
+  - first:
+      213: -2864658536604278918
+    second: MinhCombatStaff2_12
+  - first:
+      213: -587412128145570986
+    second: MinhCombatStaff2_13
+  - first:
+      213: 12142865082531594
+    second: MinhCombatStaff2_14
+  - first:
+      213: 8377980463790249598
+    second: MinhCombatStaff2_15
+  - first:
+      213: 4867912932449811429
+    second: MinhCombatStaff2_16
+  - first:
+      213: -1951322124040225806
+    second: MinhCombatStaff2_17
+  - first:
+      213: 7708285873169606083
+    second: MinhCombatStaff2_18
+  - first:
+      213: -2459493695521125899
+    second: MinhCombatStaff2_19
+  - first:
+      213: 5664309069506003107
+    second: MinhCombatStaff2_20
+  - first:
+      213: 5703539042909410489
+    second: MinhCombatStaff2_21
+  - first:
+      213: 1451005665451824512
+    second: MinhCombatStaff2_22
+  - first:
+      213: 4135546605999267788
+    second: MinhCombatStaff2_23
+  - first:
+      213: 5476959805757997037
+    second: MinhCombatStaff2_24
+  - first:
+      213: -5078087840237917004
+    second: MinhCombatStaff2_25
+  - first:
+      213: 1908642233215135634
+    second: MinhCombatStaff2_26
+  - first:
+      213: -4002025301708783451
+    second: MinhCombatStaff2_27
+  - first:
+      213: 5369185295790484535
+    second: MinhCombatStaff2_28
+  - first:
+      213: -3347760595384813774
+    second: MinhCombatStaff2_29
+  - first:
+      213: 2081745455974097201
+    second: MinhCombatStaff2_30
+  - first:
+      213: 3727045644951736648
+    second: MinhCombatStaff2_31
+  - first:
+      213: 3679439365058581919
+    second: MinhCombatStaff2_32
+  - first:
+      213: -2086038531100610796
+    second: MinhCombatStaff2_33
+  - first:
+      213: -7032299392128070892
+    second: MinhCombatStaff2_34
+  - first:
+      213: 7641641893308069565
+    second: MinhCombatStaff2_35
+  - first:
+      213: 6018817471898629380
+    second: MinhCombatStaff2_36
+  - first:
+      213: 5322274883190684017
+    second: MinhCombatStaff2_37
+  - first:
+      213: 6721343564100338666
+    second: MinhCombatStaff2_38
+  - first:
+      213: 7087297662898034119
+    second: MinhCombatStaff2_39
+  - first:
+      213: 6470082183936268900
+    second: MinhCombatStaff2_40
+  - first:
+      213: 7524131095039544034
+    second: MinhCombatStaff2_41
+  - first:
+      213: 1340843580601002255
+    second: MinhCombatStaff2_42
+  - first:
+      213: 846506882809564695
+    second: MinhCombatStaff2_43
+  - first:
+      213: 2040418042413338738
+    second: MinhCombatStaff2_44
+  - first:
+      213: 3582869557191148509
+    second: MinhCombatStaff2_45
+  - first:
+      213: 1570543987549577992
+    second: MinhCombatStaff2_46
+  - first:
+      213: -5221754108519601845
+    second: MinhCombatStaff2_47
+  - first:
+      213: -7133942392797706447
+    second: MinhCombatStaff2_48
+  - first:
+      213: 4715073957655405621
+    second: MinhCombatStaff2_49
+  - first:
+      213: -7244565937735368490
+    second: MinhCombatStaff2_50
+  - first:
+      213: 2543186502809825684
+    second: MinhCombatStaff2_51
+  - first:
+      213: 497547486091851535
+    second: MinhCombatStaff2_52
+  - first:
+      213: 7475310515530803776
+    second: MinhCombatStaff2_53
+  - first:
+      213: 4498845206437685256
+    second: MinhCombatStaff2_54
+  - first:
+      213: -9160838225420124216
+    second: MinhCombatStaff2_55
+  - first:
+      213: -2342682134742326030
+    second: MinhCombatStaff2_56
+  - first:
+      213: 9041592691847058592
+    second: MinhCombatStaff2_57
+  - first:
+      213: 7650233433602062415
+    second: MinhCombatStaff2_58
+  - first:
+      213: -4993593017207502519
+    second: MinhCombatStaff2_59
+  - first:
+      213: -2228595195825530452
+    second: MinhCombatStaff2_60
+  - first:
+      213: 4426706383409702653
+    second: MinhCombatStaff2_61
+  - first:
+      213: -3999551277757383725
+    second: MinhCombatStaff2_62
+  - first:
+      213: -963967151523563429
+    second: MinhCombatStaff2_63
+  - first:
+      213: -5310497309255770321
+    second: MinhCombatStaff2_64
+  - first:
+      213: 3104503424145627066
+    second: MinhCombatStaff2_65
+  - first:
+      213: 6120773819192131678
+    second: MinhCombatStaff2_66
+  - first:
+      213: -5977576662052156577
+    second: MinhCombatStaff2_67
+  - first:
+      213: -1505802758198386616
+    second: MinhCombatStaff2_68
+  - first:
+      213: 488685140365822391
+    second: MinhCombatStaff2_69
+  - first:
+      213: -3871038540250434122
+    second: MinhCombatStaff2_70
+  - first:
+      213: 3170610963741306104
+    second: MinhCombatStaff2_71
+  - first:
+      213: -3562629625563700575
+    second: MinhCombatStaff2_72
+  - first:
+      213: -6040851896771779209
+    second: MinhCombatStaff2_73
+  - first:
+      213: -8468440408256118748
+    second: MinhCombatStaff2_74
+  - first:
+      213: 2051737574514856606
+    second: MinhCombatStaff2_75
+  - first:
+      213: 7490294142294907032
+    second: MinhCombatStaff2_76
+  - first:
+      213: 6240714839483001387
+    second: MinhCombatStaff2_77
+  - first:
+      213: 2111648437629276267
+    second: MinhCombatStaff2_78
+  - first:
+      213: 209216790776904782
+    second: MinhCombatStaff2_79
+  - first:
+      213: -3664969093343218584
+    second: MinhCombatStaff2_80
+  - first:
+      213: 3959839396148741808
+    second: MinhCombatStaff2_81
+  - first:
+      213: -3907873329484312521
+    second: MinhCombatStaff2_82
+  - first:
+      213: -4173468444601123849
+    second: MinhCombatStaff2_83
+  - first:
+      213: -276860800864175316
+    second: MinhCombatStaff2_84
+  - first:
+      213: 5465712768657718689
+    second: MinhCombatStaff2_85
+  - first:
+      213: 4556440449018279304
+    second: MinhCombatStaff2_86
+  - first:
+      213: 1085366376440689702
+    second: MinhCombatStaff2_87
+  - first:
+      213: -1862618776960653819
+    second: MinhCombatStaff2_88
+  - first:
+      213: 1067762716621901607
+    second: MinhCombatStaff2_89
+  - first:
+      213: -3993303108651515336
+    second: MinhCombatStaff2_90
+  - first:
+      213: -5807310187954121588
+    second: MinhCombatStaff2_91
+  - first:
+      213: -4919418308955577077
+    second: MinhCombatStaff2_92
+  - first:
+      213: -3725382555630272060
+    second: MinhCombatStaff2_93
+  - first:
+      213: 7202266659254160321
+    second: MinhCombatStaff2_94
+  - first:
+      213: -4528195556776582567
+    second: MinhCombatStaff2_95
+  - first:
+      213: -8011128546981757701
+    second: MinhCombatStaff2_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinhCombatStaff2_0
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1885
+        width: 107
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5305b65f20b67430800000000000000
+      internalID: 3780402654588765020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_1
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1888
+        width: 104
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb78c7500fc0ccdf0800000000000000
+      internalID: -158737661841078338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_2
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1897
+        width: 101
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14b437912f0644c0800000000000000
+      internalID: -4303735756960779236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_3
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1895
+        width: 59
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681ac58de8b110f70800000000000000
+      internalID: 9151626218122813830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_4
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1912
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4180c6d7ad992280800000000000000
+      internalID: -9067543030545743541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_5
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1906
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9cf7dae29bae3d0800000000000000
+      internalID: -3176522977025996346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_6
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1906
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61917d440761cf960800000000000000
+      internalID: 7637003739560614166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_7
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 1908
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3127b9843cef120800000000000000
+      internalID: 2449609963949134799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_8
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 1902
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b61eb58e488d0e90800000000000000
+      internalID: -7057835170187045191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_9
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1904
+        width: 106
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcdbbd719d604780800000000000000
+      internalID: -8700834008432648967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_10
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1895
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96978946a99b5230800000000000000
+      internalID: 3628662864254310044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_11
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1899
+        width: 79
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769c12e94914b1e90800000000000000
+      internalID: -7053972284781770393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_12
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1891
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f59e21d30be38d0800000000000000
+      internalID: -2864658536604278918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_13
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1889
+        width: 94
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653802d18c719d7f0800000000000000
+      internalID: -587412128145570986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_14
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1634
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fbcc71fd32b2000800000000000000
+      internalID: 12142865082531594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_15
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1636
+        width: 81
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e765167e7d0944470800000000000000
+      internalID: 8377980463790249598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_16
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1632
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb7330550d4e8340800000000000000
+      internalID: 4867912932449811429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_17
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1634
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbb832edd28be4e0800000000000000
+      internalID: -1951322124040225806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_18
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1638
+        width: 54
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5af61592559fa60800000000000000
+      internalID: 7708285873169606083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_19
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1636
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9862fc38f1eddd0800000000000000
+      internalID: -2459493695521125899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_20
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1636
+        width: 94
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0cde1861bab9e40800000000000000
+      internalID: 5664309069506003107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_21
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1635
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4df277a8a072f40800000000000000
+      internalID: 5703539042909410489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_22
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1635
+        width: 51
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085d55807f1032410800000000000000
+      internalID: 1451005665451824512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_23
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1582
+        width: 128
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf98a22ab9646930800000000000000
+      internalID: 4135546605999267788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_24
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 1613
+        width: 86
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def3c47dce1120c40800000000000000
+      internalID: 5476959805757997037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_25
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1630
+        width: 83
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc6360a3020789b0800000000000000
+      internalID: -5078087840237917004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_26
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 1632
+        width: 80
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fa81aaffbdc7a10800000000000000
+      internalID: 1908642233215135634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_27
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1582
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0c5851133f578c0800000000000000
+      internalID: -4002025301708783451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_28
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 1583
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ca7d0549d238a40800000000000000
+      internalID: 5369185295790484535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_29
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 1583
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237b907c97d5a81d0800000000000000
+      internalID: -3347760595384813774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_30
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1374
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131ae107678d3ec10800000000000000
+      internalID: 2081745455974097201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_31
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1413
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841d301744029b330800000000000000
+      internalID: 3727045644951736648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_32
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1378
+        width: 114
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95d7e6ab9eff0330800000000000000
+      internalID: 3679439365058581919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_33
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1382
+        width: 111
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f68fd1207ec03e0800000000000000
+      internalID: -2086038531100610796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_34
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1382
+        width: 118
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bc20a26f0486e90800000000000000
+      internalID: -7032299392128070892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_35
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1380
+        width: 103
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6fe5790d09c0a60800000000000000
+      internalID: 7641641893308069565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_36
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1374
+        width: 82
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405be640a92278350800000000000000
+      internalID: 6018817471898629380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_37
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1386
+        width: 62
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1797091cec48cd940800000000000000
+      internalID: 5322274883190684017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_38
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 1356
+        width: 89
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae30f8f3c52074d50800000000000000
+      internalID: 6721343564100338666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_39
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1329
+        width: 32
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c55e7e9ca32b5260800000000000000
+      internalID: 7087297662898034119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_40
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1340
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ada1167795ac950800000000000000
+      internalID: 6470082183936268900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_41
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1326
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea8d4bcd551b6860800000000000000
+      internalID: 7524131095039544034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_42
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 1326
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09e519e122ab9210800000000000000
+      internalID: 1340843580601002255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_43
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1357
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e89c166856fbb00800000000000000
+      internalID: 846506882809564695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_44
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 1329
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27058532665015c10800000000000000
+      internalID: 2040418042413338738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_45
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1191
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd380f021e8e8b130800000000000000
+      internalID: 3582869557191148509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_46
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1158
+        width: 27
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803a4028f61bbc510800000000000000
+      internalID: 1570543987549577992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_47
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1126
+        width: 75
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49a049ed4a9887b0800000000000000
+      internalID: -5221754108519601845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_48
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1154
+        width: 59
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1374135e0352ffc90800000000000000
+      internalID: -7133942392797706447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_49
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1165
+        width: 32
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534eebf68ce4f6140800000000000000
+      internalID: 4715073957655405621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_50
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 1166
+        width: 21
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d08369b9a1267b90800000000000000
+      internalID: -7244565937735368490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_51
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1160
+        width: 18
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4913c8166a63b4320800000000000000
+      internalID: 2543186502809825684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_52
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 1166
+        width: 18
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07b46f6dc4a7e600800000000000000
+      internalID: 497547486091851535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_53
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 891
+        width: 22
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04aa4f7de43adb760800000000000000
+      internalID: 7475310515530803776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_54
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 24
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808ef2d11eb1f6e30800000000000000
+      internalID: 4498845206437685256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_55
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 900
+        width: 19
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf73019b2a2ed080800000000000000
+      internalID: -9160838225420124216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_56
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 901
+        width: 20
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4a701b20f1d7fd0800000000000000
+      internalID: -2342682134742326030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_57
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 866
+        width: 116
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4df4916a03a7d70800000000000000
+      internalID: 9041592691847058592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_58
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 861
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48faa276c61b2a60800000000000000
+      internalID: 7650233433602062415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_59
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 831
+        width: 94
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949c978ab9133bab0800000000000000
+      internalID: -4993593017207502519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_60
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 857
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca95dac1a707211e0800000000000000
+      internalID: -2228595195825530452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_61
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 840
+        width: 81
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6e6148002de6d30800000000000000
+      internalID: 4426706383409702653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_62
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 861
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbbf4cad4dbe78c0800000000000000
+      internalID: -3999551277757383725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_63
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 862
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58fa46abfc4f92f0800000000000000
+      internalID: -963967151523563429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_64
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 865
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f542d55d25d46b0800000000000000
+      internalID: -5310497309255770321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_65
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 617
+        width: 121
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab71f287a69651b20800000000000000
+      internalID: 3104503424145627066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_66
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 629
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50457bfb5b51f450800000000000000
+      internalID: 6120773819192131678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_67
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 619
+        width: 103
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b47b842b16b0da0800000000000000
+      internalID: -5977576662052156577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_68
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 627
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84028c79e505a1be0800000000000000
+      internalID: -1505802758198386616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_69
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 619
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b94486cb8828c600800000000000000
+      internalID: 488685140365822391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_70
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 612
+        width: 66
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5b68015fe474ac0800000000000000
+      internalID: -3871038540250434122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_71
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 617
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc62c67fd5400c20800000000000000
+      internalID: 3170610963741306104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_72
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 600
+        width: 108
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a22efd2b3ffe8ec0800000000000000
+      internalID: -3562629625563700575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_73
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 591
+        width: 113
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7756c28a4359a2ca0800000000000000
+      internalID: -6040851896771779209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_74
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 588
+        width: 109
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4208450015e0a7a80800000000000000
+      internalID: -8468440408256118748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_75
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 582
+        width: 110
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e929745147c397c10800000000000000
+      internalID: 2051737574514856606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_76
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 577
+        width: 117
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8985dae46ded2f760800000000000000
+      internalID: 7490294142294907032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_77
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 298
+        width: 23
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2aa4efe4197b9650800000000000000
+      internalID: 6240714839483001387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_78
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 298
+        width: 23
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60d667e0151e4d10800000000000000
+      internalID: 2111648437629276267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_79
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 360
+        width: 18
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cfd4f009947e200800000000000000
+      internalID: 209216790776904782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_80
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 353
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864fd76070a632dc0800000000000000
+      internalID: -3664969093343218584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_81
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 335
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b60b0f53fc24f630800000000000000
+      internalID: 3959839396148741808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_82
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 292
+        width: 20
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7305dd069e174c9c0800000000000000
+      internalID: -3907873329484312521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_83
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 353
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb7f36cf8cd416c0800000000000000
+      internalID: -4173468444601123849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_84
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 292
+        width: 22
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bb2488194682cf0800000000000000
+      internalID: -276860800864175316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_85
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 296
+        width: 19
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1adf824fdcc1adb40800000000000000
+      internalID: 5465712768657718689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_86
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 342
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885b4f3827abb3f30800000000000000
+      internalID: 4556440449018279304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_87
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 294
+        width: 20
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62476e608feff0f00800000000000000
+      internalID: 1085366376440689702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_88
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 338
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506a9474716a626e0800000000000000
+      internalID: -1862618776960653819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_89
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 292
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f87a4988471de00800000000000000
+      internalID: 1067762716621901607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_90
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 292
+        width: 20
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8320d58eaffe498c0800000000000000
+      internalID: -3993303108651515336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_91
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 109
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84dc7a072a486fa0800000000000000
+      internalID: -5807310187954121588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_92
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 38
+        width: 21
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b056629bc17babbb0800000000000000
+      internalID: -4919418308955577077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_93
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 104
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c18837bd48cc4cc0800000000000000
+      internalID: -3725382555630272060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_94
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 42
+        width: 23
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbcb7a0e5793f360800000000000000
+      internalID: 7202266659254160321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_95
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 43
+        width: 22
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95264dce12e9821c0800000000000000
+      internalID: -4528195556776582567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinhCombatStaff2_96
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 40
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc39230801c2d090800000000000000
+      internalID: -8011128546981757701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinhCombatStaff2_0: 3780402654588765020
+      MinhCombatStaff2_1: -158737661841078338
+      MinhCombatStaff2_10: 3628662864254310044
+      MinhCombatStaff2_11: -7053972284781770393
+      MinhCombatStaff2_12: -2864658536604278918
+      MinhCombatStaff2_13: -587412128145570986
+      MinhCombatStaff2_14: 12142865082531594
+      MinhCombatStaff2_15: 8377980463790249598
+      MinhCombatStaff2_16: 4867912932449811429
+      MinhCombatStaff2_17: -1951322124040225806
+      MinhCombatStaff2_18: 7708285873169606083
+      MinhCombatStaff2_19: -2459493695521125899
+      MinhCombatStaff2_2: -4303735756960779236
+      MinhCombatStaff2_20: 5664309069506003107
+      MinhCombatStaff2_21: 5703539042909410489
+      MinhCombatStaff2_22: 1451005665451824512
+      MinhCombatStaff2_23: 4135546605999267788
+      MinhCombatStaff2_24: 5476959805757997037
+      MinhCombatStaff2_25: -5078087840237917004
+      MinhCombatStaff2_26: 1908642233215135634
+      MinhCombatStaff2_27: -4002025301708783451
+      MinhCombatStaff2_28: 5369185295790484535
+      MinhCombatStaff2_29: -3347760595384813774
+      MinhCombatStaff2_3: 9151626218122813830
+      MinhCombatStaff2_30: 2081745455974097201
+      MinhCombatStaff2_31: 3727045644951736648
+      MinhCombatStaff2_32: 3679439365058581919
+      MinhCombatStaff2_33: -2086038531100610796
+      MinhCombatStaff2_34: -7032299392128070892
+      MinhCombatStaff2_35: 7641641893308069565
+      MinhCombatStaff2_36: 6018817471898629380
+      MinhCombatStaff2_37: 5322274883190684017
+      MinhCombatStaff2_38: 6721343564100338666
+      MinhCombatStaff2_39: 7087297662898034119
+      MinhCombatStaff2_4: -9067543030545743541
+      MinhCombatStaff2_40: 6470082183936268900
+      MinhCombatStaff2_41: 7524131095039544034
+      MinhCombatStaff2_42: 1340843580601002255
+      MinhCombatStaff2_43: 846506882809564695
+      MinhCombatStaff2_44: 2040418042413338738
+      MinhCombatStaff2_45: 3582869557191148509
+      MinhCombatStaff2_46: 1570543987549577992
+      MinhCombatStaff2_47: -5221754108519601845
+      MinhCombatStaff2_48: -7133942392797706447
+      MinhCombatStaff2_49: 4715073957655405621
+      MinhCombatStaff2_5: -3176522977025996346
+      MinhCombatStaff2_50: -7244565937735368490
+      MinhCombatStaff2_51: 2543186502809825684
+      MinhCombatStaff2_52: 497547486091851535
+      MinhCombatStaff2_53: 7475310515530803776
+      MinhCombatStaff2_54: 4498845206437685256
+      MinhCombatStaff2_55: -9160838225420124216
+      MinhCombatStaff2_56: -2342682134742326030
+      MinhCombatStaff2_57: 9041592691847058592
+      MinhCombatStaff2_58: 7650233433602062415
+      MinhCombatStaff2_59: -4993593017207502519
+      MinhCombatStaff2_6: 7637003739560614166
+      MinhCombatStaff2_60: -2228595195825530452
+      MinhCombatStaff2_61: 4426706383409702653
+      MinhCombatStaff2_62: -3999551277757383725
+      MinhCombatStaff2_63: -963967151523563429
+      MinhCombatStaff2_64: -5310497309255770321
+      MinhCombatStaff2_65: 3104503424145627066
+      MinhCombatStaff2_66: 6120773819192131678
+      MinhCombatStaff2_67: -5977576662052156577
+      MinhCombatStaff2_68: -1505802758198386616
+      MinhCombatStaff2_69: 488685140365822391
+      MinhCombatStaff2_7: 2449609963949134799
+      MinhCombatStaff2_70: -3871038540250434122
+      MinhCombatStaff2_71: 3170610963741306104
+      MinhCombatStaff2_72: -3562629625563700575
+      MinhCombatStaff2_73: -6040851896771779209
+      MinhCombatStaff2_74: -8468440408256118748
+      MinhCombatStaff2_75: 2051737574514856606
+      MinhCombatStaff2_76: 7490294142294907032
+      MinhCombatStaff2_77: 6240714839483001387
+      MinhCombatStaff2_78: 2111648437629276267
+      MinhCombatStaff2_79: 209216790776904782
+      MinhCombatStaff2_8: -7057835170187045191
+      MinhCombatStaff2_80: -3664969093343218584
+      MinhCombatStaff2_81: 3959839396148741808
+      MinhCombatStaff2_82: -3907873329484312521
+      MinhCombatStaff2_83: -4173468444601123849
+      MinhCombatStaff2_84: -276860800864175316
+      MinhCombatStaff2_85: 5465712768657718689
+      MinhCombatStaff2_86: 4556440449018279304
+      MinhCombatStaff2_87: 1085366376440689702
+      MinhCombatStaff2_88: -1862618776960653819
+      MinhCombatStaff2_89: 1067762716621901607
+      MinhCombatStaff2_9: -8700834008432648967
+      MinhCombatStaff2_90: -3993303108651515336
+      MinhCombatStaff2_91: -5807310187954121588
+      MinhCombatStaff2_92: -4919418308955577077
+      MinhCombatStaff2_93: -3725382555630272060
+      MinhCombatStaff2_94: 7202266659254160321
+      MinhCombatStaff2_95: -4528195556776582567
+      MinhCombatStaff2_96: -8011128546981757701
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

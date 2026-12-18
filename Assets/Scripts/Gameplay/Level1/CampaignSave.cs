@@ -103,9 +103,9 @@ namespace SacredDrum.Gameplay
             WriteSave(map, carryOver, null);
         }
 
-        internal void SaveCheckpoint(string point, CheckpointRest rest)
+        internal bool SaveCheckpoint(string point, CheckpointRest rest)
         {
-            if (IsPlayerDead) return;
+            if (IsPlayerDead) return false;
             int map = gameObject.scene.buildIndex;
             var state = new CheckpointData
             {
@@ -135,10 +135,10 @@ namespace SacredDrum.Gameplay
                     .Where(chest => chest.Opened).Select(chest => chest.name).ToArray();
             }
             // A checkpoint snapshot must not overwrite the map-entry bag used for Game Over.
-            WriteSave(map, Snapshot(this, true), state);
+            return WriteSave(map, Snapshot(this, true), state);
         }
 
-        private static void WriteSave(int map, CarryOverData snapshot, CheckpointData point)
+        private static bool WriteSave(int map, CarryOverData snapshot, CheckpointData point)
         {
             var data = new SaveData
             {
@@ -146,15 +146,40 @@ namespace SacredDrum.Gameplay
                 fragments = DrumFragments.Collected, run = CampaignRun.Current,
                 bag = snapshot, checkpoint = point, savedAt = Time.time
             };
-            if (!data.Valid()) return;
+            return data.Valid() && Persist(data);
+        }
+
+        private static bool Persist(SaveData data)
+        {
             try
             {
                 string temp = SavePath + ".tmp";
                 File.WriteAllText(temp, JsonUtility.ToJson(data));
                 if (File.Exists(SavePath)) File.Replace(temp, SavePath, null);
                 else File.Move(temp, SavePath);
+                return true;
             }
-            catch (Exception e) { Debug.LogWarning("Không lưu được hành trình: " + e.Message); }
+            catch (Exception e) { Debug.LogWarning("Không lưu được hành trình: " + e.Message); return false; }
+        }
+
+        private const string CompletedKey = "HonTrong.CompletedJourney";
+
+        internal static bool IsSavedJourney(string id) => File.Exists(SavePath) &&
+            JsonUtility.FromJson<SaveData>(File.ReadAllText(SavePath))?.run?.journeyId == id;
+
+        internal static void CompleteJourney(string id)
+        {
+            if (string.IsNullOrEmpty(id)) return;
+            LoadedPoint = null;
+            pending = null;
+            // A read-only checkpoint must not become resumable if deletion fails.
+            PlayerPrefs.SetString(CompletedKey, id);
+            PlayerPrefs.Save();
+            try
+            {
+                if (IsSavedJourney(id)) File.Delete(SavePath);
+            }
+            catch (Exception) { Debug.LogWarning("Không xóa được bản lưu đã hoàn thành."); }
         }
 
         internal static int ResumeMap()
@@ -166,6 +191,17 @@ namespace SacredDrum.Gameplay
                 if (!File.Exists(SavePath)) return -1;
                 var data = JsonUtility.FromJson<SaveData>(File.ReadAllText(SavePath));
                 if (data == null || !data.Valid()) return -1;
+                if (!Guid.TryParse(data.run.journeyId, out var id) || id == Guid.Empty)
+                {
+                    // Stable even if the file is temporarily read-only.
+                    using var hash = System.Security.Cryptography.SHA256.Create();
+                    var bytes = hash.ComputeHash(File.ReadAllBytes(SavePath));
+                    Array.Resize(ref bytes, 16);
+                    data.run.journeyId = new Guid(bytes).ToString();
+                    Persist(data);
+                }
+                if (CampaignRun.HasReceipt(data.run.journeyId) || data.run.journeyId == PlayerPrefs.GetString(CompletedKey, "") ||
+                    CampaignBoard.Read().rows.Exists(r => r.journeyId == data.run.journeyId)) return -1;
                 pending = data;
                 return data.map;
             }

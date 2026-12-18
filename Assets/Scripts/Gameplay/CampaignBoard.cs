@@ -25,15 +25,63 @@ namespace SacredDrum.Gameplay
             return new CampaignBoard();
         }
 
+        private const string ProfileKey = "HonTrong.PlayerId";
+        internal static string Profile
+        {
+            get
+            {
+                if (!PlayerPrefs.HasKey(ProfileKey))
+                {
+                    PlayerPrefs.SetString(ProfileKey, "local:" + Guid.NewGuid());
+                    PlayerPrefs.Save();
+                }
+                return PlayerPrefs.GetString(ProfileKey);
+            }
+        }
+
+        internal static bool HasCloudProfile => PlayerPrefs.HasKey(ProfileKey) &&
+            Guid.TryParse(PlayerPrefs.GetString(ProfileKey), out _);
+
+        internal static void BindProfile(string userId, bool newAccount)
+        {
+            string old = Profile;
+            if (old == userId) return;
+            if (!newAccount && old.StartsWith("local:", StringComparison.Ordinal))
+            {
+                var board = Read();
+                var best = board.rows.Find(r => r.playerId == old);
+                if (best != null)
+                {
+                    board.rows.Remove(best);
+                    best.playerId = userId;
+                    board.AddBest(best);
+                    board.Save();
+                }
+            }
+            PlayerPrefs.SetString(ProfileKey, userId);
+            PlayerPrefs.Save();
+        }
+
         internal bool Record(CampaignRun run)
         {
             if (run.bosses == 0) return true;
-            int old = rows.FindIndex(r => string.Equals(r.Name, run.Name, StringComparison.OrdinalIgnoreCase));
-            if (old >= 0 && Compare(rows[old], run) <= 0) return true;
+            if (string.IsNullOrEmpty(run.playerId)) run.playerId = Profile;
+            return !AddBest(run) || Save();
+        }
+
+        private bool AddBest(CampaignRun run)
+        {
+            int old = rows.FindIndex(r => r.playerId == run.playerId);
+            if (old >= 0 && Compare(rows[old], run) <= 0) return false;
             if (old >= 0) rows.RemoveAt(old);
             rows.Add(run);
             rows.Sort(Compare);
             if (rows.Count > 5) rows.RemoveAt(5);
+            return true;
+        }
+
+        private bool Save()
+        {
             try
             {
                 string temp = FileName + ".tmp";
