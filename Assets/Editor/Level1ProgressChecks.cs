@@ -7,7 +7,6 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.LowLevel;
-using UnityEngine.UIElements;
 using Object = UnityEngine.Object;
 
 namespace SacredDrum.EditorTools
@@ -140,7 +139,7 @@ namespace SacredDrum.EditorTools
                 Check("key picked up through real trigger", manager.HasKey && !key.gameObject.activeSelf);
                 Check("key cannot be collected twice", !manager.CollectKey());
                 stones.TryThrow();
-                int stonesLeft = stones.StonesLeft;
+                Check("stone cooldown", stones.CooldownRemaining > 0 && !stones.TryThrow());
                 var enemy = Object.FindObjectsByType<EnemyHealth>().First();
                 enemy.TakeDamage(99, Vector2.right);
                 await Wait(1.15f);
@@ -158,7 +157,7 @@ namespace SacredDrum.EditorTools
                 cycle.warningSeconds = 5f;
                 cycle.RestartTimer();
                 Check("saved lamp respawn restores all health", player.CurrentHealth == 3 && Vector2.Distance(body.position, lamp.transform.position) < .1f);
-                Check("respawn keeps key, lamps, stones and defeated enemies", manager.HasKey && manager.LitLamps == 1 && stones.StonesLeft == stonesLeft && Object.FindObjectsByType<EnemyHealth>().Length == alive);
+                Check("respawn keeps key, lamps, recharges stones and defeated enemies", manager.HasKey && manager.LitLamps == 1 && stones.CooldownRemaining == 0 && Object.FindObjectsByType<EnemyHealth>().Length == alive);
                 Place(deathPoint);
                 player.TakeDamage(99);
                 Check("0.8 second respawn immunity rejects damage outside safe zone", player.CurrentHealth == 3);
@@ -181,8 +180,7 @@ namespace SacredDrum.EditorTools
                 await Wait(.3f);
                 Check("terminal state freezes traps and map", cycle.ChangeCount == changes && Quaternion.Angle(trap.transform.rotation, rotation) < .01f);
                 Check("terminal state rejects actions", !stones.TryThrow() && !player.GetComponent<PlayerCombat>().TryAttack() && !manager.OpenGate());
-                var ui = Object.FindAnyObjectByType<UIDocument>().rootVisualElement;
-                Check("Game Over panel visible with replay button", ui.Q("result").resolvedStyle.display == DisplayStyle.Flex && ui.Q<Button>("restart") != null);
+                Check("Game Over panel visible with replay button", GameObject.Find("SoulGameOver/Card/RetryMap") != null);
 
                 Stage = "restart from UI";
                 Level1Manager previous = manager;
@@ -190,7 +188,7 @@ namespace SacredDrum.EditorTools
                 await Until(() => Level1Manager.Instance != null && Level1Manager.Instance != previous);
                 await Wait(.15f);
                 Cache();
-                Check("restart resets health, lives, key, lamps, enemies and stones", player.CurrentHealth == 3 && manager.LivesLeft == 3 && !manager.HasKey && !manager.GateOpen && manager.LitLamps == 0 && Object.FindObjectsByType<EnemyHealth>().Length == 5 && player.GetComponent<ThrowingStone>().StonesLeft == 3);
+                Check("restart resets health, lives, key, lamps, enemies and stones", player.CurrentHealth == 3 && manager.LivesLeft == 3 && !manager.HasKey && !manager.GateOpen && manager.LitLamps == 0 && Object.FindObjectsByType<EnemyHealth>().Length == 5 && player.GetComponent<ThrowingStone>().CooldownRemaining == 0);
                 Check("restart restores layout A and 90 second timer", cycle.CurrentLayout == 0 && cycle.ChangeCount == 0 && cycle.period == 90 && cycle.Remaining > 85 && Time.timeScale == 1);
                 Check("restart preserves unlocked hints in this session", DeathHints.CountAt(deathPoint) >= 3);
                 await Wait(.1f);
@@ -220,11 +218,9 @@ namespace SacredDrum.EditorTools
 
         private static async Task ClickRestart()
         {
-            var document = Object.FindAnyObjectByType<UIDocument>();
-            var button = document.rootVisualElement.Q<Button>("restart");
-            Vector2 center = button.worldBound.center;
-            float scale = Screen.width / document.rootVisualElement.worldBound.width;
-            var mouse = new MouseState { position = new Vector2(center.x * scale, Screen.height - center.y * scale) };
+            var button = GameObject.Find("SoulGameOver/Card/RetryMap").GetComponent<RectTransform>();
+            var center = button.TransformPoint(button.rect.center);
+            var mouse = new MouseState { position = center };
             InputSystem.QueueStateEvent(Mouse.current, mouse);
             await Wait(.1f);
             mouse = mouse.WithButton(UnityEngine.InputSystem.LowLevel.MouseButton.Left);
