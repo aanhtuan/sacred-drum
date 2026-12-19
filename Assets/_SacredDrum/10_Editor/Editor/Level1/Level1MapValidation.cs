@@ -51,7 +51,7 @@ namespace SacredDrum.EditorTools
                 bool bridge=closed.Contains(new Vector2Int(40,27))&&closed.Contains(new Vector2Int(50,27));
                 gate.enabled=false;Physics2D.SyncTransforms();var opened=Reachable();
                 bool fragmentAfterOpen=opened.Contains(fragmentCell);
-                var tiles=UnityEngine.Object.FindObjectsByType<Tilemap>(FindObjectsSortMode.None).Select(m=>new {name=m.name,tiles=m.GetUsedTilesCount(),occupiedCells=m.GetTilesBlock(m.cellBounds).Count(t=>t!=null),collider=m.GetComponent<TilemapCollider2D>()!=null}).ToArray();
+                var tiles=UnityEngine.Object.FindObjectsByType<Tilemap>().Select(m=>new {name=m.name,tiles=m.GetUsedTilesCount(),occupiedCells=m.GetTilesBlock(m.cellBounds).Count(t=>t!=null),collider=m.GetComponent<TilemapCollider2D>()!=null}).ToArray();
                 bool noGroundCollider=GameObject.Find("Grid/Ground").GetComponent<Collider2D>()==null;
                 bool pass=lamps.All(l=>l.reachable)&&blockedFragment&&bridge&&fragmentAfterOpen&&noGroundCollider;
                 report=new {status=pass?"PASS":"FAIL",mode=EditorApplication.isPlaying?"PlayMode":"EditMode",scene=SceneManager.GetActiveScene().path,playerRadius=Radius,lamps,bridgeReachable=bridge,fragmentBlockedByClosedGate=blockedFragment,fragmentReachableAfterOpeningGate=fragmentAfterOpen,noGroundCollider,closedReachableCells=closed.Count,openedReachableCells=opened.Count,tilemaps=tiles};

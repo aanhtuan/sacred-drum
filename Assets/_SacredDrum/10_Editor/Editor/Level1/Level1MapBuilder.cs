@@ -99,7 +99,7 @@ namespace SacredDrum.EditorTools
                 if((x*31+y*47)%151==0)Put(decoration,x,y,"Town_017");
                 if((x*17+y*23)%367==0)Put(decoration,x,y,"Town_002");
             }
-            foreach(var m in UnityEngine.Object.FindObjectsByType<Tilemap>(FindObjectsSortMode.None))m.CompressBounds();
+            foreach(var m in UnityEngine.Object.FindObjectsByType<Tilemap>())m.CompressBounds();
             // Empty foreground is intentionally ready for future canopies; not a duplicate map.
             PolishLayout();
             EditorSceneManager.SaveScene(scene,ScenePath);
@@ -175,7 +175,7 @@ namespace SacredDrum.EditorTools
             Wall(bounds.transform,"East",new Vector2(88,28),new Vector2(1,58));
             Wall(bounds.transform,"South",new Vector2(44,0),new Vector2(90,1));
             Wall(bounds.transform,"North",new Vector2(44,56),new Vector2(90,1));
-            foreach(var m in UnityEngine.Object.FindObjectsByType<Tilemap>(FindObjectsSortMode.None))m.CompressBounds();
+            foreach(var m in UnityEngine.Object.FindObjectsByType<Tilemap>())m.CompressBounds();
             EditorSceneManager.MarkSceneDirty(SceneManager.GetActiveScene());
             EditorSceneManager.SaveScene(SceneManager.GetActiveScene());
             Physics2D.SyncTransforms();

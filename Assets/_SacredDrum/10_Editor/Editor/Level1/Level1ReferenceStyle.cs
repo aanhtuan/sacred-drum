@@ -195,7 +195,7 @@ namespace SacredDrum.EditorTools
             var altar=Prop(fragment.transform,"BronzeAltarVisual","BronzeAltar",Vector2.zero,1);altar.transform.localPosition=new Vector3(0,-1.5f,0);altar.GetComponent<SpriteRenderer>().sortingOrder=55;
             var altarCollider=altar.AddComponent<BoxCollider2D>();altarCollider.size=new Vector2(4.5f,.6f);altarCollider.offset=new Vector2(0,.5f);
             var bridgeRails=GameObject.Find("Environment/Bridges/WoodenBridge/BridgeRails").GetComponent<Tilemap>();foreach(var p in bridgeRails.cellBounds.allPositionsWithin)if(bridgeRails.HasTile(p))bridgeRails.SetTile(p,Tile("Fence"));
-            foreach(var map in UnityEngine.Object.FindObjectsByType<Tilemap>(FindObjectsSortMode.None)) {
+            foreach(var map in UnityEngine.Object.FindObjectsByType<Tilemap>()) {
                 map.CompressBounds();var c=map.GetComponent<TilemapCollider2D>();if(c!=null)c.ProcessTilemapChanges();var composite=map.GetComponent<CompositeCollider2D>();if(composite!=null)composite.GenerateGeometry();
             }
             Camera.main.backgroundColor=C("193d29");

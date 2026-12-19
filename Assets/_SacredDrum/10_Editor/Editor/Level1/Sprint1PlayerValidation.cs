@@ -20,7 +20,7 @@ namespace SacredDrum.EditorTools
         {
             if (!EditorApplication.isPlaying || UnityEngine.SceneManagement.SceneManager.GetActiveScene().path != Level1MapBuilder.ScenePath)
                 throw new InvalidOperationException("Run in Level1_CanhDong Play Mode.");
-            var player = UnityEngine.Object.FindFirstObjectByType<PlayerController>();
+            var player = UnityEngine.Object.FindAnyObjectByType<PlayerController>();
             var body = player.GetComponent<Rigidbody2D>();
             var follow = Camera.main.GetComponent<PlayerFollowCamera>();
             var originalPosition = body.position;

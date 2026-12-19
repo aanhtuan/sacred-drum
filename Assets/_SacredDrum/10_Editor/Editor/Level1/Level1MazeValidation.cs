@@ -21,7 +21,7 @@ namespace SacredDrum.EditorTools
         {
             if(!EditorApplication.isPlaying || UnityEngine.SceneManagement.SceneManager.GetActiveScene().path!=Level1MapBuilder.ScenePath)
                 throw new InvalidOperationException("Run in Level 1 Play Mode.");
-            var player=UnityEngine.Object.FindFirstObjectByType<PlayerController>(); var body=player.GetComponent<Rigidbody2D>();
+            var player=UnityEngine.Object.FindAnyObjectByType<PlayerController>(); var body=player.GetComponent<Rigidbody2D>();
             var original=body.position; var oldSimulation=Physics2D.simulationMode; var oldKeyboard=Keyboard.current;
             var keyboard=InputSystem.AddDevice<Keyboard>("Level1Maze_QA"); var results=new List<object>(); bool pass=true;
             Action<string,bool,object> check=(name,ok,evidence)=>{pass &= ok;results.Add(new{name,status=ok?"PASS":"FAIL",evidence});};
