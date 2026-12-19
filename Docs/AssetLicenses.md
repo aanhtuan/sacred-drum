@@ -25,7 +25,7 @@ Nhận xét về sự phù hợp là đánh giá thiết kế cho prototype, kh�
 - Cho phép sao chép, chỉnh sửa, sử dụng trong game thương mại và phân phối source PNG trong GitHub công khai. Không bắt buộc attribution; dự án vẫn ghi nguồn tự nguyện. Không ngụ ý Kenney bảo trợ dự án.
 - ZIP gốc: `/home/atuna/Documents/Game/AssetDownloads/Level1/Original/kenney_tiny-town.zip`.
 - Kích thước: **182243 bytes**. SHA-256: `9768692dccff1d706408a5aedd6ca4f6cd1409506cbc84cb2f862919764be977`.
-- File import: `Assets/Art/Environment/CanhDong/Tilesets/Kenney_TinyTown.png` — bản sao nguyên byte của `Tilemap/tilemap_packed.png`.
+- File import: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/Tilesets/Kenney_TinyTown.png` — bản sao nguyên byte của `Tilemap/tilemap_packed.png`.
 - 45 Tile assets được chọn từ bộ này; không copy toàn bộ thư mục asset pack, preview, shortcut hoặc sample map.
 
 ### Tiny Farm 1.0
@@ -36,7 +36,7 @@ Nhận xét về sự phù hợp là đánh giá thiết kế cho prototype, kh�
 - CC0 1.0 Universal; quyền sửa, dùng trong game và phân phối source công khai tương tự Tiny Town. Attribution không bắt buộc, vẫn ghi nguồn tự nguyện.
 - ZIP gốc: `/home/atuna/Documents/Game/AssetDownloads/Level1/Original/kenney_tiny-farm.zip`.
 - Kích thước: **191128 bytes**. SHA-256: `a06f75f312c27eff15a2288475612e6f6699411be7259d408323cd15a790decc`.
-- File import: `Assets/Art/Environment/CanhDong/Tilesets/Kenney_TinyFarm.png` — bản sao nguyên byte của `Tilemap/tilemap_packed.png`.
+- File import: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/Tilesets/Kenney_TinyFarm.png` — bản sao nguyên byte của `Tilemap/tilemap_packed.png`.
 - 23 Tile assets được chọn, chỉ một phần xuất hiện trong map.
 
 Hai ZIP: **373371 bytes**; sau giải nén tổng **282 file**. Archive gốc, bản giải nén và bản HTML nguồn nằm ngoài repository. Manifest kiểm chứng: [Downloads.json](Verification/Downloads.json). Nội dung chữ của license giữ nguyên; bản trong Docs chỉ chuẩn hóa newline và bỏ khoảng trắng cuối dòng. License nguyên byte vẫn còn trong bản giải nén gốc.
@@ -69,7 +69,7 @@ Tổng import ở bản blockout đầu: **14 PNG**, gồm hai sheet nguồn và
 
 ## Cập nhật art theo ảnh tham chiếu của Project Owner
 
-- Atlas: `Assets/Art/Environment/CanhDong/ReferenceArt/CanhDong_ReferenceProps.png` — 1536×1024 RGBA, tám sprite có alpha trong suốt, tạo bằng **built-in image_gen** theo tham chiếu do người dùng gửi.
+- Atlas: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/ReferenceArt/CanhDong_ReferenceProps.png` — 1536×1024 RGBA, tám sprite có alpha trong suốt, tạo bằng **built-in image_gen** theo tham chiếu do người dùng gửi.
 - Đây là art tạo mới cho SacredDrum, **không phải asset Kenney và không gán giấy phép CC0 của Kenney cho atlas này**. Không tải thêm pack bên thứ ba. Prompt và nguồn output lưu tại [ReferenceArtPrompt.md](ReferenceArtPrompt.md).
 - File output gốc được giữ ngoài project; chỉ copy vào project rồi slice bằng Sprite Editor API, không chỉnh sửa pixel hoặc meta thủ công. Các rect trim padding trong từng ô atlas; PPU64, Point, Uncompressed, mipmaps tắt.
 - `ReferenceTiles/` có 29 texture 16×16 và 29 Tile assets được tạo trong Unity bằng công cụ Editor của dự án, cùng pipeline procedural-native với placeholder trước. Nền/đường/nước không phải một ảnh concept ghép phẳng.
@@ -78,7 +78,7 @@ Tổng import ở bản blockout đầu: **14 PNG**, gồm hai sheet nguồn và
 
 ## Nền sân Đình Làng — Level 3
 
-- [DinhLangCourtyard.png](../Assets/Art/Environment/DinhLang/DinhLangCourtyard.png) là ảnh nền 1254 × 1254 được tạo mới bằng ImageGen tích hợp. Ảnh Project Owner gửi được dùng làm tham chiếu bố cục và mỹ thuật. Tệp đưa vào Unity là bản sao của đầu ra ImageGen.
+- [DinhLangCourtyard.png](../Assets/_SacredDrum/03_Levels/Level03_DinhLang/Environment/DinhLangCourtyard.png) là ảnh nền 1254 × 1254 được tạo mới bằng ImageGen tích hợp. Ảnh Project Owner gửi được dùng làm tham chiếu bố cục và mỹ thuật. Tệp đưa vào Unity là bản sao của đầu ra ImageGen.
 - Sprite được import ở 38 PPU, Point, Full Rect, không nén và không dùng mipmap. Collider được đặt riêng trong scene theo mép sân và lối đá qua hồ.
 
 <details>
@@ -90,7 +90,7 @@ Create a new original environment artwork for a playable Vietnamese 2D top-down 
 
 ## Thủy Ảnh — Level 3
 
-- [ThuyAnhPoses.png](../Assets/Art/Environment/DinhLang/ThuyAnhPoses.png) chứa sáu tư thế trên atlas RGBA 1536 × 1024. [ThuyAnhWaterImpact.png](../Assets/Art/Environment/DinhLang/ThuyAnhWaterImpact.png) là sprite cột nước RGBA 1199 × 1312.
+- [ThuyAnhPoses.png](../Assets/_SacredDrum/02_Characters/Enemies/ThuyAnh/Sprites/ThuyAnhPoses.png) chứa sáu tư thế trên atlas RGBA 1536 × 1024. [ThuyAnhWaterImpact.png](../Assets/_SacredDrum/02_Characters/Enemies/ThuyAnh/Sprites/ThuyAnhWaterImpact.png) là sprite cột nước RGBA 1199 × 1312.
 - Cả hai ảnh được tạo bằng ImageGen tích hợp từ mẫu nhân vật do Project Owner cung cấp. Tệp PNG nguồn được sao chép nguyên byte. Unity slice các khung và căn pivot theo chân xoáy nước. Import dùng Point, alpha, texture không nén và không dùng mipmap.
 - Vòng đỏ và dải báo sóng tiếp tục cho biết vùng nguy hiểm. Tư thế và cột nước minh họa sự kiện của trận hiện tại.
 
@@ -118,7 +118,7 @@ One original isolated water-impact VFX sprite for SacredDrum, a Vietnamese top-d
 
 ## Cò Trắng, Ma Nước và vật phẩm theo bảng tham chiếu
 
-- [CampaignSupportSprites.png](../Assets/Art/Campaign/CampaignSupportSprites.png) là atlas RGBA 1774 × 887 tạo bằng ImageGen tích hợp dựa trên bảng mỹ thuật Project Owner gửi. Tệp PNG trong repo là bản sao của đầu ra.
+- [CampaignSupportSprites.png](../Assets/_SacredDrum/01_Core/Campaign/Art/CampaignSupportSprites.png) là atlas RGBA 1774 × 887 tạo bằng ImageGen tích hợp dựa trên bảng mỹ thuật Project Owner gửi. Tệp PNG trong repo là bản sao của đầu ra.
 - Unity slice tám sprite gồm ba khung bay Cò Trắng, Ma Nước đứng và báo đòn, đèn dầu tắt và sáng, cùng mảnh trống. Pivot của hai tư thế Ma Nước được căn theo chân. Import dùng Point và giữ alpha.
 
 <details>
@@ -130,24 +130,24 @@ Create a single production game sprite atlas for our original top-down Vietnames
 
 ## Ma Nước theo mẫu nhân vật
 
-- [WaterSpiritPoses.png](../Assets/Art/Campaign/WaterSpiritPoses.png) là atlas RGBA 1536 × 1024 tạo bằng ImageGen tích hợp dựa trên dải tham chiếu Ma Nước của Project Owner.
+- [WaterSpiritPoses.png](../Assets/_SacredDrum/02_Characters/Enemies/WaterSpirit/Sprites/WaterSpiritPoses.png) là atlas RGBA 1536 × 1024 tạo bằng ImageGen tích hợp dựa trên dải tham chiếu Ma Nước của Project Owner.
 - Unity slice năm tư thế cùng một sprite đạn nước. Pivot của các tư thế được căn theo chân. Import dùng Point, giữ alpha và tắt mipmap.
 
 ## Giếng Làng và lòng sông khi rút nước
 
-- [WellAndRiverbed.png](../Assets/Art/Environment/GiengLang/WellAndRiverbed.png) dùng phần giếng nguyên khối từ `Assets/Art/Level2.png`. Lòng sông dùng đất và màu bùn dựa trên chính atlas đó. Tile bờ giữ phần cỏ, bờ đá và chỉ thay phần nước bằng bùn ẩm.
-- [RiverbedTiles.asset](../Assets/Art/Environment/GiengLang/RiverbedTiles.asset) lưu các tile có thể vẽ lại trong Unity. Lớp nền đất nằm dưới lớp nước và được lộ dần theo dòng rút. Các sprite nước, bẫy và tài nguyên gốc giữ GUID.
-- [GiengLangGrass.png](../Assets/Art/Environment/GiengLang/GiengLangGrass.png) ghép họa tiết từ `CanhDong/ReferenceTiles/Grass.png` theo lối đi Giếng Làng. Mép cỏ được làm tròn trên nền trong suốt và import Point để giữ nét pixel.
-- [WellPedestals.png](../Assets/Art/Environment/GiengLang/WellPedestals.png) cắt ba bệ đá Xoáy Nước, Hoa Sen và Trống Đồng từ atlas gốc `Assets/Art/Level2.png`.
+- [WellAndRiverbed.png](../Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/WellAndRiverbed.png) dùng phần giếng nguyên khối từ `Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/Level2.png`. Lòng sông dùng đất và màu bùn dựa trên chính atlas đó. Tile bờ giữ phần cỏ, bờ đá và chỉ thay phần nước bằng bùn ẩm.
+- [RiverbedTiles.asset](../Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/RiverbedTiles.asset) lưu các tile có thể vẽ lại trong Unity. Lớp nền đất nằm dưới lớp nước và được lộ dần theo dòng rút. Các sprite nước, bẫy và tài nguyên gốc giữ GUID.
+- [GiengLangGrass.png](../Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/GiengLangGrass.png) ghép họa tiết từ `CanhDong/ReferenceTiles/Grass.png` theo lối đi Giếng Làng. Mép cỏ được làm tròn trên nền trong suốt và import Point để giữ nét pixel.
+- [WellPedestals.png](../Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/WellPedestals.png) cắt ba bệ đá Xoáy Nước, Hoa Sen và Trống Đồng từ atlas gốc `Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/Level2.png`.
 
 ## Hai cánh sân Đình Làng
 
-- [CourtyardTerrain.png](../Assets/Art/Environment/DinhLang/CourtyardTerrain.png) lấy họa tiết đá, cây và nước từ `DinhLangCourtyard.png`. Mặt cầu gỗ và bụi cây lấy từ `Assets/Art/Level2.png`. Tilemap sử dụng các sprite đã cắt từ atlas này.
+- [CourtyardTerrain.png](../Assets/_SacredDrum/03_Levels/Level03_DinhLang/Environment/CourtyardTerrain.png) lấy họa tiết đá, cây và nước từ `DinhLangCourtyard.png`. Mặt cầu gỗ và bụi cây lấy từ `Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/Level2.png`. Tilemap sử dụng các sprite đã cắt từ atlas này.
 - Bẫy nước Giếng Làng dùng lại `SlamCue.png` cho vòng cảnh báo và `ThuyAnhWaterImpact.png` cho cột nước lúc ra đòn.
 
 ## Atlas hiệu ứng thử thách ba màn
 
-- [DifficultyEffects.png](../Assets/Art/Campaign/DifficultyEffects.png) là atlas RGBA 1536 × 1024 được tạo bằng ImageGen tích hợp cho SacredDrum. Unity cắt sprite lửa rồng, nền than, cửa gỗ, bọt chỉ hướng, vũng nước, đĩa đồng và viên đá. Import dùng Point và giữ alpha.
+- [DifficultyEffects.png](../Assets/_SacredDrum/01_Core/Campaign/Art/DifficultyEffects.png) là atlas RGBA 1536 × 1024 được tạo bằng ImageGen tích hợp cho SacredDrum. Unity cắt sprite lửa rồng, nền than, cửa gỗ, bọt chỉ hướng, vũng nước, đĩa đồng và viên đá. Import dùng Point và giữ alpha.
 - Hiệu ứng kích hoạt đĩa đồng và cửa tắt dùng lại `SFX_StoneRune_Activate.mp3`. Cột nước phun dùng lại `ThuyAnhWaterImpact.png`. Sóng quét của boss dùng lại `WaterWave.png`.
 
 <details>
@@ -166,14 +166,14 @@ Production 2D pixel-art atlas for Ma Nước, a small hostile water elemental in
 
 ## Bẫy ngang lối và đường cỏ Giếng Làng
 
-- [CorridorTrapSprites.png](../Assets/Art/Campaign/CorridorTrapSprites.png) là atlas RGBA được tạo bằng ImageGen tích hợp cho SacredDrum. Unity cắt bốn sprite gồm hố sập, hàng gai bật lên, phiến đá thu gai và bụi tre. Import dùng Point và giữ alpha.
-- [WellPathTiles.asset](../Assets/Art/Environment/GiengLang/WellPathTiles.asset) dùng lại sprite cỏ từ `Assets/Art/Level2.png`. Hàng cây đánh dấu mép đường; Tilemap va chạm bảo vệ vùng ngoài đường. Bẫy nước dùng lại cột nước Thủy Ảnh và các ngầm cạn dùng lại bọt nước trong atlas hiệu ứng thử thách.
+- [CorridorTrapSprites.png](../Assets/_SacredDrum/01_Core/Campaign/Art/CorridorTrapSprites.png) là atlas RGBA được tạo bằng ImageGen tích hợp cho SacredDrum. Unity cắt bốn sprite gồm hố sập, hàng gai bật lên, phiến đá thu gai và bụi tre. Import dùng Point và giữ alpha.
+- [WellPathTiles.asset](../Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/WellPathTiles.asset) dùng lại sprite cỏ từ `Assets/_SacredDrum/03_Levels/Level02_GiengLang/Environment/Level2.png`. Hàng cây đánh dấu mép đường; Tilemap va chạm bảo vệ vùng ngoài đường. Bẫy nước dùng lại cột nước Thủy Ảnh và các ngầm cạn dùng lại bọt nước trong atlas hiệu ứng thử thách.
 - Prompt ImageGen: “One RGBA sprite atlas for SacredDrum, top-down Vietnamese folklore pixel art game in late SNES visual style. Exact 2x2 equal grid of FOUR isolated sprites with 15% transparent padding in every cell, completely transparent background, no text, boxes, border or icons. Top left: a single rectangular overhead earthen trapdoor hole from a top-down RPG, black deep interior, dark umber layered soil edges, jagged broken wooden slats and moss, unmistakably a pit. Top right: one compact row of three pointed steel pressure trap spikes fully raised from a square bronze and grey stone floor mechanism, bright silver tips, clear silhouette. Bottom left: same square bronze and grey floor pressure mechanism with spikes completely retracted, narrow dark metal slots matching above, no spikes protruding. Bottom right: small tuft of dense tropical ornamental bamboo and ferns growing over dark moss and small scattered stone rubble, isometric top-down RPG view, rich forest green, compact opaque foliage with clear pixel silhouette. Hard-edged readable pixel clusters, no atmospheric lighting, no outer shadow glow, each sprite stands alone at game camera scale.”
 
 ## Chuột Tro — boss Map 1
 
 - Project Owner cung cấp và cho phép dùng bộ GIF Chuột Tro trong SacredDrum. Bộ đang dùng là 11 GIF trong `SacredDrum_Rat_Boss_Transparent_GIFs(2).zip` do Project Owner gửi để thay bộ cũ.
-- [AshRat](../Assets/Art/Characters/AshRat/) chứa các dải PNG lấy trực tiếp từ GIF trong suốt bằng [script đóng gói](../Tools/import_ash_rat_transparent_gifs.py). Script giữ RGBA và độ phân giải từng khung, không sửa alpha, không đổi kích thước ảnh nguồn.
+- [AshRat](../Assets/_SacredDrum/02_Characters/Bosses/AshRat/Sprites/) chứa các dải PNG lấy trực tiếp từ GIF trong suốt bằng [script đóng gói](../Tools/import_ash_rat_transparent_gifs.py). Script giữ RGBA và độ phân giải từng khung, không sửa alpha, không đổi kích thước ảnh nguồn.
 - `FieldRat.png` là bộ sprite chuột nhỏ vẽ riêng cho SacredDrum bằng [script vẽ pixel](../Tools/draw_field_rat_sprites.py), không lấy khung từ GIF của boss.
 - [AshRatStride.png](../Assets/Resources/FieldArt/AshRatStride.png) gồm 16 khung di chuyển tạo từ hình Chuột Tro trong `Idle.png`, chỉnh riêng chân, thân và đuôi cho SacredDrum.
 - Biểu tượng `Loot.png`, nền đá và cụm đá trong hang được vẽ cho SacredDrum; chìa trên lưng dùng lại `BronzeKey.png` của Map 1.

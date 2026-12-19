@@ -5,7 +5,7 @@ import uuid
 from pathlib import Path
 from collections import deque
 
-source = Path(__file__).resolve().parents[1] / 'Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk'
+source = Path(__file__).resolve().parents[1] / 'Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk'
 data = json.loads(source.read_text())
 level = data['levels'][0]
 layers = {layer['__identifier']: layer for layer in level['layerInstances']}

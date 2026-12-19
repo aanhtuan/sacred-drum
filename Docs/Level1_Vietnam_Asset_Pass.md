@@ -29,7 +29,7 @@ Giữ license và credit tại `Docs/Licenses/Level1_Vietnam/` và `Assets/Strea
 ## Nơi lưu
 
 - Thư viện nguồn gốc: `/home/atuna/Documents/Game/AssetDownloads/Level1_Vietnam/Original/`.
-- PNG đưa vào Unity: `Assets/Art/Environment/CanhDong/AssetPass/Sources/`.
+- PNG đưa vào Unity: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/AssetPass/Sources/`.
 - Manifest URL, tác giả, license, byte size và SHA-256: `Docs/Verification/VietnamAssetPass/AssetSources.json`.
 - Rect/pivot/PPU của từng sprite: `Docs/Verification/VietnamAssetPass/SpriteSlices.json`.
 - Scene trước thay art: `Assets/Scenes/Archive/Level1_CanhDong_PreAssetPass.unity`.

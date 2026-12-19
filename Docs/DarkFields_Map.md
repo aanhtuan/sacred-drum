@@ -11,16 +11,16 @@ Theo lựa chọn của Owner, bản này thay đổi **Prototype_LDtk_Import**,
 - Ba tuyến bờ gai chia cánh đồng thành các dải mê cung, các đoạn hàng rào gai dọc tạo lối vòng/ngõ cụt. Trục chính rộng khoảng ba ô; các nhánh thăm dò có đoạn một ô.
 - Chín thửa ruộng cạn với luống đất, gốc rạ vàng xỉn; cây trụi lá, đá vỡ, mương đen và đất nhiễm tím quanh tế đàn.
 - Các đèn vàng sắp tắt tạo điểm định hướng; khu cuối có quầng tím. Đường nâu khô tương phản với đất xám và gai tối để vẫn đọc được lối đi dưới sương.
-- 16 tile procedural-native được tác giả hóa bằng C# tại `Assets/Editor/DarkFields/DarkFieldsArt.cs`. Không tải thêm art, không sửa PNG/tileset cũ, không dùng asset trả phí. Chạy menu Generate Native Prototype Atlas sẽ ghi lại chính atlas mới này và giữ GUID của asset.
+- 16 tile procedural-native được tác giả hóa bằng C# tại `Assets/_SacredDrum/10_Editor/Editor/DarkFields/DarkFieldsArt.cs`. Không tải thêm art, không sửa PNG/tileset cũ, không dùng asset trả phí. Chạy menu Generate Native Prototype Atlas sẽ ghi lại chính atlas mới này và giữ GUID của asset.
 - Các tile là placeholder pixel art cho prototype. Tế đàn là mốc hình ảnh, chưa phải cơ chế boss/puzzle mới.
 
 ## Nguồn và scene
 
 - `Assets/Scenes/Prototype_LDtk_Import.unity`
-- `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`
-- `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import/DarkFields.ldtkt`
-- `Assets/LevelDesign/DarkFields/Tilesets/DarkFields.png`
-- `Assets/LevelDesign/DarkFields/Materials/`, `Prefabs/`, `Shaders/`
+- `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`
+- `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import/DarkFields.ldtkt`
+- `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/DarkFields/Tilesets/DarkFields.png`
+- `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/DarkFields/Materials/`, `Prefabs/`, `Shaders/`
 
 Nguồn LDtk tham chiếu atlas bằng đường dẫn tương đối `../DarkFields/Tilesets/DarkFields.png`. Vẫn dùng importer 6.12.4, source `.ldtk`, `.ldtkt` và `.meta` được quản lý cùng repo. Các file tileset của prototype cũ được giữ nguyên.
 

@@ -2,7 +2,7 @@
 
 Tool: built-in image_gen. Date: 2026-11-07. User-provided image used only as a visual reference for the Level 1 countryside section. The infographic is not imported as a game background or claimed to be a tileset.
 
-Generated atlas: `Assets/Art/Environment/CanhDong/ReferenceArt/CanhDong_ReferenceProps.png` (1536x1024 RGBA, actual transparent alpha checked).
+Generated atlas: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/ReferenceArt/CanhDong_ReferenceProps.png` (1536x1024 RGBA, actual transparent alpha checked).
 
 Original output retained under `/home/atuna/.codex/generated_images/01a1b236-6238-7ea1-ba8d-d7e2645dab84/exec-7d0bd58b-28a3-4c83-9223-ee0f2c45940f.png`.
 

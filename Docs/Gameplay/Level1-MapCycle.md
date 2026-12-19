@@ -3,7 +3,7 @@
 # Level 1: cửa lửa và map chuyển động
 
 Scene: `Assets/Scenes/Prototype_LDtk_Import.unity`.
-Nguồn duy nhất: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
+Nguồn duy nhất: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
 
 ## Cách chơi
 

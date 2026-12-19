@@ -1,10 +1,10 @@
 # Straw scarecrow replacement
 
-Scene: `Assets/Scenes/Prototype_LDtk_Import.unity`. Source map: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
+Scene: `Assets/Scenes/Prototype_LDtk_Import.unity`. Source map: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
 
 The owner's reference replaces the purple mutated scarecrow with a squat golden-straw creature, black face, red eyes, patched brown tunic and reddish scarf. Five existing LDtk entities remain; five were removed at the owner's request. Existing entity IDs and the prefab/controller/script GUIDs were retained. No duplicated enemy objects were added.
 
-Runtime source sheets: `Assets/Art/Characters/PrototypeCast/Sources/ScarecrowStraw/`. There are 120 illustrated frames across Idle (6 per direction), Walk (8), Attack (6), Hurt (4) and Die (6), with Down/Right/Up/Left directions. Twenty clips live in `Assets/Art/Characters/PrototypeCast/Animations/Scarecrow_*.anim`, driven by the retained `Scarecrow.controller` and `Scarecrow_VisualOnly.prefab`.
+Runtime source sheets: `Assets/_SacredDrum/02_Characters/Enemies/Scarecrow/Sprites/ScarecrowStraw/`. There are 120 illustrated frames across Idle (6 per direction), Walk (8), Attack (6), Hurt (4) and Die (6), with Down/Right/Up/Left directions. Twenty clips live in `Assets/Art/Characters/PrototypeCast/Animations/Scarecrow_*.anim`, driven by the retained `Scarecrow.controller` and `Scarecrow_VisualOnly.prefab`.
 
 Each sheet has transparent alpha, Bilinear filtering, no mipmaps and uncompressed import. First standing frame height is 1.55 world units, close to Minh's 1.65. Cell pivots share a baseline within each sheet; frame ordering is numeric. Sprite-Lit-Default keeps the existing 2D lighting and fog. A cool, darker renderer tint (0.70, 0.74, 0.80) reduces the bright golden cutout appearance against the field. The reference is illustrated rather than pixel art; this remains a style approximation, not a hand-pixelled tileset match.
 

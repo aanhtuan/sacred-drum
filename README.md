@@ -39,7 +39,7 @@ Menu **Hồn Trống** cho phép bắt đầu hoặc tiếp tục hành trình, 
    git lfs pull
    ```
 
-3. Mở thư mục dự án bằng Unity Hub, chờ import xong rồi mở scene `Assets/Scenes/Level1_CanhDongBiLangQuen.unity`.
+3. Mở thư mục dự án bằng Unity Hub, chờ import xong rồi mở scene `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Scenes/Level1_CanhDongBiLangQuen.unity`.
 4. Bấm **Play**, chọn **Bắt đầu** và nhập tên. Xem mục **Hướng dẫn** ở menu để tra phím.
 
 | Thao tác | Phím |
@@ -57,6 +57,39 @@ Dự án dùng C#, Unity 2D và URP **17.6.0**. Nền tảng đích là Windows 
 - [Nguồn tài nguyên và giấy phép](Docs/AssetLicenses.md)
 - [Báo cáo thiết lập Sprint 0](docs/SPRINT_0_REPORT.md)
 
+## Tra cứu dự án
+
+[Xem kiến trúc và luồng chuyển màn](Docs/Architecture.md) · [Mở thư mục game](Assets/_SacredDrum) · [Cấu trúc](#cấu-trúc)
+
+Chạy `python3 Tools/asset_index.py` từ thư mục dự án trên Linux sau khi thêm, đổi tên hoặc di chuyển file. Mở [trang tra cứu](TraCuuAssets/index.html) hoặc duyệt các thư mục trong `TraCuuAssets/`. Đây là liên kết đến bản gốc: sửa nội dung qua liên kết cũng sửa file gốc. Di chuyển và đổi tên asset trong Unity để giữ đúng `.meta`.
+
+Nhấn `/` để tìm, `Esc` để xóa bộ lọc. Thử `Minh đánh gậy`, `boss map 2 code`, `kho do`, `bang xep hang`. Chọn nhóm và loại file để thu hẹp kết quả. Trong Unity, tìm theo tên file ở cửa sổ Project.
+
+Mục lục gồm tài nguyên game, script, tài liệu, công cụ Editor và Python, README và migration Supabase, cùng manifest package, phiên bản Unity và danh sách scene build. Không lập chỉ mục thư viện plugin, cấu hình kết nối, cache hay metadata. Các nhãn tìm kiếm theo chức năng là gợi ý, không xác nhận asset đang chạy trong scene.
+
+## Cấu trúc
+
+```text
+Assets/
+  _SacredDrum/
+    01_Core/         Camera, Campaign, GameFlow, SaveSystem
+    02_Characters/   Player/Minh, Enemies, Bosses, NPCs
+    03_Levels/       Level01_CanhDong, Level02_GiengLang, Level03_DinhLang, Ending
+    04_Systems/      Combat, Inventory, Equipment, Puzzle, Checkpoint, Hazards, Skills, Interactions
+    05_UI/           HUD và màn hình giao diện
+    06_Audio/        Music, SFX
+    07_VFX/          Hiệu ứng
+    08_Shared/       Tài nguyên dùng chung
+    09_Online/       Authentication, Leaderboard
+    10_Editor/Editor/ Công cụ Unity, dựng map và kiểm tra
+  Resources/         Tài nguyên nạp theo tên
+  StreamingAssets/   Dữ liệu đóng gói nguyên bản
+  Settings/          Cấu hình Unity
+  Plugins/           Thư viện bên ngoài
+```
+
+Giữ file và .meta cùng nhau. Mỗi màn có thư mục Scenes riêng. Dùng tên nhân vật để tìm script, prefab, sprite và animation. Một số hình trang bị, vật phẩm và nhạc được nạp từ Resources theo tên, có thể tìm qua mục lục. Các đường dẫn prototype trong báo cáo lịch sử có thể chỉ tồn tại ở phiên bản cũ.
+
 <details>
 <summary>Lịch sử prototype và Sprint 0</summary>
 
@@ -73,11 +106,11 @@ git lfs pull
 ```
 
 Mở bằng Unity **6000.5.10f1**, chờ Package Manager và import hoàn tất, sau đó mở
-`Assets/Scenes/Level1_CanhDongBiLangQuen.unity` và bấm Play. LDtkToUnity **6.12.4**
+`Assets/_SacredDrum/03_Levels/Level01_CanhDong/Scenes/Level1_CanhDongBiLangQuen.unity` và bấm Play. LDtkToUnity **6.12.4**
 và OpenUPM đã có trong cấu hình Packages; không cần cài LDtk để chạy scene.
 
-- Map nguồn: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
-- Minh và người rơm: `Assets/Art/Characters/PrototypeCast/` (prefab, sprite và animation).
+- Map nguồn: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
+- [Minh](Assets/_SacredDrum/02_Characters/Player/Minh) và [người rơm](Assets/_SacredDrum/02_Characters/Enemies/Scarecrow): prefab, sprite và animation.
 - WASD: di chuyển; J hoặc chuột trái: animation đánh gậy; Space: animation nhảy; giữ C: cúi người.
 - Người rơm hiện có animation minh họa, chưa có AI hoặc sát thương.
 - Chỉnh map bằng LDtk 1.5.3 rồi lưu để Unity reimport; tileset dùng đường dẫn tương đối trong repository.

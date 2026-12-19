@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tra cứu dự án · SacredDrum</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:1440px;background:#112324;color:#f7efd6;font:16px/1.45 system-ui}
+header{color:#e9bc76;letter-spacing:.2em;font-weight:bold;font-size:13px}h1{margin:6px 0 20px;font-size:clamp(29px,4vw,46px)}
+input,button,select{font:inherit;border:1px solid #496461;border-radius:9px;padding:9px 14px;background:#1a3535;color:inherit}
+input{width:100%;padding:16px;background:#f7efd6;color:#172827;font-size:18px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+button{cursor:pointer}button:hover,button[aria-pressed=true]{background:#ebc486;color:#152825}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:14px}
+article{background:#1a3333;border-radius:12px;padding:15px;overflow-wrap:anywhere;border:1px solid #2c4946}
+a{display:block;color:inherit;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+figure{margin:0 0 12px;display:grid;place-items:center;background:#0e2021;height:124px;border-radius:6px;color:#8ab9ae;letter-spacing:.12em}
+img{width:100%;height:120px;object-fit:contain;image-rendering:pixelated}
+small,p{color:#a9c9bf}small,code{display:block;margin-top:7px}code{font-size:12px;color:#e8c993;user-select:all}
+#more{margin:20px auto}
+.bar{display:flex;gap:10px;flex-wrap:wrap}.bar input{flex:1;min-width:210px}
+#quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:#e9bc76}
+#quick button{font-size:14px;padding:5px 10px}
+figure:not(:has(img)){height:32px;font-size:12px;justify-content:start;background:none;color:#e9bc76}
+article:hover{border-color:#e9bc76}
+</style>
+<header>SACRED DRUM</header>
+<h1>Tra cứu dự án</h1>
+<div class="bar"><input autofocus type="search" id="query" aria-label="Tìm tài nguyên" placeholder="Tìm theo tên, map hoặc loại file… Ví dụ: Minh attack, cua da, map 2 seals">
+<select id="type" aria-label="Loại file"><option value="">Mọi loại file</option></select></div>
+<nav id="filters"></nav>
+<div id="quick">Truy cập nhanh</div>
+<p id="status" aria-live="polite"></p>
+<main></main>
+<button id="more">Xem thêm</button>
+<script>
+const rows = /*INDEX*/;
+const get = s => document.querySelector(s);
+const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');
+const labels = {
+  unity:'Scene', cs:'Code', png:'Hình ảnh', jpg:'Hình ảnh', prefab:'Prefab',
+  anim:'Animation', controller:'Animation', mp3:'Âm thanh', ogg:'Âm thanh',
+  md:'Tài liệu', txt:'Văn bản', sql:'SQL', py:'Python', asset:'Unity Asset'
+};
+const tags = [
+  [/AshRat|Scarecrow|Level1|CanhDong|FieldDusk|DarkFields/i, 'map 1 canh dong'],
+  [/CuaDaHacThuy|DrumGuardianBoss|Level2|GiengLang|StonePedestal|WellClues/i, 'map 2 gieng lang'],
+  [/BronzeWarlord|DinhLang|Level3/i, 'map 3 dinh lang'],
+  [/CuaDaHacThuy|DrumGuardianBoss|BronzeWarlord|DinhLangEncounter/, 'boss'],
+  [/PlayerController|Movement/, 'dieu khien di chuyen minh'],
+  [/Combat|Attack|StaffSwing/, 'chien dau tan cong danh'],
+  [/StaffAttack/, 'gay'],
+  [/Inventory|FieldItem|Equipment/, 'tui do kho do trang bi'],
+  [/Seal_|VillageSeal|StonePedestal|WellClues|Shrines/, 'giai do be da an'],
+  [/CampaignSave|Checkpoint/, 'luu game hoi sinh'],
+  [/CloudScores|CloudResult|CampaignBoard|supabase/, 'bang xep hang diem supabase'],
+  [/AssetLicenses|Licenses\//, 'ban quyen giay phep'],
+  [/SkillUpgrade/, 'nang cap ky nang'],
+  [/Health|Heart/, 'mau hp'],
+  [/Scarecrow/, 'bu nhin'], [/AshRat/, 'chuot tro']
+];
+const priority = ['PlayerController.cs','PlayerCombat.cs','DrumGuardianBoss.cs','DinhLangEncounter.cs',
+  'BronzeWarlord.cs','FieldInventory.cs','CampaignSave.cs','CloudScores.cs','AssetLicenses.md'];
+const entries = rows.map(([key,path])=>{
+  const name=path.split('/').pop(), ext=name.split('.').pop();
+  const type=labels[ext] || ext.toUpperCase();
+  const aliases=tags.filter(([pattern])=>pattern.test(path)).map(([,words])=>words).join(' ');
+  const rank=ext==='unity' ? 0 : priority.includes(name) ? 1 : ext==='prefab' ? 2 :
+    ext==='cs' ? 3 : ext==='md' ? 4 : ext==='asset' ? 8 : 5;
+  return {group:key.split('/')[0],folder:key.slice(3,key.lastIndexOf('/')).replaceAll('/',' › '),
+    name,path,type,rank,search:normalize([key,path,type,aliases].join(' '))};
+});
+const groups=[...new Set(entries.map(e=>e.group))];
+entries.sort((a,b)=>a.rank-b.rank || (a.rank===0 ? Number(a.name==='Ending.unity')-Number(b.name==='Ending.unity') : 0));
+const create = (parent,tag,value='') => {
+  const el=document.createElement(tag);
+  el.textContent=value;
+  parent.append(el);
+  return el;
+};
+let selected='', matches=[], shown=0;
+function more(){
+  for(const item of matches.slice(shown,shown+48)){
+    const card=create(get('main'),'article');
+    const a=create(card,'a');
+    a.href='../'+item.path.split('/').map(encodeURIComponent).join('/');
+    a.target='_blank';
+    const preview=create(a,'figure');
+    if(/\.(png|jpg|jpeg|webp|gif)$/i.test(item.name)){
+      const img=create(preview,'img');
+      img.alt=''; img.loading='lazy'; img.src=a.href;
+    }else preview.textContent=item.type;
+    a.append(item.name);
+    create(card,'small',item.folder);
+    create(card,'code',item.path);
+    shown++;
+  }
+  get('#more').hidden=shown>=matches.length;
+  get('#status').textContent=matches.length+' kết quả · Bấm tên để mở file gốc. Bấm đường dẫn để chọn và sao chép.';
+}
+function filter(){
+  const query=normalize(get('#query').value.trim()).replace(/map([123])\b/g,'map $1');
+  const terms=query.match(/\bmap\s+[123]\b|\S+/g) || [];
+  const type=get('#type').value;
+  matches=entries.filter(e=>(!selected || e.group===selected) && (!type || e.type===type) && terms.every(t=>e.search.includes(t)));
+  get('main').replaceChildren();
+  for(const b of get('nav').children) b.setAttribute('aria-pressed',b.value===selected);
+  shown=0;
+  more();
+}
+for(const group of ['',...groups]){
+  const b=create(get('nav'),'button',group.slice(3)||'Tất cả');
+  b.value=group;
+  b.onclick=()=>{selected=group;filter()};
+}
+for(const type of [...new Set(entries.map(e=>e.type))].sort()){
+  create(get('#type'),'option',type);
+}
+for(const [label,query] of Object.entries({'Các màn chơi':'scene','Di chuyển':'PlayerController.cs','Boss Map 2':'boss map 2 code','Boss Map 3':'boss map 3 code','Kho đồ':'kho do code','Bảng xếp hạng':'bang xep hang','Giấy phép':'giay phep','Xóa lọc':''})){
+  create(get('#quick'),'button',label).onclick=()=>{
+    selected=''; get('#type').value=label==='Các màn chơi'?'Scene':'';
+    get('#query').value=query; filter();
+  };
+}
+get('#type').onchange=filter;
+get('#query').oninput=filter;
+document.addEventListener('keydown',e=>{
+  if(e.key==='/' && e.target!==get('#query')){e.preventDefault();get('#query').select();}
+  if(e.key==='Escape') {selected='';get('#type').value='';get('#query').value='';filter();}
+});
+get('#more').onclick=more;
+filter();
+</script>
+</html>

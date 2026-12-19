@@ -1,8 +1,8 @@
 # Minh chibi replacement in the LDtk prototype
 
 Scene: `Assets/Scenes/Prototype_LDtk_Import.unity`.
-Prefab: `Assets/Art/Characters/PrototypeCast/Prefabs/Minh_Farmer.prefab`.
-Sources: `Assets/Art/Characters/PrototypeCast/Sources/MinhChibi/`.
+Prefab: `Assets/_SacredDrum/02_Characters/Player/Minh/Prefabs/Minh_Farmer.prefab`.
+Sources: `Assets/_SacredDrum/02_Characters/Player/Minh/Sprites/MinhChibi/`.
 
 ## Result and controls
 

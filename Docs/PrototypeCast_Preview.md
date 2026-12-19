@@ -5,16 +5,16 @@
 # Minh farmer and scarecrow preview
 
 Scene: `Assets/Scenes/Prototype_LDtk_Import.unity`.
-Source map: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
+Source map: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
 Branch: `codex/minh-farmer-preview`.
 
 ## Controls and behavior
 
 - WASD uses the existing PlayerController and existing Input System Move action, speed 4. Neither the original controller nor original Player prefab was edited.
-- Minh is a Prefab Variant at `Assets/Art/Characters/PrototypeCast/Prefabs/Minh_Farmer.prefab`. Farmer wears a non la, brown shirt, indigo trousers, red sash and carries a wooden staff.
+- Minh is a Prefab Variant at `Assets/_SacredDrum/02_Characters/Player/Minh/Prefabs/Minh_Farmer.prefab`. Farmer wears a non la, brown shirt, indigo trousers, red sash and carries a wooden staff.
 - Idle breathing, running and staff attack each have six independently drawn sprite frames for down, side and up. Left mirrors side: 54 frames, nine AnimationClips, one AnimatorController. Idle 5 fps, run 12 fps, attack 10 fps / 0.6 seconds. No root motion.
 - J or left mouse plays a staff swing. This is a visual action only: no damage, attack hitbox, health system or enemy AI. Movement remains controlled by the original script even during the swing.
-- `Assets/Scripts/PrototypeCast/MinhSpriteAnimation.cs` reads movement/facing and selects animation in LateUpdate. It does not write the player position or velocity.
+- `Assets/_SacredDrum/02_Characters/Player/Minh/Scripts/MinhSpriteAnimation.cs` reads movement/facing and selects animation in LateUpdate. It does not write the player position or velocity.
 - Ten Scarecrow entities are saved in LDtk and mapped to `Scarecrow_VisualOnly.prefab`. They have SpriteRenderer plus importer metadata after import, with no Rigidbody2D, collider or AI. They are static visual previews.
 - PlayerSpawn is on clear ground at LDtk pixel (88,520), Unity (5.5,-32.5). Source entity positions survive reimport and use project-relative asset references.
 
@@ -35,8 +35,8 @@ Camera orthographic size changed from 18 to 7.5 (2.4 times closer). The full cam
 
 ## Art and rebuilding
 
-Sources: `Assets/Art/Characters/PrototypeCast/Sources/`.
-Animation assets: `Assets/Art/Characters/PrototypeCast/Animations/`.
+Sources: `Assets/_SacredDrum/02_Characters/Enemies/Scarecrow/Sprites/`.
+Animation assets: `Assets/_SacredDrum/02_Characters/Player/Minh/Animations/`.
 Generation tool, prompt and art caveats: [Minh_Animation_Prompts.md](Minh_Animation_Prompts.md).
 
 Editor authoring utilities:

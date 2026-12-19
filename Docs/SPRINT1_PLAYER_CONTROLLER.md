@@ -5,12 +5,12 @@ Unity 6000.5.10f1; URP 17.6.0; Input System 1.20.0. Packages and Editor version 
 
 ## Implementation
 
-- `Assets/Scripts/Player/PlayerController.cs`: clones and enables only `Player/Move` from the existing input asset. WASD (plus its existing arrow/gamepad bindings), clamped diagonal movement, Inspector `Move Speed` default 4 units/s, Rigidbody2D velocity in FixedUpdate, stop on disable, retained cardinal `LastFacingDirection`. No combat, skills, interactions or puzzles enabled.
-- `Assets/Scripts/Core/PlayerFollowCamera.cs`: Orthographic follow in LateUpdate with SmoothDamp (0.18 seconds), viewport-aware bounds (0,0)-(88,56), snap on start. Size 7, z=-10. Bounds clamp tested at 16:9. A viewport larger than the map on either axis cannot fit fully inside it; that axis is centered.
-- `Assets/Prefabs/Characters/Player.prefab`: SpriteRenderer, dynamic Rigidbody2D, gravity 0, frozen rotation, interpolation, continuous collision, non-trigger CircleCollider2D radius 0.3 at feet offset (0,-0.45). Zero-friction material `Player_NoFriction.physicsMaterial2D`.
-- `Assets/Art/Characters/Minh/Minh_Placeholder.png`: original 16×24 code-drawn placeholder, 16 PPU, point filtering. No third-party asset imported. Replace this sprite when official Minh art is available. Facing is stored as state; directional animation is outside this sprint.
+- `Assets/_SacredDrum/02_Characters/Player/Minh/Scripts/PlayerController.cs`: clones and enables only `Player/Move` from the existing input asset. WASD (plus its existing arrow/gamepad bindings), clamped diagonal movement, Inspector `Move Speed` default 4 units/s, Rigidbody2D velocity in FixedUpdate, stop on disable, retained cardinal `LastFacingDirection`. No combat, skills, interactions or puzzles enabled.
+- `Assets/_SacredDrum/01_Core/Camera/PlayerFollowCamera.cs`: Orthographic follow in LateUpdate with SmoothDamp (0.18 seconds), viewport-aware bounds (0,0)-(88,56), snap on start. Size 7, z=-10. Bounds clamp tested at 16:9. A viewport larger than the map on either axis cannot fit fully inside it; that axis is centered.
+- `Assets/_SacredDrum/02_Characters/Player/Minh/Prefabs/Player.prefab`: SpriteRenderer, dynamic Rigidbody2D, gravity 0, frozen rotation, interpolation, continuous collision, non-trigger CircleCollider2D radius 0.3 at feet offset (0,-0.45). Zero-friction material `Player_NoFriction.physicsMaterial2D`.
+- `Assets/_SacredDrum/02_Characters/Player/Minh/Sprites/Minh_Placeholder.png`: original 16×24 code-drawn placeholder, 16 PPU, point filtering. No third-party asset imported. Replace this sprite when official Minh art is available. Facing is stored as state; directional animation is outside this sprint.
 - `Assets/Scenes/Level1_CanhDong.unity`: prefab child of the existing `Gameplay/PlayerSpawn`, feet at (14.5,41); marker renderer hidden, marker position preserved. Camera now follows Player. Scene changes made through Unity MCP.
-- `Assets/Editor/Level1/Sprint1PlayerValidation.cs`: repeatable, explicitly invoked Play Mode verification. No test component is shipped on Player.
+- `Assets/_SacredDrum/10_Editor/Editor/Level1/Sprint1PlayerValidation.cs`: repeatable, explicitly invoked Play Mode verification. No test component is shipped on Player.
 - `.gitattributes`: apply the existing Unity serializer whitespace exception to `.prefab` files, preserving Unity-generated empty fields without manual YAML edits.
 
 ## Verification

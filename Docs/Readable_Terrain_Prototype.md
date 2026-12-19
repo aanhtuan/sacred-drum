@@ -1,6 +1,6 @@
 # Readable environment tiles
 
-The prototype's native 64x64 atlas remains at16pixels per tile, with the same GUID and16tile slots. The existing editable C# art generator, Assets/Editor/DarkFields/DarkFieldsArt.cs, now draws recognizable material silhouettes rather than generic marks:
+The prototype's native 64x64 atlas remains at16pixels per tile, with the same GUID and16tile slots. The existing editable C# art generator, Assets/_SacredDrum/10_Editor/Editor/DarkFields/DarkFieldsArt.cs, now draws recognizable material silhouettes rather than generic marks:
 
 - Tile4: mossy ruined masonry with a lit top plane, front face, staggered mortar joints and dark foot.
 - Tiles3/14: sparse curved grass/rice blades in dry ochre and muted olive, with a small ground shadow.

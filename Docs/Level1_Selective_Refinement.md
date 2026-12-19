@@ -43,8 +43,8 @@ Các object mới nằm trong `Gameplay/SealAreas`. Spawn markers chỉ có Tran
 
 ## Tệp triển khai và bảo toàn
 
-- Mới: `Assets/Editor/Level1/Level1SelectiveRefinement.cs`: chỉnh các Tilemap đang tồn tại, đặt marker, thêm các lớp art và gizmo. Apply có guard Edit Mode/đúng scene/chưa áp dụng; không dựng lại map gốc.
-- Mới: `Assets/Editor/Level1/Level1SelectiveValidation.cs`: kiểm tra trong Play Mode bằng Input System, Rigidbody2D và collision scene.
+- Mới: `Assets/_SacredDrum/10_Editor/Editor/Level1/Level1SelectiveRefinement.cs`: chỉnh các Tilemap đang tồn tại, đặt marker, thêm các lớp art và gizmo. Apply có guard Edit Mode/đúng scene/chưa áp dụng; không dựng lại map gốc.
+- Mới: `Assets/_SacredDrum/10_Editor/Editor/Level1/Level1SelectiveValidation.cs`: kiểm tra trong Play Mode bằng Input System, Rigidbody2D và collision scene.
 - Scene được cập nhật: `Assets/Scenes/Level1_CanhDong.unity`.
 - 5 Tile asset mới: `RefineCliffLeft`, `RefineCliffMiddle`, `RefineCliffRight`, `RefineCliffTop`, `RefineTerrainMass`, kèm `.meta`.
 - `NinjaAdventure_Tileset.png.meta` thêm 6 slice từ PNG đang có (4 cliff, 2 shrub/grass), giữ GUID và các slice cũ. Không thay pixel PNG. Cả 8 PNG nguồn giữ nguyên SHA-256.

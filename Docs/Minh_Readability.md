@@ -4,7 +4,7 @@ The owner requested a slightly larger Minh and clothing that separates from the 
 
 Visible first-frame standing height is1.45world units (410pixels /282.7586PPU), up11.5% from1.3. Each sheet is normalized by its own first standing frame. Collider, movement speed, input, camera configuration and map source are unchanged.
 
-Sources: `Assets/Art/Characters/PrototypeCast/Sources/MinhChibi/`. Prefab: `Assets/Art/Characters/PrototypeCast/Prefabs/Minh_Farmer.prefab`. Source/meta GUIDs are retained; the authoring tool rebuilt the eleven clips/controller states with numeric frame order, including the originally preferred Run sheet for side running and separate back idle/run.
+Sources: `Assets/_SacredDrum/02_Characters/Player/Minh/Sprites/MinhChibi/`. Prefab: `Assets/_SacredDrum/02_Characters/Player/Minh/Prefabs/Minh_Farmer.prefab`. Source/meta GUIDs are retained; the authoring tool rebuilt the eleven clips/controller states with numeric frame order, including the originally preferred Run sheet for side running and separate back idle/run.
 
 ## Actual verification
 

@@ -44,3 +44,6 @@ crashlytics-build.properties
 /mono_crash.*
 /Assets/_Recovery/
 /Assets/_Recovery.meta
+
+# Generated local shortcuts, outside Unity's import tree
+/TraCuuAssets/

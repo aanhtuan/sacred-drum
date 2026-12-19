@@ -121,7 +121,7 @@ Cả ba đèn ở ngoài khu cổng. Khi cổng đóng, không có đường vò
 
 Cỏ xanh, đường đất vàng nâu uốn theo các đoạn spline tuyến tính, mảng lúa vàng, nước xanh lam ngọc. Đèn dầu màu cam vàng đặt trên bệ đá; mảnh trống được thể hiện bằng bệ trống đồng. Nhà tranh, bụi tre, cây tán lớn và cờ đỏ tạo bối cảnh gần ảnh tham chiếu; art này chưa phải tái hiện văn hóa Việt cổ đã được khảo cứu.
 
-Tile Palette: `Assets/Art/Environment/CanhDong/Palettes/Level1_Reference_Palette.prefab`. Sáu Tilemap con xếp từ trên xuống: Ground, Paths, Water, Vegetation, Structures, Decorations; số tile mẫu lần lượt 3, 16, 3, 3, 4, 2. Palette blockout cũ được giữ nguyên. Trong Tile Palette window chọn palette này; Active Tilemap chọn `Ground` hoặc map muốn vẽ. Palette được chọn không tự quyết định nơi vẽ. Có thể cuộn/pan hoặc Frame All để xem các nhóm dưới viewport.
+Tile Palette: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/Palettes/Level1_Reference_Palette.prefab`. Sáu Tilemap con xếp từ trên xuống: Ground, Paths, Water, Vegetation, Structures, Decorations; số tile mẫu lần lượt 3, 16, 3, 3, 4, 2. Palette blockout cũ được giữ nguyên. Trong Tile Palette window chọn palette này; Active Tilemap chọn `Ground` hoặc map muốn vẽ. Palette được chọn không tự quyết định nơi vẽ. Có thể cuộn/pan hoặc Frame All để xem các nhóm dưới viewport.
 
 Nguồn và các art cần thay thế: [AssetLicenses.md](AssetLicenses.md).
 
@@ -148,9 +148,9 @@ Khi tạo script Editor có một lỗi compile `BoundsInt.PositionEnumerator.Wh
 
 ## Công cụ Editor và chỉnh sửa tiếp
 
-- `Assets/Editor/Level1/Level1AssetSetup.cs`: cấu hình importer, slice, tạo Tile assets, palette, placeholder pixel.
-- `Assets/Editor/Level1/Level1MapBuilder.cs`: layout và thao tác bổ sung collision/marker theo menu SacredDrum → Level 1.
-- `Assets/Editor/Level1/Level1MapValidation.cs`: kiểm tra collider thực tế và probe Play Mode, xuất JSON.
+- `Assets/_SacredDrum/10_Editor/Editor/Level1/Level1AssetSetup.cs`: cấu hình importer, slice, tạo Tile assets, palette, placeholder pixel.
+- `Assets/_SacredDrum/10_Editor/Editor/Level1/Level1MapBuilder.cs`: layout và thao tác bổ sung collision/marker theo menu SacredDrum → Level 1.
+- `Assets/_SacredDrum/10_Editor/Editor/Level1/Level1MapValidation.cs`: kiểm tra collider thực tế và probe Play Mode, xuất JSON.
 - Các script nằm trong thư mục Editor, không thêm MonoBehaviour gameplay vào scene/build.
 - BuildLayout từ chối ghi đè scene đã tồn tại hoặc bỏ scene hiện tại chưa lưu; AddCollisionsAndMarkers từ chối tạo marker trùng.
 - Sau bàn giao, chỉnh scene bằng Tile Palette/Unity Editor. Không chạy lại generator để thay chỉnh sửa tay. `PolishLayout` là thao tác authoring có ghi dữ liệu, chỉ dùng khi chủ đích.

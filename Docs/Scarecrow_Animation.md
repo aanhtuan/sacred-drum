@@ -9,9 +9,9 @@ Current prototype: `Assets/Scenes/Prototype_LDtk_Import.unity`.
 Ten existing LDtk Scarecrow entities now share a mutated scarecrow animation: hunched torso, tilted stitched sack head, asymmetrical root claws, ragged hat and tunic. The accepted art has dusty purple/plum cloth, violet corruption accents and red eyes. Lower saturation and cool highlights keep it distinct from the grey-brown map without the earlier bright golden straw.
 
 Source: `Assets/Art/Characters/PrototypeCast/Sources/Scarecrow_CorruptedIdle.png`.
-Prefab: `Assets/Art/Characters/PrototypeCast/Prefabs/Scarecrow_VisualOnly.prefab` (existing GUID retained).
+Prefab: `Assets/_SacredDrum/02_Characters/Enemies/Scarecrow/Prefabs/Scarecrow_VisualOnly.prefab` (existing GUID retained).
 Clip: `Assets/Art/Characters/PrototypeCast/Animations/Scarecrow_CorruptedIdle.anim`.
-Controller: `Assets/Art/Characters/PrototypeCast/Animations/Scarecrow.controller`.
+Controller: `Assets/_SacredDrum/02_Characters/Enemies/Scarecrow/Animations/Scarecrow.controller`.
 
 Eight distinct poses animate shoulders, head, claw and ragged clothing in place. A 1.5-second loop uses uneven frame holds (ticks0,2,5,7,9,12,14,16,18 at 12 fps). ScarecrowIdleVariation sets a deterministic initial phase and slightly varied playback speed from each LDtk placement, so the crowd does not move together. It has no Update movement logic, targeting, hitbox or damage. No Rigidbody2D or Collider2D added; root motion disabled. The prefab retains Sprite-Lit-Default and existing fog/2D lighting.
 

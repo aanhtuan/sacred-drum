@@ -2,7 +2,7 @@
 from pathlib import Path
 from PIL import Image, ImageDraw
 import random
-out=Path(__file__).resolve().parents[1]/'Assets/Art/Environment/CanhDong/Props'
+out=Path(__file__).resolve().parents[1]/'Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/Props'
 rng=random.Random(23)
 im=Image.new('RGBA',(64,48));d=ImageDraw.Draw(im)
 d.ellipse((5,36,59,45),fill=(15,25,23,100))

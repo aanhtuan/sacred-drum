@@ -10,10 +10,10 @@ Bộ kiểm tra trước sửa thất bại ở 5 trường hợp: phát hiện 
 
 ## Thay đổi
 
-- `Assets/Scripts/Gameplay/ScarecrowPatrol.cs`: bỏ hai điều kiện khoảng cách tới đầu tuyến. Nhìn thấy người chơi trong khoảng nhìn và không bị che thì đuổi, kể cả lúc quay về tuyến mới.
+- `Assets/_SacredDrum/02_Characters/Enemies/Scarecrow/Scripts/ScarecrowPatrol.cs`: bỏ hai điều kiện khoảng cách tới đầu tuyến. Nhìn thấy người chơi trong khoảng nhìn và không bị che thì đuổi, kể cả lúc quay về tuyến mới.
 - Lưu `lastSeenPosition`. Khi mất dấu, tìm ở vị trí thấy cuối cùng trong 3 giây rồi tiếp tục tuần tra. Không theo vị trí mới của người đang trốn.
 - Giữ các chặn hiện có: tường, bụi trốn, đèn an toàn/phòng tím, người chơi chết, thoát vùng map sắp đóng và trạng thái kết thúc level. Giữ thời gian báo trước đòn cào, tốc độ và cơ chế tìm đường.
-- `Assets/Editor/Level1DetectionChecks.cs`: fixture Play Mode tái hiện giới hạn cũ, hành lang trên sau đổi sang B, tầm nhìn, tường, bụi, vùng nghỉ, mất dấu và đòn cào. Fixture có dịch chuyển nhân vật và gọi áp dụng bố cục B trực tiếp; không phải lượt chơi trọn màn hoặc chờ chu kỳ thật.
+- `Assets/_SacredDrum/10_Editor/Editor/Level1DetectionChecks.cs`: fixture Play Mode tái hiện giới hạn cũ, hành lang trên sau đổi sang B, tầm nhìn, tường, bụi, vùng nghỉ, mất dấu và đòn cào. Fixture có dịch chuyển nhân vật và gọi áp dụng bố cục B trực tiếp; không phải lượt chơi trọn màn hoặc chờ chu kỳ thật.
 
 ## Kiểm chứng
 

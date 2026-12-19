@@ -7,11 +7,11 @@
 Pipeline đã được kiểm chứng với LDtk **1.5.3**, LDtkToUnity **6.12.4**, Unity **6000.5.10f1**, URP **17.6.0**, Fedora 44 KDE/Wayland. Chỉ tạo prototype riêng; không sửa Level1_CanhDong, Prototype_Player, prefab Player, Player Controller hay Camera/Collision của các scene cũ.
 
 - Scene: `Assets/Scenes/Prototype_LDtk_Import.unity`
-- Nguồn: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`
-- Tileset PNG: `Assets/LevelDesign/LDtkPrototype/Tilesets/`
+- Nguồn: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`
+- Tileset PNG: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Tilesets/`
 - Tileset definition đã export: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import/*.ldtkt`
 - Collision assets và spawn prefab: các thư mục `CollisionTiles/`, `Prefabs/` trong cùng prototype.
-- Công cụ chuẩn bị exporter: `Assets/Editor/LDtkPrototype/LDtkPrototypeTools.cs`
+- Công cụ chuẩn bị exporter: `Assets/_SacredDrum/10_Editor/Editor/LDtkPrototype/LDtkPrototypeTools.cs`
 - Ảnh Play Mode, từ Main Camera: [Game View](Evidence/LDtkPrototype/Prototype_LDtk_Import_GameView.png)
 - Kết quả MCP thực tế: [Validation.json](Evidence/LDtkPrototype/Validation.json)
 
@@ -60,8 +60,8 @@ Lệnh AfterSave hiện dành cho Linux. Import dữ liệu đã commit trên Wi
 Không tải hoặc mua asset mới.
 
 - `Kenney_TinyTown.png`, `Kenney_TinyFarm.png`: bản sao nguyên byte từ tileset hiện có của dự án, **Kenney CC0**; giữ provenance tại [AssetLicenses.md](AssetLicenses.md) và `Docs/Licenses/tiny-town-License.txt`, `tiny-farm-License.txt`.
-- `Water.png`: bản sao texture 16×16 procedural-native của dự án tại `Assets/Art/Environment/CanhDong/ReferenceTiles/Water.png`, xem phần cập nhật art trong AssetLicenses.md.
-- Marker spawn tham chiếu Sprite đã có tại `Assets/Art/Environment/CanhDong/Props/Spawn.png`, bằng GUID trong repo.
+- `Water.png`: bản sao texture 16×16 procedural-native của dự án tại `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/ReferenceTiles/Water.png`, xem phần cập nhật art trong AssetLicenses.md.
+- Marker spawn tham chiếu Sprite đã có tại `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Environment/Props/Spawn.png`, bằng GUID trong repo.
 
 ## Kiểm chứng thực tế
 

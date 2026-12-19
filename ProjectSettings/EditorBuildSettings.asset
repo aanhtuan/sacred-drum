@@ -6,16 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Level1_CanhDongBiLangQuen.unity
+    path: Assets/_SacredDrum/03_Levels/Level01_CanhDong/Scenes/Level1_CanhDongBiLangQuen.unity
     guid: 356d1ee901fa4dc3eaad1a0b64bee891
   - enabled: 1
-    path: Assets/Scenes/Level2_GiengLang.unity
+    path: Assets/_SacredDrum/03_Levels/Level02_GiengLang/Scenes/Level2_GiengLang.unity
     guid: e119ced138ad1bb4f893eeb9bc6290e8
   - enabled: 1
-    path: Assets/Scenes/Level3_DinhLang.unity
+    path: Assets/_SacredDrum/03_Levels/Level03_DinhLang/Scenes/Level3_DinhLang.unity
     guid: c311daaac9a56fd6485ec6452c5ece6d
   - enabled: 1
-    path: Assets/Scenes/Ending.unity
+    path: Assets/_SacredDrum/03_Levels/Ending/Scenes/Ending.unity
     guid: 998dce869588af24f8064a8ab922ad06
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}

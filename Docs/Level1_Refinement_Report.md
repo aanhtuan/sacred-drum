@@ -55,7 +55,7 @@ Các Tilemap gốc được giữ. Thêm các lớp hiển thị mỏng để ch
 - Giữ đủ **143 GameObject gốc**, gồm toàn bộ gameplay objects; thêm tám GameObject Tilemap overlay, tổng 151. Scene GUID giữ nguyên.
 - Không tạo PNG mới, không đổi Filter Mode, compression hoặc mipmap của asset hiện có. Tất cả texture CanhDong vẫn dùng Point.
 - Mesh mép địa hình chỉ cắt phần hiển thị của texture cũ theo lưới 16 pixel/tile. Không làm mờ texture. Thư viện `RefinementMeshes/RefinedTiles.sdmesh` chứa 1615 Tile/Sprite subasset được bake, dùng lại texture gốc.
-- Hai script mới đều thuộc `Assets/Editor/Level1`: `Level1LayoutRefinement.cs` và `RefinementMeshImporter.cs`. Không sửa code gameplay hoặc code core khác.
+- Hai script mới đều thuộc `Assets/_SacredDrum/10_Editor/Editor/Level1`: `Level1LayoutRefinement.cs` và `RefinementMeshImporter.cs`. Không sửa code gameplay hoặc code core khác.
 - Importer dùng API dữ liệu vertex/index đã xác minh trực tiếp trong Editor: [SpriteDataAccessExtensions.SetVertexCount](https://docs.unity3d.com/ScriptReference/U2D.SpriteDataAccessExtensions.SetVertexCount.html), [SetIndices](https://docs.unity3d.com/ScriptReference/U2D.SpriteDataAccessExtensions.SetIndices.html). Sample importer kiểm tra đúng 64 đỉnh trước khi bake toàn bộ.
 - Công cụ Apply từ chối scene khác, Play Mode, scene chưa lưu hoặc scene đã có các lớp refinement. Không chạy lại generator trên scene đã chỉnh tay.
 

@@ -1,7 +1,7 @@
 """Author two deterministic layouts and gameplay fields in the existing LDtk level."""
 import copy, json, uuid
 from pathlib import Path
-p=Path(__file__).resolve().parents[1]/'Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk'
+p=Path(__file__).resolve().parents[1]/'Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk'
 j=json.loads(p.read_text());level=j['levels'][0];layers=level['layerInstances']
 # Idempotent: keep the original authored layers and stable IDs on later runs.
 added=['ShiftWalls','ShiftPaths','ShiftCollision','ShiftTrees']

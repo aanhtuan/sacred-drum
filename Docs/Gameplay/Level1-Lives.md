@@ -3,7 +3,7 @@
 # Level 1: máu, mạng, checkpoint và mục tiêu
 
 Scene duy nhất: `Assets/Scenes/Prototype_LDtk_Import.unity`.
-Map và vị trí các mục tiêu: `Assets/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
+Map và vị trí các mục tiêu: `Assets/_SacredDrum/03_Levels/Level01_CanhDong/LevelDesign/LDtkPrototype/Prototype_LDtk_Import.ldtk`.
 Giữ nhân vật Minh, controller và các clip animation hiện có.
 
 ## Quy trình
@@ -42,11 +42,11 @@ Bộ kiểm tra cơ chế có dịch chuyển người chơi và điều chỉnh
 
 ## Tệp thuộc thay đổi này
 
-- Máu/mạng: `Assets/Scripts/Player/PlayerHealth.cs`, `Assets/Scripts/Gameplay/Level1Manager.cs`.
-- Tương tác/an toàn: `Lamp.cs`, `SafeZone.cs`, `LevelKey.cs`, `LockedGate.cs`, `DeathHints.cs`, `DeathHintView.cs` trong `Assets/Scripts/Gameplay/`.
+- Máu/mạng: `Assets/_SacredDrum/02_Characters/Player/Minh/Scripts/PlayerHealth.cs`, `Assets/_SacredDrum/03_Levels/Level01_CanhDong/Scripts/Level1Manager.cs`.
+- Tương tác/an toàn: `Lamp.cs`, `SafeZone.cs`, `LevelKey.cs`, `LockedGate.cs`, `DeathHints.cs`, `DeathHintView.cs` trong `Assets/_SacredDrum/01_Core/GameFlow/`.
 - Khóa thao tác và phục hồi: `PlayerController.cs`, `MinhSpriteAnimation.cs`, `PlayerCombat.cs`, `ThrowingStone.cs`, `HandLantern.cs`, `DamageFlash.cs`; AI/navigation chỉ bổ sung tránh vùng nghỉ và dừng khi kết thúc.
-- Hiển thị: `Assets/Scripts/UI/Level1Hud.cs`, `Assets/UI/Level1/Level1Hud.uxml`, `Level1Hud.uss`, `Level1Panel.asset`.
-- Dựng scene/dữ liệu: `Assets/Editor/LDtkLevel1Setup.cs`, source LDtk, scene LDtk, `Tools/add_level1_objectives.py`, `BronzeKey.png` và metadata. Build Settings thêm scene LDtk vào đầu, giữ các scene khác.
+- Hiển thị: `Assets/_SacredDrum/05_UI/Scripts/Level1Hud.cs`, `Assets/_SacredDrum/05_UI/Level1/Level1Hud.uxml`, `Level1Hud.uss`, `Level1Panel.asset`.
+- Dựng scene/dữ liệu: `Assets/_SacredDrum/10_Editor/Editor/LDtkLevel1Setup.cs`, source LDtk, scene LDtk, `Tools/add_level1_objectives.py`, `BronzeKey.png` và metadata. Build Settings thêm scene LDtk vào đầu, giữ các scene khác.
 - Kiểm chứng: `Level1ProgressChecks.cs`, `Level1JourneyChecks.cs`; cập nhật các bộ kiểm tra combat/map/movement cho quy trình mới. Các fixture luôn khôi phục cấu hình nhận input sau khi chạy.
 
 Bản sao lưu trước khi triển khai: `/tmp/sacreddrum-level1-lives-20261124-233609.tar.gz`. Chưa commit hoặc push.
@@ -77,6 +77,6 @@ Vòng chơi cuối dùng tốc độ thời gian bình thường, có một lầ
 
 Làm gọn cụm chỉ số: 3 tim đỏ biểu diễn 3 máu, 3 tim vàng biểu diễn 3 mạng, tim mất được đổi thành viền xám. Hai hàng có nhãn riêng để tránh nhầm máu và mạng. Mục tiêu chuyển xuống góc trái dưới và rút ngắn câu chữ. Xóa dòng phím WASD/Shift/C/E/F/Q/J cố định. Đồng hồ góc phải hiển thị mm:ss trực tiếp trên màn chơi, không nền hoặc viền; chuyển màu cam và hiện cảnh báo khi gần đổi map.
 
-Tệp sửa: `Assets/Scripts/UI/Level1Hud.cs`, `Assets/UI/Level1/Level1Hud.uxml`, `Level1Hud.uss`. Thêm hai ảnh pixel tim gốc `HeartFull.png`, `HeartEmpty.png` 16×16 và metadata Unity, import Point/không mipmap/không nén.
+Tệp sửa: `Assets/_SacredDrum/05_UI/Scripts/Level1Hud.cs`, `Assets/_SacredDrum/05_UI/Level1/Level1Hud.uxml`, `Level1Hud.uss`. Thêm hai ảnh pixel tim gốc `HeartFull.png`, `HeartEmpty.png` 16×16 và metadata Unity, import Point/không mipmap/không nén.
 
 Kiểm chứng Play Mode: đủ 3 tim máu/3 tim mạng khi bắt đầu; nhận sát thương còn 2 tim máu/3 tim mạng; chết và hồi sinh khôi phục 3 tim máu/còn 2 tim mạng; đồng hồ đếm lùi và đổi màu/cảnh báo đúng. Kiểm tra visual tree xác nhận không còn controls, đồng hồ có nền trong suốt và không viền. Không có lỗi Console hay cảnh báo UI ở lần kiểm tra cuối; `git diff --check` PASS. Ảnh: `Captures/level1-heart-hud-final.png`. Không chạy lại toàn màn hoặc Windows build cho thay đổi giao diện này.

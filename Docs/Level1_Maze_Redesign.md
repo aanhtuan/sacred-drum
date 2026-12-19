@@ -28,10 +28,10 @@ Ba đèn được chuyển sang `(24,34)`, `(29.5,13.5)`, `(62.5,19)` theo layou
 
 ## Script, Prefab và asset
 
-- Mới: `Assets/Editor/Level1/Level1MazeAuthoring.cs`: dữ liệu đường đi được tác giả định sẵn, dựng Tilemap và khối phân cách trong Editor; không sinh map ngẫu nhiên lúc chơi. Kiểm tra đúng scene/Edit Mode và yêu cầu bản sao trước khi chạy.
-- Mới: `Assets/Editor/Level1/Level1MazeValidation.cs`: QA trong Play Mode bằng Input System, Rigidbody2D thật và collider trong scene.
+- Mới: `Assets/_SacredDrum/10_Editor/Editor/Level1/Level1MazeAuthoring.cs`: dữ liệu đường đi được tác giả định sẵn, dựng Tilemap và khối phân cách trong Editor; không sinh map ngẫu nhiên lúc chơi. Kiểm tra đúng scene/Edit Mode và yêu cầu bản sao trước khi chạy.
+- Mới: `Assets/_SacredDrum/10_Editor/Editor/Level1/Level1MazeValidation.cs`: QA trong Play Mode bằng Input System, Rigidbody2D thật và collider trong scene.
 - Sửa: `Level1LicensedArtPass.cs` giữ các sprite slice không thuộc pass cũ khi reimport, để các tile mới không mất GUID.
-- Player tái sử dụng `Assets/Prefabs/Characters/Player.prefab` và PlayerController hiện có. Sprite người đội mũ là placeholder CC0 đã chọn ở art pass trước; không viết lại movement.
+- Player tái sử dụng `Assets/_SacredDrum/02_Characters/Player/Minh/Prefabs/Player.prefab` và PlayerController hiện có. Sprite người đội mũ là placeholder CC0 đã chọn ở art pass trước; không viết lại movement.
 - 11 slice/tile nền và mép sân mới từ nguyên PNG `NinjaAdventure_Floor.png`, không sửa pixel nguồn. `MazeGround.spriteatlas` dùng Point, padding 4, RGBA32 không nén để tránh đường kẻ do texel bleed/nén DXT khi camera chuyển động.
 - Nguồn, hash và giấy phép của 8 PNG: `Verification/VietnamAssetPass/AssetSources.json`; credits phát hành: `Assets/StreamingAssets/ThirdPartyArtCredits.txt`. Không dùng image generation.
 

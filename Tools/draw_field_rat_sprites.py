@@ -57,7 +57,7 @@ def main():
     sheet = Image.new("RGBA", (SIZE[0] * len(frames), SIZE[1]))
     for index, frame in enumerate(frames):
         sheet.paste(frame, (index * SIZE[0], 0))
-    sheet.save(Path("Assets/Art/Characters/AshRat/FieldRat.png"))
+    sheet.save(Path("Assets/_SacredDrum/02_Characters/Bosses/AshRat/Sprites/FieldRat.png"))
 
 
 if __name__ == "__main__":
